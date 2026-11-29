@@ -215,7 +215,7 @@ const faqSchema = {
             <div class="meta-avatar">MPS</div>
             <div class="meta-col">
               <span class="meta-label">{t('guide.by')}</span>
-              <strong class="meta-val">{locGuideMeta.author}</strong>
+              <strong class="meta-val">{locGuideMeta.author || guide.data.author || 'MedalPinSupply Engineering Team'}</strong>
             </div>
           </div>
           <div class="meta-divider"></div>
@@ -606,7 +606,7 @@ const faqSchema = {
     width: 42px;
     height: 42px;
     border-radius: 50%;
-    background: linear-gradient(135deg, #0284c7 0%, #0369a1 100%);
+    background: linear-gradient(135deg, #0369a1 0%, #075985 100%);
     border: 2px solid rgba(56, 189, 248, 0.45);
     color: #ffffff;
     font-weight: 800;
@@ -705,14 +705,14 @@ const faqSchema = {
   }
 
   .toc-nav :global(a:hover) {
-    color: #0284c7;
+    color: #0369a1;
     border-left-color: #cbd5e1;
   }
 
   .toc-nav :global(a.active) {
-    color: #0284c7;
+    color: #0369a1;
     font-weight: 700;
-    border-left-color: #0284c7;
+    border-left-color: #0369a1;
   }
 
   /* RIGHT SIDEBAR: Floating Minimalist Share & Instant Quote Dock (52px) */
@@ -914,7 +914,7 @@ const faqSchema = {
     line-height: 1.78;
   }
   .prose :global(li::marker) {
-    color: #0284c7;
+    color: #0369a1;
     font-weight: 700;
   }
   .prose :global(li strong) {

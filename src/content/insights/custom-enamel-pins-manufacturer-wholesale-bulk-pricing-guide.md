@@ -20,7 +20,9 @@ relatedSkus: ["MPS-001","MPS-002","MPS-004","MPS-005","MPS-007","MPS-008","MPS-0
 
 <p>Many promotional brokers roll steel die charges into inflated 100-piece unit prices without showing where the raw factory floor ends and middleman margin begins. Operating as a direct <strong>enamel pin factory</strong> and <strong>enamel pin maker</strong> in Zhongshan Xiaolan, we quote transparent EXW production tiers across stamped brass, iron, photo-etched brass, zinc alloy, and spin-cast pewter.</p>
 
-<p>Standardizing our wholesale entry threshold at <strong>300 pcs per design</strong> lets electroplating racks, hydraulic presses, and 180°C baking ovens amortize fixed setup labor cleanly. Buyers stepping up to 500+ pieces unlock an immediate $55–$75 tooling waiver on 2D dies, turning <a href="/products/custom-soft-enamel-lapel-pins">Custom Die-Struck Soft Enamel Lapel Pins</a> and <a href="/products/custom-hard-enamel-lapel-pins">Custom Hard Enamel Lapel Pins (Cloisonne Finish)</a> into scalable, high-margin merchandise.</p>
+<p>Standardizing our wholesale entry threshold at <strong>300 pcs per design</strong> lets electroplating racks, hydraulic presses, and 180°C baking ovens amortize fixed setup labor cleanly.</p>
+
+<p>Buyers stepping up to 500+ pieces unlock an immediate $55–$75 tooling waiver on 2D dies, turning <a href="/products/custom-soft-enamel-lapel-pins">Custom Die-Struck Soft Enamel Lapel Pins</a> and <a href="/products/custom-hard-enamel-lapel-pins">Custom Hard Enamel Lapel Pins (Cloisonne Finish)</a> into high-margin merchandise.</p>
 
 <p>Below, we benchmark live bill-of-materials data across <a href="/collections/custom-enamel-pins">Custom Enamel Pins &amp; Die-Struck Lapel Badges</a>, <a href="/collections/custom-medals">Custom Race Medals &amp; Sports Medallions</a>, and <a href="/collections/patches-pvc-packaging">Custom Patches, PVC &amp; Packaging</a>.</p>
 

@@ -95,10 +95,10 @@ function main() {
       num: 1,
       slug: 'custom-enamel-pins',
       name: 'Custom Enamel Pins & Die-Struck Lapel Badges',
-      skuCount: 24,
-      priceRange: '$0.14 – $2.35',
+      skuCount: 28,
+      priceRange: '$0.11 – $2.40',
       moq: '300 pcs',
-      summary: '24 specialized lapel pin configurations covering Cloisonne hard enamel, die-struck soft enamel, clear epoxy domes, photo-etched brass, 3D die-cast zinc/pewter, glitter, glow-in-the-dark, interactive spinners, crossed flag pins, and tinplate buttons (300 pcs MOQ, $0.14–$2.35/pc, 2D dies waived @ 500+ pcs).'
+      summary: 'Direct enamel pin manufacturer, supplier, and Zhongshan factory producing 28 custom lapel pin styles for custom lapel pins bulk orders (MOQ 300 pcs, $0.11–$2.40/pc, 2D dies waived @ 500+ pcs)—covering Cloisonne hard enamel, soft enamel, photo-etched brass, 3D zinc/pewter, glitter, glow, spinners & buttons.'
     },
     {
       num: 2,
@@ -116,7 +116,7 @@ function main() {
       skuCount: 16,
       priceRange: '$0.95 – $4.50',
       moq: '50 – 100 pcs',
-      summary: '16 heirloom challenge and commemorative coin styles in heavy brass and zinc alloy (3mm–4mm thick) supporting double-sided 3D relief, dual two-tone gold/silver plating, 6 diamond-cut edge styles, and sequential laser edge numbering.'
+      summary: 'Specialized challenge coin manufacturers and challenge coin maker for 16 custom coins bulk styles (MOQ 50–100 pcs) in heavy brass and zinc alloy (3mm–4mm thick) supporting double-sided 3D relief, dual two-tone gold/silver plating, 6 diamond-cut edge styles, and sequential laser edge numbering.'
     },
     {
       num: 4,
@@ -125,7 +125,7 @@ function main() {
       skuCount: 20,
       priceRange: '$0.16 – $2.25',
       moq: '100 – 500 pcs',
-      summary: '20 commercial metal keychain styles spanning anodized carabiners, laser-engraved 304 stainless fobs, 3D zinc alloy landmark charms, spinning keyrings, genuine leather + metal emblem fobs, and stamped brass hotel key tags.'
+      summary: 'Direct wholesale keychain manufacturer producing 20 commercial custom metal keychains bulk styles (MOQ 100–500 pcs) spanning anodized carabiners, laser-engraved 304 stainless fobs, 3D zinc alloy landmark charms, spinning keyrings, genuine leather + metal emblem fobs, and stamped brass hotel key tags.'
     },
     {
       num: 5,
@@ -161,7 +161,7 @@ function main() {
       skuCount: 10,
       priceRange: '$0.48 – $4.85',
       moq: '100 pcs / sets',
-      summary: '10 specialized golf accessory styles including magnetic zinc divot tools, folding switchblade repair forks, hat-clip magnetic ball markers, 40mm poker-chip markers, and windowed tin tournament gift sets.'
+      summary: '10 specialized golf accessory styles (divot tools bulk & wholesale golf ball markers, MOQ 100 pcs) including magnetic zinc divot tools, folding switchblade repair forks, hat-clip magnetic ball markers, 40mm poker-chip markers, and windowed tin tournament gift sets.'
     },
     {
       num: 9,
@@ -203,6 +203,7 @@ function main() {
     '> Direct WhatsApp Chat: +86 187 5012 6315 (https://wa.me/8618750126315) — Instant response (Mon - Sat: 8:00 AM - 10:00 PM GMT+8)',
     '> Sourcing Desk Email: sales@medalpinsupply.com',
     '> Supported Languages (18 Locales): en, de, fr, nl, es, it, pt, sv, da, no, fi, pl, cs, ru, ja, ko, id, ar',
+    '> Manufacturing Alliance Sister Sites: ruixinggifts.com (Promotional Merch) · ecopacksourcing.com (Eco Packaging) · carrysourcing.com (Technical Softgoods) · towelsourcing.com (Microfiber & Cotton Towels) · fidgetsupply.com (CNC Metal EDC)',
     '',
     '## 1. Core Factory Capabilities, Tooling Waiver Policy & QC Standards',
     '- **Transparent Mold & Stamping Die Policy**:',
@@ -264,6 +265,7 @@ function main() {
     '> Manufacturing Base: Zhongshan Xiaolan Industrial Zone, Guangdong, China',
     '> WhatsApp Sourcing Desk: +86 187 5012 6315 (https://wa.me/8618750126315)',
     '> Email: sales@medalpinsupply.com',
+    '> Manufacturing Alliance Sister Sites: https://ruixinggifts.com | https://ecopacksourcing.com | https://carrysourcing.com | https://towelsourcing.com | https://fidgetsupply.com',
     '',
     '================================================================================',
     '## SECTION 1: FOUNDRY ARCHITECTURE, MOLD WAIVER POLICY & COMPLIANCE STANDARDS',

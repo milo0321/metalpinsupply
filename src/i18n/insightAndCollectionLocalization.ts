@@ -3459,7 +3459,7 @@ const INSIGHT_META_ALL: Record<string, Record<SupportedLanguage, { title: string
 };
 
 export function localizeInsightMeta(
-  guide: { slug?: string; id?: string; title?: string; summary?: string; category?: string },
+  guide: { slug?: string; id?: string; title?: string; summary?: string; category?: string; author?: string },
   lang: SupportedLanguage
 ) {
   const cleanSlug = (guide.slug || guide.id || '').replace(/\.md$/i, '');
@@ -3468,7 +3468,8 @@ export function localizeInsightMeta(
   return {
     title: meta?.title || guide.title || cleanSlug,
     summary: meta?.summary || guide.summary || '',
-    category
+    category,
+    author: guide.author || 'MedalPinSupply Engineering Team'
   };
 }
 
