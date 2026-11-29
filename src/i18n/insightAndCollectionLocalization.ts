@@ -3381,6 +3381,80 @@ const INSIGHT_META_ALL: Record<string, Record<SupportedLanguage, { title: string
       "title": "تكلفة تصنيع عملات التحدي: أسعار 2026",
       "summary": "دليل تكلفة عملات التحدي ($0.95–$4.50 للقطعة): إعفاء رسوم القالب عند طلب 1,000+ قطعة والطلاء المزدوج وكبسولات الحفظ."
     }
+  },
+  "custom-enamel-pins-manufacturer-wholesale-bulk-pricing-guide": {
+    "en": {
+      "title": "Custom Enamel Pin Manufacturer Guide: 2026 Bulk Pricing, Mold Waivers & MOQ 300 Tiers",
+      "summary": "Direct enamel pin manufacturer & supplier pricing ($0.38–$1.75/pc, MOQ 300): hard vs soft enamel bulk tiers, $55 die waiver at 500+ pcs & DDP."
+    },
+    "de": {
+      "title": "Emaille-Pins Hersteller: Preise 2026",
+      "summary": "Emaille-Pins Großhandel ab Werk ($0,38–$1,75/St., MOQ 300): Hart- vs. Weichemaille-Staffelpreise, Gratis-Werkzeug ab 500 St. & DDP."
+    },
+    "fr": {
+      "title": "Fabricant Pin's Émail : Tarifs 2026",
+      "summary": "Tarifs usine pin's émail en gros ($0,38–$1,75/pc, MOQ 300) : émail dur vs doux, outillage offert dès 500 pcs et livraison DDP."
+    },
+    "nl": {
+      "title": "Emaille Pins Fabrikant: Prijzen 2026",
+      "summary": "Fabrieksprijzen emaille pins in bulk ($0,38–$1,75/st., MOQ 300): hard vs. zacht emaille, gratis matrijs vanaf 500 stuks en DDP."
+    },
+    "es": {
+      "title": "Fabricante de Pines: Precios 2026",
+      "summary": "Precios de fábrica para pines al por mayor ($0.38–$1.75/ud., MOQ 300): esmalte duro vs blando, troquel gratis desde 500 uds. y DDP."
+    },
+    "it": {
+      "title": "Produttore Spille Smaltate: Prezzi",
+      "summary": "Listino fabbrica spille smaltate all'ingrosso ($0,38–$1,75/pz, MOQ 300): smalto duro vs morbido, stampo gratis da 500 pz e DDP."
+    },
+    "pt": {
+      "title": "Fabricante de Pins: Preços 2026",
+      "summary": "Preços de fábrica para pins em atacado ($0,38–$1,75/un., MOQ 300): esmalte duro vs macio, molde grátis a partir de 500 un. e DDP."
+    },
+    "sv": {
+      "title": "Emaljpins Tillverkare: Prisguide",
+      "summary": "Fabrikspriser för emaljpins i bulk ($0,38–$1,75/st, MOQ 300): hård vs mjuk emalj, avgiftsfritt verktyg vid 500+ st och DDP."
+    },
+    "da": {
+      "title": "Emalje Pins Producent: Priser 2026",
+      "summary": "Fabrikspriser for emalje pins engros ($0,38–$1,75/stk., MOQ 300): hård vs blød emalje, gratis stempel fra 500 stk. og DDP."
+    },
+    "no": {
+      "title": "Emaljepins Produsent: Prisguide",
+      "summary": "Fabrikkpriser på emaljepins engros ($0,38–$1,75/stk., MOQ 300): hard vs myk emalje, gratis verktøy fra 500 stk. og DDP."
+    },
+    "fi": {
+      "title": "Emalipinssien Valmistaja: Hinnat",
+      "summary": "Emalipinssien tehdashinnat tukkuerissä ($0,38–$1,75/kpl, MOQ 300): kova vs pehmeä emali, muotti maksutta 500+ kpl ja DDP."
+    },
+    "pl": {
+      "title": "Producent Pinów: Cennik Hurtowy",
+      "summary": "Cennik producenta pinów emaliowanych ($0,38–$1,75/szt., MOQ 300): twarda vs miękka emalia, matryca gratis od 500 szt. i DDP."
+    },
+    "cs": {
+      "title": "Výrobce Smaltovaných Odznaků: Ceny",
+      "summary": "Tovární ceny smaltovaných odznaků ($0,38–$1,75/ks, MOQ 300): tvrdý vs měkký smalt, forma zdarma od 500 ks a doručení DDP."
+    },
+    "ru": {
+      "title": "Производитель значков: цены 2026",
+      "summary": "Прямые оптовые цены завода на эмалевые значки ($0,38–$1,75/шт., MOQ 300): твёрдая и мягкая эмаль, штамп бесплатно от 500 шт."
+    },
+    "ja": {
+      "title": "オリジナルピンバッジ工場直販価格ガイド",
+      "summary": "特注エナメルピンズ工場直販単価（$0.38〜$1.75/個、MOQ 300個）：七宝・ソフトエナメル量産価格と500個以上金型無料条件。"
+    },
+    "ko": {
+      "title": "에나멜 핀 제작 공장 직영 단가표 가이드",
+      "summary": "맞춤 에나멜 핀·뱃지 공장 직영 도매 단가($0.38–$1.75/개, MOQ 300개): 하드/소프트 에나멜 가격 비교 및 500개 금형 무료."
+    },
+    "id": {
+      "title": "Pabrik Pin Enamel: Harga Grosir",
+      "summary": "Harga pabrik langsung pin enamel kustom ($0,38–$1,75/pcs, MOQ 300): enamel keras vs lunak, gratis cetakan mulai 500 pcs & DDP."
+    },
+    "ar": {
+      "title": "مصنع دبابيس المينا: أسعار الجملة",
+      "summary": "أسعار مصنع دبابيس المينا بالجملة ($0.38–$1.75 للقطعة، الحد الأدنى 300): مقارنة المينا الصلب والناعم وإعفاء القالب عند 500+ قطعة."
+    }
   }
 };
 

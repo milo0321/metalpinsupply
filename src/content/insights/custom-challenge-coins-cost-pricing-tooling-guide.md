@@ -2,7 +2,7 @@
 title: "Custom Challenge Coins Cost Guide: 2026 Factory Pricing, Mold Fees & Volume Tiers"
 slug: "custom-challenge-coins-cost-pricing-tooling-guide"
 publishDate: "2026-11-26"
-updatedDate: "2026-11-26"
+updatedDate: "2026-11-29"
 author: "MedalPinSupply Engineering Team"
 category: "Coins & Military Insignia"
 summary: "2026 custom challenge coins cost breakdown ($0.95–$4.50/pc): 2D vs 3D dies, mold waivers at 1,000+ pcs, dual plating and capsule packaging pricing."
@@ -18,7 +18,7 @@ relatedSkus: ["MPS-045","MPS-046","MPS-048","MPS-049","MPS-050","MPS-055","MPS-0
 
 <p><strong>Direct Answer:</strong> Custom challenge coins cost $2.20–$4.50/pc at 50–100 pcs, $1.35–$3.10/pc at 500 pcs, and $0.95–$2.35/pc at 2,000+ pcs EXW, plus a $75–$140 custom die waived automatically at 1,000+ pcs.</p>
 
-<p>Most online quotes obscure steel die amortization behind inflated starter unit prices. As a direct manufacturer serving wholesale programs globally, we separate one-time CNC tooling from per-piece coining, enamel, plating, and freight costs.</p>
+<p>Most online quotes obscure steel die amortization behind inflated starter unit prices. As one of Asia's specialized challenge coin manufacturers and a factory-direct challenge coin maker for custom coins bulk programs globally, we separate one-time CNC tooling from per-piece coining, enamel, plating, and freight costs.</p>
 
 <p>Understanding how diameter, substrate metallurgy, and selective plating shift your bill of materials lets procurement teams cut total landed spend immediately. Whether ordering <a href="/products/military-3d-brass-challenge-coins">Custom Military 3D Die-Struck Brass Challenge Coins</a> or corporate service editions, transparent tier breaks eliminate surprise invoices.</p>
 
@@ -199,7 +199,7 @@ relatedSkus: ["MPS-045","MPS-046","MPS-048","MPS-049","MPS-050","MPS-055","MPS-0
 
 <h2 id="cost-saving-procurement-checklist">5. How Procurement Teams Cut Custom Challenge Coin Cost by 18%–35% Without Losing Heft</h2>
 
-<p>Experienced military units, foundations, and branding agencies consistently hit sub-$1.65 landed coin budgets by optimizing die utilization before approving vector production files.</p>
+<p>Experienced military units, foundations, and branding agencies evaluating challenge coin manufacturers consistently hit sub-$1.65 landed coin budgets on custom coins bulk runs by optimizing die utilization before approving vector production files with their challenge coin maker.</p>
 
 <p>Follow these four engineering rules on your next wholesale quote to eliminate avoidable surcharges while preserving authentic 3.5mm pocket weight:</p>
 
