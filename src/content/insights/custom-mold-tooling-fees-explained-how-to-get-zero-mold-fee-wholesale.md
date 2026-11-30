@@ -18,9 +18,9 @@ relatedSkus: ["MPS-006","MPS-021","MPS-066","MPS-074","MPS-081","MPS-097","MPS-1
 
 <p><strong>Direct Answer:</strong> Standard 2D stamping dies cost $80–$100 USD per custom artwork and multi-level 3D zinc die-cast molds cost $150–$200 USD as a transparent one-time direct factory tooling charge, archived free for 3 years so identical repeat reorders pay $0.00 tooling.</p>
 
-<p>Wholesale buyers access factory-direct pricing from <strong>$0.46 to $1.30/pc</strong> on custom options like <a href="/products/offset-printed-photo-lapel-pins">Custom Offset Printed Lapel Pins (Full-Color Photo)</a>. Every custom production run includes complimentary 12-hour vector proofs.</p>
+<p>Wholesale buyers access factory-direct pricing from <strong>$0.60 to $0.81/pc</strong> on custom options like <a href="/products/offset-printed-photo-lapel-pins">Custom Offset Printed Lapel Pins (Full-Color Photo)</a>. Every custom production run includes complimentary 24-hour vector proofs.</p>
 
-<p>At our Zhongshan Xiaolan metalworking foundry, production begins with 1:1 Pantone die-line layouts before steel cutting starts. Pre-production samples ship in 7–10 Days so procurement teams confirm weight and finish luster early.</p>
+<p>At our Zhongshan Xiaolan metalworking foundry, production begins with 1:1 Pantone die-line layouts before steel cutting starts. Pre-production samples ship in 7–10 business days so procurement teams confirm weight and finish luster early.</p>
 
 <p>When teams evaluate crafts across <a href="/collections/trolley-coin-keyrings">European Trolley Coins</a>, <a href="/collections/custom-metal-keychains">Custom Metal Keychains</a>, and <a href="/collections/custom-enamel-pins">Custom Enamel & Lapel Pins</a>, subtle shifts in alloy thickness and plating adhesion affect land-cost efficiency.</p>
 
@@ -47,7 +47,7 @@ relatedSkus: ["MPS-006","MPS-021","MPS-066","MPS-074","MPS-081","MPS-097","MPS-1
         <th>Base Alloy &amp; Craft</th>
         <th>Standard Size &amp; Weight</th>
         <th>MOQ &amp; Custom Tooling</th>
-        <th>Wholesale Tier (MOQ / 500 / 2k+ pcs)</th>
+        <th>Wholesale Tier (MOQ / Mid / 2k+ pcs)</th>
       </tr>
     </thead>
     <tbody>
@@ -56,42 +56,42 @@ relatedSkus: ["MPS-006","MPS-021","MPS-066","MPS-074","MPS-081","MPS-097","MPS-1
         <td>0.8mm Stainless Steel / Brass<br/><small>4-Color CMYK Litho Offset Printing + Epoxy Dome</small></td>
         <td>30×25×1.5mm · 7g</td>
         <td>300 pcs<br/><small>$80 One-Time 2D Setup Die</small></td>
-        <td>$1.30 / $0.70 / <strong>$0.46</strong></td>
+        <td>$0.81 / $0.70 / <strong>$0.60</strong></td>
       </tr>
       <tr>
         <td><a href="/products/crossed-friendship-flag-pins"><strong>Custom Crossed Friendship Flag Lapel Pins</strong></a></td>
         <td>Die-Struck Brass / Iron<br/><small>Dual Crossed National/State Flags + Epoxy Dome</small></td>
         <td>25×19×1.2mm · 7g</td>
         <td>300 pcs<br/><small>$90 One-Time 2D Stamping Die</small></td>
-        <td>$1.30 / $0.70 / <strong>$0.47</strong></td>
+        <td>$0.81 / $0.70 / <strong>$0.60</strong></td>
       </tr>
       <tr>
         <td><a href="/products/leather-metal-emblem-keychains"><strong>Custom Genuine Leather & Metal Emblem Keychains</strong></a></td>
         <td>Top-Grain Cowhide / PU + Zinc<br/><small>Stitched Leather Fob + Recessed Metal Crest Emblem</small></td>
         <td>78×30×5.0mm · 32g</td>
-        <td>100 pcs<br/><small>$90 One-Time 2D Stamping Die</small></td>
-        <td>$2.70 / $1.70 / <strong>$1.15</strong></td>
+        <td>300 pcs<br/><small>$90 One-Time 2D Stamping Die</small></td>
+        <td>$1.96 / $1.70 / <strong>$1.46</strong></td>
       </tr>
       <tr>
         <td><a href="/products/laser-engraved-stainless-keychains"><strong>Custom Laser-Engraved Stainless Steel Keychains</strong></a></td>
         <td>2.0mm 304 Stainless Steel<br/><small>Permanent 50W Fiber Laser Logo + Brushed Finish</small></td>
         <td>50×28×2.0mm · 28g</td>
-        <td>100 pcs<br/><small>$80 One-Time 2D Setup Die</small></td>
-        <td>$1.60 / $0.92 / <strong>$0.59</strong></td>
+        <td>300 pcs<br/><small>$80 One-Time 2D Setup Die</small></td>
+        <td>$1.06 / $0.92 / <strong>$0.79</strong></td>
       </tr>
       <tr>
         <td><a href="/products/1-euro-trolley-coin-keyrings"><strong>Custom 1 Euro Size Trolley Coin Keyrings (23.25mm)</strong></a></td>
         <td>Die-Struck Iron / Brass<br/><small>Exact €1 Mint Diameter (23.25×2.33mm) + Lobster Clip</small></td>
         <td>Ø23.25×2.33mm · 14g</td>
-        <td>200 pcs<br/><small>$90 One-Time 2D Stamping Die</small></td>
-        <td>$1.45 / $0.75 / <strong>$0.47</strong></td>
+        <td>500 pcs<br/><small>$90 One-Time 2D Stamping Die</small></td>
+        <td>$0.86 / $0.75 / <strong>$0.65</strong></td>
       </tr>
       <tr>
         <td><a href="/products/embossed-stainless-military-dog-tags"><strong>Custom Embossed Stainless Steel Military Dog Tags</strong></a></td>
         <td>0.4mm Rolled-Edge 304 Stainless<br/><small>5-Line Mechanical Embossing + Rubber Silencers + Chain</small></td>
         <td>50×28×0.4mm · 18g</td>
-        <td>100 pcs<br/><small>$80 One-Time 2D Setup Die</small></td>
-        <td>$1.60 / $0.91 / <strong>$0.59</strong></td>
+        <td>200 pcs<br/><small>$80 One-Time 2D Setup Die</small></td>
+        <td>$1.05 / $0.91 / <strong>$0.78</strong></td>
       </tr>
     </tbody>
   </table>
@@ -150,7 +150,7 @@ relatedSkus: ["MPS-006","MPS-021","MPS-066","MPS-074","MPS-081","MPS-097","MPS-1
     <tbody>
       <tr>
         <td><strong>1. Digital Vector Proof</strong> (2D ($80–$100) vs 3D ($150–$200) Direct Factory Tooling)</td>
-        <td>12–24 Hours Free Turnaround</td>
+        <td>Within 24 Hours Free Turnaround</td>
         <td>Pantone Solid Coated PMS callouts &amp; dimensions locked</td>
         <td><strong>$0.00</strong> (Unlimited pre-mold edits)</td>
       </tr>
@@ -162,13 +162,13 @@ relatedSkus: ["MPS-006","MPS-021","MPS-066","MPS-074","MPS-081","MPS-097","MPS-1
       </tr>
       <tr>
         <td><strong>3. Physical Pre-Prod Sample</strong></td>
-        <td>7–10 Days</td>
+        <td>7–10 Business Days</td>
         <td>Enamel match, plating luster &amp; attachment pull verification</td>
         <td>Buyer-paid custom mold/sample fee</td>
       </tr>
       <tr>
         <td><strong>4. Mass Production &amp; Packaging</strong></td>
-        <td>7–15 Business Days Bulk</td>
+        <td>12–15 Business Days Bulk</td>
         <td>US CPSIA (&lt;90 ppm Pb), CA Prop 65, EU REACH / EN 1811</td>
         <td>Polybag $0.00 · Card/Capsule/Velvet Opt.</td>
       </tr>
@@ -176,7 +176,7 @@ relatedSkus: ["MPS-006","MPS-021","MPS-066","MPS-074","MPS-081","MPS-097","MPS-1
         <td><strong>5. Related Custom Styles</strong></td>
         <td><a href="/products/leather-loop-trolley-coin-keychains">Custom Leather-Loop Trolley Coin Keychains</a>, <a href="/products/3d-zinc-alloy-keychains">Custom 3D Zinc Alloy Die-Cast Keychains</a></td>
         <td>28mm Nickel Split Keyring / Antique Silver / Gold / Gunmetal / Chrome</td>
-        <td>From $0.92 – $2.10/pc</td>
+        <td>From $1.08 – $1.50/pc</td>
       </tr>
     </tbody>
   </table>
@@ -190,7 +190,7 @@ relatedSkus: ["MPS-006","MPS-021","MPS-066","MPS-074","MPS-081","MPS-097","MPS-1
 
 <p>Wholesale buyers hit avoidable enamel cross-bleeding, brittle rear post snaps, or dull recessed plating when artwork wall clearances drop below factory minimums before engraving.</p>
 
-<p>Our tooling desk enforces >= 0.15mm metal walls on pins (>= 0.35mm on sculpted coins) during free 12-hour proofs and verifies XRF lead safety on every melt.</p>
+<p>Our tooling desk enforces >= 0.15mm metal walls on pins (>= 0.35mm on sculpted coins) during free 24-hour proofs and verifies XRF lead safety on every melt.</p>
 
 <h3>Mandatory Foundry QC Checkpoints Before Bulk Release</h3>
 
@@ -212,7 +212,7 @@ relatedSkus: ["MPS-006","MPS-021","MPS-066","MPS-074","MPS-081","MPS-097","MPS-1
 </ul>
 
 <div class="sourcing-cta-box">
-  <h3>Request Your Free 12-Hour Artwork Proof &amp; Factory Quote (2D ($80–$100) vs 3D ($150–$200) Direct Factory Tooling)</h3>
+  <h3>Request Your Free 24-hour Artwork Proof &amp; Factory Quote (2D ($80–$100) vs 3D ($150–$200) Direct Factory Tooling)</h3>
   <p>Send your artwork and target quantity to our Zhongshan desk. Compare <a href="/products/offset-printed-photo-lapel-pins">Custom Offset Printed Lapel Pins (Full-Color Photo)</a>, <a href="/products/crossed-friendship-flag-pins">Custom Crossed Friendship Flag Lapel Pins</a>, and <a href="/products/leather-metal-emblem-keychains">Custom Genuine Leather & Metal Emblem Keychains</a> with itemized one-time die pricing and DDP estimates.</p>
   <a href="/contact" data-rfq-sku="Custom Offset Printed Lapel Pins (Full-Color Photo), Custom Crossed Friendship Flag Lapel Pins" data-rfq-qty="500" class="btn btn-primary">Request Wholesale Quote &amp; Proof →</a>
 </div>

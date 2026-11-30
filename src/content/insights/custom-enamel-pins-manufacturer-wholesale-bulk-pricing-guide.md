@@ -5,30 +5,30 @@ publishDate: "2026-11-29"
 updatedDate: "2026-11-30"
 author: "MedalPinSupply Engineering Team"
 category: "Materials & Manufacturing"
-summary: "Direct enamel pin manufacturer pricing ($0.51–$3.00/pc, MOQ 300): hard vs soft enamel bulk tiers, $80–$100 2D dies & 3-year free reorder storage."
+summary: "Direct enamel pin manufacturer pricing ($0.67–$2.07/pc, MOQ 300): hard vs soft enamel bulk tiers, $80–$100 2D dies & 3-year free reorder storage."
 metaTitle: "Enamel Pin Manufacturer: Bulk Pricing & Mold Guide"
-metaDescription: "Direct enamel pin manufacturer pricing ($0.51–$3.00/pc, MOQ 300): hard vs soft enamel bulk tiers, $80–$100 2D dies & 3-year free reorder storage."
+metaDescription: "Direct enamel pin manufacturer pricing ($0.67–$2.07/pc, MOQ 300): hard vs soft enamel bulk tiers, $80–$100 2D dies & 3-year free reorder storage."
 featuredImage: "/images/insights/custom-enamel-pins-manufacturer-wholesale-bulk-pricing-guide-hero.webp"
 readTime: "10 min read"
 tags: ["Enamel Pin Manufacturer","Bulk Lapel Pins","Wholesale Pin Pricing","Factory Tooling"]
 relatedSkus: ["MPS-001","MPS-002","MPS-004","MPS-005","MPS-007","MPS-008","MPS-009","MPS-020"]
 ---
 
-<h2 id="enamel-pin-manufacturer-overview">1. Enamel Pin Manufacturer Pricing Overview: Real Factory Tiers ($0.51–$3.00/pc)</h2>
+<h2 id="enamel-pin-manufacturer-overview">1. Enamel Pin Manufacturer Pricing Overview: Real Factory Tiers ($0.67–$2.07/pc)</h2>
 
-<p><strong>Direct Answer:</strong> Custom lapel pins bulk orders from a direct enamel pin manufacturer cost $1.40–$3.00/pc at 300 pcs MOQ, $0.78–$1.80/pc at 500 pcs, and $0.51–$1.20/pc at 2,000+ pcs EXW, plus a one-time $80–$100 2D stamping die ($150 for 3D molds) archived free for 3 years.</p>
+<p><strong>Direct Answer:</strong> Custom lapel pins bulk orders from a direct enamel pin manufacturer cost $0.90–$2.07/pc at 300 pcs MOQ, $0.78–$1.80/pc at 500 pcs, and $0.67–$1.55/pc at 2,000+ pcs EXW, plus a one-time $80–$100 2D stamping die ($150 for 3D molds) archived free for 3 years.</p>
 
-<p>Many promotional brokers roll steel die charges into inflated 100-piece unit prices without showing where the raw factory floor ends and middleman margin begins. Operating as a direct <strong>enamel pin factory</strong> and <strong>enamel pin maker</strong> in Zhongshan Xiaolan, we quote transparent EXW production tiers across stamped brass, iron, photo-etched brass, zinc alloy, and spin-cast pewter.</p>
+<p>Many promotional brokers roll steel die charges into inflated small-batch unit prices without showing where the raw factory floor ends and middleman margin begins. Operating as a direct <strong>enamel pin factory</strong> and <strong>enamel pin maker</strong> in Zhongshan Xiaolan, we quote transparent EXW production tiers across stamped brass, iron, photo-etched brass, zinc alloy, and spin-cast pewter.</p>
 
 <p>Standardizing our wholesale entry threshold at <strong>300 pcs per design</strong> lets electroplating racks, hydraulic presses, and 180°C baking ovens amortize fixed setup labor cleanly.</p>
 
-<p>Buyers stepping up to 500+ pieces unlock major unit cost economies (+40% unit savings vs 300 pcs) alongside one-time $90 2D die tooling, turning <a href="/products/custom-soft-enamel-lapel-pins">Custom Die-Struck Soft Enamel Lapel Pins</a> and <a href="/products/custom-hard-enamel-lapel-pins">Custom Hard Enamel Lapel Pins (Cloisonne Finish)</a> into high-margin merchandise.</p>
+<p>Buyers stepping up to 500+ pieces unlock major unit cost economies (~13%–25% unit savings across smoothed 500 and 2,000+ tiers) alongside one-time $90 2D die tooling, turning <a href="/products/custom-soft-enamel-lapel-pins">Custom Die-Struck Soft Enamel Lapel Pins</a> and <a href="/products/custom-hard-enamel-lapel-pins">Custom Hard Enamel Lapel Pins (Cloisonne Finish)</a> into high-margin merchandise.</p>
 
 <p>Below, we benchmark live bill-of-materials data across <a href="/collections/custom-enamel-pins">Custom Enamel Pins &amp; Die-Struck Lapel Badges</a>, <a href="/collections/custom-medals">Custom Race Medals &amp; Sports Medallions</a>, and <a href="/collections/patches-pvc-packaging">Custom Patches, PVC &amp; Packaging</a>.</p>
 
 <p><strong>Here is what separates an actual enamel pin supplier from online drop-ship brokers:</strong></p>
 
-<p>Every project starts with a free 1:1 Pantone Solid Coated vector production proof within 12 hours before a single steel die is engraved. Custom steel dies remain stored inside our tool vault for three years at $0 storage cost, eliminating tooling charges on repeat orders.</p>
+<p>Every project starts with a free 1:1 Pantone Solid Coated vector production proof within 24 hours before a single steel die is engraved. Custom steel dies remain stored inside our tool vault for three years at $0 storage cost, eliminating tooling charges on repeat orders.</p>
 
 <h2 id="enamel-pin-bulk-pricing-matrix">2. Factory Unit Cost, Base Alloy &amp; Direct Tooling Matrix (MOQ 300 to 2,000+ pcs)</h2>
 
@@ -52,57 +52,57 @@ relatedSkus: ["MPS-001","MPS-002","MPS-004","MPS-005","MPS-007","MPS-008","MPS-0
         <td><a href="/products/custom-hard-enamel-lapel-pins"><strong>Custom Hard Enamel Lapel Pins (Cloisonne Finish)</strong></a></td>
         <td>Stamped Brass / Iron · 25.4×25.4×1.5mm (10g)</td>
         <td>300 pcs · $90 One-Time 2D Stamping Die</td>
-        <td>$1.95 / pc</td>
-        <td>$1.15 / <strong>$0.78</strong></td>
+        <td>$1.32 / pc</td>
+        <td>$1.15 / <strong>$0.99</strong></td>
       </tr>
       <tr>
         <td><a href="/products/custom-soft-enamel-lapel-pins"><strong>Custom Die-Struck Soft Enamel Lapel Pins</strong></a></td>
         <td>Die-Struck Iron / Brass · 25×25×1.2mm (8g)</td>
         <td>300 pcs · $90 One-Time 2D Stamping Die</td>
-        <td>$1.55 / pc</td>
-        <td>$0.88 / <strong>$0.57</strong></td>
+        <td>$1.01 / pc</td>
+        <td>$0.88 / <strong>$0.76</strong></td>
       </tr>
       <tr>
         <td><a href="/products/photo-etched-brass-enamel-pins"><strong>Custom Photo-Etched Brass Enamel Pins</strong></a></td>
         <td>0.8mm Solid C26000 Brass · 30×22×0.8mm (6g)</td>
         <td>300 pcs · $90 One-Time 2D Stamping Die</td>
-        <td>$1.40 / pc</td>
-        <td>$0.78 / <strong>$0.51</strong></td>
+        <td>$0.90 / pc</td>
+        <td>$0.78 / <strong>$0.67</strong></td>
       </tr>
       <tr>
         <td><a href="/products/die-struck-antique-brass-pins"><strong>Custom Die-Struck Antique Brass Lapel Pins</strong></a></td>
         <td>Solid Brass / Iron · 25×25×1.6mm (11g)</td>
         <td>300 pcs · $90 One-Time 2D Stamping Die</td>
-        <td>$1.60 / pc</td>
-        <td>$0.92 / <strong>$0.61</strong></td>
+        <td>$1.06 / pc</td>
+        <td>$0.92 / <strong>$0.79</strong></td>
       </tr>
       <tr>
         <td><a href="/products/silk-screen-printed-metal-pins"><strong>Custom Silk-Screen Printed Metal Lapel Pins</strong></a></td>
         <td>Stamped Brass / Stainless · 28×20×1.2mm (7g)</td>
         <td>300 pcs · $90 One-Time 2D Stamping Die</td>
-        <td>$1.50 / pc</td>
-        <td>$0.84 / <strong>$0.54</strong></td>
+        <td>$0.97 / pc</td>
+        <td>$0.84 / <strong>$0.72</strong></td>
       </tr>
       <tr>
         <td><a href="/products/3d-zinc-alloy-die-cast-pins"><strong>Custom 3D Zinc Alloy Die-Cast Lapel Pins</strong></a></td>
         <td>Zamak #3 Zinc Alloy · 35×30×2.8mm (16g)</td>
         <td>300 pcs · $150 One-Time 3D Mold</td>
-        <td>$2.10 / pc</td>
-        <td>$1.25 / <strong>$0.84</strong></td>
+        <td>$1.44 / pc</td>
+        <td>$1.25 / <strong>$1.08</strong></td>
       </tr>
       <tr>
         <td><a href="/products/3d-pewter-lapel-pins"><strong>Custom 3D Spin-Cast Pewter Lapel Pins</strong></a></td>
         <td>Lead-Free Fine Pewter · 32×28×3.0mm (19g)</td>
         <td>300 pcs · $150 One-Time 3D Mold</td>
-        <td>$3.00 / pc</td>
-        <td>$1.80 / <strong>$1.20</strong></td>
+        <td>$2.07 / pc</td>
+        <td>$1.80 / <strong>$1.55</strong></td>
       </tr>
       <tr>
         <td><a href="/products/custom-baseball-trading-pins"><strong>Custom Baseball &amp; Youth Sports Trading Pins</strong></a></td>
         <td>Die-Struck Iron / Zinc · 45×40×1.8mm (22g)</td>
         <td>300 pcs · $100 One-Time 2D Stamping Die</td>
-        <td>$2.45 / pc</td>
-        <td>$1.40 / <strong>$0.96</strong></td>
+        <td>$1.61 / pc</td>
+        <td>$1.40 / <strong>$1.20</strong></td>
       </tr>
     </tbody>
   </table>
@@ -119,7 +119,7 @@ relatedSkus: ["MPS-001","MPS-002","MPS-004","MPS-005","MPS-007","MPS-008","MPS-0
 
 <h2 id="enamel-pin-foundry-workflow">3. Inside the Enamel Pin Factory: Tooling, Plating Baths &amp; QC Checkpoints</h2>
 
-<p>Understanding each stage inside a vertically integrated <strong>enamel pin supplier</strong> explains why production runs require 7–12 business days rather than overnight print dispatch. Every pin batch passes through CNC hardened-steel die engraving, hydraulic coining or acid etching, high-heat spur welding, barrel/rack electroplating, automated Pantone color dispensing, and multi-point final sorting.</p>
+<p>Understanding each stage inside a vertically integrated <strong>enamel pin supplier</strong> explains why production runs require 15–22 business days rather than overnight print dispatch. Every pin batch passes through CNC hardened-steel die engraving, hydraulic coining or acid etching, high-heat spur welding, barrel/rack electroplating, automated Pantone color dispensing, and multi-point final sorting.</p>
 
 <ul>
   <li><strong>0.15mm–0.20mm Raised Metal Walls:</strong> Hard and soft enamel require raised metallic dyke lines separating every adjacent Pantone fill so molten pigments never bleed during kiln curing. Borderless designs automatically route to <a href="/products/silk-screen-printed-metal-pins">spot Pantone silk-screen printing</a> or CMYK offset printing.</li>
@@ -163,7 +163,7 @@ relatedSkus: ["MPS-001","MPS-002","MPS-004","MPS-005","MPS-007","MPS-008","MPS-0
       <tr>
         <td><strong>Retail Card Packaging</strong></td>
         <td>Pre-mounted on <a href="/products/custom-pin-backing-cards">400gsm CMYK Printed Backing Cards</a></td>
-        <td>+$0.10 to +$0.16 / set</td>
+        <td>+$0.24 to +$0.32 / set (MOQ 500)</td>
         <td>Arrives peg-hook retail ready in euro-slot sleeves</td>
       </tr>
       <tr>
@@ -191,7 +191,7 @@ relatedSkus: ["MPS-001","MPS-002","MPS-004","MPS-005","MPS-007","MPS-008","MPS-0
 <p>Brand merchandisers, uniform distributors, and museum retail shops achieve optimal landed economics by aligning artwork geometry with press capability prior to sample approval:</p>
 
 <ul>
-  <li><strong>Target 500 pcs Over 300 pcs Whenever Inventory Turnover Allows:</strong> Stepping up to 500 units amortizes the one-time $90 2D die across more badges (just $0.18/pc) while cutting unit manufacturing cost from ~$1.55–$1.95 down to $0.88–$1.15/pc.</li>
+  <li><strong>Target 500 pcs Over 300 pcs Whenever Inventory Turnover Allows:</strong> Stepping up to 500 units amortizes the one-time $90 2D die across more badges (just $0.18/pc) while lowering unit manufacturing cost from ~$1.01–$1.32 down to $0.88–$1.15/pc (500 pcs) and $0.76–$0.99/pc (2,000+ pcs).</li>
   <li><strong>Split Plating Colorways on One Steel Die:</strong> Strike 250 shiny gold pins and 250 black nickel pins from one shared $90 2D die—totaling 500 pcs on the same pressing setup to hit 500-tier unit pricing with only a single mold charge.</li>
   <li><strong>Keep Pin Thickness Proportional to Size:</strong> Standard 1.0" (25.4mm) pins stamp crisply at 1.2mm–1.5mm gauge; reserve heavier 1.8mm–3.0mm casting solely for large 1.5"–2.0" <a href="/products/3d-zinc-alloy-die-cast-pins">3D sculpted designs</a> to minimize international air freight weight.</li>
   <li><strong>Pair Matched Hardware Across Collections:</strong> Consolidate pins with <a href="/products/custom-pin-backing-cards">custom printed backing cards</a> or velvet boxes in a single export carton to avoid secondary warehouse repacking charges.</li>
@@ -209,7 +209,7 @@ relatedSkus: ["MPS-001","MPS-002","MPS-004","MPS-005","MPS-007","MPS-008","MPS-0
 </ul>
 
 <div class="sourcing-cta-box">
-  <h3>Request an Itemized Bulk Pin Quote &amp; Free 12-Hour Vector Proof</h3>
+  <h3>Request an Itemized Bulk Pin Quote &amp; Free 24-hour Vector Proof</h3>
   <p>Send your artwork, target size, and quantity to our Zhongshan engineering team for exact EXW &amp; DDP pricing across <a href="/products/custom-hard-enamel-lapel-pins">Hard Enamel Pins</a>, <a href="/products/custom-soft-enamel-lapel-pins">Soft Enamel Pins</a>, and <a href="/products/3d-zinc-alloy-die-cast-pins">3D Zinc Pins</a> with itemized 2D/3D tooling quotes.</p>
   <a href="/contact" data-rfq-sku="Custom Hard Enamel Lapel Pins, Custom Die-Struck Soft Enamel Lapel Pins" data-rfq-qty="500" class="btn btn-primary">Request Bulk Pin Quote &amp; Proof →</a>
 </div>

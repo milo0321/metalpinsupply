@@ -16,11 +16,11 @@ relatedSkus: ["MPS-001","MPS-002","MPS-003","MPS-004","MPS-010","MPS-016","MPS-0
 
 <h2 id="engineering-overview-1">1. Engineering Overview: Hard vs Soft Enamel Pins — Cost & Finish</h2>
 
-<p><strong>Direct Answer:</strong> MedalPinSupply produces flush stone-polished cloisonne hard enamel pins ($0.78–$1.95/pc EXW) and recessed 180°C baked soft enamel pins ($0.57–$1.55/pc EXW) at 300 pcs MOQ, plus a one-time $90 direct factory 2D steel die stored free for 3 years.</p>
+<p><strong>Direct Answer:</strong> MedalPinSupply produces flush stone-polished cloisonne hard enamel pins ($0.99–$1.32/pc EXW) and recessed 180°C baked soft enamel pins ($0.76–$1.01/pc EXW) at 300 pcs MOQ, plus a one-time $90 direct factory 2D steel die stored free for 3 years.</p>
 
-<p>Wholesale buyers access factory-direct pricing from <strong>$0.78 to $1.95/pc</strong> on custom options like <a href="/products/custom-hard-enamel-lapel-pins">Custom Hard Enamel Lapel Pins (Cloisonne Finish)</a>. Every custom production run includes complimentary 12-hour vector proofs.</p>
+<p>Wholesale buyers access factory-direct pricing from <strong>$0.99 to $1.32/pc</strong> on custom options like <a href="/products/custom-hard-enamel-lapel-pins">Custom Hard Enamel Lapel Pins (Cloisonne Finish)</a>. Every custom production run includes complimentary 24-hour vector proofs.</p>
 
-<p>At our Zhongshan Xiaolan metalworking foundry, production begins with 1:1 Pantone die-line layouts before steel cutting starts. Pre-production samples ship in 7–10 Days so procurement teams confirm weight and finish luster early.</p>
+<p>At our Zhongshan Xiaolan metalworking foundry, production begins with 1:1 Pantone die-line layouts before steel cutting starts. Pre-production samples ship in 7–10 business days so procurement teams confirm weight and finish luster early.</p>
 
 <p>When teams evaluate crafts across <a href="/collections/custom-enamel-pins">Custom Enamel & Lapel Pins</a> and <a href="/collections/executive-cufflinks-tie-bars">Executive Cufflinks & Belt Buckles</a>, subtle shifts in alloy thickness and plating adhesion affect land-cost efficiency.</p>
 
@@ -47,7 +47,7 @@ relatedSkus: ["MPS-001","MPS-002","MPS-003","MPS-004","MPS-010","MPS-016","MPS-0
         <th>Base Alloy &amp; Craft</th>
         <th>Standard Size &amp; Weight</th>
         <th>MOQ &amp; Custom Tooling</th>
-        <th>Wholesale Tier (MOQ / 500 / 2k+ pcs)</th>
+        <th>Wholesale Tier (MOQ / Mid / 2k+ pcs)</th>
       </tr>
     </thead>
     <tbody>
@@ -56,42 +56,42 @@ relatedSkus: ["MPS-001","MPS-002","MPS-003","MPS-004","MPS-010","MPS-016","MPS-0
         <td>Stamped Brass / Iron<br/><small>Kiln-Cured & Flush Stone-Polished Cloisonne Hard Enamel</small></td>
         <td>25.4×25.4×1.5mm · 10g</td>
         <td>300 pcs<br/><small>$90 One-Time 2D Stamping Die</small></td>
-        <td>$1.95 / $1.15 / <strong>$0.78</strong></td>
+        <td>$1.32 / $1.15 / <strong>$0.99</strong></td>
       </tr>
       <tr>
         <td><a href="/products/custom-soft-enamel-lapel-pins"><strong>Custom Die-Struck Soft Enamel Lapel Pins</strong></a></td>
         <td>Die-Struck Iron / Brass<br/><small>Recessed 180°C Baked Pantone Soft Enamel</small></td>
         <td>25×25×1.2mm · 8g</td>
         <td>300 pcs<br/><small>$90 One-Time 2D Stamping Die</small></td>
-        <td>$1.55 / $0.88 / <strong>$0.57</strong></td>
+        <td>$1.01 / $0.88 / <strong>$0.76</strong></td>
       </tr>
       <tr>
         <td><a href="/products/soft-enamel-pins-epoxy-dome"><strong>Custom Soft Enamel Pins with Clear Epoxy Dome</strong></a></td>
         <td>Die-Struck Iron / Brass<br/><small>Soft Enamel Fill + Clear Optical Epoxy Lens Dome</small></td>
         <td>28×28×1.8mm · 10g</td>
         <td>300 pcs<br/><small>$90 One-Time 2D Stamping Die</small></td>
-        <td>$1.70 / $0.97 / <strong>$0.65</strong></td>
+        <td>$1.12 / $0.97 / <strong>$0.83</strong></td>
       </tr>
       <tr>
         <td><a href="/products/photo-etched-brass-enamel-pins"><strong>Custom Photo-Etched Brass Enamel Pins</strong></a></td>
         <td>0.8mm Solid C26000 Brass<br/><small>Acid Photo-Etching + Soft Enamel + Epoxy Option</small></td>
         <td>30×22×0.8mm · 6g</td>
         <td>300 pcs<br/><small>$90 One-Time 2D Stamping Die</small></td>
-        <td>$1.40 / $0.78 / <strong>$0.51</strong></td>
+        <td>$0.90 / $0.78 / <strong>$0.67</strong></td>
       </tr>
       <tr>
         <td><a href="/products/custom-glitter-enamel-pins"><strong>Custom Glitter Enamel Lapel Pins</strong></a></td>
         <td>Die-Struck Iron / Zinc Alloy<br/><small>Recessed Soft Enamel Infused with Metallic Glitter</small></td>
         <td>35×35×1.6mm · 13g</td>
         <td>300 pcs<br/><small>$90 One-Time 2D Stamping Die</small></td>
-        <td>$1.80 / $1.05 / <strong>$0.70</strong></td>
+        <td>$1.21 / $1.05 / <strong>$0.90</strong></td>
       </tr>
       <tr>
         <td><a href="/products/black-nickel-enamel-lapel-pins"><strong>Custom Black-Nickel Dyed Metal Enamel Pins</strong></a></td>
         <td>Die-Struck Iron / Brass<br/><small>Black Nickel Electroplating or Black-Dyed Finish</small></td>
         <td>30×30×1.5mm · 11g</td>
         <td>300 pcs<br/><small>$90 One-Time 2D Stamping Die</small></td>
-        <td>$1.75 / $1.00 / <strong>$0.66</strong></td>
+        <td>$1.15 / $1.00 / <strong>$0.86</strong></td>
       </tr>
     </tbody>
   </table>
@@ -150,7 +150,7 @@ relatedSkus: ["MPS-001","MPS-002","MPS-003","MPS-004","MPS-010","MPS-016","MPS-0
     <tbody>
       <tr>
         <td><strong>1. Digital Vector Proof</strong> (Hard vs Soft Enamel Pins — Cost & Finish)</td>
-        <td>12–24 Hours Free Turnaround</td>
+        <td>Within 24 Hours Free Turnaround</td>
         <td>Pantone Solid Coated PMS callouts &amp; dimensions locked</td>
         <td><strong>$0.00</strong> (Unlimited pre-mold edits)</td>
       </tr>
@@ -162,13 +162,13 @@ relatedSkus: ["MPS-001","MPS-002","MPS-003","MPS-004","MPS-010","MPS-016","MPS-0
       </tr>
       <tr>
         <td><strong>3. Physical Pre-Prod Sample</strong></td>
-        <td>7–10 Days</td>
+        <td>7–10 Business Days</td>
         <td>Enamel match, plating luster &amp; attachment pull verification</td>
         <td>Buyer-paid custom mold/sample fee</td>
       </tr>
       <tr>
         <td><strong>4. Mass Production &amp; Packaging</strong></td>
-        <td>7–15 Business Days Bulk</td>
+        <td>15–18 Business Days Bulk</td>
         <td>US CPSIA (&lt;90 ppm Pb), CA Prop 65, EU REACH / EN 1811</td>
         <td>Polybag $0.00 · Card/Capsule/Velvet Opt.</td>
       </tr>
@@ -176,7 +176,7 @@ relatedSkus: ["MPS-001","MPS-002","MPS-003","MPS-004","MPS-010","MPS-016","MPS-0
         <td><strong>5. Related Custom Styles</strong></td>
         <td><a href="/products/cufflink-tie-bar-gift-sets">Custom Cufflink & Tie Bar Executive Gift Box Sets</a>, <a href="/products/alligator-clip-brass-tie-bars">Custom Alligator-Clip Brass Tie Bars with Emblem</a></td>
         <td>Flocked Velvet Gift Box w/ Foil Logo / Mirror Rhodium / 18K Gold / Rose Gold</td>
-        <td>From $1.25 – $10.05/pc</td>
+        <td>From $1.55 – $8.11/pc</td>
       </tr>
     </tbody>
   </table>
@@ -190,7 +190,7 @@ relatedSkus: ["MPS-001","MPS-002","MPS-003","MPS-004","MPS-010","MPS-016","MPS-0
 
 <p>Wholesale buyers hit avoidable enamel cross-bleeding, brittle rear post snaps, or dull recessed plating when artwork wall clearances drop below factory minimums before engraving.</p>
 
-<p>Our tooling desk enforces >= 0.15mm metal walls on pins (>= 0.35mm on sculpted coins) during free 12-hour proofs and verifies XRF lead safety on every melt.</p>
+<p>Our tooling desk enforces >= 0.15mm metal walls on pins (>= 0.35mm on sculpted coins) during free 24-hour proofs and verifies XRF lead safety on every melt.</p>
 
 <h3>Mandatory Foundry QC Checkpoints Before Bulk Release</h3>
 
@@ -212,7 +212,7 @@ relatedSkus: ["MPS-001","MPS-002","MPS-003","MPS-004","MPS-010","MPS-016","MPS-0
 </ul>
 
 <div class="sourcing-cta-box">
-  <h3>Request Your Free 12-Hour Artwork Proof &amp; Factory Quote (Hard vs Soft Enamel Pins — Cost & Finish)</h3>
+  <h3>Request Your Free 24-hour Artwork Proof &amp; Factory Quote (Hard vs Soft Enamel Pins — Cost & Finish)</h3>
   <p>Send your artwork and target quantity to our Zhongshan desk. Compare <a href="/products/custom-hard-enamel-lapel-pins">Custom Hard Enamel Lapel Pins (Cloisonne Finish)</a>, <a href="/products/custom-soft-enamel-lapel-pins">Custom Die-Struck Soft Enamel Lapel Pins</a>, and <a href="/products/soft-enamel-pins-epoxy-dome">Custom Soft Enamel Pins with Clear Epoxy Dome</a> with itemized one-time die pricing and DDP estimates.</p>
   <a href="/contact" data-rfq-sku="Custom Hard Enamel Lapel Pins (Cloisonne Finish), Custom Die-Struck Soft Enamel Lapel Pins" data-rfq-qty="500" class="btn btn-primary">Request Wholesale Quote &amp; Proof →</a>
 </div>

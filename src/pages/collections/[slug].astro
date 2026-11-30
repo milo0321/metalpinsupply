@@ -148,7 +148,7 @@ const collectionPrices = products
     ...(p.data.variants || []).flatMap((v: any) => [parseFloat(v.tier2000), parseFloat(v.tier100)])
   ])
   .filter((n) => !isNaN(n) && n > 0);
-const minColPrice = collectionPrices.length ? Math.min(...collectionPrices).toFixed(2) : '0.17';
+const minColPrice = collectionPrices.length ? Math.min(...collectionPrices).toFixed(2) : '0.24';
 const maxColPrice = collectionPrices.length ? Math.max(...collectionPrices).toFixed(2) : '6.95';
 
 const itemListSchema = {
@@ -212,10 +212,10 @@ const COLLECTION_SEO_TITLES: Record<string, string> = {
   'custom-metal-fridge-magnets': `Custom Fridge Magnets Bulk & Wholesale ($${minColPrice}+)`
 };
 const COLLECTION_SEO_DESCS: Record<string, string> = {
-  'custom-enamel-pins': `Enamel pin manufacturer, supplier & factory for custom lapel pins bulk: ${products.length} styles ($${minColPrice}–$${maxColPrice}, MOQ 300, 12h proof).`,
+  'custom-enamel-pins': `Enamel pin manufacturer, supplier & factory for custom lapel pins bulk: ${products.length} styles ($${minColPrice}–$${maxColPrice}, MOQ 300, 24h proof).`,
   'custom-medals': `Custom-tooled 3D marathon, spinner & magnetic finisher medals + ribbons: ${products.length} craft styles ($${minColPrice}–$${maxColPrice}, MOQ 300).`,
-  'custom-challenge-coins': `Customizable challenge coins maker & factory ($${minColPrice}–$${maxColPrice}): military & retirement 3D brass, 1.75–2.5 in, MOQ 50 & 12h free proof.`,
-  'custom-metal-keychains': `Bulk metal keychains & custom keyrings factory: 3D zinc, soft enamel, leather & brass (${products.length} styles, $${minColPrice}–$${maxColPrice}, MOQ 100).`,
+  'custom-challenge-coins': `Customizable challenge coins maker & factory ($${minColPrice}–$${maxColPrice}): military & retirement 3D brass, 1.75–2.5 in, MOQ 200 & 24h free proof.`,
+  'custom-metal-keychains': `Bulk metal keychains & custom keyrings factory: 3D zinc, soft enamel, leather & brass (${products.length} styles, $${minColPrice}–$${maxColPrice}, MOQ 300).`,
   'trolley-coin-keyrings': `Custom-struck €1 Euro (23.25mm) & 12-sided UK £1 (23.43mm) supermarket trolley token keyrings: ${products.length} craft styles ($${minColPrice}–$${maxColPrice}).`,
   'police-badges-insignia': `3D curved police shields, sheriff stars, firefighter badges, security nameplates & military dog tags ($${minColPrice}–$${maxColPrice}).`,
   'executive-cufflinks-tie-bars': `Bulk cufflinks and tie clips, custom enamel tie bars, money clips and 3D western/biker belt buckles: ${products.length} styles ($${minColPrice}–$${maxColPrice}).`,
@@ -228,11 +228,11 @@ const cleanShortName = collection.shortName.replace(/^[^\w]+/, '').trim();
 const rawEnTitle = `${collection.name} (${products.length} Styles) | MedalPinSupply`;
 const medEnTitle = `${collection.name} | MedalPinSupply`;
 const shortEnTitle = `${cleanShortName} Factory | MedalPinSupply`;
-const defaultColQty = parseInt(collection.moq, 10) || 100;
+const defaultColQty = parseInt(collection.moq, 10) || 300;
 const shortMoq = collection.moq.replace(/\s*pcs.*$/i, '').replace(/\s+/g, '');
 const jaShortMoq = shortMoq.replace(/[–-]/g, '〜');
 const enTitle = COLLECTION_SEO_TITLES[collection.slug] || (rawEnTitle.length <= 60 ? rawEnTitle : medEnTitle.length <= 60 ? medEnTitle : shortEnTitle);
-const enDesc = COLLECTION_SEO_DESCS[collection.slug] || `${cleanShortName}: ${products.length} custom craft styles (${collection.priceRangeUsd}). MOQ ${shortMoq} pcs, free 12h vector proof, direct 2D ($80–$100) & 3D ($150–$200) factory tooling.`;
+const enDesc = COLLECTION_SEO_DESCS[collection.slug] || `${cleanShortName}: ${products.length} custom craft styles (${collection.priceRangeUsd}). MOQ ${shortMoq} pcs, free 24h vector proof, direct 2D ($80–$100) & 3D ($150–$200) factory tooling.`;
 const locColName = t(`col.${collection.slug}.name` as any);
 const locColShort = t(`col.${collection.slug}.short` as any);
 const locFullTitle = `${locColName} — $${minColPrice}+ · ${products.length} ${t('nav.modelsCount')}`;
@@ -312,23 +312,23 @@ const COL_LOCALE_FOCUS: Record<string, Partial<Record<string, string>>> = {
 const focusTag = (lang: string) => COL_LOCALE_FOCUS[collection.slug]?.[lang] || '';
 const COLLECTION_META_DESC_MAP: Record<string, string> = {
   en: enDesc,
-  de: `${locColName}${focusTag('de')}: ${products.length} Fertigungsarten ($${minColPrice}–$${maxColPrice}, MOQ ${shortMoq}). 12h Gratis-Entwurf.`,
-  fr: `${locColName}${focusTag('fr')} : ${products.length} techniques sur mesure ($${minColPrice}–$${maxColPrice}, MOQ ${shortMoq}). BAT 12h gratuit.`,
-  nl: `${locColName}${focusTag('nl')}: ${products.length} maatwerkopties ($${minColPrice}–$${maxColPrice}, MOQ ${shortMoq} st.). Gratis 12u proefdruk.`,
-  es: `${locColName}${focusTag('es')}: ${products.length} estilos a medida ($${minColPrice}–$${maxColPrice}, MOQ ${shortMoq}). Boceto gratis en 12h.`,
-  it: `${locColName}${focusTag('it')}: ${products.length} stili su misura ($${minColPrice}–$${maxColPrice}, MOQ ${shortMoq}). Bozza gratuita in 12h.`,
-  pt: `${locColName}: ${products.length} estilos sob medida ($${minColPrice}–$${maxColPrice}, MOQ ${shortMoq}). Arte digital grátis 12h.`,
-  sv: `${locColName}${focusTag('sv')}: ${products.length} specialutföranden ($${minColPrice}–$${maxColPrice}, MOQ ${shortMoq} st). Fri skiss 12h.`,
-  da: `${locColName}${focusTag('da')}: ${products.length} specialdesigns ($${minColPrice}–$${maxColPrice}, MOQ ${shortMoq} stk.). Gratis 12t udkast.`,
-  no: `${locColName}${focusTag('no')}: ${products.length} spesialstiler ($${minColPrice}–$${maxColPrice}, MOQ ${shortMoq} stk.). Gratis 12t skisse.`,
-  fi: `${locColName}${focusTag('fi')}: ${products.length} räätälöityä tyyliä ($${minColPrice}–$${maxColPrice}, MOQ ${shortMoq} kpl). Ilmainen 12h vedos.`,
-  pl: `${locColName}${focusTag('pl')}: ${products.length} stylów na zamówienie ($${minColPrice}–$${maxColPrice}, MOQ ${shortMoq} szt.). Darmowy projekt 12h.`,
-  cs: `${locColName}${focusTag('cs')}: ${products.length} zakázkových stylů ($${minColPrice}–$${maxColPrice}, MOQ ${shortMoq} ks). 12h náhled zdarma.`,
-  ru: `${locColName}: ${products.length} форматов изготовления ($${minColPrice}–$${maxColPrice}, MOQ ${shortMoq} шт.). Макет 12 ч бесплатно.`,
-  ja: `${locColName}${focusTag('ja')}：${products.length}種類の特注仕様（$${minColPrice}〜$${maxColPrice}、MOQ ${jaShortMoq}個）。12h無料校正。`,
-  ko: `${locColName}${focusTag('ko')}: ${products.length}종 맞춤 사양 ($${minColPrice}–$${maxColPrice}, MOQ ${shortMoq}개). 12시간 무료 시안.`,
-  id: `${locColName}: ${products.length} opsi kustom ($${minColPrice}–$${maxColPrice}, MOQ ${shortMoq} pcs). Desain gratis 12 jam.`,
-  ar: `${locColName}: ${products.length} نمطاً مخصصاً ($${minColPrice}–$${maxColPrice}، الحد الأدنى ${shortMoq} قطعة). تصميم مجاني خلال 12 ساعة.`
+  de: `${locColName}${focusTag('de')}: ${products.length} Fertigungsarten ($${minColPrice}–$${maxColPrice}, MOQ ${shortMoq}). 24h Gratis-Entwurf.`,
+  fr: `${locColName}${focusTag('fr')} : ${products.length} techniques sur mesure ($${minColPrice}–$${maxColPrice}, MOQ ${shortMoq}). BAT 24h gratuit.`,
+  nl: `${locColName}${focusTag('nl')}: ${products.length} maatwerkopties ($${minColPrice}–$${maxColPrice}, MOQ ${shortMoq} st.). Gratis 24u proefdruk.`,
+  es: `${locColName}${focusTag('es')}: ${products.length} estilos a medida ($${minColPrice}–$${maxColPrice}, MOQ ${shortMoq}). Boceto gratis en 24h.`,
+  it: `${locColName}${focusTag('it')}: ${products.length} stili su misura ($${minColPrice}–$${maxColPrice}, MOQ ${shortMoq}). Bozza gratuita in 24h.`,
+  pt: `${locColName}: ${products.length} estilos sob medida ($${minColPrice}–$${maxColPrice}, MOQ ${shortMoq}). Arte digital grátis 24h.`,
+  sv: `${locColName}${focusTag('sv')}: ${products.length} specialutföranden ($${minColPrice}–$${maxColPrice}, MOQ ${shortMoq} st). Fri skiss 24h.`,
+  da: `${locColName}${focusTag('da')}: ${products.length} specialdesigns ($${minColPrice}–$${maxColPrice}, MOQ ${shortMoq} stk.). Gratis 24t udkast.`,
+  no: `${locColName}${focusTag('no')}: ${products.length} spesialstiler ($${minColPrice}–$${maxColPrice}, MOQ ${shortMoq} stk.). Gratis 24t skisse.`,
+  fi: `${locColName}${focusTag('fi')}: ${products.length} räätälöityä tyyliä ($${minColPrice}–$${maxColPrice}, MOQ ${shortMoq} kpl). Ilmainen 24h vedos.`,
+  pl: `${locColName}${focusTag('pl')}: ${products.length} stylów na zamówienie ($${minColPrice}–$${maxColPrice}, MOQ ${shortMoq} szt.). Darmowy projekt 24h.`,
+  cs: `${locColName}${focusTag('cs')}: ${products.length} zakázkových stylů ($${minColPrice}–$${maxColPrice}, MOQ ${shortMoq} ks). 24h náhled zdarma.`,
+  ru: `${locColName}: ${products.length} форматов изготовления ($${minColPrice}–$${maxColPrice}, MOQ ${shortMoq} шт.). Макет 24 ч бесплатно.`,
+  ja: `${locColName}${focusTag('ja')}：${products.length}種類の特注仕様（$${minColPrice}〜$${maxColPrice}、MOQ ${jaShortMoq}個）。24h無料校正。`,
+  ko: `${locColName}${focusTag('ko')}: ${products.length}종 맞춤 사양 ($${minColPrice}–$${maxColPrice}, MOQ ${shortMoq}개). 24시간 무료 시안.`,
+  id: `${locColName}: ${products.length} opsi kustom ($${minColPrice}–$${maxColPrice}, MOQ ${shortMoq} pcs). Desain gratis 24 jam.`,
+  ar: `${locColName}: ${products.length} نمطاً مخصصاً ($${minColPrice}–$${maxColPrice}، الحد الأدنى ${shortMoq} قطعة). تصميم مجاني خلال 24 ساعة.`
 };
 ---
 
@@ -388,11 +388,11 @@ const COLLECTION_META_DESC_MAP: Record<string, string> = {
             ⚡ {t('nav.requestQuote')}
           </a>
           <a
-            href={`https://wa.me/8618750126315?text=${encodeURIComponent(`Hello MedalPinSupply, I am browsing ${cleanShortName} ($${minColPrice}–$${maxColPrice} USD) and would like custom wholesale pricing & a free 12h artwork proof.`)}`}
+            href={`https://wa.me/8618750126315?text=${encodeURIComponent(`Hello MedalPinSupply, I am browsing ${cleanShortName} ($${minColPrice}–$${maxColPrice} USD) and would like custom wholesale pricing & a free 24h artwork proof.`)}`}
             target="_blank"
             rel="noopener noreferrer"
             data-open-whatsapp
-            data-wa-prefill-msg={`Hello MedalPinSupply, I am browsing ${cleanShortName} ($${minColPrice}–$${maxColPrice} USD) and would like custom wholesale pricing & a free 12h artwork proof.`}
+            data-wa-prefill-msg={`Hello MedalPinSupply, I am browsing ${cleanShortName} ($${minColPrice}–$${maxColPrice} USD) and would like custom wholesale pricing & a free 24h artwork proof.`}
             class="btn btn-secondary-dark btn-wa-hero btn-hero"
           >
             💬 WhatsApp {t('nav.requestQuote')}
@@ -413,7 +413,7 @@ const COLLECTION_META_DESC_MAP: Record<string, string> = {
             href={getLocalizedPath('/contact', currentLang)}
             class="hero-sku-chip"
             data-rfq-sku={products.slice(0, 3).map((fp) => localizeTitle(fp.data.title, currentLang)).join(', ')}
-            data-rfq-mode="Free 12h Digital Artwork Proof"
+            data-rfq-mode="Free 24h Digital Artwork Proof"
             data-rfq-qty={String(defaultColQty)}
           >
             <strong>{microHooks.sample1Pc}</strong>

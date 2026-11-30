@@ -18,9 +18,9 @@ relatedSkus: ["MPS-003","MPS-006","MPS-021","MPS-022","MPS-064","MPS-069","MPS-0
 
 <p><strong>Direct Answer:</strong> Optical polyurethane and clear epoxy dome coatings protect soft enamel colors and CMYK offset prints from key-ring scratching while adding a smooth 3D magnifying lens gloss from $0.32–$1.25/pc EXW.</p>
 
-<p>Wholesale buyers access factory-direct pricing from <strong>$0.65 to $1.70/pc</strong> on custom options like <a href="/products/soft-enamel-pins-epoxy-dome">Custom Soft Enamel Pins with Clear Epoxy Dome</a>. Every custom production run includes complimentary 12-hour vector proofs.</p>
+<p>Wholesale buyers access factory-direct pricing from <strong>$0.83 to $1.12/pc</strong> on custom options like <a href="/products/soft-enamel-pins-epoxy-dome">Custom Soft Enamel Pins with Clear Epoxy Dome</a>. Every custom production run includes complimentary 24-hour vector proofs.</p>
 
-<p>At our Zhongshan Xiaolan metalworking foundry, production begins with 1:1 Pantone die-line layouts before steel cutting starts. Pre-production samples ship in 7–10 Days so procurement teams confirm weight and finish luster early.</p>
+<p>At our Zhongshan Xiaolan metalworking foundry, production begins with 1:1 Pantone die-line layouts before steel cutting starts. Pre-production samples ship in 7–10 business days so procurement teams confirm weight and finish luster early.</p>
 
 <p>When teams evaluate crafts across <a href="/collections/custom-enamel-pins">Custom Enamel & Lapel Pins</a>, <a href="/collections/custom-metal-keychains">Custom Metal Keychains</a>, and <a href="/collections/trolley-coin-keyrings">European Trolley Coins</a>, subtle shifts in alloy thickness and plating adhesion affect land-cost efficiency.</p>
 
@@ -47,7 +47,7 @@ relatedSkus: ["MPS-003","MPS-006","MPS-021","MPS-022","MPS-064","MPS-069","MPS-0
         <th>Base Alloy &amp; Craft</th>
         <th>Standard Size &amp; Weight</th>
         <th>MOQ &amp; Custom Tooling</th>
-        <th>Wholesale Tier (MOQ / 500 / 2k+ pcs)</th>
+        <th>Wholesale Tier (MOQ / Mid / 2k+ pcs)</th>
       </tr>
     </thead>
     <tbody>
@@ -56,42 +56,42 @@ relatedSkus: ["MPS-003","MPS-006","MPS-021","MPS-022","MPS-064","MPS-069","MPS-0
         <td>Die-Struck Iron / Brass<br/><small>Soft Enamel Fill + Clear Optical Epoxy Lens Dome</small></td>
         <td>28×28×1.8mm · 10g</td>
         <td>300 pcs<br/><small>$90 One-Time 2D Stamping Die</small></td>
-        <td>$1.70 / $0.97 / <strong>$0.65</strong></td>
+        <td>$1.12 / $0.97 / <strong>$0.83</strong></td>
       </tr>
       <tr>
         <td><a href="/products/offset-printed-photo-lapel-pins"><strong>Custom Offset Printed Lapel Pins (Full-Color Photo)</strong></a></td>
         <td>0.8mm Stainless Steel / Brass<br/><small>4-Color CMYK Litho Offset Printing + Epoxy Dome</small></td>
         <td>30×25×1.5mm · 7g</td>
         <td>300 pcs<br/><small>$80 One-Time 2D Setup Die</small></td>
-        <td>$1.30 / $0.70 / <strong>$0.46</strong></td>
+        <td>$0.81 / $0.70 / <strong>$0.60</strong></td>
       </tr>
       <tr>
         <td><a href="/products/crossed-friendship-flag-pins"><strong>Custom Crossed Friendship Flag Lapel Pins</strong></a></td>
         <td>Die-Struck Brass / Iron<br/><small>Dual Crossed National/State Flags + Epoxy Dome</small></td>
         <td>25×19×1.2mm · 7g</td>
         <td>300 pcs<br/><small>$90 One-Time 2D Stamping Die</small></td>
-        <td>$1.30 / $0.70 / <strong>$0.47</strong></td>
+        <td>$0.81 / $0.70 / <strong>$0.60</strong></td>
       </tr>
       <tr>
         <td><a href="/products/waving-national-flag-pins"><strong>Custom Waving National & State Flag Pins</strong></a></td>
         <td>Die-Struck Brass / Iron<br/><small>3D Waving Flag Silhouette + Enamel + Clear Epoxy</small></td>
         <td>22×16×1.2mm · 6g</td>
         <td>300 pcs<br/><small>$90 One-Time 2D Stamping Die</small></td>
-        <td>$1.15 / $0.61 / <strong>$0.41</strong></td>
+        <td>$0.70 / $0.61 / <strong>$0.52</strong></td>
       </tr>
       <tr>
         <td><a href="/products/photo-etched-enamel-keychains"><strong>Custom Photo-Etched Brass Enamel Keychains</strong></a></td>
         <td>1.5mm Brass / Iron<br/><small>Fine-Line Acid Photo-Etching + Enamel + Clear Epoxy</small></td>
         <td>45×25×1.8mm · 20g</td>
-        <td>100 pcs<br/><small>$90 One-Time 2D Stamping Die</small></td>
-        <td>$1.80 / $1.05 / <strong>$0.70</strong></td>
+        <td>300 pcs<br/><small>$90 One-Time 2D Stamping Die</small></td>
+        <td>$1.21 / $1.05 / <strong>$0.90</strong></td>
       </tr>
       <tr>
         <td><a href="/products/offset-printed-epoxy-keychains"><strong>Custom Offset Printed Epoxy-Dome Keychains</strong></a></td>
         <td>Stamped Zinc / Brass Base<br/><small>CMYK Full-Color Offset Print + Clear Epoxy Dome</small></td>
         <td>45×28×2.2mm · 24g</td>
-        <td>100 pcs<br/><small>$90 One-Time 2D Stamping Die</small></td>
-        <td>$1.70 / $0.97 / <strong>$0.65</strong></td>
+        <td>300 pcs<br/><small>$90 One-Time 2D Stamping Die</small></td>
+        <td>$1.12 / $0.97 / <strong>$0.83</strong></td>
       </tr>
     </tbody>
   </table>
@@ -150,7 +150,7 @@ relatedSkus: ["MPS-003","MPS-006","MPS-021","MPS-022","MPS-064","MPS-069","MPS-0
     <tbody>
       <tr>
         <td><strong>1. Digital Vector Proof</strong> (Epoxy Dome on Soft Enamel Pins — Pros & Cons)</td>
-        <td>12–24 Hours Free Turnaround</td>
+        <td>Within 24 Hours Free Turnaround</td>
         <td>Pantone Solid Coated PMS callouts &amp; dimensions locked</td>
         <td><strong>$0.00</strong> (Unlimited pre-mold edits)</td>
       </tr>
@@ -162,13 +162,13 @@ relatedSkus: ["MPS-003","MPS-006","MPS-021","MPS-022","MPS-064","MPS-069","MPS-0
       </tr>
       <tr>
         <td><strong>3. Physical Pre-Prod Sample</strong></td>
-        <td>7–10 Days</td>
+        <td>7–10 Business Days</td>
         <td>Enamel match, plating luster &amp; attachment pull verification</td>
         <td>Buyer-paid custom mold/sample fee</td>
       </tr>
       <tr>
         <td><strong>4. Mass Production &amp; Packaging</strong></td>
-        <td>7–15 Business Days Bulk</td>
+        <td>15–18 Business Days Bulk</td>
         <td>US CPSIA (&lt;90 ppm Pb), CA Prop 65, EU REACH / EN 1811</td>
         <td>Polybag $0.00 · Card/Capsule/Velvet Opt.</td>
       </tr>
@@ -176,7 +176,7 @@ relatedSkus: ["MPS-003","MPS-006","MPS-021","MPS-022","MPS-064","MPS-069","MPS-0
         <td><strong>5. Related Custom Styles</strong></td>
         <td><a href="/products/3d-zinc-alloy-keychains">Custom 3D Zinc Alloy Die-Cast Keychains</a>, <a href="/products/custom-soft-enamel-keychains">Custom Soft Enamel Metal Keychains</a></td>
         <td>30mm Heavy Split Ring + Swivel Chain / Shiny Nickel / Gold / Black Dyed</td>
-        <td>From $0.78 – $2.25/pc</td>
+        <td>From $0.99 – $1.50/pc</td>
       </tr>
     </tbody>
   </table>
@@ -190,7 +190,7 @@ relatedSkus: ["MPS-003","MPS-006","MPS-021","MPS-022","MPS-064","MPS-069","MPS-0
 
 <p>Wholesale buyers hit avoidable enamel cross-bleeding, brittle rear post snaps, or dull recessed plating when artwork wall clearances drop below factory minimums before engraving.</p>
 
-<p>Our tooling desk enforces >= 0.15mm metal walls on pins (>= 0.35mm on sculpted coins) during free 12-hour proofs and verifies XRF lead safety on every melt.</p>
+<p>Our tooling desk enforces >= 0.15mm metal walls on pins (>= 0.35mm on sculpted coins) during free 24-hour proofs and verifies XRF lead safety on every melt.</p>
 
 <h3>Mandatory Foundry QC Checkpoints Before Bulk Release</h3>
 
@@ -212,7 +212,7 @@ relatedSkus: ["MPS-003","MPS-006","MPS-021","MPS-022","MPS-064","MPS-069","MPS-0
 </ul>
 
 <div class="sourcing-cta-box">
-  <h3>Request Your Free 12-Hour Artwork Proof &amp; Factory Quote (Epoxy Dome on Soft Enamel Pins — Pros & Cons)</h3>
+  <h3>Request Your Free 24-hour Artwork Proof &amp; Factory Quote (Epoxy Dome on Soft Enamel Pins — Pros & Cons)</h3>
   <p>Send your artwork and target quantity to our Zhongshan desk. Compare <a href="/products/soft-enamel-pins-epoxy-dome">Custom Soft Enamel Pins with Clear Epoxy Dome</a>, <a href="/products/offset-printed-photo-lapel-pins">Custom Offset Printed Lapel Pins (Full-Color Photo)</a>, and <a href="/products/crossed-friendship-flag-pins">Custom Crossed Friendship Flag Lapel Pins</a> with itemized one-time die pricing and DDP estimates.</p>
   <a href="/contact" data-rfq-sku="Custom Soft Enamel Pins with Clear Epoxy Dome, Custom Offset Printed Lapel Pins (Full-Color Photo)" data-rfq-qty="500" class="btn btn-primary">Request Wholesale Quote &amp; Proof →</a>
 </div>

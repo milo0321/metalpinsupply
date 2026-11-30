@@ -85,7 +85,7 @@ const isTwoD = Boolean(p.readyMold);
       <a href={pdpUrl} class="btn btn-outline card-btn">
         {t('card.viewSpecs')}
       </a>
-      <a href={rfqUrl} data-rfq-sku={locTitle} data-rfq-qty={String(p.moqNum || 100)} class="btn btn-primary card-btn-rfq">
+      <a href={rfqUrl} data-rfq-sku={locTitle} data-rfq-qty={String(p.moqNum || 300)} class="btn btn-primary card-btn-rfq">
         {t('card.quote')}
       </a>
     </div>
@@ -94,8 +94,8 @@ const isTwoD = Boolean(p.readyMold);
       <a
         href={rfqUrl}
         data-rfq-sku={locTitle}
-        data-rfq-mode="Free 1:1 Digital Proof (12h)"
-        data-rfq-qty={String(p.moqNum || 100)}
+        data-rfq-mode="Free 1:1 Digital Proof (24h)"
+        data-rfq-qty={String(p.moqNum || 300)}
         class="card-micro-link"
       >
         {microHooks.sample1Pc}

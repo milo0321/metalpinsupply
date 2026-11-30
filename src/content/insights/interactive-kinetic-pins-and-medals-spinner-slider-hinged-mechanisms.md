@@ -16,11 +16,11 @@ relatedSkus: ["MPS-012","MPS-013","MPS-014","MPS-154","MPS-027","MPS-040","MPS-0
 
 <h2 id="engineering-overview-9">1. Engineering Overview: Interactive Spinner, Slider & Hinged Pins</h2>
 
-<p><strong>Direct Answer:</strong> Kinetic spinner bearings, 0.25mm-clearance sliding tracks, and hinged clasp joints transform custom lapel pins and marathon medals (300 pcs MOQ) plus fridge magnets and keychains (100 pcs MOQ) into interactive merch.</p>
+<p><strong>Direct Answer:</strong> Kinetic spinner bearings, 0.25mm-clearance sliding tracks, and hinged clasp joints transform custom lapel pins and marathon medals (300 pcs MOQ) plus fridge magnets and keychains (300 pcs MOQ) into interactive merch.</p>
 
-<p>Wholesale buyers access factory-direct pricing from <strong>$1.50 to $3.50/pc</strong> on custom options like <a href="/products/custom-spinner-enamel-pins">Custom Spinner Interactive Enamel Pins</a>. Every custom production run includes complimentary 12-hour vector proofs.</p>
+<p>Wholesale buyers access factory-direct pricing from <strong>$1.85 to $2.47/pc</strong> on custom options like <a href="/products/custom-spinner-enamel-pins">Custom Spinner Interactive Enamel Pins</a>. Every custom production run includes complimentary 24-hour vector proofs.</p>
 
-<p>At our Zhongshan Xiaolan metalworking foundry, production begins with 1:1 Pantone die-line layouts before steel cutting starts. Pre-production samples ship in 7–10 Days so procurement teams confirm weight and finish luster early.</p>
+<p>At our Zhongshan Xiaolan metalworking foundry, production begins with 1:1 Pantone die-line layouts before steel cutting starts. Pre-production samples ship in 10–12 business days so procurement teams confirm weight and finish luster early.</p>
 
 <p>When teams evaluate crafts across <a href="/collections/custom-enamel-pins">Custom Enamel & Lapel Pins</a>, <a href="/collections/custom-metal-fridge-magnets">Custom Metal Fridge Magnets</a>, and <a href="/collections/custom-medals">Custom Race Medals & Medallions</a>, subtle shifts in alloy thickness and plating adhesion affect land-cost efficiency.</p>
 
@@ -47,7 +47,7 @@ relatedSkus: ["MPS-012","MPS-013","MPS-014","MPS-154","MPS-027","MPS-040","MPS-0
         <th>Base Alloy &amp; Craft</th>
         <th>Standard Size &amp; Weight</th>
         <th>MOQ &amp; Custom Tooling</th>
-        <th>Wholesale Tier (MOQ / 500 / 2k+ pcs)</th>
+        <th>Wholesale Tier (MOQ / Mid / 2k+ pcs)</th>
       </tr>
     </thead>
     <tbody>
@@ -56,42 +56,42 @@ relatedSkus: ["MPS-012","MPS-013","MPS-014","MPS-154","MPS-027","MPS-040","MPS-0
         <td>2-Layer Zinc Alloy + Brass Rivet<br/><small>360° Riveted Spinning Center Wheel + Enamel</small></td>
         <td>45×45×3.5mm · 28g</td>
         <td>300 pcs<br/><small>$180 One-Time 3D Mold</small></td>
-        <td>$3.50 / $2.15 / <strong>$1.50</strong></td>
+        <td>$2.47 / $2.15 / <strong>$1.85</strong></td>
       </tr>
       <tr>
         <td><a href="/products/custom-slider-enamel-pins"><strong>Custom Sliding Mechanism Enamel Pins</strong></a></td>
         <td>2-Piece Track Zinc Alloy<br/><small>Linear Sliding Slot Track + Hard/Soft Enamel</small></td>
         <td>45×30×3.6mm · 26g</td>
         <td>300 pcs<br/><small>$180 One-Time 3D Mold</small></td>
-        <td>$3.75 / $2.30 / <strong>$1.65</strong></td>
+        <td>$2.65 / $2.30 / <strong>$1.98</strong></td>
       </tr>
       <tr>
         <td><a href="/products/hinged-dangle-enamel-pins"><strong>Custom Hinged & Dangle Chain Enamel Pins</strong></a></td>
         <td>Zinc Alloy / Brass + Jump Rings<br/><small>2-Part Hinged Window or Suspended Dangle Charm</small></td>
         <td>42×35×2.5mm · 21g</td>
         <td>300 pcs<br/><small>$180 One-Time 3D Mold</small></td>
-        <td>$3.35 / $2.05 / <strong>$1.40</strong></td>
+        <td>$2.36 / $2.05 / <strong>$1.76</strong></td>
       </tr>
       <tr>
         <td><a href="/products/interactive-spinner-slider-fridge-magnets"><strong>Custom Interactive Spinner & Slider Kinetic Fridge Magnets</strong></a></td>
         <td>2-Layer Zamak #3 Zinc + N45<br/><small>360° Riveted Spinner Wheel or Curved Linear Slider Track</small></td>
         <td>68×52×4.8mm · 66g</td>
-        <td>100 pcs<br/><small>$185 One-Time 3D Mold</small></td>
-        <td>$4.20 / $2.70 / <strong>$1.90</strong></td>
+        <td>300 pcs<br/><small>$185 One-Time 3D Mold</small></td>
+        <td>$3.11 / $2.70 / <strong>$2.32</strong></td>
       </tr>
       <tr>
         <td><a href="/products/custom-spinner-race-medals"><strong>Custom Rotating Spinner Race Medals</strong></a></td>
         <td>2-Piece Zamak #3 Zinc Alloy<br/><small>360° Bearing/Pin Spinning Center Medallion</small></td>
         <td>Ø80×4.5mm (3.15") · 132g</td>
         <td>300 pcs<br/><small>$185 One-Time 3D Mold</small></td>
-        <td>$5.35 / $3.55 / <strong>$2.60</strong></td>
+        <td>$4.08 / $3.55 / <strong>$3.05</strong></td>
       </tr>
       <tr>
         <td><a href="/products/sliding-charm-race-medals"><strong>Custom Sliding-Charm Interactive Race Medals</strong></a></td>
         <td>2-Piece Zinc Alloy<br/><small>Milled Curved Rail Track + Sliding Runner/Bike</small></td>
         <td>Ø85×4.5mm (3.35") · 138g</td>
         <td>300 pcs<br/><small>$200 One-Time Heavy 3D Mold</small></td>
-        <td>$5.75 / $3.85 / <strong>$2.90</strong></td>
+        <td>$4.43 / $3.85 / <strong>$3.31</strong></td>
       </tr>
     </tbody>
   </table>
@@ -150,7 +150,7 @@ relatedSkus: ["MPS-012","MPS-013","MPS-014","MPS-154","MPS-027","MPS-040","MPS-0
     <tbody>
       <tr>
         <td><strong>1. Digital Vector Proof</strong> (Interactive Spinner, Slider & Hinged Pins)</td>
-        <td>12–24 Hours Free Turnaround</td>
+        <td>Within 24 Hours Free Turnaround</td>
         <td>Pantone Solid Coated PMS callouts &amp; dimensions locked</td>
         <td><strong>$0.00</strong> (Unlimited pre-mold edits)</td>
       </tr>
@@ -162,13 +162,13 @@ relatedSkus: ["MPS-012","MPS-013","MPS-014","MPS-154","MPS-027","MPS-040","MPS-0
       </tr>
       <tr>
         <td><strong>3. Physical Pre-Prod Sample</strong></td>
-        <td>7–10 Days</td>
+        <td>10–12 Business Days</td>
         <td>Enamel match, plating luster &amp; attachment pull verification</td>
         <td>Buyer-paid custom mold/sample fee</td>
       </tr>
       <tr>
         <td><strong>4. Mass Production &amp; Packaging</strong></td>
-        <td>7–15 Business Days Bulk</td>
+        <td>20–25 Business Days Bulk</td>
         <td>US CPSIA (&lt;90 ppm Pb), CA Prop 65, EU REACH / EN 1811</td>
         <td>Polybag $0.00 · Card/Capsule/Velvet Opt.</td>
       </tr>
@@ -176,7 +176,7 @@ relatedSkus: ["MPS-012","MPS-013","MPS-014","MPS-154","MPS-027","MPS-040","MPS-0
         <td><strong>5. Related Custom Styles</strong></td>
         <td><a href="/products/3d-pewter-lapel-pins">Custom 3D Spin-Cast Pewter Lapel Pins</a>, <a href="/products/custom-glitter-enamel-pins">Custom Glitter Enamel Lapel Pins</a></td>
         <td>Dual Clutch Pins / Safety Catch / Shiny Gold / Rose Gold / Black Nickel</td>
-        <td>From $0.70 – $3.00/pc</td>
+        <td>From $0.90 – $2.07/pc</td>
       </tr>
     </tbody>
   </table>
@@ -190,7 +190,7 @@ relatedSkus: ["MPS-012","MPS-013","MPS-014","MPS-154","MPS-027","MPS-040","MPS-0
 
 <p>Wholesale buyers hit avoidable enamel cross-bleeding, brittle rear post snaps, or dull recessed plating when artwork wall clearances drop below factory minimums before engraving.</p>
 
-<p>Our tooling desk enforces >= 0.15mm metal walls on pins (>= 0.35mm on sculpted coins) during free 12-hour proofs and verifies XRF lead safety on every melt.</p>
+<p>Our tooling desk enforces >= 0.15mm metal walls on pins (>= 0.35mm on sculpted coins) during free 24-hour proofs and verifies XRF lead safety on every melt.</p>
 
 <h3>Mandatory Foundry QC Checkpoints Before Bulk Release</h3>
 
@@ -212,7 +212,7 @@ relatedSkus: ["MPS-012","MPS-013","MPS-014","MPS-154","MPS-027","MPS-040","MPS-0
 </ul>
 
 <div class="sourcing-cta-box">
-  <h3>Request Your Free 12-Hour Artwork Proof &amp; Factory Quote (Interactive Spinner, Slider & Hinged Pins)</h3>
+  <h3>Request Your Free 24-hour Artwork Proof &amp; Factory Quote (Interactive Spinner, Slider & Hinged Pins)</h3>
   <p>Send your artwork and target quantity to our Zhongshan desk. Compare <a href="/products/custom-spinner-enamel-pins">Custom Spinner Interactive Enamel Pins</a>, <a href="/products/custom-slider-enamel-pins">Custom Sliding Mechanism Enamel Pins</a>, and <a href="/products/hinged-dangle-enamel-pins">Custom Hinged & Dangle Chain Enamel Pins</a> with itemized one-time die pricing and DDP estimates.</p>
   <a href="/contact" data-rfq-sku="Custom Spinner Interactive Enamel Pins, Custom Sliding Mechanism Enamel Pins" data-rfq-qty="500" class="btn btn-primary">Request Wholesale Quote &amp; Proof →</a>
 </div>

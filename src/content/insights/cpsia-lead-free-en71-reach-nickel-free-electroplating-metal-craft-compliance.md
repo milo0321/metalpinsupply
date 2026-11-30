@@ -18,9 +18,9 @@ relatedSkus: ["MPS-001","MPS-009","MPS-037","MPS-045","MPS-104","MPS-144","MPS-1
 
 <p><strong>Direct Answer:</strong> Every MedalPinSupply batch certifies virgin Zamak #3 zinc, solid brass, non-phthalate Pantone enamels, and soft PVC to US CPSIA (<90 ppm lead), California Prop 65, EU REACH SVHC, and EN 1811 nickel limits.</p>
 
-<p>Wholesale buyers access factory-direct pricing from <strong>$0.78 to $1.95/pc</strong> on custom options like <a href="/products/custom-hard-enamel-lapel-pins">Custom Hard Enamel Lapel Pins (Cloisonne Finish)</a>. Every custom production run includes complimentary 12-hour vector proofs.</p>
+<p>Wholesale buyers access factory-direct pricing from <strong>$0.99 to $1.32/pc</strong> on custom options like <a href="/products/custom-hard-enamel-lapel-pins">Custom Hard Enamel Lapel Pins (Cloisonne Finish)</a>. Every custom production run includes complimentary 24-hour vector proofs.</p>
 
-<p>At our Zhongshan Xiaolan metalworking foundry, production begins with 1:1 Pantone die-line layouts before steel cutting starts. Pre-production samples ship in 7–10 Days so procurement teams confirm weight and finish luster early.</p>
+<p>At our Zhongshan Xiaolan metalworking foundry, production begins with 1:1 Pantone die-line layouts before steel cutting starts. Pre-production samples ship in 7–10 business days so procurement teams confirm weight and finish luster early.</p>
 
 <p>When teams evaluate crafts across <a href="/collections/custom-enamel-pins">Custom Enamel & Lapel Pins</a>, <a href="/collections/custom-challenge-coins">Custom Challenge Coins</a>, and <a href="/collections/patches-pvc-packaging">Custom Patches, PVC & Packaging</a>, subtle shifts in alloy thickness and plating adhesion affect land-cost efficiency.</p>
 
@@ -47,7 +47,7 @@ relatedSkus: ["MPS-001","MPS-009","MPS-037","MPS-045","MPS-104","MPS-144","MPS-1
         <th>Base Alloy &amp; Craft</th>
         <th>Standard Size &amp; Weight</th>
         <th>MOQ &amp; Custom Tooling</th>
-        <th>Wholesale Tier (MOQ / 500 / 2k+ pcs)</th>
+        <th>Wholesale Tier (MOQ / Mid / 2k+ pcs)</th>
       </tr>
     </thead>
     <tbody>
@@ -56,42 +56,42 @@ relatedSkus: ["MPS-001","MPS-009","MPS-037","MPS-045","MPS-104","MPS-144","MPS-1
         <td>Stamped Brass / Iron<br/><small>Kiln-Cured & Flush Stone-Polished Cloisonne Hard Enamel</small></td>
         <td>25.4×25.4×1.5mm · 10g</td>
         <td>300 pcs<br/><small>$90 One-Time 2D Stamping Die</small></td>
-        <td>$1.95 / $1.15 / <strong>$0.78</strong></td>
+        <td>$1.32 / $1.15 / <strong>$0.99</strong></td>
       </tr>
       <tr>
         <td><a href="/products/3d-pewter-lapel-pins"><strong>Custom 3D Spin-Cast Pewter Lapel Pins</strong></a></td>
         <td>Lead-Free Fine Pewter Alloy<br/><small>Centrifugal Silicone Spin-Casting + Deep Relief</small></td>
         <td>32×28×3.0mm · 19g</td>
         <td>300 pcs<br/><small>$150 One-Time 3D Mold</small></td>
-        <td>$3.00 / $1.80 / <strong>$1.20</strong></td>
+        <td>$2.07 / $1.80 / <strong>$1.55</strong></td>
       </tr>
       <tr>
         <td><a href="/products/youth-sports-tournament-medals"><strong>Custom Youth Soccer, Baseball & Basketball Medals</strong></a></td>
         <td>Die-Cast Zinc Alloy<br/><small>High-Volume 2"–2.5" Tournament Soft Enamel</small></td>
         <td>Ø55×2.8mm (2.2") · 54g</td>
         <td>300 pcs<br/><small>$150 One-Time 3D Mold</small></td>
-        <td>$2.60 / $1.60 / <strong>$1.15</strong></td>
+        <td>$1.84 / $1.60 / <strong>$1.38</strong></td>
       </tr>
       <tr>
         <td><a href="/products/military-3d-brass-challenge-coins"><strong>Custom Military 3D Die-Struck Brass Challenge Coins</strong></a></td>
         <td>Solid C26000 Brass<br/><small>High-Pressure Double-Sided 3D Brass Stamping</small></td>
         <td>Ø44.5×3.2mm (1.75") · 42g</td>
-        <td>50 pcs<br/><small>$165 One-Time 3D Mold</small></td>
-        <td>$4.50 / $2.85 / <strong>$2.10</strong></td>
+        <td>200 pcs<br/><small>$165 One-Time 3D Mold</small></td>
+        <td>$3.28 / $2.85 / <strong>$2.45</strong></td>
       </tr>
       <tr>
         <td><a href="/products/custom-enamel-charm-jewelry"><strong>Custom Enamel Charm Bracelets & Metal Necklaces</strong></a></td>
         <td>304 Stainless / Brass + Enamel<br/><small>Custom Cloisonne Logo Charms on Link Chain</small></td>
         <td>18mm Charms + 18cm/45cm Chain · 22g</td>
-        <td>100 pcs<br/><small>$90 One-Time 2D Stamping Die</small></td>
-        <td>$2.95 / $1.85 / <strong>$1.25</strong></td>
+        <td>200 pcs<br/><small>$90 One-Time 2D Stamping Die</small></td>
+        <td>$2.13 / $1.85 / <strong>$1.59</strong></td>
       </tr>
       <tr>
         <td><a href="/products/3d-soft-pvc-keychains"><strong>Custom 3D Soft PVC Rubber Keychains</strong></a></td>
         <td>Eco Non-Phthalate Soft PVC<br/><small>Multi-Layer 2D/3D Micro-Injection PVC Molding</small></td>
         <td>50×40×4.5mm · 16g</td>
-        <td>200 pcs<br/><small>$150 One-Time 3D Mold</small></td>
-        <td>$1.50 / $0.78 / <strong>$0.49</strong></td>
+        <td>500 pcs<br/><small>$150 One-Time 3D Mold</small></td>
+        <td>$0.90 / $0.78 / <strong>$0.67</strong></td>
       </tr>
     </tbody>
   </table>
@@ -150,7 +150,7 @@ relatedSkus: ["MPS-001","MPS-009","MPS-037","MPS-045","MPS-104","MPS-144","MPS-1
     <tbody>
       <tr>
         <td><strong>1. Digital Vector Proof</strong> (CPSIA, Prop 65 & REACH Metal Craft Compliance)</td>
-        <td>12–24 Hours Free Turnaround</td>
+        <td>Within 24 Hours Free Turnaround</td>
         <td>Pantone Solid Coated PMS callouts &amp; dimensions locked</td>
         <td><strong>$0.00</strong> (Unlimited pre-mold edits)</td>
       </tr>
@@ -162,13 +162,13 @@ relatedSkus: ["MPS-001","MPS-009","MPS-037","MPS-045","MPS-104","MPS-144","MPS-1
       </tr>
       <tr>
         <td><strong>3. Physical Pre-Prod Sample</strong></td>
-        <td>7–10 Days</td>
+        <td>7–10 Business Days</td>
         <td>Enamel match, plating luster &amp; attachment pull verification</td>
         <td>Buyer-paid custom mold/sample fee</td>
       </tr>
       <tr>
         <td><strong>4. Mass Production &amp; Packaging</strong></td>
-        <td>7–15 Business Days Bulk</td>
+        <td>15–18 Business Days Bulk</td>
         <td>US CPSIA (&lt;90 ppm Pb), CA Prop 65, EU REACH / EN 1811</td>
         <td>Polybag $0.00 · Card/Capsule/Velvet Opt.</td>
       </tr>
@@ -176,7 +176,7 @@ relatedSkus: ["MPS-001","MPS-009","MPS-037","MPS-045","MPS-104","MPS-144","MPS-1
         <td><strong>5. Related Custom Styles</strong></td>
         <td><a href="/products/police-hard-enamel-challenge-coins">Custom Hard Enamel Law Enforcement Challenge Coins</a>, <a href="/products/firefighter-ems-challenge-coins">Custom Soft Enamel Firefighter & EMS Challenge Coins</a></td>
         <td>PVC Sleeve / Acrylic Coin Capsule Opt. / Antique Silver / Antique Gold / Brass</td>
-        <td>From $1.75 – $4.70/pc</td>
+        <td>From $2.11 – $3.51/pc</td>
       </tr>
     </tbody>
   </table>
@@ -212,7 +212,7 @@ relatedSkus: ["MPS-001","MPS-009","MPS-037","MPS-045","MPS-104","MPS-144","MPS-1
 </ul>
 
 <div class="sourcing-cta-box">
-  <h3>Request Your Free 12-Hour Artwork Proof &amp; Factory Quote (CPSIA, Prop 65 & REACH Metal Craft Compliance)</h3>
+  <h3>Request Your Free 24-hour Artwork Proof &amp; Factory Quote (CPSIA, Prop 65 & REACH Metal Craft Compliance)</h3>
   <p>Send your artwork and target quantity to our Zhongshan desk. Compare <a href="/products/custom-hard-enamel-lapel-pins">Custom Hard Enamel Lapel Pins (Cloisonne Finish)</a>, <a href="/products/3d-pewter-lapel-pins">Custom 3D Spin-Cast Pewter Lapel Pins</a>, and <a href="/products/youth-sports-tournament-medals">Custom Youth Soccer, Baseball & Basketball Medals</a> with itemized one-time die pricing and DDP estimates.</p>
   <a href="/contact" data-rfq-sku="Custom Hard Enamel Lapel Pins (Cloisonne Finish), Custom 3D Spin-Cast Pewter Lapel Pins" data-rfq-qty="500" class="btn btn-primary">Request Wholesale Quote &amp; Proof →</a>
 </div>

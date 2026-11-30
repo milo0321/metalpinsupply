@@ -18,9 +18,9 @@ relatedSkus: ["MPS-097","MPS-098","MPS-099","MPS-104","MPS-074","MPS-061","MPS-0
 
 <p><strong>Direct Answer:</strong> US-spec 0.4mm rolled-edge 304 stainless steel dog tags stamp five embossed lines with silicone silencers ($0.24+/pc), whereas 3D Zamak #3 pendant tags cast deep cut-out streetwear and club jewelry.</p>
 
-<p>Wholesale buyers access factory-direct pricing from <strong>$0.59 to $1.60/pc</strong> on custom options like <a href="/products/embossed-stainless-military-dog-tags">Custom Embossed Stainless Steel Military Dog Tags</a>. Every custom production run includes complimentary 12-hour vector proofs.</p>
+<p>Wholesale buyers access factory-direct pricing from <strong>$0.78 to $1.05/pc</strong> on custom options like <a href="/products/embossed-stainless-military-dog-tags">Custom Embossed Stainless Steel Military Dog Tags</a>. Every custom production run includes complimentary 24-hour vector proofs.</p>
 
-<p>At our Zhongshan Xiaolan metalworking foundry, production begins with 1:1 Pantone die-line layouts before steel cutting starts. Pre-production samples ship in 7–10 Days so procurement teams confirm weight and finish luster early.</p>
+<p>At our Zhongshan Xiaolan metalworking foundry, production begins with 1:1 Pantone die-line layouts before steel cutting starts. Pre-production samples ship in 7–10 business days so procurement teams confirm weight and finish luster early.</p>
 
 <p>When teams evaluate crafts across <a href="/collections/police-badges-insignia">Police, Security & Military Insignia</a> and <a href="/collections/custom-metal-keychains">Custom Metal Keychains</a>, subtle shifts in alloy thickness and plating adhesion affect land-cost efficiency.</p>
 
@@ -47,7 +47,7 @@ relatedSkus: ["MPS-097","MPS-098","MPS-099","MPS-104","MPS-074","MPS-061","MPS-0
         <th>Base Alloy &amp; Craft</th>
         <th>Standard Size &amp; Weight</th>
         <th>MOQ &amp; Custom Tooling</th>
-        <th>Wholesale Tier (MOQ / 500 / 2k+ pcs)</th>
+        <th>Wholesale Tier (MOQ / Mid / 2k+ pcs)</th>
       </tr>
     </thead>
     <tbody>
@@ -55,43 +55,43 @@ relatedSkus: ["MPS-097","MPS-098","MPS-099","MPS-104","MPS-074","MPS-061","MPS-0
         <td><a href="/products/embossed-stainless-military-dog-tags"><strong>Custom Embossed Stainless Steel Military Dog Tags</strong></a></td>
         <td>0.4mm Rolled-Edge 304 Stainless<br/><small>5-Line Mechanical Embossing + Rubber Silencers + Chain</small></td>
         <td>50×28×0.4mm · 18g</td>
-        <td>100 pcs<br/><small>$80 One-Time 2D Setup Die</small></td>
-        <td>$1.60 / $0.91 / <strong>$0.59</strong></td>
+        <td>200 pcs<br/><small>$80 One-Time 2D Setup Die</small></td>
+        <td>$1.05 / $0.91 / <strong>$0.78</strong></td>
       </tr>
       <tr>
         <td><a href="/products/3d-zinc-alloy-dog-tags"><strong>Custom 3D Zinc Alloy Cut-Out Dog Tag Pendants</strong></a></td>
         <td>Zamak #3 Zinc Alloy<br/><small>Deep 3D Sculpted Dog Tag + Cut-Out + Enamel Fill</small></td>
         <td>50×28×3.0mm · 32g</td>
-        <td>100 pcs<br/><small>$150 One-Time 3D Mold</small></td>
-        <td>$2.45 / $1.50 / <strong>$1.05</strong></td>
+        <td>200 pcs<br/><small>$150 One-Time 3D Mold</small></td>
+        <td>$1.73 / $1.50 / <strong>$1.29</strong></td>
       </tr>
       <tr>
         <td><a href="/products/enamel-printed-dog-tags"><strong>Custom Soft Enamel & Printed Epoxy Dog Tags</strong></a></td>
         <td>Stamped Brass / Aluminum<br/><small>Recessed Soft Enamel or CMYK Epoxy Dog Tag</small></td>
         <td>50×28×1.5mm · 16g</td>
-        <td>100 pcs<br/><small>$90 One-Time 2D Stamping Die</small></td>
-        <td>$2.05 / $1.20 / <strong>$0.81</strong></td>
+        <td>200 pcs<br/><small>$90 One-Time 2D Stamping Die</small></td>
+        <td>$1.38 / $1.20 / <strong>$1.03</strong></td>
       </tr>
       <tr>
         <td><a href="/products/custom-enamel-charm-jewelry"><strong>Custom Enamel Charm Bracelets & Metal Necklaces</strong></a></td>
         <td>304 Stainless / Brass + Enamel<br/><small>Custom Cloisonne Logo Charms on Link Chain</small></td>
         <td>18mm Charms + 18cm/45cm Chain · 22g</td>
-        <td>100 pcs<br/><small>$90 One-Time 2D Stamping Die</small></td>
-        <td>$2.95 / $1.85 / <strong>$1.25</strong></td>
+        <td>200 pcs<br/><small>$90 One-Time 2D Stamping Die</small></td>
+        <td>$2.13 / $1.85 / <strong>$1.59</strong></td>
       </tr>
       <tr>
         <td><a href="/products/laser-engraved-stainless-keychains"><strong>Custom Laser-Engraved Stainless Steel Keychains</strong></a></td>
         <td>2.0mm 304 Stainless Steel<br/><small>Permanent 50W Fiber Laser Logo + Brushed Finish</small></td>
         <td>50×28×2.0mm · 28g</td>
-        <td>100 pcs<br/><small>$80 One-Time 2D Setup Die</small></td>
-        <td>$1.60 / $0.92 / <strong>$0.59</strong></td>
+        <td>300 pcs<br/><small>$80 One-Time 2D Setup Die</small></td>
+        <td>$1.06 / $0.92 / <strong>$0.79</strong></td>
       </tr>
       <tr>
         <td><a href="/products/3d-zinc-alloy-keychains"><strong>Custom 3D Zinc Alloy Die-Cast Keychains</strong></a></td>
         <td>Zamak #3 Zinc Alloy<br/><small>3D Sculpted Multi-Level Die-Casting + Cut-Out</small></td>
         <td>48×35×4.0mm · 38g</td>
-        <td>100 pcs<br/><small>$150 One-Time 3D Mold</small></td>
-        <td>$2.25 / $1.30 / <strong>$0.92</strong></td>
+        <td>300 pcs<br/><small>$150 One-Time 3D Mold</small></td>
+        <td>$1.50 / $1.30 / <strong>$1.12</strong></td>
       </tr>
     </tbody>
   </table>
@@ -150,7 +150,7 @@ relatedSkus: ["MPS-097","MPS-098","MPS-099","MPS-104","MPS-074","MPS-061","MPS-0
     <tbody>
       <tr>
         <td><strong>1. Digital Vector Proof</strong> (Stainless Military Dog Tags vs 3D Zinc Tags)</td>
-        <td>12–24 Hours Free Turnaround</td>
+        <td>Within 24 Hours Free Turnaround</td>
         <td>Pantone Solid Coated PMS callouts &amp; dimensions locked</td>
         <td><strong>$0.00</strong> (Unlimited pre-mold edits)</td>
       </tr>
@@ -162,13 +162,13 @@ relatedSkus: ["MPS-097","MPS-098","MPS-099","MPS-104","MPS-074","MPS-061","MPS-0
       </tr>
       <tr>
         <td><strong>3. Physical Pre-Prod Sample</strong></td>
-        <td>7–10 Days</td>
+        <td>7–10 Business Days</td>
         <td>Enamel match, plating luster &amp; attachment pull verification</td>
         <td>Buyer-paid custom mold/sample fee</td>
       </tr>
       <tr>
         <td><strong>4. Mass Production &amp; Packaging</strong></td>
-        <td>7–15 Business Days Bulk</td>
+        <td>12–15 Business Days Bulk</td>
         <td>US CPSIA (&lt;90 ppm Pb), CA Prop 65, EU REACH / EN 1811</td>
         <td>Polybag $0.00 · Card/Capsule/Velvet Opt.</td>
       </tr>
@@ -176,7 +176,7 @@ relatedSkus: ["MPS-097","MPS-098","MPS-099","MPS-104","MPS-074","MPS-061","MPS-0
         <td><strong>5. Related Custom Styles</strong></td>
         <td><a href="/products/hard-enamel-luxury-keychains">Custom Hard Enamel (Pro-Enameled) Luxury Keychains</a>, <a href="/products/photo-etched-enamel-keychains">Custom Photo-Etched Brass Enamel Keychains</a></td>
         <td>30mm Flat Polished Split Ring / Shiny Gold / Silver / Antique Brass</td>
-        <td>From $0.70 – $2.35/pc</td>
+        <td>From $0.90 – $1.61/pc</td>
       </tr>
     </tbody>
   </table>
@@ -212,7 +212,7 @@ relatedSkus: ["MPS-097","MPS-098","MPS-099","MPS-104","MPS-074","MPS-061","MPS-0
 </ul>
 
 <div class="sourcing-cta-box">
-  <h3>Request Your Free 12-Hour Artwork Proof &amp; Factory Quote (Stainless Military Dog Tags vs 3D Zinc Tags)</h3>
+  <h3>Request Your Free 24-hour Artwork Proof &amp; Factory Quote (Stainless Military Dog Tags vs 3D Zinc Tags)</h3>
   <p>Send your artwork and target quantity to our Zhongshan desk. Compare <a href="/products/embossed-stainless-military-dog-tags">Custom Embossed Stainless Steel Military Dog Tags</a>, <a href="/products/3d-zinc-alloy-dog-tags">Custom 3D Zinc Alloy Cut-Out Dog Tag Pendants</a>, and <a href="/products/enamel-printed-dog-tags">Custom Soft Enamel & Printed Epoxy Dog Tags</a> with itemized one-time die pricing and DDP estimates.</p>
   <a href="/contact" data-rfq-sku="Custom Embossed Stainless Steel Military Dog Tags, Custom 3D Zinc Alloy Cut-Out Dog Tag Pendants" data-rfq-qty="500" class="btn btn-primary">Request Wholesale Quote &amp; Proof →</a>
 </div>

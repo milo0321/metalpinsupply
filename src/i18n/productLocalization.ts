@@ -2907,10 +2907,10 @@ const EDITORIAL_TEMPLATES: Record<string, any> = {
     pMech: (att, proc, col) => `Fertigungsmethode: ${proc}. Befestigung/Ausstattung: ${att}. Standardgalvanik: ${col}. Erfüllt US CPSIA (<90 ppm Blei) & EU REACH.`,
     h3Logo: "2. Werkzeugkosten, Entwurf & Verpackung",
     logoBullets: [
-  "<strong>12h Gratis-Vektorentwurf:</strong> Vorabansicht mit Ihren Pantone-Farben & Abmessungen kostenlos vor Werkzeugbau.",
+  "<strong>24h Gratis-Vektorentwurf:</strong> Vorabansicht mit Ihren Pantone-Farben & Abmessungen kostenlos vor Werkzeugbau.",
   "<strong>Direkte Werkzeugkosten:</strong> Einmalige 2D-Prägestempel ($80–$100) bzw. 3D-Druckgussformen ($150–$200) direkt ab Werk.",
   "<strong>3 Jahre Gratis-Formlagerung:</strong> Nachbestellungen desselben Motivs innerhalb von 3 Jahren ohne erneute Formkosten.",
-  "<strong>Einzelhandelsverpackung:</strong> Einzel-Polybag kostenlos, 400g Trägerkarten (+$0,17), Acrylkapseln (+$0,24) oder Samtbox (+$1,35)."
+  "<strong>Einzelhandelsverpackung:</strong> Einzel-Polybag kostenlos, 400g Trägerkarten (+$0,24), Acrylkapseln (+$0,33) oder Samtbox (+$1,63)."
 ],
     h3Table: (_s) => `3. Produktions- & Staffelübersicht`,
     thOption: "Ausführung / Option",
@@ -2926,10 +2926,10 @@ const EDITORIAL_TEMPLATES: Record<string, any> = {
     pMech: (att, proc, col) => `Procédé : ${proc}. Fixation incluse : ${att}. Placages : ${col}. Conforme CPSIA (<90 ppm plomb) et EU REACH.`,
     h3Logo: "2. Outillage, BAT Numérique & Conditionnement",
     logoBullets: [
-  "<strong>BAT Vectoriel Gratuit en 12h :</strong> Validation des couleurs Pantone et dimensions sans engagement.",
+  "<strong>BAT Vectoriel Gratuit en 24h :</strong> Validation des couleurs Pantone et dimensions sans engagement.",
   "<strong>Outillage Direct Usine :</strong> Matrices 2D (80–100 $) ou moules 3D sculptés (150–200 $) facturés une fois à la création.",
   "<strong>Conservation Gratuite 3 Ans :</strong> Réassorts sans aucun frais d’outillage pendant 36 mois.",
-  "<strong>Options Packaging :</strong> Sachet individuel gratuit, cartes 400g (+0,17 $), capsules (+0,24 $) ou écrins velours (+1,35 $)."
+  "<strong>Options Packaging :</strong> Sachet individuel gratuit, cartes 400g (+0,24 $), capsules (+0,33 $) ou écrins velours (+1,63 $)."
 ],
     h3Table: (_s) => `3. Matrice Tarifaire & Options`,
     thOption: "Mode de Production",
@@ -2945,10 +2945,10 @@ const EDITORIAL_TEMPLATES: Record<string, any> = {
     pMech: (att, proc, col) => `Techniek: ${proc}. Bevestiging: ${att}. Afwerkingen: ${col}. Voldoet aan VS CPSIA & EU REACH.`,
     h3Logo: "2. Matrijskosten, Proef & Verpakking",
     logoBullets: [
-  "<strong>Gratis 12u Proefdruk:</strong> Vrijblijvende vectorproef met uw Pantone-kleuren binnen 12 uur.",
+  "<strong>Gratis 24u Proefdruk:</strong> Vrijblijvende vectorproef met uw Pantone-kleuren binnen 24 uur.",
   "<strong>Directe Matrijskosten:</strong> Eenmalige 2D stempels ($80–$100) en 3D matrijzen ($150–$200) direct vanaf onze fabriek.",
   "<strong>3 Jaar Matrijsopslag:</strong> Nabestellingen binnen 3 jaar zonder nieuwe opstartkosten.",
-  "<strong>Verpakkingsopties:</strong> Gratis polybag, 400g backcards (+$0,17), muntcapsules (+$0,24) of fluwelen doosje (+$1,35)."
+  "<strong>Verpakkingsopties:</strong> Gratis polybag, 400g backcards (+$0,24), muntcapsules (+$0,33) of fluwelen doosje (+$1,63)."
 ],
     h3Table: (_s) => `3. Staffeltabel & Opties`,
     thOption: "Productie-optie",
@@ -2964,10 +2964,10 @@ const EDITORIAL_TEMPLATES: Record<string, any> = {
     pMech: (att, proc, col) => `Proceso: ${proc}. Enganche incluido: ${att}. Baños disponibles: ${col}. Certificado US CPSIA y EU REACH.`,
     h3Logo: "2. Política de Troqueles, Pruebas y Empaque",
     logoBullets: [
-  "<strong>Prueba Vectorial Gratis en 12h:</strong> Confirmación de colores Pantone y medidas antes de abrir molde.",
+  "<strong>Prueba Vectorial Gratis en 24h:</strong> Confirmación de colores Pantone y medidas antes de abrir molde.",
   "<strong>Tarifa Directa de Molde:</strong> Troqueles 2D ($80–$100) y moldes 3D esculpidos ($150–$200) en un pago único directo de fábrica.",
   "<strong>Custodia Gratuita 3 Años:</strong> Repeticiones exactas sin volver a pagar matricería.",
-  "<strong>Empaque Opcional:</strong> Bolsa individual gratis, tarjetas 400g (+$0.17), cápsulas (+$0.24) o estuches (+$1.35)."
+  "<strong>Empaque Opcional:</strong> Bolsa individual gratis, tarjetas 400g (+$0.24), cápsulas (+$0.33) o estuches (+$1.63)."
 ],
     h3Table: (_s) => `3. Tabla de Precios y Opciones`,
     thOption: "Opción / Volumen",
@@ -2983,10 +2983,10 @@ const EDITORIAL_TEMPLATES: Record<string, any> = {
     pMech: (att, proc, col) => `Processo: ${proc}. Attacco: ${att}. Finiture galvaniche: ${col}. Conforme US CPSIA e EU REACH.`,
     h3Logo: "2. Stampi, Bozza Gratuita e Packaging",
     logoBullets: [
-  "<strong>Bozza Vettoriale Gratis in 12h:</strong> Verifica grafica Pantone gratuita prima della coniatura.",
+  "<strong>Bozza Vettoriale Gratis in 24h:</strong> Verifica grafica Pantone gratuita prima della coniatura.",
   "<strong>Costi Stampo Diretti:</strong> Conii 2D ($80–$100) e stampi 3D ($150–$200) applicati una sola volta in fabbrica.",
   "<strong>Archivio Stampo 3 Anni:</strong> Ristampe senza nuovi costi di attrezzatura per 36 mesi.",
-  "<strong>Packaging Retail:</strong> Bustina inclusa gratis, cartoncini 400g (+$0,17), capsule (+$0,24) o box velluto (+$1,35)."
+  "<strong>Packaging Retail:</strong> Bustina inclusa gratis, cartoncini 400g (+$0,24), capsule (+$0,33) o box velluto (+$1,63)."
 ],
     h3Table: (_s) => `3. Matrice Prezzi e Varianti`,
     thOption: "Configurazione",
@@ -3002,10 +3002,10 @@ const EDITORIAL_TEMPLATES: Record<string, any> = {
     pMech: (att, proc, col) => `Processo: ${proc}. Fecho/acessório: ${att}. Acabamentos: ${col}. Conformidade US CPSIA e EU REACH.`,
     h3Logo: "2. Política de Moldes, Prova Digital e Embalagem",
     logoBullets: [
-  "<strong>Prova Digital Grátis em 12h:</strong> Aprovação Pantone completa antes da abertura do molde.",
+  "<strong>Prova Digital Grátis em 24h:</strong> Aprovação Pantone completa antes da abertura do molde.",
   "<strong>Tarifa Direta de Molde:</strong> Cunhos 2D ($80–$100) e moldes 3D ($150–$200) cobrados uma única vez pela fábrica.",
   "<strong>Guarda Gratuita 3 Anos:</strong> Reproduções futuras sem custo de matriz por 36 meses.",
-  "<strong>Embalagens:</strong> Saquinho individual grátis, cartões 400g (+$0,17), cápsulas (+$0,24) ou estojos (+$1,35)."
+  "<strong>Embalagens:</strong> Saquinho individual grátis, cartões 400g (+$0,24), cápsulas (+$0,33) ou estojos (+$1,63)."
 ],
     h3Table: (_s) => `3. Tabela de Escala e Custos`,
     thOption: "Modalidade",
@@ -3021,10 +3021,10 @@ const EDITORIAL_TEMPLATES: Record<string, any> = {
     pMech: (att, proc, col) => `製法：${proc}。留め具/付属品：${att}。対応メッキ：${col}。米国CPSIA(鉛90ppm未満)・EU REACH準拠。`,
     h3Logo: "2. 工場直請求の金型費・無料校正・パッケージ",
     logoBullets: [
-  "<strong>12時間無料デザイン校正：</strong> Pantone指定・サイズ図面を無料作成して事前確認いただけます。",
+  "<strong>24時間無料デザイン校正：</strong> Pantone指定・サイズ図面を無料作成して事前確認いただけます。",
   "<strong>金型製作費（初回のみ）：</strong> 2Dプレス型($80〜$100)・3D彫刻金型($150〜$200)を工場直接料金で製作いたします。",
   "<strong>金型3年間無料保管：</strong> 同一デザインの追加リピート発注時は型代$0で再生産可能です。",
-  "<strong>OEMパッケージ：</strong> 個別PP袋($0)、400gオリジナル台紙(+$0.17)、コインカプセル(+$0.24)、ベルベット箱(+$1.35)。"
+  "<strong>OEMパッケージ：</strong> 個別PP袋($0)、400gオリジナル台紙(+$0.24)、コインカプセル(+$0.33)、ベルベット箱(+$1.63)。"
 ],
     h3Table: (_s) => `3. 数量別単価＆カスタムオプション`,
     thOption: "仕様・発注帯",
@@ -3040,10 +3040,10 @@ const EDITORIAL_TEMPLATES: Record<string, any> = {
     pMech: (att, proc, col) => `제조 공법: ${proc}. 기본 부자재: ${att}. 지원 도금: ${col}. 미국 CPSIA 및 EU REACH 무납 기준 충족.`,
     h3Logo: "2. 공장 직접 금형비, 무료 시안 및 패키징",
     logoBullets: [
-  "<strong>12시간 무료 벡터 시안:</strong> 제작 전 팬톤 컬러와 규격 도면을 무료로 검토하실 수 있습니다.",
+  "<strong>24시간 무료 벡터 시안:</strong> 제작 전 팬톤 컬러와 규격 도면을 무료로 검토하실 수 있습니다.",
   "<strong>공장 직접 금형비:</strong> 2D 프레스 금형($80–$100) 및 3D 입체 금형($150–$200)은 신규 디자인 제작 시 1회 부과됩니다.",
   "<strong>금형 3년 무료 보관:</strong> 동일 디자인 재주문 시 추가 금형 비용 없이 3년간 보관해 드립니다.",
-  "<strong>패키징 옵션:</strong> 기본 폴리백($0), 400g 백킹 카드(+$0.17), 아크릴 캡슐(+$0.24), 벨벳 케이스(+$1.35)."
+  "<strong>패키징 옵션:</strong> 기본 폴리백($0), 400g 백킹 카드(+$0.24), 아크릴 캡슐(+$0.33), 벨벳 케이스(+$1.63)."
 ],
     h3Table: (_s) => `3. 수량별 단가 및 마감 옵션`,
     thOption: "생산 및 수량 구간",
@@ -3059,10 +3059,10 @@ const EDITORIAL_TEMPLATES: Record<string, any> = {
     pMech: (att, proc, col) => `تقنية التصنيع: ${proc}. التثبيت والمرفق: ${att}. الطلاءات المتاحة: ${col}. مطابق لمعايير CPSIA و REACH.`,
     h3Logo: "2. سياسة القوالب والتصميم المجاني والتغليف",
     logoBullets: [
-  "<strong>تصميم مجاني خلال 12 ساعة:</strong> بروفة فيكتور كاملة بألوان بانتون قبل حفر القالب.",
+  "<strong>تصميم مجاني خلال 24 ساعة:</strong> بروفة فيكتور كاملة بألوان بانتون قبل حفر القالب.",
   "<strong>رسوم القالب المباشرة:</strong> تبلغ قوالب 2D ($80–$100) وقوالب 3D ($150–$200) دفعة واحدة مباشرة من المصنع.",
   "<strong>حفظ القالب مجاناً 3 سنوات:</strong> إعادة الطلب بدون أي رسوم قالب جديدة.",
-  "<strong>خيارات التغليف:</strong> تغليف فردي مجاني، بطاقات عرض 400 جم (+0.17$)، كبسولات (+0.24$) أو علب مخملية (+1.35$)."
+  "<strong>خيارات التغليف:</strong> تغليف فردي مجاني، بطاقات عرض 400 جم (+0.24$)، كبسولات (+0.33$) أو علب مخملية (+1.63$)."
 ],
     h3Table: (_s) => `3. جدول الكميات والأسعار`,
     thOption: "الخيار / الكمية",
@@ -3076,12 +3076,12 @@ const EDITORIAL_TEMPLATES: Record<string, any> = {
     p1: (_s, t, m, sz, w) => `Manufactured in Zhongshan Xiaolan, ${t} features ${m} construction sized at ${sz} (${w} net weight).`,
     h3Mech: "1. Alloy Substrate, Craft & Hardware",
     pMech: (att, proc, col) => `Production craft: ${proc}. Attachment hardware: ${att}. Electroplating options: ${col}. Meets US CPSIA & EU REACH.`,
-    h3Logo: "2. Direct Factory Tooling, 12h Proofs & Packaging",
+    h3Logo: "2. Direct Factory Tooling, 24h Proofs & Packaging",
     logoBullets: [
-  "<strong>12-Hour Free Vector Proof:</strong> Pantone color layout and die-line proof included before production.",
+  "<strong>24-Hour Free Vector Proof:</strong> Pantone color layout and die-line proof included before production.",
   "<strong>Direct Factory Tooling:</strong> One-time 2D dies cost $80–$100 USD; sculpted 3D molds cost $150–$200 USD.",
   "<strong>3-Year Free Mold Storage:</strong> All custom dies archived 3 years for zero-fee reorders.",
-  "<strong>Packaging Upgrades:</strong> Free polybag, 400gsm pin cards (+$0.17), capsules (+$0.24), or velvet boxes (+$1.35)."
+  "<strong>Packaging Upgrades:</strong> Free polybag, 400gsm pin cards (+$0.24), capsules (+$0.33), or velvet boxes (+$1.63)."
 ],
     h3Table: (_s) => `3. Tiered Production Schedule`,
     thOption: "Order Tier / Packaging",
@@ -3142,9 +3142,10 @@ function buildLocalizedEditorialHtml(
   const colName = t(`col.${p.primaryCollection}.name` as any);
   const toolingStr = applyPhraseTranslations(String(p.toolingFee || ''), lang);
   const kLabel = (k: string) => (lang === 'en' ? k : SPEC_KEY_MAP[k]?.[lang] || k);
-  const prodMoq = Number(p.moqNum || 100);
-  const tier1Start = Math.max(100, prodMoq);
-  const tier1Range = tier1Start >= 499 ? `${tier1Start}` : `${tier1Start}–499`;
+  const prodMoq = Number(p.moqNum || 300);
+  const tier2Start = prodMoq >= 500 ? 1000 : 500;
+  const tier1Range = prodMoq >= 500 ? '500–999' : `${prodMoq}–499`;
+  const tier2Range = prodMoq >= 500 ? '1,000–1,999' : '500–1,999';
 
   return `
     <div class="editorial-header-block">
@@ -3188,9 +3189,9 @@ function buildLocalizedEditorialHtml(
             </tr>
           </thead>
           <tbody>
-            <tr><td><strong>${tier1Range} ${t('unit.pcs')}</strong></td><td>${p.moq ? p.moq.replace(/\bpcs\b/i, t('unit.pcs')) : `${prodMoq} ${t('unit.pcs')}`}</td><td>${toolingStr}</td><td><strong>$${p.tier100} / ${t('unit.pc')}</strong></td><td>${p.leadTime || '7–12d'}</td></tr>
-            <tr><td><strong>500–1,999 ${t('unit.pcs')}</strong></td><td>500 ${t('unit.pcs')}</td><td>${t('geo.metricToolingVal')}</td><td><strong>$${p.tier500} / ${t('unit.pc')}</strong></td><td>${p.leadTime || '7–12d'}</td></tr>
-            <tr><td><strong>2,000+ ${t('unit.pcs')}</strong></td><td>2,000 ${t('unit.pcs')}</td><td>${t('geo.metricToolingVal')}</td><td><strong>$${p.tier2000} / ${t('unit.pc')}</strong></td><td>${p.leadTime || '10–15d'}</td></tr>
+            <tr><td><strong>${tier1Range} ${t('unit.pcs')}</strong></td><td>${p.moq ? p.moq.replace(/\bpcs\b/i, t('unit.pcs')) : `${prodMoq} ${t('unit.pcs')}`}</td><td>${toolingStr}</td><td><strong>$${p.tier100} / ${t('unit.pc')}</strong></td><td>${p.leadTime || '15–18 Days'}</td></tr>
+            <tr><td><strong>${tier2Range} ${t('unit.pcs')}</strong></td><td>${tier2Start.toLocaleString()} ${t('unit.pcs')}</td><td>${t('geo.metricToolingVal')}</td><td><strong>$${p.tier500} / ${t('unit.pc')}</strong></td><td>${p.leadTime || '15–18 Days'}</td></tr>
+            <tr><td><strong>2,000+ ${t('unit.pcs')}</strong></td><td>2,000 ${t('unit.pcs')}</td><td>${t('geo.metricToolingVal')}</td><td><strong>$${p.tier2000} / ${t('unit.pc')}</strong></td><td>${p.leadTime || '18–22 Days'}</td></tr>
           </tbody>
         </table>
       </div>
@@ -3216,24 +3217,24 @@ function buildLocalizedEditorialHtml(
 }
 
 const PROOF_12H_MAP: Record<SupportedLanguage, string> = {
-  en: '12h free proof.',
-  de: '12h Gratis-Entwurf.',
-  fr: 'BAT 12h gratuit.',
-  nl: 'Gratis 12u proefdruk.',
-  es: 'Boceto gratis 12h.',
-  it: 'Bozza gratuita 12h.',
-  pt: 'Arte grátis 12h.',
-  sv: 'Fri skiss 12h.',
-  da: 'Gratis 12t udkast.',
-  no: 'Gratis 12t skisse.',
-  fi: 'Ilmainen 12h vedos.',
-  pl: 'Darmowy projekt 12h.',
-  cs: '12h náhled zdarma.',
-  ru: 'Макет 12 ч бесплатно.',
-  ja: '12時間無料校正。',
-  ko: '12시간 무료 시안.',
-  id: 'Desain gratis 12 jam.',
-  ar: 'تصميم مجاني 12 ساعة.'
+  en: '24h free proof.',
+  de: '24h Gratis-Entwurf.',
+  fr: 'BAT 24h gratuit.',
+  nl: 'Gratis 24u proefdruk.',
+  es: 'Boceto gratis 24h.',
+  it: 'Bozza gratuita 24h.',
+  pt: 'Arte grátis 24h.',
+  sv: 'Fri skiss 24h.',
+  da: 'Gratis 24t udkast.',
+  no: 'Gratis 24t skisse.',
+  fi: 'Ilmainen 24h vedos.',
+  pl: 'Darmowy projekt 24h.',
+  cs: '24h náhled zdarma.',
+  ru: 'Макет 24 ч бесплатно.',
+  ja: '24時間無料校正。',
+  ko: '24시간 무료 시안.',
+  id: 'Desain gratis 24 jam.',
+  ar: 'تصميم مجاني 24 ساعة.'
 };
 
 export function localizeProduct(p: any, lang: SupportedLanguage): LocalizedProductData {
@@ -3247,7 +3248,7 @@ export function localizeProduct(p: any, lang: SupportedLanguage): LocalizedProdu
   const overview =
     lang === 'en'
       ? p.overview
-      : `${locTitle}: ${locMat} (${p.size}, ${p.weight}). ${locProc}. ${t('pdp.readyMold')} · MOQ ${p.moqNum || 100} ${t('unit.pcs')}; $${p.tier2000}–$${p.tier100}/${t('unit.pc')}.`;
+      : `${locTitle}: ${locMat} (${p.size}, ${p.weight}). ${locProc}. ${t('pdp.readyMold')} · MOQ ${p.moqNum || 300} ${t('unit.pcs')}; $${p.tier2000}–$${p.tier100}/${t('unit.pc')}.`;
 
   const rawSpecs: Array<[string, string]> = [
     ['Custom Tooling Mode', t('pdp.readyMold')],
@@ -3259,9 +3260,10 @@ export function localizeProduct(p: any, lang: SupportedLanguage): LocalizedProdu
     ['Electroplating & Finishes', locPlating],
     ['Attachment & Hardware', locAtt],
     ['Tooling / Mold Policy', applyPhraseTranslations(String(p.toolingFee || ''), lang)],
-    ['Wholesale MOQ', `${p.moqNum || 100} ${t('unit.pcs')}`],
+    ['Wholesale MOQ', `${p.moqNum || 300} ${t('unit.pcs')}`],
     ['Digital Artwork Proof', t('geo.metricLogoMoqVal')],
     ['Pre-Production Sample', `${p.sampleTime || '7–10 Days'} (${t('pdp.orderSample')})`],
+    [t('col.thLead'), p.leadTime || '15–18 Days'],
     ['Compliance & Safety', t('geo.metricSafetyVal')]
   ];
 
@@ -3289,19 +3291,21 @@ export function localizeProduct(p: any, lang: SupportedLanguage): LocalizedProdu
 
   const pcs = t('unit.pcs');
   const pc = t('unit.pc');
-  const faqTier1Start = Math.max(100, Number(p.moqNum || 100));
-  const faqTier1Range = faqTier1Start >= 499 ? `${faqTier1Start}` : `${faqTier1Start}–499`;
+  const faqTier1Start = Number(p.moqNum || 300);
+  const faqTier2Start = faqTier1Start >= 500 ? 1000 : 500;
+  const faqTier1Range = faqTier1Start >= 500 ? '500–999' : `${faqTier1Start}–499`;
+  const faqTier2Range = faqTier1Start >= 500 ? '1,000–1,999' : '500–1,999';
   const faqs =
     lang === 'en'
       ? p.faqs
       : [
           {
             question: `1. ${locTitle} — ${t('pdp.blankMoq')} & ${t('geo.metricTooling')}?`,
-            answer: `MOQ: ${p.moqNum || 100} ${pcs}. ${p.toolingFee}. ${t('pdp.declQuote')}`
+            answer: `MOQ: ${p.moqNum || 300} ${pcs}. ${p.toolingFee}. ${t('pdp.declQuote')}`
           },
           {
-            question: `2. ${locTitle} — ${t('pdp.pricingTitle')} (${faqTier1Start} / 500 / 2,000+ ${pcs})?`,
-            answer: `${faqTier1Range}: $${p.tier100}/${pc} · 500–1,999: $${p.tier500}/${pc} · 2,000+: $${p.tier2000}/${pc}.`
+            question: `2. ${locTitle} — ${t('pdp.pricingTitle')} (${faqTier1Start} / ${faqTier2Start.toLocaleString()} / 2,000+ ${pcs})?`,
+            answer: `${faqTier1Range}: $${p.tier100}/${pc} · ${faqTier2Range}: $${p.tier500}/${pc} · 2,000+: $${p.tier2000}/${pc}.`
           },
           {
             question: `3. ${locTitle} — ${SPEC_KEY_MAP['Base Material'][lang]} & ${SPEC_KEY_MAP['Electroplating & Finishes'][lang]}?`,
@@ -3347,7 +3351,7 @@ export function localizeProduct(p: any, lang: SupportedLanguage): LocalizedProdu
   const metaDescription =
     lang === 'en'
       ? (p.metaDescription && p.metaDescription.length <= 155 ? p.metaDescription : overview.slice(0, 152) + '.')
-      : `${locTitle} ($${p.tier2000}–$${p.tier100}/${pc}, MOQ ${p.moqNum || 100} ${pcs}). ${PROOF_12H_MAP[lang] || '12h free proof.'} ${shortMat}, ${shortSize}.`;
+      : `${locTitle} ($${p.tier2000}–$${p.tier100}/${pc}, MOQ ${p.moqNum || 300} ${pcs}). ${PROOF_12H_MAP[lang] || '24h free proof.'} ${shortMat}, ${shortSize}.`;
 
   return {
     title: locTitle,

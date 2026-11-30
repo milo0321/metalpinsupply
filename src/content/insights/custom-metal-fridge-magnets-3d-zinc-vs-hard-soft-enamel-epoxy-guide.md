@@ -18,9 +18,9 @@ relatedSkus: ["MPS-136","MPS-151","MPS-152","MPS-153","MPS-157","MPS-158","MPS-0
 
 <p><strong>Direct Answer:</strong> MedalPinSupply manufactures custom 3D Zamak #3 zinc, flush cloisonne hard enamel, recessed soft enamel, and CMYK epoxy fridge magnets from $0.66–$2.95/pc EXW, with one-time direct 2D dies ($90–$100) and 3D molds ($150–$200) stored free for 3 years.</p>
 
-<p>Wholesale buyers access factory-direct pricing from <strong>$0.99 to $2.40/pc</strong> on custom options like <a href="/products/3d-metal-souvenir-fridge-magnets">Custom 3D Metal Souvenir Fridge Magnets</a>. Every custom production run includes complimentary 12-hour vector proofs.</p>
+<p>Wholesale buyers access factory-direct pricing from <strong>$1.25 to $1.67/pc</strong> on custom options like <a href="/products/3d-metal-souvenir-fridge-magnets">Custom 3D Metal Souvenir Fridge Magnets</a>. Every custom production run includes complimentary 24-hour vector proofs.</p>
 
-<p>At our Zhongshan Xiaolan metalworking foundry, production begins with 1:1 Pantone die-line layouts before steel cutting starts. Pre-production samples ship in 7–10 Days so procurement teams confirm weight and finish luster early.</p>
+<p>At our Zhongshan Xiaolan metalworking foundry, production begins with 1:1 Pantone die-line layouts before steel cutting starts. Pre-production samples ship in 10–12 business days so procurement teams confirm weight and finish luster early.</p>
 
 <p>When teams evaluate crafts across <a href="/collections/custom-metal-fridge-magnets">Custom Metal Fridge Magnets</a>, <a href="/collections/custom-enamel-pins">Custom Enamel & Lapel Pins</a>, and <a href="/collections/metal-bookmarks-openers-souvenirs">Metal Bookmarks, Openers & Souvenirs</a>, subtle shifts in alloy thickness and plating adhesion affect land-cost efficiency.</p>
 
@@ -47,7 +47,7 @@ relatedSkus: ["MPS-136","MPS-151","MPS-152","MPS-153","MPS-157","MPS-158","MPS-0
         <th>Base Alloy &amp; Craft</th>
         <th>Standard Size &amp; Weight</th>
         <th>MOQ &amp; Custom Tooling</th>
-        <th>Wholesale Tier (MOQ / 500 / 2k+ pcs)</th>
+        <th>Wholesale Tier (MOQ / Mid / 2k+ pcs)</th>
       </tr>
     </thead>
     <tbody>
@@ -55,43 +55,43 @@ relatedSkus: ["MPS-136","MPS-151","MPS-152","MPS-153","MPS-157","MPS-158","MPS-0
         <td><a href="/products/3d-metal-souvenir-fridge-magnets"><strong>Custom 3D Metal Souvenir Fridge Magnets</strong></a></td>
         <td>Zamak #3 Zinc Alloy + Magnet<br/><small>3D City/Museum Landmark Relief + Soft Enamel</small></td>
         <td>70×50×3.5mm · 58g</td>
-        <td>200 pcs<br/><small>$150 One-Time 3D Mold</small></td>
-        <td>$2.40 / $1.45 / <strong>$0.99</strong></td>
+        <td>300 pcs<br/><small>$150 One-Time 3D Mold</small></td>
+        <td>$1.67 / $1.45 / <strong>$1.25</strong></td>
       </tr>
       <tr>
         <td><a href="/products/hard-enamel-metal-fridge-magnets"><strong>Custom Hard Enamel Metal Fridge Magnets (Cloisonne)</strong></a></td>
         <td>Solid Brass / Iron + N45 Magnet<br/><small>Kiln-Cured & Flush Stone-Polished Cloisonne Enamel</small></td>
         <td>55×45×2.2mm · 38g</td>
-        <td>100 pcs<br/><small>$100 One-Time 2D Stamping Die</small></td>
-        <td>$2.70 / $1.65 / <strong>$1.15</strong></td>
+        <td>300 pcs<br/><small>$100 One-Time 2D Stamping Die</small></td>
+        <td>$1.90 / $1.65 / <strong>$1.42</strong></td>
       </tr>
       <tr>
         <td><a href="/products/soft-enamel-die-struck-fridge-magnets"><strong>Custom Die-Struck Soft Enamel Metal Fridge Magnets</strong></a></td>
         <td>Die-Struck Iron / Zinc + Magnet<br/><small>Recessed 180°C Baked Pantone Soft Enamel Relief</small></td>
         <td>55×45×2.0mm · 34g</td>
-        <td>100 pcs<br/><small>$90 One-Time 2D Stamping Die</small></td>
-        <td>$2.00 / $1.15 / <strong>$0.80</strong></td>
+        <td>300 pcs<br/><small>$90 One-Time 2D Stamping Die</small></td>
+        <td>$1.32 / $1.15 / <strong>$0.99</strong></td>
       </tr>
       <tr>
         <td><a href="/products/epoxy-dome-printed-metal-fridge-magnets"><strong>Custom Full-Color Offset Epoxy-Dome Metal Fridge Magnets</strong></a></td>
         <td>Stamped Brass / Iron + CMYK Dome<br/><small>Full-Color CMYK Litho Offset Print + Clear Epoxy Dome</small></td>
         <td>60×42×2.2mm · 32g</td>
-        <td>200 pcs<br/><small>$90 One-Time 2D Stamping Die</small></td>
-        <td>$1.75 / $0.99 / <strong>$0.66</strong></td>
+        <td>300 pcs<br/><small>$90 One-Time 2D Stamping Die</small></td>
+        <td>$1.14 / $0.99 / <strong>$0.85</strong></td>
       </tr>
       <tr>
         <td><a href="/products/antique-brass-relief-museum-fridge-magnets"><strong>Custom Antique Brass & Bronze Relief Museum Fridge Magnets</strong></a></td>
         <td>Solid C26000 Brass / Heavy Zinc<br/><small>Deep Uncolored 3D Heritage Relief + Hand-Brushed Patina</small></td>
         <td>62×48×3.5mm · 64g</td>
-        <td>100 pcs<br/><small>$150 One-Time 3D Mold</small></td>
-        <td>$2.95 / $1.80 / <strong>$1.25</strong></td>
+        <td>300 pcs<br/><small>$150 One-Time 3D Mold</small></td>
+        <td>$2.07 / $1.80 / <strong>$1.55</strong></td>
       </tr>
       <tr>
         <td><a href="/products/glow-glitter-specialty-metal-fridge-magnets"><strong>Custom Glow-in-the-Dark & Glitter Metal Fridge Magnets</strong></a></td>
         <td>Die-Cast Zinc Alloy + Luminous Fill<br/><small>Phosphorescent Afterglow & Metallic Glitter Enamel Fill</small></td>
         <td>60×48×2.8mm · 44g</td>
-        <td>100 pcs<br/><small>$150 One-Time 3D Mold</small></td>
-        <td>$2.60 / $1.60 / <strong>$1.10</strong></td>
+        <td>300 pcs<br/><small>$150 One-Time 3D Mold</small></td>
+        <td>$1.84 / $1.60 / <strong>$1.38</strong></td>
       </tr>
     </tbody>
   </table>
@@ -150,7 +150,7 @@ relatedSkus: ["MPS-136","MPS-151","MPS-152","MPS-153","MPS-157","MPS-158","MPS-0
     <tbody>
       <tr>
         <td><strong>1. Digital Vector Proof</strong> (Metal Fridge Magnets — 3D Zinc vs Enamel & Epoxy)</td>
-        <td>12–24 Hours Free Turnaround</td>
+        <td>Within 24 Hours Free Turnaround</td>
         <td>Pantone Solid Coated PMS callouts &amp; dimensions locked</td>
         <td><strong>$0.00</strong> (Unlimited pre-mold edits)</td>
       </tr>
@@ -162,13 +162,13 @@ relatedSkus: ["MPS-136","MPS-151","MPS-152","MPS-153","MPS-157","MPS-158","MPS-0
       </tr>
       <tr>
         <td><strong>3. Physical Pre-Prod Sample</strong></td>
-        <td>7–10 Days</td>
+        <td>10–12 Business Days</td>
         <td>Enamel match, plating luster &amp; attachment pull verification</td>
         <td>Buyer-paid custom mold/sample fee</td>
       </tr>
       <tr>
         <td><strong>4. Mass Production &amp; Packaging</strong></td>
-        <td>7–15 Business Days Bulk</td>
+        <td>18–22 Business Days Bulk</td>
         <td>US CPSIA (&lt;90 ppm Pb), CA Prop 65, EU REACH / EN 1811</td>
         <td>Polybag $0.00 · Card/Capsule/Velvet Opt.</td>
       </tr>
@@ -176,7 +176,7 @@ relatedSkus: ["MPS-136","MPS-151","MPS-152","MPS-153","MPS-157","MPS-158","MPS-0
         <td><strong>5. Related Custom Styles</strong></td>
         <td><a href="/products/silk-screen-printed-metal-pins">Custom Silk-Screen Printed Metal Lapel Pins</a>, <a href="/products/3d-zinc-alloy-die-cast-pins">Custom 3D Zinc Alloy Die-Cast Lapel Pins</a></td>
         <td>2× Recessed N45 Neodymium / Full 1.5mm Rubber Sheet / EVA Pad</td>
-        <td>From $0.84 – $1.50/pc</td>
+        <td>From $0.72 – $1.44/pc</td>
       </tr>
     </tbody>
   </table>
@@ -212,7 +212,7 @@ relatedSkus: ["MPS-136","MPS-151","MPS-152","MPS-153","MPS-157","MPS-158","MPS-0
 </ul>
 
 <div class="sourcing-cta-box">
-  <h3>Request Your Free 12-Hour Artwork Proof &amp; Factory Quote (Metal Fridge Magnets — 3D Zinc vs Enamel & Epoxy)</h3>
+  <h3>Request Your Free 24-hour Artwork Proof &amp; Factory Quote (Metal Fridge Magnets — 3D Zinc vs Enamel & Epoxy)</h3>
   <p>Send your artwork and target quantity to our Zhongshan desk. Compare <a href="/products/3d-metal-souvenir-fridge-magnets">Custom 3D Metal Souvenir Fridge Magnets</a>, <a href="/products/hard-enamel-metal-fridge-magnets">Custom Hard Enamel Metal Fridge Magnets (Cloisonne)</a>, and <a href="/products/soft-enamel-die-struck-fridge-magnets">Custom Die-Struck Soft Enamel Metal Fridge Magnets</a> with itemized one-time die pricing and DDP estimates.</p>
   <a href="/contact" data-rfq-sku="Custom 3D Metal Souvenir Fridge Magnets, Custom Hard Enamel Metal Fridge Magnets (Cloisonne)" data-rfq-qty="500" class="btn btn-primary">Request Wholesale Quote &amp; Proof →</a>
 </div>

@@ -18,9 +18,9 @@ relatedSkus: ["MPS-119","MPS-120","MPS-121","MPS-122","MPS-123","MPS-124","MPS-1
 
 <p><strong>Direct Answer:</strong> Golf pro shops and charity outings use ferromagnetic stamped iron ball markers (instead of non-magnetic brass) so markers lock cleanly onto neodymium 2-prong divot forks, switchblades, and cap visor clips.</p>
 
-<p>Wholesale buyers access factory-direct pricing from <strong>$1.50 to $3.25/pc</strong> on custom options like <a href="/products/magnetic-golf-divot-tools">Custom Magnetic Golf Divot Repair Tools</a>. Every custom production run includes complimentary 12-hour vector proofs.</p>
+<p>Wholesale buyers access factory-direct pricing from <strong>$1.81 to $2.42/pc</strong> on custom options like <a href="/products/magnetic-golf-divot-tools">Custom Magnetic Golf Divot Repair Tools</a>. Every custom production run includes complimentary 24-hour vector proofs.</p>
 
-<p>At our Zhongshan Xiaolan metalworking foundry, production begins with 1:1 Pantone die-line layouts before steel cutting starts. Pre-production samples ship in 7–10 Days so procurement teams confirm weight and finish luster early.</p>
+<p>At our Zhongshan Xiaolan metalworking foundry, production begins with 1:1 Pantone die-line layouts before steel cutting starts. Pre-production samples ship in 10–12 business days so procurement teams confirm weight and finish luster early.</p>
 
 <p>When teams evaluate crafts across <a href="/collections/custom-golf-accessories">Custom Golf Divot Tools & Markers</a> and <a href="/collections/patches-pvc-packaging">Custom Patches, PVC & Packaging</a>, subtle shifts in alloy thickness and plating adhesion affect land-cost efficiency.</p>
 
@@ -47,7 +47,7 @@ relatedSkus: ["MPS-119","MPS-120","MPS-121","MPS-122","MPS-123","MPS-124","MPS-1
         <th>Base Alloy &amp; Craft</th>
         <th>Standard Size &amp; Weight</th>
         <th>MOQ &amp; Custom Tooling</th>
-        <th>Wholesale Tier (MOQ / 500 / 2k+ pcs)</th>
+        <th>Wholesale Tier (MOQ / Mid / 2k+ pcs)</th>
       </tr>
     </thead>
     <tbody>
@@ -55,43 +55,43 @@ relatedSkus: ["MPS-119","MPS-120","MPS-121","MPS-122","MPS-123","MPS-124","MPS-1
         <td><a href="/products/magnetic-golf-divot-tools"><strong>Custom Magnetic Golf Divot Repair Tools</strong></a></td>
         <td>Zinc Alloy + Iron Marker + NdFeB<br/><small>2-Prong Ergonomic Fork + Embedded Magnet + 25mm Marker</small></td>
         <td>82×30×5.0mm · 48g</td>
-        <td>100 pcs<br/><small>$150 One-Time 3D Mold</small></td>
-        <td>$3.25 / $2.10 / <strong>$1.50</strong></td>
+        <td>300 pcs<br/><small>$150 One-Time 3D Mold</small></td>
+        <td>$2.42 / $2.10 / <strong>$1.81</strong></td>
       </tr>
       <tr>
         <td><a href="/products/switchblade-golf-divot-tools"><strong>Custom Switchblade Folding Golf Divot Tools</strong></a></td>
         <td>6063 Aluminum / Stainless + Zinc<br/><small>Push-Button Spring-Release Folding Prongs + Marker</small></td>
         <td>115×32×12mm · 62g</td>
-        <td>100 pcs<br/><small>$90 One-Time 2D Stamping Die</small></td>
-        <td>$5.50 / $3.70 / <strong>$2.80</strong></td>
+        <td>300 pcs<br/><small>$90 One-Time 2D Stamping Die</small></td>
+        <td>$4.26 / $3.70 / <strong>$3.18</strong></td>
       </tr>
       <tr>
         <td><a href="/products/golf-hat-clip-ball-markers"><strong>Custom Golf Hat Clip & Magnetic Ball Marker Sets</strong></a></td>
         <td>Spring Steel Clip + Iron Marker<br/><small>Recessed Magnet Visor Clip + 25mm Enamel Marker</small></td>
         <td>32×25×6.0mm · 22g</td>
-        <td>100 pcs<br/><small>$90 One-Time 2D Stamping Die</small></td>
-        <td>$2.30 / $1.35 / <strong>$0.94</strong></td>
+        <td>300 pcs<br/><small>$90 One-Time 2D Stamping Die</small></td>
+        <td>$1.55 / $1.35 / <strong>$1.16</strong></td>
       </tr>
       <tr>
         <td><a href="/products/antique-brass-golf-ball-markers"><strong>Custom Die-Struck Antique Brass Golf Ball Markers</strong></a></td>
         <td>2.5mm Brass-Plated Iron<br/><small>Deep Relief Stamped Magnetic Coin Ball Marker</small></td>
         <td>Ø28×2.5mm · 12g</td>
-        <td>100 pcs<br/><small>$90 One-Time 2D Stamping Die</small></td>
-        <td>$2.00 / $1.20 / <strong>$0.80</strong></td>
+        <td>300 pcs<br/><small>$90 One-Time 2D Stamping Die</small></td>
+        <td>$1.38 / $1.20 / <strong>$1.03</strong></td>
       </tr>
       <tr>
         <td><a href="/products/poker-chip-golf-ball-markers"><strong>Custom Heavy Metal Poker Chip Golf Ball Markers</strong></a></td>
         <td>Zinc Alloy / Weighted Clay + Iron<br/><small>40mm Weighted Chip + Removable 25mm Magnetic Marker</small></td>
         <td>Ø40×3.3mm · 28g</td>
-        <td>100 pcs<br/><small>$90 One-Time 2D Stamping Die</small></td>
-        <td>$2.95 / $1.85 / <strong>$1.30</strong></td>
+        <td>300 pcs<br/><small>$90 One-Time 2D Stamping Die</small></td>
+        <td>$2.13 / $1.85 / <strong>$1.59</strong></td>
       </tr>
       <tr>
         <td><a href="/products/divot-tool-bottle-opener"><strong>Custom Multi-Function Divot Tool with Bottle Opener</strong></a></td>
         <td>Heavy Zamak #3 Zinc Alloy<br/><small>Divot Repair Fork + Built-In Opener + Magnetic Marker</small></td>
         <td>90×32×5.5mm · 54g</td>
-        <td>100 pcs<br/><small>$150 One-Time 3D Mold</small></td>
-        <td>$3.60 / $2.30 / <strong>$1.65</strong></td>
+        <td>300 pcs<br/><small>$150 One-Time 3D Mold</small></td>
+        <td>$2.65 / $2.30 / <strong>$1.98</strong></td>
       </tr>
     </tbody>
   </table>
@@ -152,7 +152,7 @@ relatedSkus: ["MPS-119","MPS-120","MPS-121","MPS-122","MPS-123","MPS-124","MPS-1
     <tbody>
       <tr>
         <td><strong>1. Digital Vector Proof</strong> (Custom Golf Divot Tools & Ball Markers)</td>
-        <td>12–24 Hours Free Turnaround</td>
+        <td>Within 24 Hours Free Turnaround</td>
         <td>Pantone Solid Coated PMS callouts &amp; dimensions locked</td>
         <td><strong>$0.00</strong> (Unlimited pre-mold edits)</td>
       </tr>
@@ -164,13 +164,13 @@ relatedSkus: ["MPS-119","MPS-120","MPS-121","MPS-122","MPS-123","MPS-124","MPS-1
       </tr>
       <tr>
         <td><strong>3. Physical Pre-Prod Sample</strong></td>
-        <td>7–10 Days</td>
+        <td>10–12 Business Days</td>
         <td>Enamel match, plating luster &amp; attachment pull verification</td>
         <td>Buyer-paid custom mold/sample fee</td>
       </tr>
       <tr>
         <td><strong>4. Mass Production &amp; Packaging</strong></td>
-        <td>7–15 Business Days Bulk</td>
+        <td>18–22 Business Days Bulk</td>
         <td>US CPSIA (&lt;90 ppm Pb), CA Prop 65, EU REACH / EN 1811</td>
         <td>Polybag $0.00 · Card/Capsule/Velvet Opt.</td>
       </tr>
@@ -178,7 +178,7 @@ relatedSkus: ["MPS-119","MPS-120","MPS-121","MPS-122","MPS-123","MPS-124","MPS-1
         <td><strong>5. Related Custom Styles</strong></td>
         <td><a href="/products/velvet-presentation-boxes">Custom Velvet Presentation Boxes (Medals, Coins & Cufflinks)</a>, <a href="/products/acrylic-coin-capsules-stands">Clear Acrylic Challenge Coin Capsules & Display Stands</a></td>
         <td>Custom Die-Cut Tray for Coin/Medal/Cufflinks / Crystal Clear Transparent</td>
-        <td>From $0.24 – $2.80/pc</td>
+        <td>From $0.33 – $2.19/pc</td>
       </tr>
     </tbody>
   </table>
@@ -214,7 +214,7 @@ relatedSkus: ["MPS-119","MPS-120","MPS-121","MPS-122","MPS-123","MPS-124","MPS-1
 </ul>
 
 <div class="sourcing-cta-box">
-  <h3>Request Your Free 12-Hour Artwork Proof &amp; Factory Quote (Custom Golf Divot Tools & Ball Markers)</h3>
+  <h3>Request Your Free 24-hour Artwork Proof &amp; Factory Quote (Custom Golf Divot Tools & Ball Markers)</h3>
   <p>Send your artwork and target quantity to our Zhongshan desk. Compare <a href="/products/magnetic-golf-divot-tools">Custom Magnetic Golf Divot Repair Tools</a>, <a href="/products/switchblade-golf-divot-tools">Custom Switchblade Folding Golf Divot Tools</a>, and <a href="/products/golf-hat-clip-ball-markers">Custom Golf Hat Clip & Magnetic Ball Marker Sets</a> with itemized one-time die pricing and DDP estimates.</p>
   <a href="/contact" data-rfq-sku="Custom Magnetic Golf Divot Repair Tools, Custom Switchblade Folding Golf Divot Tools" data-rfq-qty="500" class="btn btn-primary">Request Wholesale Quote &amp; Proof →</a>
 </div>

@@ -18,9 +18,9 @@ relatedSkus: ["MPS-015","MPS-028","MPS-031","MPS-050","MPS-051","MPS-061","MPS-0
 
 <p><strong>Direct Answer:</strong> Custom cut-out medals, hollow challenge coins, and silhouette keychains require minimum 2.5mm load-bearing metal bridges on 4mm castings plus precision trimming dies to keep inner windows crisp and burr-free.</p>
 
-<p>Wholesale buyers access factory-direct pricing from <strong>$0.92 to $2.25/pc</strong> on custom options like <a href="/products/stained-glass-translucent-enamel-pins">Custom Translucent Stained-Glass Enamel Pins</a>. Every custom production run includes complimentary 12-hour vector proofs.</p>
+<p>Wholesale buyers access factory-direct pricing from <strong>$1.12 to $1.50/pc</strong> on custom options like <a href="/products/stained-glass-translucent-enamel-pins">Custom Translucent Stained-Glass Enamel Pins</a>. Every custom production run includes complimentary 24-hour vector proofs.</p>
 
-<p>At our Zhongshan Xiaolan metalworking foundry, production begins with 1:1 Pantone die-line layouts before steel cutting starts. Pre-production samples ship in 7–10 Days so procurement teams confirm weight and finish luster early.</p>
+<p>At our Zhongshan Xiaolan metalworking foundry, production begins with 1:1 Pantone die-line layouts before steel cutting starts. Pre-production samples ship in 10–12 business days so procurement teams confirm weight and finish luster early.</p>
 
 <p>When teams evaluate crafts across <a href="/collections/custom-medals">Custom Race Medals & Medallions</a>, <a href="/collections/custom-challenge-coins">Custom Challenge Coins</a>, and <a href="/collections/custom-enamel-pins">Custom Enamel & Lapel Pins</a>, subtle shifts in alloy thickness and plating adhesion affect land-cost efficiency.</p>
 
@@ -47,7 +47,7 @@ relatedSkus: ["MPS-015","MPS-028","MPS-031","MPS-050","MPS-051","MPS-061","MPS-0
         <th>Base Alloy &amp; Craft</th>
         <th>Standard Size &amp; Weight</th>
         <th>MOQ &amp; Custom Tooling</th>
-        <th>Wholesale Tier (MOQ / 500 / 2k+ pcs)</th>
+        <th>Wholesale Tier (MOQ / Mid / 2k+ pcs)</th>
       </tr>
     </thead>
     <tbody>
@@ -56,42 +56,42 @@ relatedSkus: ["MPS-015","MPS-028","MPS-031","MPS-050","MPS-051","MPS-061","MPS-0
         <td>Cut-Out Brass / Zinc Alloy<br/><small>Open-Back Window Cut-Out + Translucent Resin</small></td>
         <td>38×32×2.0mm · 14g</td>
         <td>300 pcs<br/><small>$100 One-Time 2D Stamping Die</small></td>
-        <td>$2.25 / $1.30 / <strong>$0.92</strong></td>
+        <td>$1.50 / $1.30 / <strong>$1.12</strong></td>
       </tr>
       <tr>
         <td><a href="/products/cut-out-hollow-sports-medals"><strong>Custom Cut-Out Hollow Zinc Alloy Sports Medals</strong></a></td>
         <td>Die-Cast Zamak #3 Zinc Alloy<br/><small>Multi-Window Hollow Cut-Outs + 3D Relief</small></td>
         <td>Ø76×3.8mm (3.0") · 96g</td>
         <td>300 pcs<br/><small>$165 One-Time 3D Mold</small></td>
-        <td>$3.70 / $2.40 / <strong>$1.75</strong></td>
+        <td>$2.76 / $2.40 / <strong>$2.06</strong></td>
       </tr>
       <tr>
         <td><a href="/products/stained-glass-enamel-medals"><strong>Custom Translucent Stained-Glass Enamel Medals</strong></a></td>
         <td>Cut-Out Zinc Alloy + Resin<br/><small>Open-Back Translucent Stained-Glass Enamel Fill</small></td>
         <td>Ø76×3.8mm (3.0") · 98g</td>
         <td>300 pcs<br/><small>$165 One-Time 3D Mold</small></td>
-        <td>$4.35 / $2.85 / <strong>$2.05</strong></td>
+        <td>$3.28 / $2.85 / <strong>$2.45</strong></td>
       </tr>
       <tr>
         <td><a href="/products/bottle-opener-challenge-coins"><strong>Custom Bottle Opener Challenge Coins</strong></a></td>
         <td>Reinforced 4mm Zinc Alloy<br/><small>Double-Sided Coin Relief + Integrated Opener Slot</small></td>
         <td>Ø54×4.0mm (2.15") · 64g</td>
-        <td>100 pcs<br/><small>$150 One-Time 3D Mold</small></td>
-        <td>$4.30 / $2.75 / <strong>$1.95</strong></td>
+        <td>200 pcs<br/><small>$150 One-Time 3D Mold</small></td>
+        <td>$3.16 / $2.75 / <strong>$2.37</strong></td>
       </tr>
       <tr>
         <td><a href="/products/custom-shape-shield-challenge-coins"><strong>Custom Cut-Out Shape & Shield Challenge Coins</strong></a></td>
         <td>Zamak #3 Zinc Alloy<br/><small>Custom Die-Cut Perimeter (Shield, Skull, Aircraft, Star)</small></td>
         <td>50×45×3.5mm · 52g</td>
-        <td>50 pcs<br/><small>$165 One-Time 3D Mold</small></td>
-        <td>$4.20 / $2.70 / <strong>$1.90</strong></td>
+        <td>200 pcs<br/><small>$165 One-Time 3D Mold</small></td>
+        <td>$3.11 / $2.70 / <strong>$2.32</strong></td>
       </tr>
       <tr>
         <td><a href="/products/3d-zinc-alloy-keychains"><strong>Custom 3D Zinc Alloy Die-Cast Keychains</strong></a></td>
         <td>Zamak #3 Zinc Alloy<br/><small>3D Sculpted Multi-Level Die-Casting + Cut-Out</small></td>
         <td>48×35×4.0mm · 38g</td>
-        <td>100 pcs<br/><small>$150 One-Time 3D Mold</small></td>
-        <td>$2.25 / $1.30 / <strong>$0.92</strong></td>
+        <td>300 pcs<br/><small>$150 One-Time 3D Mold</small></td>
+        <td>$1.50 / $1.30 / <strong>$1.12</strong></td>
       </tr>
     </tbody>
   </table>
@@ -150,7 +150,7 @@ relatedSkus: ["MPS-015","MPS-028","MPS-031","MPS-050","MPS-051","MPS-061","MPS-0
     <tbody>
       <tr>
         <td><strong>1. Digital Vector Proof</strong> (Cut-Out Hollow Medal & Coin Mold Rules)</td>
-        <td>12–24 Hours Free Turnaround</td>
+        <td>Within 24 Hours Free Turnaround</td>
         <td>Pantone Solid Coated PMS callouts &amp; dimensions locked</td>
         <td><strong>$0.00</strong> (Unlimited pre-mold edits)</td>
       </tr>
@@ -162,13 +162,13 @@ relatedSkus: ["MPS-015","MPS-028","MPS-031","MPS-050","MPS-051","MPS-061","MPS-0
       </tr>
       <tr>
         <td><strong>3. Physical Pre-Prod Sample</strong></td>
-        <td>7–10 Days</td>
+        <td>10–12 Business Days</td>
         <td>Enamel match, plating luster &amp; attachment pull verification</td>
         <td>Buyer-paid custom mold/sample fee</td>
       </tr>
       <tr>
         <td><strong>4. Mass Production &amp; Packaging</strong></td>
-        <td>7–15 Business Days Bulk</td>
+        <td>15–18 Business Days Bulk</td>
         <td>US CPSIA (&lt;90 ppm Pb), CA Prop 65, EU REACH / EN 1811</td>
         <td>Polybag $0.00 · Card/Capsule/Velvet Opt.</td>
       </tr>
@@ -176,7 +176,7 @@ relatedSkus: ["MPS-015","MPS-028","MPS-031","MPS-050","MPS-051","MPS-061","MPS-0
         <td><strong>5. Related Custom Styles</strong></td>
         <td><a href="/products/military-3d-brass-challenge-coins">Custom Military 3D Die-Struck Brass Challenge Coins</a>, <a href="/products/police-hard-enamel-challenge-coins">Custom Hard Enamel Law Enforcement Challenge Coins</a></td>
         <td>Individual Thick PVC Protective Pouch / 24K Gold / Polished Silver / Black Nickel</td>
-        <td>From $2.25 – $4.50/pc</td>
+        <td>From $2.45 – $3.51/pc</td>
       </tr>
     </tbody>
   </table>
@@ -190,7 +190,7 @@ relatedSkus: ["MPS-015","MPS-028","MPS-031","MPS-050","MPS-051","MPS-061","MPS-0
 
 <p>Wholesale buyers hit avoidable enamel cross-bleeding, brittle rear post snaps, or dull recessed plating when artwork wall clearances drop below factory minimums before engraving.</p>
 
-<p>Our tooling desk enforces >= 0.15mm metal walls on pins (>= 0.35mm on sculpted coins) during free 12-hour proofs and verifies XRF lead safety on every melt.</p>
+<p>Our tooling desk enforces >= 0.15mm metal walls on pins (>= 0.35mm on sculpted coins) during free 24-hour proofs and verifies XRF lead safety on every melt.</p>
 
 <h3>Mandatory Foundry QC Checkpoints Before Bulk Release</h3>
 
@@ -212,7 +212,7 @@ relatedSkus: ["MPS-015","MPS-028","MPS-031","MPS-050","MPS-051","MPS-061","MPS-0
 </ul>
 
 <div class="sourcing-cta-box">
-  <h3>Request Your Free 12-Hour Artwork Proof &amp; Factory Quote (Cut-Out Hollow Medal & Coin Mold Rules)</h3>
+  <h3>Request Your Free 24-hour Artwork Proof &amp; Factory Quote (Cut-Out Hollow Medal & Coin Mold Rules)</h3>
   <p>Send your artwork and target quantity to our Zhongshan desk. Compare <a href="/products/stained-glass-translucent-enamel-pins">Custom Translucent Stained-Glass Enamel Pins</a>, <a href="/products/cut-out-hollow-sports-medals">Custom Cut-Out Hollow Zinc Alloy Sports Medals</a>, and <a href="/products/stained-glass-enamel-medals">Custom Translucent Stained-Glass Enamel Medals</a> with itemized one-time die pricing and DDP estimates.</p>
   <a href="/contact" data-rfq-sku="Custom Translucent Stained-Glass Enamel Pins, Custom Cut-Out Hollow Zinc Alloy Sports Medals" data-rfq-qty="500" class="btn btn-primary">Request Wholesale Quote &amp; Proof →</a>
 </div>

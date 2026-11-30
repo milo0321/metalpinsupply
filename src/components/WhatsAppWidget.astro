@@ -76,7 +76,7 @@ const isEnabled = cleanDigits.length >= 7;
             📊 Custom Craft Price Guide PDF
           </button>
           <button type="button" class="wa-quick-chip" data-wa-preset="sample">
-            📦 Free 12h Artwork Proof
+            📦 Free 24h Artwork Proof
           </button>
           <button type="button" class="wa-quick-chip" data-wa-preset="logo">
             ⚡ 300–500 Pcs Custom Quote
@@ -133,7 +133,7 @@ const isEnabled = cleanDigits.length >= 7;
     <div class="whatsapp-smart-nudge" id="whatsappSmartNudge" aria-hidden="true">
       <button type="button" class="nudge-open-btn" id="whatsappNudgeOpenBtn">
         <span class="nudge-dot"></span>
-        <span>📊 Get <strong>Custom Price Guide</strong> or <strong>Free 12h Proof</strong></span>
+        <span>📊 Get <strong>Custom Price Guide</strong> or <strong>Free 24h Proof</strong></span>
       </button>
       <button type="button" class="nudge-dismiss-btn" id="whatsappNudgeDismissBtn" aria-label="Dismiss prompt">&times;</button>
     </div>
@@ -672,12 +672,12 @@ const isEnabled = cleanDigits.length >= 7;
 
         if (path.indexOf('/products/') !== -1 && skuText) {
           if (greetingText) {
-            greetingText.innerHTML = '👋 <strong>Hi!</strong> Interested in <strong>' + skuText + ' (' + h1 + ')</strong>? Start a chat for instant factory pricing, 12h free artwork proofs, or 100-pc custom trial runs.';
+            greetingText.innerHTML = '👋 <strong>Hi!</strong> Interested in <strong>' + skuText + ' (' + h1 + ')</strong>? Start a chat for instant factory pricing, 24h free artwork proofs, or 200–500 pc custom runs.';
           }
           textarea.value = 'Hi MedalPinSupply! I would like to inquire about ' + skuText + ' - ' + h1 + ' (' + cleanUrl + ').\n• Target Quantity: ~500 pcs\n• Spec: Custom Enamel / 3D Die-Cast + Plating & Attachment';
         } else if (path.indexOf('/collections/') !== -1) {
           if (greetingText) {
-            greetingText.innerHTML = '👋 <strong>Hi!</strong> Sourcing custom styles from <strong>' + h1 + '</strong>? Message us for tiered wholesale pricing and a free 12h artwork proof.';
+            greetingText.innerHTML = '👋 <strong>Hi!</strong> Sourcing custom styles from <strong>' + h1 + '</strong>? Message us for tiered wholesale pricing and a free 24h artwork proof.';
           }
           textarea.value = 'Hi MedalPinSupply! I am browsing ' + h1 + ' (' + cleanUrl + ') and would like tiered wholesale pricing & a custom die-struck/enamel quote.';
         } else {
@@ -705,7 +705,7 @@ const isEnabled = cleanDigits.length >= 7;
           if (preset === 'catalog') {
             textarea.value = 'Hi MedalPinSupply! Please send me your Custom Craft Price Guide (PDF/Excel) with 300 / 500 / 2,000+ pcs tier pricing.\n• Viewing: ' + targetLabel + ' (' + cleanUrl + ')';
           } else if (preset === 'sample') {
-            textarea.value = 'Hi MedalPinSupply! Please prepare a Free 12h Digital Artwork Proof and quote a pre-production sample for ' + targetLabel + ' (' + cleanUrl + ').';
+            textarea.value = 'Hi MedalPinSupply! Please prepare a Free 24h Digital Artwork Proof and quote a pre-production sample for ' + targetLabel + ' (' + cleanUrl + ').';
           } else {
             textarea.value = 'Hi MedalPinSupply! Please quote 300–500 pcs Custom Enamel / Die-Cast + DDP air/sea shipping for ' + targetLabel + ' (' + cleanUrl + ').';
           }

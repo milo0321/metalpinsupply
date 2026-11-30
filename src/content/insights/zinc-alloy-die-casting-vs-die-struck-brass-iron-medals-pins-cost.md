@@ -18,9 +18,9 @@ relatedSkus: ["MPS-008","MPS-005","MPS-025","MPS-035","MPS-045","MPS-061","MPS-0
 
 <p><strong>Direct Answer:</strong> Hot-chamber Zamak #3 zinc die-casting forms multi-level 3D relief and open windows for medals and pins ($150–$200 one-time 3D molds), while hydraulic coining stamps razor-sharp 2D brass and iron badges ($80–$100 one-time 2D dies stored free for 3 years).</p>
 
-<p>Wholesale buyers access factory-direct pricing from <strong>$0.84 to $2.10/pc</strong> on custom options like <a href="/products/3d-zinc-alloy-die-cast-pins">Custom 3D Zinc Alloy Die-Cast Lapel Pins</a>. Every custom production run includes complimentary 12-hour vector proofs.</p>
+<p>Wholesale buyers access factory-direct pricing from <strong>$1.08 to $1.44/pc</strong> on custom options like <a href="/products/3d-zinc-alloy-die-cast-pins">Custom 3D Zinc Alloy Die-Cast Lapel Pins</a>. Every custom production run includes complimentary 24-hour vector proofs.</p>
 
-<p>At our Zhongshan Xiaolan metalworking foundry, production begins with 1:1 Pantone die-line layouts before steel cutting starts. Pre-production samples ship in 7–10 Days so procurement teams confirm weight and finish luster early.</p>
+<p>At our Zhongshan Xiaolan metalworking foundry, production begins with 1:1 Pantone die-line layouts before steel cutting starts. Pre-production samples ship in 10–12 business days so procurement teams confirm weight and finish luster early.</p>
 
 <p>When teams evaluate crafts across <a href="/collections/custom-enamel-pins">Custom Enamel & Lapel Pins</a>, <a href="/collections/custom-medals">Custom Race Medals & Medallions</a>, and <a href="/collections/custom-challenge-coins">Custom Challenge Coins</a>, subtle shifts in alloy thickness and plating adhesion affect land-cost efficiency.</p>
 
@@ -47,7 +47,7 @@ relatedSkus: ["MPS-008","MPS-005","MPS-025","MPS-035","MPS-045","MPS-061","MPS-0
         <th>Base Alloy &amp; Craft</th>
         <th>Standard Size &amp; Weight</th>
         <th>MOQ &amp; Custom Tooling</th>
-        <th>Wholesale Tier (MOQ / 500 / 2k+ pcs)</th>
+        <th>Wholesale Tier (MOQ / Mid / 2k+ pcs)</th>
       </tr>
     </thead>
     <tbody>
@@ -56,42 +56,42 @@ relatedSkus: ["MPS-008","MPS-005","MPS-025","MPS-035","MPS-045","MPS-061","MPS-0
         <td>Zamak #3 Zinc Alloy<br/><small>3D Multi-Level CNC Mold Die-Casting + Cut-Outs</small></td>
         <td>35×30×2.8mm · 16g</td>
         <td>300 pcs<br/><small>$150 One-Time 3D Mold</small></td>
-        <td>$2.10 / $1.25 / <strong>$0.84</strong></td>
+        <td>$1.44 / $1.25 / <strong>$1.08</strong></td>
       </tr>
       <tr>
         <td><a href="/products/die-struck-antique-brass-pins"><strong>Custom Die-Struck Antique Brass Lapel Pins (No Color)</strong></a></td>
         <td>Solid Brass / Iron<br/><small>Sandblasted Recessed + Raised Hand-Buffed Relief</small></td>
         <td>25×25×1.6mm · 11g</td>
         <td>300 pcs<br/><small>$90 One-Time 2D Stamping Die</small></td>
-        <td>$1.60 / $0.92 / <strong>$0.61</strong></td>
+        <td>$1.06 / $0.92 / <strong>$0.79</strong></td>
       </tr>
       <tr>
         <td><a href="/products/custom-3d-marathon-finisher-medals"><strong>Custom 3D Die-Cast Marathon Finisher Medals</strong></a></td>
         <td>Heavy Zamak #3 Zinc Alloy<br/><small>Deep 3D Sculpted CNC Relief + Soft Enamel</small></td>
         <td>Ø85×4.0mm (3.35") · 125g</td>
         <td>300 pcs<br/><small>$150 One-Time 3D Mold</small></td>
-        <td>$4.00 / $2.60 / <strong>$1.90</strong></td>
+        <td>$2.99 / $2.60 / <strong>$2.24</strong></td>
       </tr>
       <tr>
         <td><a href="/products/die-struck-brass-academic-medals"><strong>Custom Die-Struck Brass Academic & Graduation Medals</strong></a></td>
         <td>Solid C26000 Brass<br/><small>Hydraulic High-Tonnage 2D/3D Coin Stamping</small></td>
         <td>Ø57×3.2mm (2.25") · 78g</td>
         <td>300 pcs<br/><small>$150 One-Time 3D Mold</small></td>
-        <td>$5.00 / $3.35 / <strong>$2.45</strong></td>
+        <td>$3.85 / $3.35 / <strong>$2.88</strong></td>
       </tr>
       <tr>
         <td><a href="/products/military-3d-brass-challenge-coins"><strong>Custom Military 3D Die-Struck Brass Challenge Coins</strong></a></td>
         <td>Solid C26000 Brass<br/><small>High-Pressure Double-Sided 3D Brass Stamping</small></td>
         <td>Ø44.5×3.2mm (1.75") · 42g</td>
-        <td>50 pcs<br/><small>$165 One-Time 3D Mold</small></td>
-        <td>$4.50 / $2.85 / <strong>$2.10</strong></td>
+        <td>200 pcs<br/><small>$165 One-Time 3D Mold</small></td>
+        <td>$3.28 / $2.85 / <strong>$2.45</strong></td>
       </tr>
       <tr>
         <td><a href="/products/3d-zinc-alloy-keychains"><strong>Custom 3D Zinc Alloy Die-Cast Keychains</strong></a></td>
         <td>Zamak #3 Zinc Alloy<br/><small>3D Sculpted Multi-Level Die-Casting + Cut-Out</small></td>
         <td>48×35×4.0mm · 38g</td>
-        <td>100 pcs<br/><small>$150 One-Time 3D Mold</small></td>
-        <td>$2.25 / $1.30 / <strong>$0.92</strong></td>
+        <td>300 pcs<br/><small>$150 One-Time 3D Mold</small></td>
+        <td>$1.50 / $1.30 / <strong>$1.12</strong></td>
       </tr>
     </tbody>
   </table>
@@ -150,7 +150,7 @@ relatedSkus: ["MPS-008","MPS-005","MPS-025","MPS-035","MPS-045","MPS-061","MPS-0
     <tbody>
       <tr>
         <td><strong>1. Digital Vector Proof</strong> (Zinc Alloy vs Die-Struck Brass & Iron Craft Cost)</td>
-        <td>12–24 Hours Free Turnaround</td>
+        <td>Within 24 Hours Free Turnaround</td>
         <td>Pantone Solid Coated PMS callouts &amp; dimensions locked</td>
         <td><strong>$0.00</strong> (Unlimited pre-mold edits)</td>
       </tr>
@@ -162,13 +162,13 @@ relatedSkus: ["MPS-008","MPS-005","MPS-025","MPS-035","MPS-045","MPS-061","MPS-0
       </tr>
       <tr>
         <td><strong>3. Physical Pre-Prod Sample</strong></td>
-        <td>7–10 Days</td>
+        <td>10–12 Business Days</td>
         <td>Enamel match, plating luster &amp; attachment pull verification</td>
         <td>Buyer-paid custom mold/sample fee</td>
       </tr>
       <tr>
         <td><strong>4. Mass Production &amp; Packaging</strong></td>
-        <td>7–15 Business Days Bulk</td>
+        <td>18–22 Business Days Bulk</td>
         <td>US CPSIA (&lt;90 ppm Pb), CA Prop 65, EU REACH / EN 1811</td>
         <td>Polybag $0.00 · Card/Capsule/Velvet Opt.</td>
       </tr>
@@ -176,7 +176,7 @@ relatedSkus: ["MPS-008","MPS-005","MPS-025","MPS-035","MPS-045","MPS-061","MPS-0
         <td><strong>5. Related Custom Styles</strong></td>
         <td><a href="/products/custom-5k-10k-running-medals">Custom Soft Enamel 5K & 10K Running Medals</a>, <a href="/products/custom-spinner-race-medals">Custom Rotating Spinner Race Medals</a></td>
         <td>25×850mm Custom Sublimated Neck Ribbon / Two-Tone Gold & Antique Silver</td>
-        <td>From $2.60 – $3.15/pc</td>
+        <td>From $1.76 – $4.08/pc</td>
       </tr>
     </tbody>
   </table>
@@ -190,7 +190,7 @@ relatedSkus: ["MPS-008","MPS-005","MPS-025","MPS-035","MPS-045","MPS-061","MPS-0
 
 <p>Wholesale buyers hit avoidable enamel cross-bleeding, brittle rear post snaps, or dull recessed plating when artwork wall clearances drop below factory minimums before engraving.</p>
 
-<p>Our tooling desk enforces >= 0.15mm metal walls on pins (>= 0.35mm on sculpted coins) during free 12-hour proofs and verifies XRF lead safety on every melt.</p>
+<p>Our tooling desk enforces >= 0.15mm metal walls on pins (>= 0.35mm on sculpted coins) during free 24-hour proofs and verifies XRF lead safety on every melt.</p>
 
 <h3>Mandatory Foundry QC Checkpoints Before Bulk Release</h3>
 
@@ -212,7 +212,7 @@ relatedSkus: ["MPS-008","MPS-005","MPS-025","MPS-035","MPS-045","MPS-061","MPS-0
 </ul>
 
 <div class="sourcing-cta-box">
-  <h3>Request Your Free 12-Hour Artwork Proof &amp; Factory Quote (Zinc Alloy vs Die-Struck Brass & Iron Craft Cost)</h3>
+  <h3>Request Your Free 24-hour Artwork Proof &amp; Factory Quote (Zinc Alloy vs Die-Struck Brass & Iron Craft Cost)</h3>
   <p>Send your artwork and target quantity to our Zhongshan desk. Compare <a href="/products/3d-zinc-alloy-die-cast-pins">Custom 3D Zinc Alloy Die-Cast Lapel Pins</a>, <a href="/products/die-struck-antique-brass-pins">Custom Die-Struck Antique Brass Lapel Pins (No Color)</a>, and <a href="/products/custom-3d-marathon-finisher-medals">Custom 3D Die-Cast Marathon Finisher Medals</a> with itemized one-time die pricing and DDP estimates.</p>
   <a href="/contact" data-rfq-sku="Custom 3D Zinc Alloy Die-Cast Lapel Pins, Custom Die-Struck Antique Brass Lapel Pins (No Color)" data-rfq-qty="500" class="btn btn-primary">Request Wholesale Quote &amp; Proof →</a>
 </div>

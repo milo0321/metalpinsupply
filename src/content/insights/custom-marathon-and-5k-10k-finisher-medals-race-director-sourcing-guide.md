@@ -18,9 +18,9 @@ relatedSkus: ["MPS-025","MPS-026","MPS-028","MPS-033","MPS-034","MPS-037","MPS-0
 
 <p><strong>Direct Answer:</strong> Race directors engineer tiered events using 2.5-inch 5K medals (54g) through 4.5-inch triathlon finishers (178g), sharing unified Gold, Silver, and Bronze 3D molds to spread one master 3D mold fee ($150–$200) across the entire event run.</p>
 
-<p>Wholesale buyers access factory-direct pricing from <strong>$1.90 to $4.00/pc</strong> on custom options like <a href="/products/custom-3d-marathon-finisher-medals">Custom 3D Die-Cast Marathon Finisher Medals</a>. Every custom production run includes complimentary 12-hour vector proofs.</p>
+<p>Wholesale buyers access factory-direct pricing from <strong>$2.24 to $2.99/pc</strong> on custom options like <a href="/products/custom-3d-marathon-finisher-medals">Custom 3D Die-Cast Marathon Finisher Medals</a>. Every custom production run includes complimentary 24-hour vector proofs.</p>
 
-<p>At our Zhongshan Xiaolan metalworking foundry, production begins with 1:1 Pantone die-line layouts before steel cutting starts. Pre-production samples ship in 7–10 Days so procurement teams confirm weight and finish luster early.</p>
+<p>At our Zhongshan Xiaolan metalworking foundry, production begins with 1:1 Pantone die-line layouts before steel cutting starts. Pre-production samples ship in 10–12 business days so procurement teams confirm weight and finish luster early.</p>
 
 <p>When teams evaluate crafts across <a href="/collections/custom-medals">Custom Race Medals & Medallions</a> and <a href="/collections/patches-pvc-packaging">Custom Patches, PVC & Packaging</a>, subtle shifts in alloy thickness and plating adhesion affect land-cost efficiency.</p>
 
@@ -47,7 +47,7 @@ relatedSkus: ["MPS-025","MPS-026","MPS-028","MPS-033","MPS-034","MPS-037","MPS-0
         <th>Base Alloy &amp; Craft</th>
         <th>Standard Size &amp; Weight</th>
         <th>MOQ &amp; Custom Tooling</th>
-        <th>Wholesale Tier (MOQ / 500 / 2k+ pcs)</th>
+        <th>Wholesale Tier (MOQ / Mid / 2k+ pcs)</th>
       </tr>
     </thead>
     <tbody>
@@ -56,42 +56,42 @@ relatedSkus: ["MPS-025","MPS-026","MPS-028","MPS-033","MPS-034","MPS-037","MPS-0
         <td>Heavy Zamak #3 Zinc Alloy<br/><small>Deep 3D Sculpted CNC Relief + Soft Enamel</small></td>
         <td>Ø85×4.0mm (3.35") · 125g</td>
         <td>300 pcs<br/><small>$150 One-Time 3D Mold</small></td>
-        <td>$4.00 / $2.60 / <strong>$1.90</strong></td>
+        <td>$2.99 / $2.60 / <strong>$2.24</strong></td>
       </tr>
       <tr>
         <td><a href="/products/custom-5k-10k-running-medals"><strong>Custom Soft Enamel 5K & 10K Running Medals</strong></a></td>
         <td>Zamak #3 Zinc Alloy<br/><small>2D Multi-Level Die-Casting + Pantone Soft Enamel</small></td>
         <td>Ø70×3.2mm (2.75") · 82g</td>
         <td>300 pcs<br/><small>$150 One-Time 3D Mold</small></td>
-        <td>$3.15 / $2.05 / <strong>$1.45</strong></td>
+        <td>$2.36 / $2.05 / <strong>$1.76</strong></td>
       </tr>
       <tr>
         <td><a href="/products/cut-out-hollow-sports-medals"><strong>Custom Cut-Out Hollow Zinc Alloy Sports Medals</strong></a></td>
         <td>Die-Cast Zamak #3 Zinc Alloy<br/><small>Multi-Window Hollow Cut-Outs + 3D Relief</small></td>
         <td>Ø76×3.8mm (3.0") · 96g</td>
         <td>300 pcs<br/><small>$165 One-Time 3D Mold</small></td>
-        <td>$3.70 / $2.40 / <strong>$1.75</strong></td>
+        <td>$2.76 / $2.40 / <strong>$2.06</strong></td>
       </tr>
       <tr>
         <td><a href="/products/custom-triathlon-cycling-medals"><strong>Custom Triathlon & Cycling Heavyweight Medals</strong></a></td>
         <td>Extra-Heavy Zinc Alloy<br/><small>Oversized 3.5"–4.5" 5mm Deep 3D Relief + Cut-Out</small></td>
         <td>Ø100×5.0mm (4.0") · 178g</td>
         <td>300 pcs<br/><small>$200 One-Time Heavy 3D Mold</small></td>
-        <td>$5.60 / $3.75 / <strong>$2.80</strong></td>
+        <td>$4.31 / $3.75 / <strong>$3.23</strong></td>
       </tr>
       <tr>
         <td><a href="/products/gold-silver-bronze-award-medals"><strong>Custom Gold Silver Bronze Antique Award Medals</strong></a></td>
         <td>Die-Cast Zinc Alloy<br/><small>Shared Mold 1st/2nd/3rd Place Plating Split</small></td>
         <td>Ø65×3.0mm (2.5") · 68g</td>
         <td>300 pcs<br/><small>$150 One-Time 3D Mold</small></td>
-        <td>$3.00 / $1.95 / <strong>$1.35</strong></td>
+        <td>$2.24 / $1.95 / <strong>$1.68</strong></td>
       </tr>
       <tr>
         <td><a href="/products/youth-sports-tournament-medals"><strong>Custom Youth Soccer, Baseball & Basketball Medals</strong></a></td>
         <td>Die-Cast Zinc Alloy<br/><small>High-Volume 2"–2.5" Tournament Soft Enamel</small></td>
         <td>Ø55×2.8mm (2.2") · 54g</td>
         <td>300 pcs<br/><small>$150 One-Time 3D Mold</small></td>
-        <td>$2.60 / $1.60 / <strong>$1.15</strong></td>
+        <td>$1.84 / $1.60 / <strong>$1.38</strong></td>
       </tr>
     </tbody>
   </table>
@@ -122,7 +122,7 @@ relatedSkus: ["MPS-025","MPS-026","MPS-028","MPS-033","MPS-034","MPS-037","MPS-0
 
 <p><strong>Why match specific crafts instead of defaulting to one base alloy?</strong></p>
 
-<p>Sharing one base 3D mold across 5K, 10K, and Half-Marathon finishes with ribbon swaps frequently lowers unit tooling cost below zero above 1,000 total pieces. Inspecting physical strikes across textures ensures balanced pocket heft and clean visual borders before full production stamping starts.</p>
+<p>Sharing one base 3D mold across 5K, 10K, and Half-Marathon finishes with ribbon swaps frequently spreads the single $150–$200 3D mold charge cleanly across every medal with $0.00 repeat-order tooling for 3 years. Inspecting physical strikes across textures ensures balanced pocket heft and clean visual borders before full production stamping starts.</p>
 
 <figure class="article-figure">
   <img src="/images/insights/custom-marathon-and-5k-10k-finisher-medals-race-director-sourcing-guide-fig2.webp" alt="Three-panel custom manufacturing comparison featuring Custom Virtual Race Mail-Ready Medals, Custom Full-Color Dye-Sublimated Medal Ribbons, and Custom Rotating Spinner Race Medals" width="1170" height="305" loading="lazy" />
@@ -152,7 +152,7 @@ relatedSkus: ["MPS-025","MPS-026","MPS-028","MPS-033","MPS-034","MPS-037","MPS-0
     <tbody>
       <tr>
         <td><strong>1. Digital Vector Proof</strong> (Marathon & 5K Finisher Medals Sourcing)</td>
-        <td>12–24 Hours Free Turnaround</td>
+        <td>Within 24 Hours Free Turnaround</td>
         <td>Pantone Solid Coated PMS callouts &amp; dimensions locked</td>
         <td><strong>$0.00</strong> (Unlimited pre-mold edits)</td>
       </tr>
@@ -164,13 +164,13 @@ relatedSkus: ["MPS-025","MPS-026","MPS-028","MPS-033","MPS-034","MPS-037","MPS-0
       </tr>
       <tr>
         <td><strong>3. Physical Pre-Prod Sample</strong></td>
-        <td>7–10 Days</td>
+        <td>10–12 Business Days</td>
         <td>Enamel match, plating luster &amp; attachment pull verification</td>
         <td>Buyer-paid custom mold/sample fee</td>
       </tr>
       <tr>
         <td><strong>4. Mass Production &amp; Packaging</strong></td>
-        <td>7–15 Business Days Bulk</td>
+        <td>18–22 Business Days Bulk</td>
         <td>US CPSIA (&lt;90 ppm Pb), CA Prop 65, EU REACH / EN 1811</td>
         <td>Polybag $0.00 · Card/Capsule/Velvet Opt.</td>
       </tr>
@@ -178,7 +178,7 @@ relatedSkus: ["MPS-025","MPS-026","MPS-028","MPS-033","MPS-034","MPS-037","MPS-0
         <td><strong>5. Related Custom Styles</strong></td>
         <td><a href="/products/3d-soft-pvc-keychains">Custom 3D Soft PVC Rubber Keychains</a>, <a href="/products/soft-pvc-morale-patches-pins">Custom Soft PVC Lapel Pins & Tactical Morale Patches</a></td>
         <td>28mm Nickel Split Ring + Ball Chain / Matte Tactical Tan/OD/Black or Bright</td>
-        <td>From $0.59 – $1.50/pc</td>
+        <td>From $0.67 – $1.06/pc</td>
       </tr>
     </tbody>
   </table>
@@ -214,7 +214,7 @@ relatedSkus: ["MPS-025","MPS-026","MPS-028","MPS-033","MPS-034","MPS-037","MPS-0
 </ul>
 
 <div class="sourcing-cta-box">
-  <h3>Request Your Free 12-Hour Artwork Proof &amp; Factory Quote (Marathon & 5K Finisher Medals Sourcing)</h3>
+  <h3>Request Your Free 24-hour Artwork Proof &amp; Factory Quote (Marathon & 5K Finisher Medals Sourcing)</h3>
   <p>Send your artwork and target quantity to our Zhongshan desk. Compare <a href="/products/custom-3d-marathon-finisher-medals">Custom 3D Die-Cast Marathon Finisher Medals</a>, <a href="/products/custom-5k-10k-running-medals">Custom Soft Enamel 5K & 10K Running Medals</a>, and <a href="/products/cut-out-hollow-sports-medals">Custom Cut-Out Hollow Zinc Alloy Sports Medals</a> with itemized one-time die pricing and DDP estimates.</p>
   <a href="/contact" data-rfq-sku="Custom 3D Die-Cast Marathon Finisher Medals, Custom Soft Enamel 5K & 10K Running Medals" data-rfq-qty="500" class="btn btn-primary">Request Wholesale Quote &amp; Proof →</a>
 </div>

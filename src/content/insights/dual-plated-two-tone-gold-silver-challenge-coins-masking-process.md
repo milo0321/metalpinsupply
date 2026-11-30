@@ -18,9 +18,9 @@ relatedSkus: ["MPS-048","MPS-041","MPS-055","MPS-058","MPS-091","MPS-092","MPS-0
 
 <p><strong>Direct Answer:</strong> Selective electroplating hand-masking combines 24K mirror gold and antique silver or black nickel on one challenge coin or shield badge through primary plating, liquid resist masking, and secondary bath contrast.</p>
 
-<p>Wholesale buyers access factory-direct pricing from <strong>$2.65 to $5.55/pc</strong> on custom options like <a href="/products/dual-plated-challenge-coins">Custom Dual-Plated Gold & Silver Challenge Coins</a>. Every custom production run includes complimentary 12-hour vector proofs.</p>
+<p>Wholesale buyers access factory-direct pricing from <strong>$3.05 to $4.08/pc</strong> on custom options like <a href="/products/dual-plated-challenge-coins">Custom Dual-Plated Gold & Silver Challenge Coins</a>. Every custom production run includes complimentary 24-hour vector proofs.</p>
 
-<p>At our Zhongshan Xiaolan metalworking foundry, production begins with 1:1 Pantone die-line layouts before steel cutting starts. Pre-production samples ship in 7–10 Days so procurement teams confirm weight and finish luster early.</p>
+<p>At our Zhongshan Xiaolan metalworking foundry, production begins with 1:1 Pantone die-line layouts before steel cutting starts. Pre-production samples ship in 10–12 business days so procurement teams confirm weight and finish luster early.</p>
 
 <p>When teams evaluate crafts across <a href="/collections/custom-challenge-coins">Custom Challenge Coins</a>, <a href="/collections/custom-medals">Custom Race Medals & Medallions</a>, and <a href="/collections/police-badges-insignia">Police, Security & Military Insignia</a>, subtle shifts in alloy thickness and plating adhesion affect land-cost efficiency.</p>
 
@@ -47,7 +47,7 @@ relatedSkus: ["MPS-048","MPS-041","MPS-055","MPS-058","MPS-091","MPS-092","MPS-0
         <th>Base Alloy &amp; Craft</th>
         <th>Standard Size &amp; Weight</th>
         <th>MOQ &amp; Custom Tooling</th>
-        <th>Wholesale Tier (MOQ / 500 / 2k+ pcs)</th>
+        <th>Wholesale Tier (MOQ / Mid / 2k+ pcs)</th>
       </tr>
     </thead>
     <tbody>
@@ -55,43 +55,43 @@ relatedSkus: ["MPS-048","MPS-041","MPS-055","MPS-058","MPS-091","MPS-092","MPS-0
         <td><a href="/products/dual-plated-challenge-coins"><strong>Custom Dual-Plated Gold & Silver Challenge Coins</strong></a></td>
         <td>Solid Brass / Zinc Alloy<br/><small>Hand-Masked Two-Tone Dual Electroplating</small></td>
         <td>Ø44.5×3.5mm (1.75") · 46g</td>
-        <td>50 pcs<br/><small>$180 One-Time 3D Mold</small></td>
-        <td>$5.55 / $3.55 / <strong>$2.65</strong></td>
+        <td>200 pcs<br/><small>$180 One-Time 3D Mold</small></td>
+        <td>$4.08 / $3.55 / <strong>$3.05</strong></td>
       </tr>
       <tr>
         <td><a href="/products/dual-plated-luxury-medallions"><strong>Custom Dual-Plated Two-Tone Luxury Medallions</strong></a></td>
         <td>Heavy Zinc Alloy / Brass<br/><small>Hand-Masked Dual Electroplating (Gold + Black/Silver)</small></td>
         <td>Ø80×4.0mm (3.15") · 128g</td>
         <td>300 pcs<br/><small>$180 One-Time 3D Mold</small></td>
-        <td>$4.70 / $3.10 / <strong>$2.25</strong></td>
+        <td>$3.57 / $3.10 / <strong>$2.67</strong></td>
       </tr>
       <tr>
         <td><a href="/products/corporate-anniversary-coins"><strong>Custom Corporate Milestone & Anniversary Coins</strong></a></td>
         <td>Solid Brass / Zinc Alloy<br/><small>Mirror-Proof Dual Finish + Hard Enamel + Velvet Box</small></td>
         <td>Ø44.5×3.5mm (1.75") · 46g</td>
-        <td>50 pcs<br/><small>$165 One-Time 3D Mold</small></td>
-        <td>$5.60 / $3.65 / <strong>$2.65</strong></td>
+        <td>200 pcs<br/><small>$165 One-Time 3D Mold</small></td>
+        <td>$4.20 / $3.65 / <strong>$3.14</strong></td>
       </tr>
       <tr>
         <td><a href="/products/24k-gold-plated-proof-coins"><strong>Custom 24K Gold-Plated Proof Collector Coins</strong></a></td>
         <td>Solid Mint Brass<br/><small>Real 24K Gold Flash Plating + Frosted Relief + Capsule</small></td>
         <td>Ø40×3.0mm (1.57") · 36g</td>
-        <td>50 pcs<br/><small>$180 One-Time 3D Mold</small></td>
-        <td>$7.00 / $4.80 / <strong>$3.65</strong></td>
+        <td>200 pcs<br/><small>$180 One-Time 3D Mold</small></td>
+        <td>$5.52 / $4.80 / <strong>$4.13</strong></td>
       </tr>
       <tr>
         <td><a href="/products/3d-curved-police-security-badges"><strong>Custom 3D Curved Shield Police & Security Badges</strong></a></td>
         <td>Solid Brass / Heavy Zinc Alloy<br/><small>Hydraulic Curved Dome + Cloisonne Hard Enamel</small></td>
         <td>72×54×3.5mm · 58g</td>
-        <td>50 pcs<br/><small>$185 One-Time 3D Mold</small></td>
-        <td>$7.20 / $4.80 / <strong>$3.70</strong></td>
+        <td>200 pcs<br/><small>$185 One-Time 3D Mold</small></td>
+        <td>$5.52 / $4.80 / <strong>$4.13</strong></td>
       </tr>
       <tr>
         <td><a href="/products/custom-sheriff-star-badges"><strong>Custom 5-Point, 6-Point & 7-Point Sheriff Star Badges</strong></a></td>
         <td>Solid Brass / Zinc Alloy<br/><small>Ball-Tipped Star Die Strike + Domed Center Seal</small></td>
         <td>68×68×3.5mm · 54g</td>
-        <td>50 pcs<br/><small>$180 One-Time 3D Mold</small></td>
-        <td>$6.90 / $4.65 / <strong>$3.55</strong></td>
+        <td>200 pcs<br/><small>$180 One-Time 3D Mold</small></td>
+        <td>$5.35 / $4.65 / <strong>$4.00</strong></td>
       </tr>
     </tbody>
   </table>
@@ -150,7 +150,7 @@ relatedSkus: ["MPS-048","MPS-041","MPS-055","MPS-058","MPS-091","MPS-092","MPS-0
     <tbody>
       <tr>
         <td><strong>1. Digital Vector Proof</strong> (Dual-Plated Gold & Silver Challenge Coins)</td>
-        <td>12–24 Hours Free Turnaround</td>
+        <td>Within 24 Hours Free Turnaround</td>
         <td>Pantone Solid Coated PMS callouts &amp; dimensions locked</td>
         <td><strong>$0.00</strong> (Unlimited pre-mold edits)</td>
       </tr>
@@ -162,13 +162,13 @@ relatedSkus: ["MPS-048","MPS-041","MPS-055","MPS-058","MPS-091","MPS-092","MPS-0
       </tr>
       <tr>
         <td><strong>3. Physical Pre-Prod Sample</strong></td>
-        <td>7–10 Days</td>
+        <td>10–12 Business Days</td>
         <td>Enamel match, plating luster &amp; attachment pull verification</td>
         <td>Buyer-paid custom mold/sample fee</td>
       </tr>
       <tr>
         <td><strong>4. Mass Production &amp; Packaging</strong></td>
-        <td>7–15 Business Days Bulk</td>
+        <td>20–25 Business Days Bulk</td>
         <td>US CPSIA (&lt;90 ppm Pb), CA Prop 65, EU REACH / EN 1811</td>
         <td>Polybag $0.00 · Card/Capsule/Velvet Opt.</td>
       </tr>
@@ -176,7 +176,7 @@ relatedSkus: ["MPS-048","MPS-041","MPS-055","MPS-058","MPS-091","MPS-092","MPS-0
         <td><strong>5. Related Custom Styles</strong></td>
         <td><a href="/products/sequential-numbered-challenge-coins">Custom Sequential Laser-Numbered Edition Coins</a>, <a href="/products/custom-3d-marathon-finisher-medals">Custom 3D Die-Cast Marathon Finisher Medals</a></td>
         <td>Clear Acrylic Capsule + Velvet Box Opt. / Antique Gold / Silver / Bronze / Satin</td>
-        <td>From $1.90 – $4.55/pc</td>
+        <td>From $2.24 – $3.39/pc</td>
       </tr>
     </tbody>
   </table>
@@ -212,7 +212,7 @@ relatedSkus: ["MPS-048","MPS-041","MPS-055","MPS-058","MPS-091","MPS-092","MPS-0
 </ul>
 
 <div class="sourcing-cta-box">
-  <h3>Request Your Free 12-Hour Artwork Proof &amp; Factory Quote (Dual-Plated Gold & Silver Challenge Coins)</h3>
+  <h3>Request Your Free 24-hour Artwork Proof &amp; Factory Quote (Dual-Plated Gold & Silver Challenge Coins)</h3>
   <p>Send your artwork and target quantity to our Zhongshan desk. Compare <a href="/products/dual-plated-challenge-coins">Custom Dual-Plated Gold & Silver Challenge Coins</a>, <a href="/products/dual-plated-luxury-medallions">Custom Dual-Plated Two-Tone Luxury Medallions</a>, and <a href="/products/corporate-anniversary-coins">Custom Corporate Milestone & Anniversary Coins</a> with itemized one-time die pricing and DDP estimates.</p>
   <a href="/contact" data-rfq-sku="Custom Dual-Plated Gold & Silver Challenge Coins, Custom Dual-Plated Two-Tone Luxury Medallions" data-rfq-qty="500" class="btn btn-primary">Request Wholesale Quote &amp; Proof →</a>
 </div>

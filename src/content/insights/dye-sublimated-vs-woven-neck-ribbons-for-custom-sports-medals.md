@@ -18,9 +18,9 @@ relatedSkus: ["MPS-044","MPS-025","MPS-026","MPS-035","MPS-038","MPS-036","MPS-0
 
 <p><strong>Direct Answer:</strong> Full-color 25mm and 38mm dye-sublimated satin neck ribbons reproduce unlimited sponsor graphics with zero color charges, while jacquard woven lanyards add heavyweight stitched drape and V-bar hardware.</p>
 
-<p>Wholesale buyers access factory-direct pricing from <strong>$0.35 to $0.94/pc</strong> on custom options like <a href="/products/custom-sublimated-medal-ribbons">Custom Full-Color Dye-Sublimated Medal Ribbons</a>. Every custom production run includes complimentary 12-hour vector proofs.</p>
+<p>Wholesale buyers access factory-direct pricing from <strong>$0.47 to $0.63/pc</strong> on custom options like <a href="/products/custom-sublimated-medal-ribbons">Custom Full-Color Dye-Sublimated Medal Ribbons</a>. Every custom production run includes complimentary 24-hour vector proofs.</p>
 
-<p>At our Zhongshan Xiaolan metalworking foundry, production begins with 1:1 Pantone die-line layouts before steel cutting starts. Pre-production samples ship in 7–10 Days so procurement teams confirm weight and finish luster early.</p>
+<p>At our Zhongshan Xiaolan metalworking foundry, production begins with 1:1 Pantone die-line layouts before steel cutting starts. Pre-production samples ship in 7–10 business days so procurement teams confirm weight and finish luster early.</p>
 
 <p>When teams evaluate crafts across <a href="/collections/custom-medals">Custom Race Medals & Medallions</a> and <a href="/collections/patches-pvc-packaging">Custom Patches, PVC & Packaging</a>, subtle shifts in alloy thickness and plating adhesion affect land-cost efficiency.</p>
 
@@ -47,7 +47,7 @@ relatedSkus: ["MPS-044","MPS-025","MPS-026","MPS-035","MPS-038","MPS-036","MPS-0
         <th>Base Alloy &amp; Craft</th>
         <th>Standard Size &amp; Weight</th>
         <th>MOQ &amp; Custom Tooling</th>
-        <th>Wholesale Tier (MOQ / 500 / 2k+ pcs)</th>
+        <th>Wholesale Tier (MOQ / Mid / 2k+ pcs)</th>
       </tr>
     </thead>
     <tbody>
@@ -55,43 +55,43 @@ relatedSkus: ["MPS-044","MPS-025","MPS-026","MPS-035","MPS-038","MPS-036","MPS-0
         <td><a href="/products/custom-sublimated-medal-ribbons"><strong>Custom Full-Color Dye-Sublimated Medal Ribbons</strong></a></td>
         <td>100% High-Density Polyester Satin<br/><small>Double-Sided Edge-to-Edge CMYK Sublimation</small></td>
         <td>25mm / 38mm × 850mm · 18g</td>
-        <td>300 pcs<br/><small>$80 One-Time 2D Setup Die</small></td>
-        <td>$0.94 / $0.55 / <strong>$0.35</strong></td>
+        <td>500 pcs<br/><small>$80 One-Time 2D Setup Die</small></td>
+        <td>$0.63 / $0.55 / <strong>$0.47</strong></td>
       </tr>
       <tr>
         <td><a href="/products/custom-3d-marathon-finisher-medals"><strong>Custom 3D Die-Cast Marathon Finisher Medals</strong></a></td>
         <td>Heavy Zamak #3 Zinc Alloy<br/><small>Deep 3D Sculpted CNC Relief + Soft Enamel</small></td>
         <td>Ø85×4.0mm (3.35") · 125g</td>
         <td>300 pcs<br/><small>$150 One-Time 3D Mold</small></td>
-        <td>$4.00 / $2.60 / <strong>$1.90</strong></td>
+        <td>$2.99 / $2.60 / <strong>$2.24</strong></td>
       </tr>
       <tr>
         <td><a href="/products/custom-5k-10k-running-medals"><strong>Custom Soft Enamel 5K & 10K Running Medals</strong></a></td>
         <td>Zamak #3 Zinc Alloy<br/><small>2D Multi-Level Die-Casting + Pantone Soft Enamel</small></td>
         <td>Ø70×3.2mm (2.75") · 82g</td>
         <td>300 pcs<br/><small>$150 One-Time 3D Mold</small></td>
-        <td>$3.15 / $2.05 / <strong>$1.45</strong></td>
+        <td>$2.36 / $2.05 / <strong>$1.76</strong></td>
       </tr>
       <tr>
         <td><a href="/products/die-struck-brass-academic-medals"><strong>Custom Die-Struck Brass Academic & Graduation Medals</strong></a></td>
         <td>Solid C26000 Brass<br/><small>Hydraulic High-Tonnage 2D/3D Coin Stamping</small></td>
         <td>Ø57×3.2mm (2.25") · 78g</td>
         <td>300 pcs<br/><small>$150 One-Time 3D Mold</small></td>
-        <td>$5.00 / $3.35 / <strong>$2.45</strong></td>
+        <td>$3.85 / $3.35 / <strong>$2.88</strong></td>
       </tr>
       <tr>
         <td><a href="/products/military-drape-ribbon-medals"><strong>Custom Military & Veteran Drape Ribbon Medals</strong></a></td>
         <td>Die-Struck Solid Brass<br/><small>Two-Sided Coin Strike + Top Pin-Bar Drape Ribbon</small></td>
         <td>Ø45×3.2mm (1.75") · 52g</td>
         <td>300 pcs<br/><small>$150 One-Time 3D Mold</small></td>
-        <td>$4.55 / $3.00 / <strong>$2.15</strong></td>
+        <td>$3.45 / $3.00 / <strong>$2.58</strong></td>
       </tr>
       <tr>
         <td><a href="/products/custom-martial-arts-bjj-medals"><strong>Custom Martial Arts, Karate & Jiu-Jitsu Medals</strong></a></td>
         <td>4mm Heavy Zinc Alloy<br/><small>Deep Sculpted 3D Crest + Heavy Textured Border</small></td>
         <td>Ø76×4.0mm (3.0") · 118g</td>
         <td>300 pcs<br/><small>$150 One-Time 3D Mold</small></td>
-        <td>$3.55 / $2.30 / <strong>$1.65</strong></td>
+        <td>$2.65 / $2.30 / <strong>$1.98</strong></td>
       </tr>
     </tbody>
   </table>
@@ -122,7 +122,7 @@ relatedSkus: ["MPS-044","MPS-025","MPS-026","MPS-035","MPS-038","MPS-036","MPS-0
 
 <p><strong>Why match specific crafts instead of defaulting to one base alloy?</strong></p>
 
-<p>Sharing one base 3D mold across 5K, 10K, and Half-Marathon finishes with ribbon swaps frequently lowers unit tooling cost below zero above 1,000 total pieces. Inspecting physical strikes across textures ensures balanced pocket heft and clean visual borders before full production stamping starts.</p>
+<p>Sharing one base 3D mold across 5K, 10K, and Half-Marathon finishes with ribbon swaps frequently spreads the single $150–$200 3D mold charge cleanly across every medal with $0.00 repeat-order tooling for 3 years. Inspecting physical strikes across textures ensures balanced pocket heft and clean visual borders before full production stamping starts.</p>
 
 <figure class="article-figure">
   <img src="/images/insights/dye-sublimated-vs-woven-neck-ribbons-for-custom-sports-medals-fig2.webp" alt="Three-panel custom manufacturing comparison featuring Custom Youth Soccer, Baseball & Basketball Medals, Custom Leatherette & Wooden Deluxe Award Cases, and Custom Rotating Spinner Race Medals" width="1170" height="305" loading="lazy" />
@@ -150,7 +150,7 @@ relatedSkus: ["MPS-044","MPS-025","MPS-026","MPS-035","MPS-038","MPS-036","MPS-0
     <tbody>
       <tr>
         <td><strong>1. Digital Vector Proof</strong> (Dye-Sublimated vs Woven Medal Neck Ribbons)</td>
-        <td>12–24 Hours Free Turnaround</td>
+        <td>Within 24 Hours Free Turnaround</td>
         <td>Pantone Solid Coated PMS callouts &amp; dimensions locked</td>
         <td><strong>$0.00</strong> (Unlimited pre-mold edits)</td>
       </tr>
@@ -162,13 +162,13 @@ relatedSkus: ["MPS-044","MPS-025","MPS-026","MPS-035","MPS-038","MPS-036","MPS-0
       </tr>
       <tr>
         <td><strong>3. Physical Pre-Prod Sample</strong></td>
-        <td>7–10 Days</td>
+        <td>7–10 Business Days</td>
         <td>Enamel match, plating luster &amp; attachment pull verification</td>
         <td>Buyer-paid custom mold/sample fee</td>
       </tr>
       <tr>
         <td><strong>4. Mass Production &amp; Packaging</strong></td>
-        <td>7–15 Business Days Bulk</td>
+        <td>12–15 Business Days Bulk</td>
         <td>US CPSIA (&lt;90 ppm Pb), CA Prop 65, EU REACH / EN 1811</td>
         <td>Polybag $0.00 · Card/Capsule/Velvet Opt.</td>
       </tr>
@@ -176,7 +176,7 @@ relatedSkus: ["MPS-044","MPS-025","MPS-026","MPS-035","MPS-038","MPS-036","MPS-0
         <td><strong>5. Related Custom Styles</strong></td>
         <td><a href="/products/custom-embroidered-patches">Custom Embroidered Uniform & Club Patches</a>, <a href="/products/bullion-wire-crest-patches">Custom Gold/Silver Bullion Wire Military & Blazer Patches</a></td>
         <td>Iron-On / Velcro / Sew-On / 3M Peel-Stick / Gold/Silver Bullion Wire on Navy/Black</td>
-        <td>From $3.65 – $1.80/pc</td>
+        <td>From $0.86 – $5.52/pc</td>
       </tr>
     </tbody>
   </table>
@@ -212,7 +212,7 @@ relatedSkus: ["MPS-044","MPS-025","MPS-026","MPS-035","MPS-038","MPS-036","MPS-0
 </ul>
 
 <div class="sourcing-cta-box">
-  <h3>Request Your Free 12-Hour Artwork Proof &amp; Factory Quote (Dye-Sublimated vs Woven Medal Neck Ribbons)</h3>
+  <h3>Request Your Free 24-hour Artwork Proof &amp; Factory Quote (Dye-Sublimated vs Woven Medal Neck Ribbons)</h3>
   <p>Send your artwork and target quantity to our Zhongshan desk. Compare <a href="/products/custom-sublimated-medal-ribbons">Custom Full-Color Dye-Sublimated Medal Ribbons</a>, <a href="/products/custom-3d-marathon-finisher-medals">Custom 3D Die-Cast Marathon Finisher Medals</a>, and <a href="/products/custom-5k-10k-running-medals">Custom Soft Enamel 5K & 10K Running Medals</a> with itemized one-time die pricing and DDP estimates.</p>
   <a href="/contact" data-rfq-sku="Custom Full-Color Dye-Sublimated Medal Ribbons, Custom 3D Die-Cast Marathon Finisher Medals" data-rfq-qty="500" class="btn btn-primary">Request Wholesale Quote &amp; Proof →</a>
 </div>

@@ -18,9 +18,9 @@ relatedSkus: ["MPS-147","MPS-148","MPS-149","MPS-150","MPS-151","MPS-109","MPS-1
 
 <p><strong>Direct Answer:</strong> Foundry-direct pre-mounting onto 350–400gsm Euro-slot backing cards, custom magnet blister headers, 38–50mm acrylic coin capsules, and velvet clamshell gift boxes raises retail shelf margins by 35%+.</p>
 
-<p>Wholesale buyers access factory-direct pricing from <strong>$1.35 to $2.80/pc</strong> on custom options like <a href="/products/velvet-presentation-boxes">Custom Velvet Presentation Boxes (Medals, Coins & Cufflinks)</a>. Every custom production run includes complimentary 12-hour vector proofs.</p>
+<p>Wholesale buyers access factory-direct pricing from <strong>$1.63 to $2.19/pc</strong> on custom options like <a href="/products/velvet-presentation-boxes">Custom Velvet Presentation Boxes (Medals, Coins & Cufflinks)</a>. Every custom production run includes complimentary 24-hour vector proofs.</p>
 
-<p>At our Zhongshan Xiaolan metalworking foundry, production begins with 1:1 Pantone die-line layouts before steel cutting starts. Pre-production samples ship in 7–10 Days so procurement teams confirm weight and finish luster early.</p>
+<p>At our Zhongshan Xiaolan metalworking foundry, production begins with 1:1 Pantone die-line layouts before steel cutting starts. Pre-production samples ship in 7–10 business days so procurement teams confirm weight and finish luster early.</p>
 
 <p>When teams evaluate crafts across <a href="/collections/patches-pvc-packaging">Custom Patches, PVC & Packaging</a>, <a href="/collections/custom-metal-fridge-magnets">Custom Metal Fridge Magnets</a>, and <a href="/collections/custom-challenge-coins">Custom Challenge Coins</a>, subtle shifts in alloy thickness and plating adhesion affect land-cost efficiency.</p>
 
@@ -47,7 +47,7 @@ relatedSkus: ["MPS-147","MPS-148","MPS-149","MPS-150","MPS-151","MPS-109","MPS-1
         <th>Base Alloy &amp; Craft</th>
         <th>Standard Size &amp; Weight</th>
         <th>MOQ &amp; Custom Tooling</th>
-        <th>Wholesale Tier (MOQ / 500 / 2k+ pcs)</th>
+        <th>Wholesale Tier (MOQ / Mid / 2k+ pcs)</th>
       </tr>
     </thead>
     <tbody>
@@ -55,43 +55,43 @@ relatedSkus: ["MPS-147","MPS-148","MPS-149","MPS-150","MPS-151","MPS-109","MPS-1
         <td><a href="/products/velvet-presentation-boxes"><strong>Custom Velvet Presentation Boxes (Medals, Coins & Cufflinks)</strong></a></td>
         <td>Flocked Velvet + EVA Foam Core<br/><small>Hinged Velvet Gift Box + Die-Cut Tray + Foil Logo</small></td>
         <td>90×90×30mm · 85g</td>
-        <td>100 pcs<br/><small>$80 One-Time 2D Setup Die</small></td>
-        <td>$2.80 / $1.90 / <strong>$1.35</strong></td>
+        <td>200 pcs<br/><small>$80 One-Time 2D Setup Die</small></td>
+        <td>$2.19 / $1.90 / <strong>$1.63</strong></td>
       </tr>
       <tr>
         <td><a href="/products/acrylic-coin-capsules-stands"><strong>Clear Acrylic Challenge Coin Capsules & Display Stands</strong></a></td>
         <td>Optical Virgin Polystyrene/Acrylic<br/><small>Snap-Tight Crystal Protective Capsule + EVA Sizing Ring</small></td>
         <td>Ø38mm / Ø44.5mm / Ø50.8mm · 14g</td>
-        <td>100 pcs<br/><small>$80 One-Time 2D Setup Die</small></td>
-        <td>$0.68 / $0.38 / <strong>$0.24</strong></td>
+        <td>500 pcs<br/><small>$80 One-Time 2D Setup Die</small></td>
+        <td>$0.44 / $0.38 / <strong>$0.33</strong></td>
       </tr>
       <tr>
         <td><a href="/products/custom-pin-backing-cards"><strong>Custom Printed Retail Backing Cards for Enamel Pins</strong></a></td>
         <td>350gsm–400gsm Art Cardstock<br/><small>CMYK Offset Card Print + Euro-Slot Polybag + Pre-Mount</small></td>
         <td>85×55mm / 100×70mm · 6g</td>
-        <td>300 pcs<br/><small>$80 One-Time 2D Setup Die</small></td>
-        <td>$0.55 / $0.28 / <strong>$0.17</strong></td>
+        <td>500 pcs<br/><small>$80 One-Time 2D Setup Die</small></td>
+        <td>$0.32 / $0.28 / <strong>$0.24</strong></td>
       </tr>
       <tr>
         <td><a href="/products/deluxe-award-display-cases"><strong>Custom Leatherette & Wooden Deluxe Award Cases</strong></a></td>
         <td>MDF Mahogany / Stitched PU Leather<br/><small>Satin Lid Lining + Custom Cut Velvet Foam Insert</small></td>
         <td>120×120×38mm · 220g</td>
-        <td>50 pcs<br/><small>$80 One-Time 2D Setup Die</small></td>
-        <td>$6.65 / $4.65 / <strong>$3.55</strong></td>
+        <td>200 pcs<br/><small>$80 One-Time 2D Setup Die</small></td>
+        <td>$5.35 / $4.65 / <strong>$4.00</strong></td>
       </tr>
       <tr>
         <td><a href="/products/hard-enamel-metal-fridge-magnets"><strong>Custom Hard Enamel Metal Fridge Magnets (Cloisonne)</strong></a></td>
         <td>Solid Brass / Iron + N45 Magnet<br/><small>Kiln-Cured & Flush Stone-Polished Cloisonne Enamel</small></td>
         <td>55×45×2.2mm · 38g</td>
-        <td>100 pcs<br/><small>$100 One-Time 2D Stamping Die</small></td>
-        <td>$2.70 / $1.65 / <strong>$1.15</strong></td>
+        <td>300 pcs<br/><small>$100 One-Time 2D Stamping Die</small></td>
+        <td>$1.90 / $1.65 / <strong>$1.42</strong></td>
       </tr>
       <tr>
         <td><a href="/products/cufflink-tie-bar-gift-sets"><strong>Custom Cufflink & Tie Bar Executive Gift Box Sets</strong></a></td>
         <td>Solid Brass + Velvet Gift Box<br/><small>Matched Cufflink Pair + 55mm Tie Bar in Velvet Box</small></td>
         <td>18mm Cufflinks + 55mm Bar · 115g/set</td>
-        <td>50 pcs<br/><small>$90 One-Time 2D Stamping Die</small></td>
-        <td>$10.05 / $7.05 / <strong>$5.40</strong></td>
+        <td>200 pcs<br/><small>$90 One-Time 2D Stamping Die</small></td>
+        <td>$8.11 / $7.05 / <strong>$6.06</strong></td>
       </tr>
     </tbody>
   </table>
@@ -150,7 +150,7 @@ relatedSkus: ["MPS-147","MPS-148","MPS-149","MPS-150","MPS-151","MPS-109","MPS-1
     <tbody>
       <tr>
         <td><strong>1. Digital Vector Proof</strong> (Pin Backing Cards, Velvet Boxes & Coin Capsules)</td>
-        <td>12–24 Hours Free Turnaround</td>
+        <td>Within 24 Hours Free Turnaround</td>
         <td>Pantone Solid Coated PMS callouts &amp; dimensions locked</td>
         <td><strong>$0.00</strong> (Unlimited pre-mold edits)</td>
       </tr>
@@ -162,13 +162,13 @@ relatedSkus: ["MPS-147","MPS-148","MPS-149","MPS-150","MPS-151","MPS-109","MPS-1
       </tr>
       <tr>
         <td><strong>3. Physical Pre-Prod Sample</strong></td>
-        <td>7–10 Days</td>
+        <td>7–10 Business Days</td>
         <td>Enamel match, plating luster &amp; attachment pull verification</td>
         <td>Buyer-paid custom mold/sample fee</td>
       </tr>
       <tr>
         <td><strong>4. Mass Production &amp; Packaging</strong></td>
-        <td>7–15 Business Days Bulk</td>
+        <td>20–25 Business Days Bulk</td>
         <td>US CPSIA (&lt;90 ppm Pb), CA Prop 65, EU REACH / EN 1811</td>
         <td>Polybag $0.00 · Card/Capsule/Velvet Opt.</td>
       </tr>
@@ -176,7 +176,7 @@ relatedSkus: ["MPS-147","MPS-148","MPS-149","MPS-150","MPS-151","MPS-109","MPS-1
         <td><strong>5. Related Custom Styles</strong></td>
         <td><a href="/products/soft-enamel-die-struck-fridge-magnets">Custom Die-Struck Soft Enamel Metal Fridge Magnets</a>, <a href="/products/epoxy-dome-printed-metal-fridge-magnets">Custom Full-Color Offset Epoxy-Dome Metal Fridge Magnets</a></td>
         <td>Flush Ferrite or Recessed N45 Magnet / Bright Chrome / Satin Silver / Gold Trim</td>
-        <td>From $0.66 – $2.00/pc</td>
+        <td>From $0.85 – $1.32/pc</td>
       </tr>
     </tbody>
   </table>
@@ -212,7 +212,7 @@ relatedSkus: ["MPS-147","MPS-148","MPS-149","MPS-150","MPS-151","MPS-109","MPS-1
 </ul>
 
 <div class="sourcing-cta-box">
-  <h3>Request Your Free 12-Hour Artwork Proof &amp; Factory Quote (Pin Backing Cards, Velvet Boxes & Coin Capsules)</h3>
+  <h3>Request Your Free 24-hour Artwork Proof &amp; Factory Quote (Pin Backing Cards, Velvet Boxes & Coin Capsules)</h3>
   <p>Send your artwork and target quantity to our Zhongshan desk. Compare <a href="/products/velvet-presentation-boxes">Custom Velvet Presentation Boxes (Medals, Coins & Cufflinks)</a>, <a href="/products/acrylic-coin-capsules-stands">Clear Acrylic Challenge Coin Capsules & Display Stands</a>, and <a href="/products/custom-pin-backing-cards">Custom Printed Retail Backing Cards for Enamel Pins</a> with itemized one-time die pricing and DDP estimates.</p>
   <a href="/contact" data-rfq-sku="Custom Velvet Presentation Boxes (Medals, Coins & Cufflinks), Clear Acrylic Challenge Coin Capsules & Display Stands" data-rfq-qty="500" class="btn btn-primary">Request Wholesale Quote &amp; Proof →</a>
 </div>

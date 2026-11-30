@@ -5,9 +5,9 @@ publishDate: "2026-10-20"
 updatedDate: "2026-11-30"
 author: "MedalPinSupply Engineering Team"
 category: "Keychains & Trolley Coins"
-summary: "High-retention stitched leather and chrome zinc key fobs for auto dealerships, EV brands, and homebuyer closing gifts starting at 100 pcs MOQ."
+summary: "High-retention stitched leather and chrome zinc key fobs for auto dealerships, EV brands, and homebuyer closing gifts starting at 300 pcs MOQ."
 metaTitle: "Leather & Metal Keychains for Auto & Real Estate"
-metaDescription: "High-retention stitched leather and chrome zinc key fobs for auto dealerships, EV brands, and homebuyer closing gifts starting at 100 pcs MOQ."
+metaDescription: "High-retention stitched leather and chrome zinc key fobs for auto dealerships, EV brands, and homebuyer closing gifts starting at 300 pcs MOQ."
 featuredImage: "/images/insights/genuine-leather-metal-emblem-keychains-for-auto-dealerships-real-estate-hero.webp"
 readTime: "10 min read"
 tags: ["Leather Keychains","Auto Dealerships","Real Estate Gifts","Chrome"]
@@ -18,9 +18,9 @@ relatedSkus: ["MPS-066","MPS-073","MPS-080","MPS-065","MPS-090","MPS-113","MPS-1
 
 <p><strong>Direct Answer:</strong> Stitched top-grain cowhide and microfiber PU key fobs bond recessed chrome or black-nickel emblems securely to eliminate cabin rattle noise for automotive dealers, EV brands, and closing gifts.</p>
 
-<p>Wholesale buyers access factory-direct pricing from <strong>$1.15 to $2.70/pc</strong> on custom options like <a href="/products/leather-metal-emblem-keychains">Custom Genuine Leather & Metal Emblem Keychains</a>. Every custom production run includes complimentary 12-hour vector proofs.</p>
+<p>Wholesale buyers access factory-direct pricing from <strong>$1.46 to $1.96/pc</strong> on custom options like <a href="/products/leather-metal-emblem-keychains">Custom Genuine Leather & Metal Emblem Keychains</a>. Every custom production run includes complimentary 24-hour vector proofs.</p>
 
-<p>At our Zhongshan Xiaolan metalworking foundry, production begins with 1:1 Pantone die-line layouts before steel cutting starts. Pre-production samples ship in 7–10 Days so procurement teams confirm weight and finish luster early.</p>
+<p>At our Zhongshan Xiaolan metalworking foundry, production begins with 1:1 Pantone die-line layouts before steel cutting starts. Pre-production samples ship in 7–10 business days so procurement teams confirm weight and finish luster early.</p>
 
 <p>When teams evaluate crafts across <a href="/collections/custom-metal-keychains">Custom Metal Keychains</a> and <a href="/collections/executive-cufflinks-tie-bars">Executive Cufflinks & Belt Buckles</a>, subtle shifts in alloy thickness and plating adhesion affect land-cost efficiency.</p>
 
@@ -47,7 +47,7 @@ relatedSkus: ["MPS-066","MPS-073","MPS-080","MPS-065","MPS-090","MPS-113","MPS-1
         <th>Base Alloy &amp; Craft</th>
         <th>Standard Size &amp; Weight</th>
         <th>MOQ &amp; Custom Tooling</th>
-        <th>Wholesale Tier (MOQ / 500 / 2k+ pcs)</th>
+        <th>Wholesale Tier (MOQ / Mid / 2k+ pcs)</th>
       </tr>
     </thead>
     <tbody>
@@ -55,43 +55,43 @@ relatedSkus: ["MPS-066","MPS-073","MPS-080","MPS-065","MPS-090","MPS-113","MPS-1
         <td><a href="/products/leather-metal-emblem-keychains"><strong>Custom Genuine Leather & Metal Emblem Keychains</strong></a></td>
         <td>Top-Grain Cowhide / PU + Zinc<br/><small>Stitched Leather Fob + Recessed Metal Crest Emblem</small></td>
         <td>78×30×5.0mm · 32g</td>
-        <td>100 pcs<br/><small>$90 One-Time 2D Stamping Die</small></td>
-        <td>$2.70 / $1.70 / <strong>$1.15</strong></td>
+        <td>300 pcs<br/><small>$90 One-Time 2D Stamping Die</small></td>
+        <td>$1.96 / $1.70 / <strong>$1.46</strong></td>
       </tr>
       <tr>
         <td><a href="/products/car-dealership-metal-keychains"><strong>Custom Auto Dealership & Car Brand Metal Keychains</strong></a></td>
         <td>Chrome Zamak #3 Zinc Alloy<br/><small>Auto Rim / Key Profile + Laser or Enamel Logo</small></td>
         <td>62×30×4.0mm · 40g</td>
-        <td>100 pcs<br/><small>$150 One-Time 3D Mold</small></td>
-        <td>$2.10 / $1.25 / <strong>$0.84</strong></td>
+        <td>300 pcs<br/><small>$150 One-Time 3D Mold</small></td>
+        <td>$1.44 / $1.25 / <strong>$1.08</strong></td>
       </tr>
       <tr>
         <td><a href="/products/matte-black-minimalist-keychains"><strong>Custom Matte Black-Plated Minimalist Keychains</strong></a></td>
         <td>Zinc Alloy / Stainless Steel<br/><small>Matte Black Electrophoretic Coat + Precision Laser</small></td>
         <td>52×22×3.2mm · 34g</td>
-        <td>100 pcs<br/><small>$90 One-Time 2D Stamping Die</small></td>
-        <td>$2.25 / $1.30 / <strong>$0.89</strong></td>
+        <td>300 pcs<br/><small>$90 One-Time 2D Stamping Die</small></td>
+        <td>$1.50 / $1.30 / <strong>$1.12</strong></td>
       </tr>
       <tr>
         <td><a href="/products/rotating-spinner-metal-keychains"><strong>Custom Rotating Spinner Metal Keychains</strong></a></td>
         <td>2-Part Zinc Alloy<br/><small>360° Double-Sided Spinning Inner Core Inside Frame</small></td>
         <td>Ø42×4.2mm · 42g</td>
-        <td>100 pcs<br/><small>$180 One-Time 3D Mold</small></td>
-        <td>$3.05 / $1.85 / <strong>$1.30</strong></td>
+        <td>300 pcs<br/><small>$180 One-Time 3D Mold</small></td>
+        <td>$2.13 / $1.85 / <strong>$1.59</strong></td>
       </tr>
       <tr>
         <td><a href="/products/leather-loop-trolley-coin-keychains"><strong>Custom Leather-Loop Trolley Coin Keychains</strong></a></td>
         <td>PU / Genuine Leather + Iron Coin<br/><small>Stitched Snap-Strap Leather Loop + €1/£1 Metal Token</small></td>
         <td>72×30×4.8mm · 24g</td>
-        <td>200 pcs<br/><small>$90 One-Time 2D Stamping Die</small></td>
-        <td>$2.10 / $1.25 / <strong>$0.83</strong></td>
+        <td>500 pcs<br/><small>$90 One-Time 2D Stamping Die</small></td>
+        <td>$1.44 / $1.25 / <strong>$1.08</strong></td>
       </tr>
       <tr>
         <td><a href="/products/custom-brass-logo-money-clips"><strong>Custom Brass & Stainless Steel Logo Money Clips</strong></a></td>
         <td>Spring Brass / 304 Stainless<br/><small>Tension-Spring Bill Clip + Laser Logo or Soldered Crest</small></td>
         <td>52×22×7.0mm · 28g</td>
-        <td>50 pcs<br/><small>$90 One-Time 2D Stamping Die</small></td>
-        <td>$3.40 / $2.15 / <strong>$1.50</strong></td>
+        <td>200 pcs<br/><small>$90 One-Time 2D Stamping Die</small></td>
+        <td>$2.47 / $2.15 / <strong>$1.85</strong></td>
       </tr>
     </tbody>
   </table>
@@ -150,7 +150,7 @@ relatedSkus: ["MPS-066","MPS-073","MPS-080","MPS-065","MPS-090","MPS-113","MPS-1
     <tbody>
       <tr>
         <td><strong>1. Digital Vector Proof</strong> (Leather & Metal Keychains for Auto & Real Estate)</td>
-        <td>12–24 Hours Free Turnaround</td>
+        <td>Within 24 Hours Free Turnaround</td>
         <td>Pantone Solid Coated PMS callouts &amp; dimensions locked</td>
         <td><strong>$0.00</strong> (Unlimited pre-mold edits)</td>
       </tr>
@@ -162,13 +162,13 @@ relatedSkus: ["MPS-066","MPS-073","MPS-080","MPS-065","MPS-090","MPS-113","MPS-1
       </tr>
       <tr>
         <td><strong>3. Physical Pre-Prod Sample</strong></td>
-        <td>7–10 Days</td>
+        <td>7–10 Business Days</td>
         <td>Enamel match, plating luster &amp; attachment pull verification</td>
         <td>Buyer-paid custom mold/sample fee</td>
       </tr>
       <tr>
         <td><strong>4. Mass Production &amp; Packaging</strong></td>
-        <td>7–15 Business Days Bulk</td>
+        <td>15–18 Business Days Bulk</td>
         <td>US CPSIA (&lt;90 ppm Pb), CA Prop 65, EU REACH / EN 1811</td>
         <td>Polybag $0.00 · Card/Capsule/Velvet Opt.</td>
       </tr>
@@ -176,7 +176,7 @@ relatedSkus: ["MPS-066","MPS-073","MPS-080","MPS-065","MPS-090","MPS-113","MPS-1
         <td><strong>5. Related Custom Styles</strong></td>
         <td><a href="/products/custom-hard-enamel-cufflinks">Custom Hard Enamel Brass Cufflinks (Pair)</a>, <a href="/products/3d-die-cast-logo-cufflinks">Custom 3D Die-Cast Sculpted Logo Cufflinks (Pair)</a></td>
         <td>Heavy Bullet-Back Swivel Toggles / Antique Silver / Gold / Rhodium</td>
-        <td>From $2.60 – $4.95/pc</td>
+        <td>From $2.80 – $4.03/pc</td>
       </tr>
     </tbody>
   </table>
@@ -212,7 +212,7 @@ relatedSkus: ["MPS-066","MPS-073","MPS-080","MPS-065","MPS-090","MPS-113","MPS-1
 </ul>
 
 <div class="sourcing-cta-box">
-  <h3>Request Your Free 12-Hour Artwork Proof &amp; Factory Quote (Leather & Metal Keychains for Auto & Real Estate)</h3>
+  <h3>Request Your Free 24-hour Artwork Proof &amp; Factory Quote (Leather & Metal Keychains for Auto & Real Estate)</h3>
   <p>Send your artwork and target quantity to our Zhongshan desk. Compare <a href="/products/leather-metal-emblem-keychains">Custom Genuine Leather & Metal Emblem Keychains</a>, <a href="/products/car-dealership-metal-keychains">Custom Auto Dealership & Car Brand Metal Keychains</a>, and <a href="/products/matte-black-minimalist-keychains">Custom Matte Black-Plated Minimalist Keychains</a> with itemized one-time die pricing and DDP estimates.</p>
   <a href="/contact" data-rfq-sku="Custom Genuine Leather & Metal Emblem Keychains, Custom Auto Dealership & Car Brand Metal Keychains" data-rfq-qty="500" class="btn btn-primary">Request Wholesale Quote &amp; Proof →</a>
 </div>

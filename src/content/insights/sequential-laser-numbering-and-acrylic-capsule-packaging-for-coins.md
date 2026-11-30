@@ -18,9 +18,9 @@ relatedSkus: ["MPS-054","MPS-058","MPS-055","MPS-048","MPS-148","MPS-147","MPS-1
 
 <p><strong>Direct Answer:</strong> Rotary Galvo fiber lasers engrave sequential edition numbers (001/500) directly onto 3.5mm coin edges, paired with EVA-fitted 40–50mm acrylic capsules and custom foil-stamped velvet presentation boxes.</p>
 
-<p>Wholesale buyers access factory-direct pricing from <strong>$2.15 to $4.55/pc</strong> on custom options like <a href="/products/sequential-numbered-challenge-coins">Custom Sequential Laser-Numbered Edition Coins</a>. Every custom production run includes complimentary 12-hour vector proofs.</p>
+<p>Wholesale buyers access factory-direct pricing from <strong>$2.54 to $3.39/pc</strong> on custom options like <a href="/products/sequential-numbered-challenge-coins">Custom Sequential Laser-Numbered Edition Coins</a>. Every custom production run includes complimentary 24-hour vector proofs.</p>
 
-<p>At our Zhongshan Xiaolan metalworking foundry, production begins with 1:1 Pantone die-line layouts before steel cutting starts. Pre-production samples ship in 7–10 Days so procurement teams confirm weight and finish luster early.</p>
+<p>At our Zhongshan Xiaolan metalworking foundry, production begins with 1:1 Pantone die-line layouts before steel cutting starts. Pre-production samples ship in 10–12 business days so procurement teams confirm weight and finish luster early.</p>
 
 <p>When teams evaluate crafts across <a href="/collections/custom-challenge-coins">Custom Challenge Coins</a> and <a href="/collections/patches-pvc-packaging">Custom Patches, PVC & Packaging</a>, subtle shifts in alloy thickness and plating adhesion affect land-cost efficiency.</p>
 
@@ -47,7 +47,7 @@ relatedSkus: ["MPS-054","MPS-058","MPS-055","MPS-048","MPS-148","MPS-147","MPS-1
         <th>Base Alloy &amp; Craft</th>
         <th>Standard Size &amp; Weight</th>
         <th>MOQ &amp; Custom Tooling</th>
-        <th>Wholesale Tier (MOQ / 500 / 2k+ pcs)</th>
+        <th>Wholesale Tier (MOQ / Mid / 2k+ pcs)</th>
       </tr>
     </thead>
     <tbody>
@@ -55,43 +55,43 @@ relatedSkus: ["MPS-054","MPS-058","MPS-055","MPS-048","MPS-148","MPS-147","MPS-1
         <td><a href="/products/sequential-numbered-challenge-coins"><strong>Custom Sequential Laser-Numbered Edition Coins</strong></a></td>
         <td>Solid Brass / Zinc Alloy<br/><small>Galvo Fiber Laser Edge or Face Serialization (001/500)</small></td>
         <td>Ø44.5×3.5mm (1.75") · 45g</td>
-        <td>50 pcs<br/><small>$150 One-Time 3D Mold</small></td>
-        <td>$4.55 / $2.95 / <strong>$2.15</strong></td>
+        <td>200 pcs<br/><small>$150 One-Time 3D Mold</small></td>
+        <td>$3.39 / $2.95 / <strong>$2.54</strong></td>
       </tr>
       <tr>
         <td><a href="/products/24k-gold-plated-proof-coins"><strong>Custom 24K Gold-Plated Proof Collector Coins</strong></a></td>
         <td>Solid Mint Brass<br/><small>Real 24K Gold Flash Plating + Frosted Relief + Capsule</small></td>
         <td>Ø40×3.0mm (1.57") · 36g</td>
-        <td>50 pcs<br/><small>$180 One-Time 3D Mold</small></td>
-        <td>$7.00 / $4.80 / <strong>$3.65</strong></td>
+        <td>200 pcs<br/><small>$180 One-Time 3D Mold</small></td>
+        <td>$5.52 / $4.80 / <strong>$4.13</strong></td>
       </tr>
       <tr>
         <td><a href="/products/corporate-anniversary-coins"><strong>Custom Corporate Milestone & Anniversary Coins</strong></a></td>
         <td>Solid Brass / Zinc Alloy<br/><small>Mirror-Proof Dual Finish + Hard Enamel + Velvet Box</small></td>
         <td>Ø44.5×3.5mm (1.75") · 46g</td>
-        <td>50 pcs<br/><small>$165 One-Time 3D Mold</small></td>
-        <td>$5.60 / $3.65 / <strong>$2.65</strong></td>
+        <td>200 pcs<br/><small>$165 One-Time 3D Mold</small></td>
+        <td>$4.20 / $3.65 / <strong>$3.14</strong></td>
       </tr>
       <tr>
         <td><a href="/products/dual-plated-challenge-coins"><strong>Custom Dual-Plated Gold & Silver Challenge Coins</strong></a></td>
         <td>Solid Brass / Zinc Alloy<br/><small>Hand-Masked Two-Tone Dual Electroplating</small></td>
         <td>Ø44.5×3.5mm (1.75") · 46g</td>
-        <td>50 pcs<br/><small>$180 One-Time 3D Mold</small></td>
-        <td>$5.55 / $3.55 / <strong>$2.65</strong></td>
+        <td>200 pcs<br/><small>$180 One-Time 3D Mold</small></td>
+        <td>$4.08 / $3.55 / <strong>$3.05</strong></td>
       </tr>
       <tr>
         <td><a href="/products/acrylic-coin-capsules-stands"><strong>Clear Acrylic Challenge Coin Capsules & Display Stands</strong></a></td>
         <td>Optical Virgin Polystyrene/Acrylic<br/><small>Snap-Tight Crystal Protective Capsule + EVA Sizing Ring</small></td>
         <td>Ø38mm / Ø44.5mm / Ø50.8mm · 14g</td>
-        <td>100 pcs<br/><small>$80 One-Time 2D Setup Die</small></td>
-        <td>$0.68 / $0.38 / <strong>$0.24</strong></td>
+        <td>500 pcs<br/><small>$80 One-Time 2D Setup Die</small></td>
+        <td>$0.44 / $0.38 / <strong>$0.33</strong></td>
       </tr>
       <tr>
         <td><a href="/products/velvet-presentation-boxes"><strong>Custom Velvet Presentation Boxes (Medals, Coins & Cufflinks)</strong></a></td>
         <td>Flocked Velvet + EVA Foam Core<br/><small>Hinged Velvet Gift Box + Die-Cut Tray + Foil Logo</small></td>
         <td>90×90×30mm · 85g</td>
-        <td>100 pcs<br/><small>$80 One-Time 2D Setup Die</small></td>
-        <td>$2.80 / $1.90 / <strong>$1.35</strong></td>
+        <td>200 pcs<br/><small>$80 One-Time 2D Setup Die</small></td>
+        <td>$2.19 / $1.90 / <strong>$1.63</strong></td>
       </tr>
     </tbody>
   </table>
@@ -150,7 +150,7 @@ relatedSkus: ["MPS-054","MPS-058","MPS-055","MPS-048","MPS-148","MPS-147","MPS-1
     <tbody>
       <tr>
         <td><strong>1. Digital Vector Proof</strong> (Numbered Challenge Coins & Capsule Packaging)</td>
-        <td>12–24 Hours Free Turnaround</td>
+        <td>Within 24 Hours Free Turnaround</td>
         <td>Pantone Solid Coated PMS callouts &amp; dimensions locked</td>
         <td><strong>$0.00</strong> (Unlimited pre-mold edits)</td>
       </tr>
@@ -162,13 +162,13 @@ relatedSkus: ["MPS-054","MPS-058","MPS-055","MPS-048","MPS-148","MPS-147","MPS-1
       </tr>
       <tr>
         <td><strong>3. Physical Pre-Prod Sample</strong></td>
-        <td>7–10 Days</td>
+        <td>10–12 Business Days</td>
         <td>Enamel match, plating luster &amp; attachment pull verification</td>
         <td>Buyer-paid custom mold/sample fee</td>
       </tr>
       <tr>
         <td><strong>4. Mass Production &amp; Packaging</strong></td>
-        <td>7–15 Business Days Bulk</td>
+        <td>18–22 Business Days Bulk</td>
         <td>US CPSIA (&lt;90 ppm Pb), CA Prop 65, EU REACH / EN 1811</td>
         <td>Polybag $0.00 · Card/Capsule/Velvet Opt.</td>
       </tr>
@@ -176,7 +176,7 @@ relatedSkus: ["MPS-054","MPS-058","MPS-055","MPS-048","MPS-148","MPS-147","MPS-1
         <td><strong>5. Related Custom Styles</strong></td>
         <td><a href="/products/custom-embroidered-patches">Custom Embroidered Uniform & Club Patches</a>, <a href="/products/bullion-wire-crest-patches">Custom Gold/Silver Bullion Wire Military & Blazer Patches</a></td>
         <td>Iron-On / Velcro / Sew-On / 3M Peel-Stick / Gold/Silver Bullion Wire on Navy/Black</td>
-        <td>From $3.65 – $1.80/pc</td>
+        <td>From $0.86 – $5.52/pc</td>
       </tr>
     </tbody>
   </table>
@@ -212,7 +212,7 @@ relatedSkus: ["MPS-054","MPS-058","MPS-055","MPS-048","MPS-148","MPS-147","MPS-1
 </ul>
 
 <div class="sourcing-cta-box">
-  <h3>Request Your Free 12-Hour Artwork Proof &amp; Factory Quote (Numbered Challenge Coins & Capsule Packaging)</h3>
+  <h3>Request Your Free 24-hour Artwork Proof &amp; Factory Quote (Numbered Challenge Coins & Capsule Packaging)</h3>
   <p>Send your artwork and target quantity to our Zhongshan desk. Compare <a href="/products/sequential-numbered-challenge-coins">Custom Sequential Laser-Numbered Edition Coins</a>, <a href="/products/24k-gold-plated-proof-coins">Custom 24K Gold-Plated Proof Collector Coins</a>, and <a href="/products/corporate-anniversary-coins">Custom Corporate Milestone & Anniversary Coins</a> with itemized one-time die pricing and DDP estimates.</p>
   <a href="/contact" data-rfq-sku="Custom Sequential Laser-Numbered Edition Coins, Custom 24K Gold-Plated Proof Collector Coins" data-rfq-qty="500" class="btn btn-primary">Request Wholesale Quote &amp; Proof →</a>
 </div>

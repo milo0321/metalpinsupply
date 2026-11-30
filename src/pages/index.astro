@@ -69,15 +69,15 @@ const homeFaqs = [
   },
   {
     question: 'How fast can I receive a digital proof and pre-production physical sample?',
-    answer: 'Send your vector logo or rough sketch via /contact or WhatsApp and receive a scaled 1:1 Pantone color & die-line digital proof completely free within 12 hours. Optional paid physical pre-production sample strikes finish in 7–10 business days via DHL/FedEx.'
+    answer: 'Send your vector logo or rough sketch via /contact or WhatsApp and receive a scaled 1:1 Pantone color & die-line digital proof completely free within 24 hours. Optional paid physical pre-production sample strikes finish in 7–12 business days via DHL/FedEx.'
   },
   {
     question: 'Should we choose Cloisonne Hard Enamel, Die-Struck Soft Enamel, or 3D Zinc Die-Casting?',
-    answer: 'Select Cloisonne Hard Enamel for jewelry-grade smooth flush surfaces ($0.78–$1.95/pc), Die-Struck Soft Enamel for crisp raised metal ridges framing vivid recessed Pantone fills at 15%–25% lower unit cost, or 3D Zinc Die-Casting for contoured race medals, police shields, and heavyweight belt buckles.'
+    answer: 'Select Cloisonne Hard Enamel for jewelry-grade smooth flush surfaces ($0.99–$1.32/pc), Die-Struck Soft Enamel for crisp raised metal ridges framing vivid recessed Pantone fills at 15%–25% lower unit cost, or 3D Zinc Die-Casting for contoured race medals, police shields, and heavyweight belt buckles.'
   },
   {
     question: 'What is the Minimum Order Quantity (MOQ) per custom design?',
-    answer: 'Custom enamel pins and race medals require 300 pcs MOQ per design to amortize press, electroplating rack, and Pantone ink setup economically. Challenge coins, police shields, and cufflinks start at 50–100 pcs MOQ, while keychains, fridge magnets, and €1/£1 trolley coins start at 100–200 pcs MOQ with volume breaks at 500 and 2,000+ pcs.'
+    answer: 'Custom challenge coins, police shields, cufflinks, and velvet/deluxe gift boxes start at 200 pcs MOQ per design; core enamel pins, marathon medals, keychains, golf accessories, bookmarks, and fridge magnets start at 300 pcs MOQ; and €1/£1 trolley coins, backing cards, ribbons, tinplate buttons, and PVC keychains/patches start at 500 pcs MOQ—all with volume tiers up to 2,000+ pcs.'
   },
   {
     question: 'Do your European Trolley Coin Keyrings fit both €1 Euro and UK 12-sided £1 supermarket locks?',
@@ -89,11 +89,11 @@ const homeFaqs = [
   },
   {
     question: 'What packaging upgrades are available beyond individual polybags?',
-    answer: 'Every pin, medal, coin, and keychain ships individually polybagged at $0.00 extra cost. Optional upgrades include 400gsm matte or foil-stamped retail pin backing cards (+$0.17–$0.55/pc), crystal-clear 38–60mm acrylic coin capsules (+$0.24–$0.68/pc), and hinged velvet gift boxes (+$1.35–$2.80/pc).'
+    answer: 'Every pin, medal, coin, and keychain ships individually polybagged at $0.00 extra cost. Optional upgrades include 400gsm matte or foil-stamped retail pin backing cards (+$0.24–$0.32/pc, MOQ 500), crystal-clear 38–60mm acrylic coin capsules (+$0.33–$0.44/pc, MOQ 500), and hinged velvet gift boxes (+$1.63–$2.19/pc, MOQ 200).'
   },
   {
     question: 'What are standard production lead times and international DDP delivery speeds?',
-    answer: 'Mass production completes in 7–12 business days for stamped pins, coins, and trolley tokens and 10–15 business days for 3D sculpted medals or heavy buckles. Express air courier (DHL/FedEx DDP door-to-door) delivers globally in 5–7 business days directly from Guangdong.'
+    answer: 'Mass production completes in 12–18 business days for stamped pins, trolley tokens, and standard keychains and 18–25 business days for 3D sculpted medals, challenge coins, or heavy buckles (after 7–12 day sample approval). Express air courier (DHL/FedEx DDP door-to-door) delivers globally in 5–8 business days directly from Guangdong.'
   },
   {
     question: 'What payment methods do wholesale buyers and organizations use?',
@@ -127,29 +127,29 @@ const homeItemListSchema = {
 };
 
 const HOME_META_DESC_MAP: Record<string, string> = {
-  en: 'Factory-direct custom enamel pins, 3D marathon medals, challenge coins & €1 trolley coins: 158 styles ($0.17–$11.25, MOQ 50–300). 12h free proof.',
-  de: 'Pins, 3D-Laufmedaillen, Challenge Coins & Einkaufswagenchips ab Werk: 158 Stile ($0,17–$11,25, MOQ 50–300). 12h Gratis-Entwurf & 3-Jahres-Depot.',
-  fr: 'Pins émaillés, médailles 3D, pièces Challenge & jetons caddie 1€ : 158 styles sur mesure ($0,17–$11,25, MOQ 50–300). BAT gratuit 12h.',
-  nl: 'Maatwerk emaille pins, 3D marathonmedailles, challenge coins & €1 munten: 158 stijlen ($0,17–$11,25, MOQ 50–300). Gratis 12u proef.',
-  es: 'Fábrica de pines esmaltados, medallas 3D, monedas Challenge y fichas €1: 158 estilos a medida ($0.17–$11.25, MOQ 50–300). Prueba gratis 12h.',
-  it: 'Fabbrica spille smaltate, medaglie 3D, monete Challenge e gettoni €1: 158 stili su misura ($0,17–$11,25, MOQ 50–300). Bozza gratuita 12h.',
-  pt: 'Fábrica de broches esmaltados, medalhas 3D, moedas Challenge e fichas €1: 158 estilos sob medida ($0.17–$11.25, MOQ 50–300). Prova grátis 12h.',
-  sv: 'Emaljpins, 3D-maratonmedaljer, challenge coins & €1 polletter direkt från fabrik: 158 stilar ($0.17–$11.25, MOQ 50–300). Fri skiss 12h.',
-  da: 'Emaljepins, 3D-maratonmedaljer, challenge coins & €1 poletter fra fabrik: 158 stilarter ($0.17–$11.25, MOQ 50–300). Gratis udkast på 12t.',
-  no: 'Emaljepins, 3D-maratonmedaljer, challenge coins & handlevognmynter: 158 stiler ($0.17–$11.25, MOQ 50–300). Gratis skisse på 12t.',
-  fi: 'Emalipinssit, 3D-maratonmitalit, challenge-kolikot & ostospoletit tehtaalta: 158 tyyliä ($0.17–$11.25, MOQ 50–300). Ilmainen vedos 12h.',
-  pl: 'Przypinki emaliowane, medale 3D, monety Challenge i żetony €1 prosto z fabryki: 158 stylów ($0.17–$11.25, MOQ 50–300). Projekt 12h gratis.',
-  cs: 'Smaltované odznaky, 3D maratonské medaile, challenge mince a žetony €1 z továrny: 158 stylů ($0.17–$11.25, MOQ 50–300). Náhled 12h zdarma.',
-  ru: 'Значки с эмалью, 3D-медали, монеты Challenge Coins и жетоны €1 с завода: 158 форматов ($0.17–$11.25, MOQ 50–300). Бесплатный макет 12 ч.',
-  ja: 'カスタムピンバッジ・3Dマラソンメダル・チャレンジコイン・€1カートコイン直営工場：全158仕様($0.17〜$11.25、MOQ 50〜300個、12h無料校正)。',
-  ko: '커스텀 에나멜 핀, 3D 마라톤 메달, 챌린지 코인 & €1 트롤리 코인 직영 공장: 전 158종 ($0.17–$11.25, MOQ 50~300개). 12시간 무료 시안.',
-  id: 'Pabrik pin enamel, medali maraton 3D, koin challenge & koin troli €1: 158 gaya kustom ($0,17–$11,25, MOQ 50–300). Desain gratis 12 jam.',
-  ar: 'مصنع دبابيس المينا والميداليات ثلاثية الأبعاد وعملات التحدي وعملات التسوق: 158 نمطاً مخصصاً ($0.17–$11.25، الحد الأدنى 50–300). تصميم مجاني.'
+  en: 'Factory-direct custom enamel pins, 3D marathon medals, challenge coins & €1 trolley coins: 158 styles ($0.24–$9.32, MOQ 200–500). 24h free proof.',
+  de: 'Pins, 3D-Laufmedaillen, Challenge Coins & Einkaufswagenchips ab Werk: 158 Stile ($0,24–$9,32, MOQ 200–500). 24h Gratis-Entwurf & 3-Jahres-Depot.',
+  fr: 'Pins émaillés, médailles 3D, pièces Challenge & jetons caddie 1€ : 158 styles sur mesure ($0,24–$9,32, MOQ 200–500). BAT gratuit 24h.',
+  nl: 'Maatwerk emaille pins, 3D marathonmedailles, challenge coins & €1 munten: 158 stijlen ($0,24–$9,32, MOQ 200–500). Gratis 24u proef.',
+  es: 'Fábrica de pines esmaltados, medallas 3D, monedas Challenge y fichas €1: 158 estilos a medida ($0.24–$9.32, MOQ 200–500). Prueba gratis 24h.',
+  it: 'Fabbrica spille smaltate, medaglie 3D, monete Challenge e gettoni €1: 158 stili su misura ($0,24–$9,32, MOQ 200–500). Bozza gratuita 24h.',
+  pt: 'Fábrica de broches esmaltados, medalhas 3D, moedas Challenge e fichas €1: 158 estilos sob medida ($0.24–$9.32, MOQ 200–500). Prova grátis 24h.',
+  sv: 'Emaljpins, 3D-maratonmedaljer, challenge coins & €1 polletter direkt från fabrik: 158 stilar ($0.24–$9.32, MOQ 200–500). Fri skiss 24h.',
+  da: 'Emaljepins, 3D-maratonmedaljer, challenge coins & €1 poletter fra fabrik: 158 stilarter ($0.24–$9.32, MOQ 200–500). Gratis udkast på 24t.',
+  no: 'Emaljepins, 3D-maratonmedaljer, challenge coins & handlevognmynter: 158 stiler ($0.24–$9.32, MOQ 200–500). Gratis skisse på 24t.',
+  fi: 'Emalipinssit, 3D-maratonmitalit, challenge-kolikot & ostospoletit tehtaalta: 158 tyyliä ($0.24–$9.32, MOQ 200–500). Ilmainen vedos 24h.',
+  pl: 'Przypinki emaliowane, medale 3D, monety Challenge i żetony €1 prosto z fabryki: 158 stylów ($0.24–$9.32, MOQ 200–500). Projekt 24h gratis.',
+  cs: 'Smaltované odznaky, 3D maratonské medaile, challenge mince a žetony €1 z továrny: 158 stylů ($0.24–$9.32, MOQ 200–500). Náhled 24h zdarma.',
+  ru: 'Значки с эмалью, 3D-медали, монеты Challenge Coins и жетоны €1 с завода: 158 форматов ($0.24–$9.32, MOQ 200–500). Бесплатный макет 24 ч.',
+  ja: 'カスタムピンバッジ・3Dマラソンメダル・チャレンジコイン・€1カートコイン直営工場：全158仕様($0.24〜$9.32、MOQ 200〜500個、24h無料校正)。',
+  ko: '커스텀 에나멜 핀, 3D 마라톤 메달, 챌린지 코인 & €1 트롤리 코인 직영 공장: 전 158종 ($0.24–$9.32, MOQ 200~500개). 24시간 무료 시안.',
+  id: 'Pabrik pin enamel, medali maraton 3D, koin challenge & koin troli €1: 158 gaya kustom ($0,24–$9,32, MOQ 200–500). Desain gratis 24 jam.',
+  ar: 'مصنع دبابيس المينا والميداليات ثلاثية الأبعاد وعملات التحدي وعملات التسوق: 158 نمطاً مخصصاً ($0.24–$9.32، الحد الأدنى 200–500). تصميم مجاني.'
 };
 ---
 
 <Layout
-  title={currentLang === 'en' ? 'Custom Enamel Pins, Medals & Coins Factory ($0.17+)' : `${t('home.hero.title')} | MedalPinSupply.com`}
+  title={currentLang === 'en' ? 'Custom Enamel Pins, Medals & Coins Factory ($0.24+)' : `${t('home.hero.title')} | MedalPinSupply.com`}
   description={HOME_META_DESC_MAP[currentLang] || t('home.hero.lead')}
   preloadImage="/images/hero-medal-pin-showcase.webp"
   activePage="home"
@@ -210,10 +210,10 @@ const HOME_META_DESC_MAP: Record<string, string> = {
             href={getLocalizedPath('/contact', currentLang)}
             class="hero-col-pill"
             data-rfq-sku="Custom Enamel Pins, 3D Marathon Medals & Challenge Coins"
-            data-rfq-mode="Free 12h Digital Artwork Proof"
-            data-rfq-qty="100"
+            data-rfq-mode="Free 24h Digital Artwork Proof"
+            data-rfq-qty="300"
           >
-            <span>🎨 12h Proof</span>
+            <span>🎨 24h Proof</span>
             <strong>Free Art</strong>
           </a>
           <a
@@ -233,7 +233,7 @@ const HOME_META_DESC_MAP: Record<string, string> = {
         <div class="showcase-card">
           <div class="showcase-top">
             <span class="sku-pill">{t('home.hero.showcasePill')}</span>
-            <span class="showcase-price">$0.17 – $11.25<span>/{t('unit.pc')}</span></span>
+            <span class="showcase-price">$0.24 – $9.32<span>/{t('unit.pc')}</span></span>
           </div>
           <img
             src="/images/hero-medal-pin-showcase.webp"
@@ -265,7 +265,7 @@ const HOME_META_DESC_MAP: Record<string, string> = {
       answer={t('home.geo.answer')}
     />
 
-    <form class="inline-quick-sheet-form" data-inline-sku="Custom Medal, Pin & Coin Craft Styles ($0.17–$11.25 · Price Guide & 12h Proof)" novalidate>
+    <form class="inline-quick-sheet-form" data-inline-sku="Custom Medal, Pin & Coin Craft Styles ($0.24–$9.32 · Price Guide & 24h Proof)" novalidate>
       <div class="inline-qrfq-text">
         <strong>{microHooks.getFullSheetPdf}</strong>
         <span>{microHooks.mixMoqBadge}</span>

@@ -18,9 +18,9 @@ relatedSkus: ["MPS-027","MPS-029","MPS-030","MPS-031","MPS-032","MPS-040","MPS-0
 
 <p><strong>Direct Answer:</strong> Multi-race 2-to-4-piece magnetic interlocking finisher series, 360° spinning center medallions, and integrated brewery bottle-opener medals lift multi-event runner retention across marathon series.</p>
 
-<p>Wholesale buyers access factory-direct pricing from <strong>$2.60 to $5.35/pc</strong> on custom options like <a href="/products/custom-spinner-race-medals">Custom Rotating Spinner Race Medals</a>. Every custom production run includes complimentary 12-hour vector proofs.</p>
+<p>Wholesale buyers access factory-direct pricing from <strong>$3.05 to $4.08/pc</strong> on custom options like <a href="/products/custom-spinner-race-medals">Custom Rotating Spinner Race Medals</a>. Every custom production run includes complimentary 24-hour vector proofs.</p>
 
-<p>At our Zhongshan Xiaolan metalworking foundry, production begins with 1:1 Pantone die-line layouts before steel cutting starts. Pre-production samples ship in 7–10 Days so procurement teams confirm weight and finish luster early.</p>
+<p>At our Zhongshan Xiaolan metalworking foundry, production begins with 1:1 Pantone die-line layouts before steel cutting starts. Pre-production samples ship in 10–12 business days so procurement teams confirm weight and finish luster early.</p>
 
 <p>When teams evaluate crafts across <a href="/collections/custom-medals">Custom Race Medals & Medallions</a> and <a href="/collections/metal-bookmarks-openers-souvenirs">Metal Bookmarks, Openers & Souvenirs</a>, subtle shifts in alloy thickness and plating adhesion affect land-cost efficiency.</p>
 
@@ -47,7 +47,7 @@ relatedSkus: ["MPS-027","MPS-029","MPS-030","MPS-031","MPS-032","MPS-040","MPS-0
         <th>Base Alloy &amp; Craft</th>
         <th>Standard Size &amp; Weight</th>
         <th>MOQ &amp; Custom Tooling</th>
-        <th>Wholesale Tier (MOQ / 500 / 2k+ pcs)</th>
+        <th>Wholesale Tier (MOQ / Mid / 2k+ pcs)</th>
       </tr>
     </thead>
     <tbody>
@@ -56,42 +56,42 @@ relatedSkus: ["MPS-027","MPS-029","MPS-030","MPS-031","MPS-032","MPS-040","MPS-0
         <td>2-Piece Zamak #3 Zinc Alloy<br/><small>360° Bearing/Pin Spinning Center Medallion</small></td>
         <td>Ø80×4.5mm (3.15") · 132g</td>
         <td>300 pcs<br/><small>$185 One-Time 3D Mold</small></td>
-        <td>$5.35 / $3.55 / <strong>$2.60</strong></td>
+        <td>$4.08 / $3.55 / <strong>$3.05</strong></td>
       </tr>
       <tr>
         <td><a href="/products/bottle-opener-finisher-medals"><strong>Custom Bottle Opener Finisher Medals</strong></a></td>
         <td>Reinforced 4mm Zinc Alloy<br/><small>High-Strength Cast Pry Tab + Soft Enamel Logo</small></td>
         <td>Ø80×4.0mm (3.15") · 115g</td>
         <td>300 pcs<br/><small>$150 One-Time 3D Mold</small></td>
-        <td>$4.15 / $2.70 / <strong>$1.95</strong></td>
+        <td>$3.11 / $2.70 / <strong>$2.32</strong></td>
       </tr>
       <tr>
         <td><a href="/products/magnetic-interlocking-race-medals"><strong>Custom Magnetic Interlocking Race Series Medals</strong></a></td>
         <td>Zinc Alloy + N45 NdFeB Magnets<br/><small>2-to-4 Piece Puzzle Series with Alignment Magnets</small></td>
         <td>Ø75×4.0mm per piece · 105g</td>
         <td>300 pcs<br/><small>$185 One-Time 3D Mold</small></td>
-        <td>$5.05 / $3.40 / <strong>$2.50</strong></td>
+        <td>$3.91 / $3.40 / <strong>$2.92</strong></td>
       </tr>
       <tr>
         <td><a href="/products/stained-glass-enamel-medals"><strong>Custom Translucent Stained-Glass Enamel Medals</strong></a></td>
         <td>Cut-Out Zinc Alloy + Resin<br/><small>Open-Back Translucent Stained-Glass Enamel Fill</small></td>
         <td>Ø76×3.8mm (3.0") · 98g</td>
         <td>300 pcs<br/><small>$165 One-Time 3D Mold</small></td>
-        <td>$4.35 / $2.85 / <strong>$2.05</strong></td>
+        <td>$3.28 / $2.85 / <strong>$2.45</strong></td>
       </tr>
       <tr>
         <td><a href="/products/glow-in-the-dark-night-run-medals"><strong>Custom Glow-in-the-Dark Night Run Medals</strong></a></td>
         <td>Die-Cast Zinc Alloy<br/><small>Long-Afterglow Luminous Phosphorescent Enamel</small></td>
         <td>Ø75×3.5mm (3.0") · 95g</td>
         <td>300 pcs<br/><small>$150 One-Time 3D Mold</small></td>
-        <td>$3.65 / $2.35 / <strong>$1.70</strong></td>
+        <td>$2.70 / $2.35 / <strong>$2.02</strong></td>
       </tr>
       <tr>
         <td><a href="/products/sliding-charm-race-medals"><strong>Custom Sliding-Charm Interactive Race Medals</strong></a></td>
         <td>2-Piece Zinc Alloy<br/><small>Milled Curved Rail Track + Sliding Runner/Bike</small></td>
         <td>Ø85×4.5mm (3.35") · 138g</td>
         <td>300 pcs<br/><small>$200 One-Time Heavy 3D Mold</small></td>
-        <td>$5.75 / $3.85 / <strong>$2.90</strong></td>
+        <td>$4.43 / $3.85 / <strong>$3.31</strong></td>
       </tr>
     </tbody>
   </table>
@@ -122,7 +122,7 @@ relatedSkus: ["MPS-027","MPS-029","MPS-030","MPS-031","MPS-032","MPS-040","MPS-0
 
 <p><strong>Why match specific crafts instead of defaulting to one base alloy?</strong></p>
 
-<p>Sharing one base 3D mold across 5K, 10K, and Half-Marathon finishes with ribbon swaps frequently lowers unit tooling cost below zero above 1,000 total pieces. Inspecting physical strikes across textures ensures balanced pocket heft and clean visual borders before full production stamping starts.</p>
+<p>Sharing one base 3D mold across 5K, 10K, and Half-Marathon finishes with ribbon swaps frequently spreads the single $150–$200 3D mold charge cleanly across every medal with $0.00 repeat-order tooling for 3 years. Inspecting physical strikes across textures ensures balanced pocket heft and clean visual borders before full production stamping starts.</p>
 
 <figure class="article-figure">
   <img src="/images/insights/spinner-bottle-opener-and-magnetic-interlocking-race-medal-trends-fig2.webp" alt="Three-panel custom manufacturing comparison featuring Custom Dual-Plated Two-Tone Luxury Medallions, Custom Acrylic-Insert & LED Light-Up Medals, and Custom 3D Die-Cast Marathon Finisher Medals" width="1170" height="305" loading="lazy" />
@@ -150,7 +150,7 @@ relatedSkus: ["MPS-027","MPS-029","MPS-030","MPS-031","MPS-032","MPS-040","MPS-0
     <tbody>
       <tr>
         <td><strong>1. Digital Vector Proof</strong> (Spinner, Opener & Magnetic Race Medal Trends)</td>
-        <td>12–24 Hours Free Turnaround</td>
+        <td>Within 24 Hours Free Turnaround</td>
         <td>Pantone Solid Coated PMS callouts &amp; dimensions locked</td>
         <td><strong>$0.00</strong> (Unlimited pre-mold edits)</td>
       </tr>
@@ -162,13 +162,13 @@ relatedSkus: ["MPS-027","MPS-029","MPS-030","MPS-031","MPS-032","MPS-040","MPS-0
       </tr>
       <tr>
         <td><strong>3. Physical Pre-Prod Sample</strong></td>
-        <td>7–10 Days</td>
+        <td>10–12 Business Days</td>
         <td>Enamel match, plating luster &amp; attachment pull verification</td>
         <td>Buyer-paid custom mold/sample fee</td>
       </tr>
       <tr>
         <td><strong>4. Mass Production &amp; Packaging</strong></td>
-        <td>7–15 Business Days Bulk</td>
+        <td>20–25 Business Days Bulk</td>
         <td>US CPSIA (&lt;90 ppm Pb), CA Prop 65, EU REACH / EN 1811</td>
         <td>Polybag $0.00 · Card/Capsule/Velvet Opt.</td>
       </tr>
@@ -176,7 +176,7 @@ relatedSkus: ["MPS-027","MPS-029","MPS-030","MPS-031","MPS-032","MPS-040","MPS-0
         <td><strong>5. Related Custom Styles</strong></td>
         <td><a href="/products/brewery-zinc-bottle-openers">Custom Heavy-Duty Zinc Alloy Brewery Bottle Openers</a>, <a href="/products/credit-card-bottle-openers">Custom Stainless Steel Credit-Card Bottle Openers</a></td>
         <td>Individual Polybag / Retail Box Opt. / Matte Black / Brushed Steel / Gold</td>
-        <td>From $0.53 – $3.30/pc</td>
+        <td>From $0.72 – $2.42/pc</td>
       </tr>
     </tbody>
   </table>
@@ -212,7 +212,7 @@ relatedSkus: ["MPS-027","MPS-029","MPS-030","MPS-031","MPS-032","MPS-040","MPS-0
 </ul>
 
 <div class="sourcing-cta-box">
-  <h3>Request Your Free 12-Hour Artwork Proof &amp; Factory Quote (Spinner, Opener & Magnetic Race Medal Trends)</h3>
+  <h3>Request Your Free 24-hour Artwork Proof &amp; Factory Quote (Spinner, Opener & Magnetic Race Medal Trends)</h3>
   <p>Send your artwork and target quantity to our Zhongshan desk. Compare <a href="/products/custom-spinner-race-medals">Custom Rotating Spinner Race Medals</a>, <a href="/products/bottle-opener-finisher-medals">Custom Bottle Opener Finisher Medals</a>, and <a href="/products/magnetic-interlocking-race-medals">Custom Magnetic Interlocking Race Series Medals</a> with itemized one-time die pricing and DDP estimates.</p>
   <a href="/contact" data-rfq-sku="Custom Rotating Spinner Race Medals, Custom Bottle Opener Finisher Medals" data-rfq-qty="500" class="btn btn-primary">Request Wholesale Quote &amp; Proof →</a>
 </div>

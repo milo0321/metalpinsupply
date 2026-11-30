@@ -53,21 +53,20 @@ const microHooks = getMicroHookLabels(currentLang);
 const lp = localizeProduct(p, currentLang);
 const rfqBaseUrl = getLocalizedPath('/contact', currentLang);
 
-const prodMoq = p.moqNum || 100;
-const tier1Start = Math.max(100, prodMoq);
-const tier1Label = tier1Start >= 499 ? `${tier1Start}` : `${tier1Start} – 499`;
-const tier1Compact = tier1Start >= 499 ? `${tier1Start}` : `${tier1Start}–499`;
+const prodMoq = p.moqNum || 300;
+const tier2Threshold = prodMoq >= 500 ? 1000 : 500;
+const tier1Start = prodMoq;
+const tier1Label = prodMoq >= 500 ? '500 – 999' : `${prodMoq} – 499`;
+const tier2Label = prodMoq >= 500 ? '1,000 – 1,999' : '500 – 1,999';
+const tier1Compact = prodMoq >= 500 ? '500–999' : `${prodMoq}–499`;
+const tier2Compact = prodMoq >= 500 ? '1,000–1,999' : '500–1,999';
 const calcQtyPresets = prodMoq >= 500
   ? [1, 500, 1000, 2000]
   : prodMoq >= 300
     ? [1, 300, 500, 1000, 2000]
-    : prodMoq >= 200
-      ? [1, 200, 500, 1000, 2000]
-      : prodMoq >= 100
-        ? [1, 100, 300, 500, 1000, 2000]
-        : [1, 50, 100, 500, 1000, 2000];
-const defaultCalcQty = prodMoq >= 100 ? prodMoq : 100;
-const defaultCalcUnit = defaultCalcQty >= 2000 ? p.tier2000 : defaultCalcQty >= 500 ? p.tier500 : p.tier100;
+    : [1, 200, 500, 1000, 2000];
+const defaultCalcQty = prodMoq;
+const defaultCalcUnit = defaultCalcQty >= 2000 ? p.tier2000 : defaultCalcQty >= tier2Threshold ? p.tier500 : p.tier100;
 
 const allImages = p.galleryImages && p.galleryImages.length > 0 ? p.galleryImages : [p.featuredImage];
 
@@ -131,7 +130,7 @@ const productSchema = {
       url: canonicalProductUrl,
       eligibleQuantity: {
         '@type': 'QuantitativeValue',
-        minValue: p.moqNum || 100,
+        minValue: p.moqNum || 300,
         unitCode: 'C62'
       }
     }))
@@ -252,11 +251,11 @@ const breadcrumbSchema = {
           </div>
           <div class="qkpi">
             <span>{t('pdp.blankMoq')}</span>
-            <strong>{p.moqNum || 100} {t('unit.pcs')}</strong>
+            <strong>{p.moqNum || 300} {t('unit.pcs')}</strong>
           </div>
           <div class="qkpi">
             <span>{t('pdp.logoMoq')}</span>
-            <strong>{p.toolingFee.includes('1,000') || p.toolingFee.includes('1k') ? '1,000+ Free' : '500+ Free'}</strong>
+            <strong>{p.toolingFee.match(/\$\d+/)?.[0] || '$90'} ({p.dieCast3d ? '3D' : '2D'})</strong>
           </div>
         </div>
 
@@ -327,8 +326,8 @@ const breadcrumbSchema = {
               <strong class="tier-val" id="price-tier-100">${p.tier100}</strong>
               <span class="tier-sub">{t('pdp.trialBatch')}</span>
             </div>
-            <div class="tier-cell tier-popular" data-tier-qty="500" role="button" tabindex="0">
-              <span class="tier-qty">500 – 1,999 {t('unit.pcs')}</span>
+            <div class="tier-cell tier-popular" data-tier-qty={String(tier2Threshold)} role="button" tabindex="0">
+              <span class="tier-qty">{tier2Label} {t('unit.pcs')}</span>
               <strong class="tier-val" id="price-tier-500">${p.tier500}</strong>
               <span class="tier-sub">{t('pdp.customLogoStd')}</span>
             </div>
@@ -381,7 +380,7 @@ const breadcrumbSchema = {
             </label>
 
             <label class="radio-card">
-              <input type="radio" name="custom_mode" value="Pre-Production Physical Sample + 12h Free Proof" data-addon="0" data-min-qty={String(prodMoq)} />
+              <input type="radio" name="custom_mode" value="Pre-Production Physical Sample + 24h Free Proof" data-addon="0" data-min-qty={String(prodMoq)} />
               <div class="radio-info">
                 <strong>{t('pdp.opt4Title')}</strong>
                 <span>{t('pdp.opt4Desc')}</span>
@@ -390,7 +389,7 @@ const breadcrumbSchema = {
           </div>
 
           <!-- Instant Factory Quote Calculator -->
-          <div class="instant-calc-bar" id="pdp-instant-calc" data-base100={p.tier100} data-base500={p.tier500} data-base2000={p.tier2000} data-default-moq={String(defaultCalcQty)}>
+          <div class="instant-calc-bar" id="pdp-instant-calc" data-base100={p.tier100} data-base500={p.tier500} data-base2000={p.tier2000} data-default-moq={String(defaultCalcQty)} data-tier2-qty={String(tier2Threshold)}>
             <div class="calc-qty-row">
               <span class="calc-qty-label">{t('contact.quantity')}:</span>
               <div class="calc-qty-chips" role="group" aria-label={t('contact.quantity')}>
@@ -422,7 +421,7 @@ const breadcrumbSchema = {
         <form
           class="inline-quick-sheet-form pdp-direct-lead-box"
           id="pdp-inline-lead-form"
-          data-inline-sku={`${lp.title} — ${p.moqNum || 100} pcs Custom Spec`}
+          data-inline-sku={`${lp.title} — ${p.moqNum || 300} pcs Custom Spec`}
         >
           <div class="pdp-direct-input-row">
             <input
@@ -444,7 +443,7 @@ const breadcrumbSchema = {
               data-rfq-base={rfqBaseUrl}
               data-rfq-sku={lp.title}
               data-rfq-mode="Standard Enamel / Cast Spec"
-              data-rfq-qty={String(p.moqNum || 100)}
+              data-rfq-qty={String(p.moqNum || 300)}
               href={rfqBaseUrl}
               class="pdp-full-form-link"
             >
@@ -509,7 +508,7 @@ const breadcrumbSchema = {
                       <th>{t('pdp.dimensions')}</th>
                       <th>{t('pdp.netWeight')}</th>
                       <th>{tier1Compact}</th>
-                      <th>500–1,999</th>
+                      <th>{tier2Compact}</th>
                       <th>2,000+</th>
                     </tr>
                   </thead>
@@ -644,12 +643,12 @@ const breadcrumbSchema = {
   <div class="pdp-mobile-sticky-bar" role="region" aria-label={t('pdp.requestQuote')}>
     <div class="sticky-sku-col">
       <strong class="sticky-sku-code" id="sticky-sku-code">{lp.title}</strong>
-      <span class="sticky-sku-price" id="sticky-sku-price">${p.tier2000} – ${p.tier100} · MOQ {p.moqNum || 100}</span>
+      <span class="sticky-sku-price" id="sticky-sku-price">${p.tier2000} – ${p.tier100} · MOQ {p.moqNum || 300}</span>
     </div>
     <div class="sticky-action-col">
       <a
         id="pdp-sticky-wa-btn"
-        href={`https://wa.me/8618750126315?text=${encodeURIComponent(`Hello MedalPinSupply, I would like wholesale pricing & a 12h free artwork proof for custom ${p.title}.`)}`}
+        href={`https://wa.me/8618750126315?text=${encodeURIComponent(`Hello MedalPinSupply, I would like wholesale pricing & a 24h free artwork proof for custom ${p.title}.`)}`}
         target="_blank"
         rel="noopener noreferrer"
         class="btn-sticky-wa"
@@ -662,7 +661,7 @@ const breadcrumbSchema = {
         data-rfq-base={rfqBaseUrl}
         data-rfq-sku={lp.title}
         data-rfq-mode="Standard Enamel / Cast Spec"
-        data-rfq-qty={String(p.moqNum || 100)}
+        data-rfq-qty={String(p.moqNum || 300)}
         href={rfqBaseUrl}
         class="btn-sticky-rfq"
       >
@@ -705,13 +704,14 @@ const breadcrumbSchema = {
     const calcQtyEl = document.getElementById('calc-qty-display');
     const calcTotalEl = document.getElementById('calc-total-display');
     const qtyChips = document.querySelectorAll('.calc-qty-chip');
-    const defaultMoq = parseInt(calcBox?.getAttribute('data-default-moq') || '100', 10);
+    const defaultMoq = parseInt(calcBox?.getAttribute('data-default-moq') || '300', 10);
+    const tier2Threshold = parseInt(calcBox?.getAttribute('data-tier2-qty') || '500', 10);
     let currentQty = defaultMoq;
 
     function updateRfqHref() {
       if (!rfqBtn) return;
       const checkedRadio = document.querySelector('input[name="custom_mode"]:checked');
-      const mode = currentQty === 1 ? 'Pre-Production Sample + Free 12h Proof' : (checkedRadio ? checkedRadio.value : 'Standard Spec');
+      const mode = currentQty === 1 ? 'Pre-Production Sample + Free 24h Proof' : (checkedRadio ? checkedRadio.value : 'Standard Spec');
       const addon = checkedRadio ? parseFloat(checkedRadio.getAttribute('data-addon') || '0') : 0;
       const minQty = checkedRadio ? parseInt(checkedRadio.getAttribute('data-min-qty') || String(defaultMoq), 10) : defaultMoq;
 
@@ -726,7 +726,7 @@ const breadcrumbSchema = {
         const b100 = parseFloat(calcBox.getAttribute('data-base100') || '0');
         const b500 = parseFloat(calcBox.getAttribute('data-base500') || '0');
         const b2000 = parseFloat(calcBox.getAttribute('data-base2000') || '0');
-        const basePrice = currentQty >= 2000 ? b2000 : currentQty >= 500 ? b500 : b100;
+        const basePrice = currentQty >= 2000 ? b2000 : currentQty >= tier2Threshold ? b500 : b100;
         const unitTotal = basePrice + addon;
         const subtotal = currentQty === 1 ? unitTotal : unitTotal * currentQty;
         if (calcUnitEl) {
@@ -738,15 +738,15 @@ const breadcrumbSchema = {
         }
         if (calcQtyEl) calcQtyEl.textContent = currentQty.toLocaleString();
         if (calcTotalEl) {
-          const freeProofLabel = calcUnitEl?.getAttribute('data-free-proof') || '12h Free Vector Proof';
+          const freeProofLabel = calcUnitEl?.getAttribute('data-free-proof') || '24h Free Vector Proof';
           calcTotalEl.textContent = currentQty === 1 ? `Sample + ${freeProofLabel}` : `$${subtotal.toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 })} USD`;
         }
         if (stickyPriceEl) {
-          stickyPriceEl.textContent = currentQty === 1 ? `Sample (${currentSku}) · Free 12h Proof` : `$${unitTotal.toFixed(2)}/pc × ${currentQty} ($${subtotal.toFixed(0)} USD)`;
+          stickyPriceEl.textContent = currentQty === 1 ? `Sample (${currentSku}) · Free 24h Proof` : `$${unitTotal.toFixed(2)}/pc × ${currentQty} ($${subtotal.toFixed(0)} USD)`;
         }
 
         const waMsg = currentQty === 1
-          ? `Hello MedalPinSupply, please send a free 12h vector artwork proof & sample fee quote for ${currentSku}.`
+          ? `Hello MedalPinSupply, please send a free 24h vector artwork proof & sample fee quote for ${currentSku}.`
           : `Hello MedalPinSupply, please quote ${currentQty} pcs of ${currentSku} (${mode}) at ~$${unitTotal.toFixed(2)}/pc (Est. $${subtotal.toFixed(2)} USD).`;
         const waUrl = `https://wa.me/8618750126315?text=${encodeURIComponent(waMsg)}`;
         ['pdp-main-wa-btn', 'pdp-sticky-wa-btn'].forEach((id) => {

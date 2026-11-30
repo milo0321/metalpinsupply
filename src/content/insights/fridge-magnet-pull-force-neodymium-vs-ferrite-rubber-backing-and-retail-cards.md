@@ -18,9 +18,9 @@ relatedSkus: ["MPS-134","MPS-136","MPS-151","MPS-156","MPS-153","MPS-149","MPS-1
 
 <p><strong>Direct Answer:</strong> Heavy 32g–78g die-cast metal magnets stay slip-free on stainless doors using recessed dual N35–N52 neodymium discs (18N–35N hold), sintered ferrite rings, or non-marring 1.5mm rubber sheets with 400gsm Euro-slot retail cards.</p>
 
-<p>Wholesale buyers access factory-direct pricing from <strong>$1.65 to $3.65/pc</strong> on custom options like <a href="/products/magnetic-fridge-bottle-openers">Custom Magnetic Fridge-Back Metal Bottle Openers</a>. Every custom production run includes complimentary 12-hour vector proofs.</p>
+<p>Wholesale buyers access factory-direct pricing from <strong>$1.98 to $2.65/pc</strong> on custom options like <a href="/products/magnetic-fridge-bottle-openers">Custom Magnetic Fridge-Back Metal Bottle Openers</a>. Every custom production run includes complimentary 24-hour vector proofs.</p>
 
-<p>At our Zhongshan Xiaolan metalworking foundry, production begins with 1:1 Pantone die-line layouts before steel cutting starts. Pre-production samples ship in 7–10 Days so procurement teams confirm weight and finish luster early.</p>
+<p>At our Zhongshan Xiaolan metalworking foundry, production begins with 1:1 Pantone die-line layouts before steel cutting starts. Pre-production samples ship in 10–12 business days so procurement teams confirm weight and finish luster early.</p>
 
 <p>When teams evaluate crafts across <a href="/collections/custom-metal-fridge-magnets">Custom Metal Fridge Magnets</a>, <a href="/collections/patches-pvc-packaging">Custom Patches, PVC & Packaging</a>, and <a href="/collections/metal-bookmarks-openers-souvenirs">Metal Bookmarks, Openers & Souvenirs</a>, subtle shifts in alloy thickness and plating adhesion affect land-cost efficiency.</p>
 
@@ -47,7 +47,7 @@ relatedSkus: ["MPS-134","MPS-136","MPS-151","MPS-156","MPS-153","MPS-149","MPS-1
         <th>Base Alloy &amp; Craft</th>
         <th>Standard Size &amp; Weight</th>
         <th>MOQ &amp; Custom Tooling</th>
-        <th>Wholesale Tier (MOQ / 500 / 2k+ pcs)</th>
+        <th>Wholesale Tier (MOQ / Mid / 2k+ pcs)</th>
       </tr>
     </thead>
     <tbody>
@@ -55,43 +55,43 @@ relatedSkus: ["MPS-134","MPS-136","MPS-151","MPS-156","MPS-153","MPS-149","MPS-1
         <td><a href="/products/magnetic-fridge-bottle-openers"><strong>Custom Magnetic Fridge-Back Metal Bottle Openers</strong></a></td>
         <td>Zinc Alloy + N45 NdFeB Magnets<br/><small>3D Die-Cast Opener + 2× Recessed High-Hold Magnets</small></td>
         <td>92×45×4.5mm · 74g</td>
-        <td>100 pcs<br/><small>$150 One-Time 3D Mold</small></td>
-        <td>$3.65 / $2.30 / <strong>$1.65</strong></td>
+        <td>300 pcs<br/><small>$150 One-Time 3D Mold</small></td>
+        <td>$2.65 / $2.30 / <strong>$1.98</strong></td>
       </tr>
       <tr>
         <td><a href="/products/3d-metal-souvenir-fridge-magnets"><strong>Custom 3D Metal Souvenir Fridge Magnets</strong></a></td>
         <td>Zamak #3 Zinc Alloy + Magnet<br/><small>3D City/Museum Landmark Relief + Soft Enamel</small></td>
         <td>70×50×3.5mm · 58g</td>
-        <td>200 pcs<br/><small>$150 One-Time 3D Mold</small></td>
-        <td>$2.40 / $1.45 / <strong>$0.99</strong></td>
+        <td>300 pcs<br/><small>$150 One-Time 3D Mold</small></td>
+        <td>$1.67 / $1.45 / <strong>$1.25</strong></td>
       </tr>
       <tr>
         <td><a href="/products/hard-enamel-metal-fridge-magnets"><strong>Custom Hard Enamel Metal Fridge Magnets (Cloisonne)</strong></a></td>
         <td>Solid Brass / Iron + N45 Magnet<br/><small>Kiln-Cured & Flush Stone-Polished Cloisonne Enamel</small></td>
         <td>55×45×2.2mm · 38g</td>
-        <td>100 pcs<br/><small>$100 One-Time 2D Stamping Die</small></td>
-        <td>$2.70 / $1.65 / <strong>$1.15</strong></td>
+        <td>300 pcs<br/><small>$100 One-Time 2D Stamping Die</small></td>
+        <td>$1.90 / $1.65 / <strong>$1.42</strong></td>
       </tr>
       <tr>
         <td><a href="/products/multi-layer-3d-stacked-fridge-magnets"><strong>Custom Multi-Layer 3D Stacked Architectural Fridge Magnets</strong></a></td>
         <td>2-to-3 Layer Riveted Zamak #3 Zinc<br/><small>Multi-Tier Stacked Metal Relief Assembly + Soft Enamel</small></td>
         <td>75×55×5.5mm · 78g</td>
-        <td>100 pcs<br/><small>$200 One-Time Heavy 3D Mold</small></td>
-        <td>$4.60 / $2.95 / <strong>$2.10</strong></td>
+        <td>300 pcs<br/><small>$200 One-Time Heavy 3D Mold</small></td>
+        <td>$3.39 / $2.95 / <strong>$2.54</strong></td>
       </tr>
       <tr>
         <td><a href="/products/epoxy-dome-printed-metal-fridge-magnets"><strong>Custom Full-Color Offset Epoxy-Dome Metal Fridge Magnets</strong></a></td>
         <td>Stamped Brass / Iron + CMYK Dome<br/><small>Full-Color CMYK Litho Offset Print + Clear Epoxy Dome</small></td>
         <td>60×42×2.2mm · 32g</td>
-        <td>200 pcs<br/><small>$90 One-Time 2D Stamping Die</small></td>
-        <td>$1.75 / $0.99 / <strong>$0.66</strong></td>
+        <td>300 pcs<br/><small>$90 One-Time 2D Stamping Die</small></td>
+        <td>$1.14 / $0.99 / <strong>$0.85</strong></td>
       </tr>
       <tr>
         <td><a href="/products/custom-pin-backing-cards"><strong>Custom Printed Retail Backing Cards for Enamel Pins</strong></a></td>
         <td>350gsm–400gsm Art Cardstock<br/><small>CMYK Offset Card Print + Euro-Slot Polybag + Pre-Mount</small></td>
         <td>85×55mm / 100×70mm · 6g</td>
-        <td>300 pcs<br/><small>$80 One-Time 2D Setup Die</small></td>
-        <td>$0.55 / $0.28 / <strong>$0.17</strong></td>
+        <td>500 pcs<br/><small>$80 One-Time 2D Setup Die</small></td>
+        <td>$0.32 / $0.28 / <strong>$0.24</strong></td>
       </tr>
     </tbody>
   </table>
@@ -150,7 +150,7 @@ relatedSkus: ["MPS-134","MPS-136","MPS-151","MPS-156","MPS-153","MPS-149","MPS-1
     <tbody>
       <tr>
         <td><strong>1. Digital Vector Proof</strong> (Metal Fridge Magnet Backing Force & Retail Cards)</td>
-        <td>12–24 Hours Free Turnaround</td>
+        <td>Within 24 Hours Free Turnaround</td>
         <td>Pantone Solid Coated PMS callouts &amp; dimensions locked</td>
         <td><strong>$0.00</strong> (Unlimited pre-mold edits)</td>
       </tr>
@@ -162,13 +162,13 @@ relatedSkus: ["MPS-134","MPS-136","MPS-151","MPS-156","MPS-153","MPS-149","MPS-1
       </tr>
       <tr>
         <td><strong>3. Physical Pre-Prod Sample</strong></td>
-        <td>7–10 Days</td>
+        <td>10–12 Business Days</td>
         <td>Enamel match, plating luster &amp; attachment pull verification</td>
         <td>Buyer-paid custom mold/sample fee</td>
       </tr>
       <tr>
         <td><strong>4. Mass Production &amp; Packaging</strong></td>
-        <td>7–15 Business Days Bulk</td>
+        <td>18–22 Business Days Bulk</td>
         <td>US CPSIA (&lt;90 ppm Pb), CA Prop 65, EU REACH / EN 1811</td>
         <td>Polybag $0.00 · Card/Capsule/Velvet Opt.</td>
       </tr>
@@ -176,7 +176,7 @@ relatedSkus: ["MPS-134","MPS-136","MPS-151","MPS-156","MPS-153","MPS-149","MPS-1
         <td><strong>5. Related Custom Styles</strong></td>
         <td><a href="/products/3d-soft-pvc-keychains">Custom 3D Soft PVC Rubber Keychains</a>, <a href="/products/soft-pvc-morale-patches-pins">Custom Soft PVC Lapel Pins & Tactical Morale Patches</a></td>
         <td>2× Recessed N45 Neodymium / Full 1.5mm Rubber Sheet / EVA Pad</td>
-        <td>From $0.59 – $1.50/pc</td>
+        <td>From $0.67 – $1.06/pc</td>
       </tr>
     </tbody>
   </table>
@@ -212,7 +212,7 @@ relatedSkus: ["MPS-134","MPS-136","MPS-151","MPS-156","MPS-153","MPS-149","MPS-1
 </ul>
 
 <div class="sourcing-cta-box">
-  <h3>Request Your Free 12-Hour Artwork Proof &amp; Factory Quote (Metal Fridge Magnet Backing Force & Retail Cards)</h3>
+  <h3>Request Your Free 24-hour Artwork Proof &amp; Factory Quote (Metal Fridge Magnet Backing Force & Retail Cards)</h3>
   <p>Send your artwork and target quantity to our Zhongshan desk. Compare <a href="/products/magnetic-fridge-bottle-openers">Custom Magnetic Fridge-Back Metal Bottle Openers</a>, <a href="/products/3d-metal-souvenir-fridge-magnets">Custom 3D Metal Souvenir Fridge Magnets</a>, and <a href="/products/hard-enamel-metal-fridge-magnets">Custom Hard Enamel Metal Fridge Magnets (Cloisonne)</a> with itemized one-time die pricing and DDP estimates.</p>
   <a href="/contact" data-rfq-sku="Custom Magnetic Fridge-Back Metal Bottle Openers, Custom 3D Metal Souvenir Fridge Magnets" data-rfq-qty="500" class="btn btn-primary">Request Wholesale Quote &amp; Proof →</a>
 </div>

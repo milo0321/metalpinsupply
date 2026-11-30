@@ -38,7 +38,7 @@ export function getLocalizedPageFaqs(
     },
     {
       question: `7. ${t('pkg.heroTitle')}?`,
-      answer: `${t('pkg.card1Title')} (+$0.17–$0.55/${pc}, MOQ 300 ${pcs}) · ${t('pkg.card2Title')} (+$0.24–$0.68/${pc}) · ${t('pkg.card3Title')} (+$1.35–$2.80/${pc}, MOQ 100 ${pcs}).`
+      answer: `${t('pkg.card1Title')} (+$0.24–$0.32/${pc}, MOQ 500 ${pcs}) · ${t('pkg.card2Title')} (+$0.33–$0.44/${pc}, MOQ 500 ${pcs}) · ${t('pkg.card3Title')} (+$1.63–$2.19/${pc}, MOQ 200 ${pcs}).`
     },
     {
       question: `8. ${t('home.section4.title')} & ${t('home.section5.title')}?`,
@@ -92,10 +92,10 @@ export function getBrandingTableData(lang: SupportedLanguage) {
         ],
         [
           'Minimum Order Quantity (MOQ)',
-          '300 pcs (Pins & Medals) · 50 pcs (Coins/Cufflinks)',
-          '300 pcs (Pins & Medals) · 50–100 pcs (Coins)',
-          '300 pcs (Medals & Pins) · 50–100 pcs (Coins/Buckles)',
-          '300 pcs (Pins) · 100 pcs (Magnets/Bookmarks)'
+          '300 pcs (Pins & Medals) · 200 pcs (Coins/Cufflinks)',
+          '300 pcs (Pins & Medals) · 200 pcs (Coins)',
+          '300 pcs (Medals & Pins) · 200 pcs (Coins/Buckles)',
+          '300 pcs (Pins & Bookmarks/Magnets) · 500 pcs (Trolley/Buttons)'
         ],
         [
           'Custom Die / Mold Tooling Fee',
@@ -106,10 +106,10 @@ export function getBrandingTableData(lang: SupportedLanguage) {
         ],
         [
           'Digital Proof & Bulk Lead Time',
-          '12h free proof · 9–12 business days',
-          '12h free proof · 7–10 business days',
-          '12h free proof · 10–15 business days',
-          '12h free proof · 7–10 business days'
+          '24h free proof · 7–10d sample · 15–18d bulk',
+          '24h free proof · 7–10d sample · 15–18d bulk',
+          '24h free proof · 10–12d sample · 18–25d bulk',
+          '24h free proof · 7–10d sample · 12–15d bulk'
         ],
         [
           'Key Process Strengths',
@@ -131,10 +131,10 @@ export function getBrandingTableData(lang: SupportedLanguage) {
     ],
     rows: [
       [t('col.thMaterial'), `${t('catalog.matStainless')}`, `${t('catalog.matStainless')} / ${t('catalog.matAluminum')}`, `${t('catalog.matZinc')}`, `${t('catalog.matStainless')} / ${t('catalog.matAluminum')}`],
-      [t('pdp.blankMoq'), `300 ${pcs} (Pins) · 50 ${pcs}`, `300 ${pcs} (Pins) · 50–100 ${pcs}`, `300 ${pcs} (Medals) · 50–100 ${pcs}`, `300 ${pcs} (Pins) · 100 ${pcs}`],
+      [t('pdp.blankMoq'), `300 ${pcs} (Pins) · 200 ${pcs}`, `300 ${pcs} (Pins) · 200 ${pcs}`, `300 ${pcs} (Medals) · 200 ${pcs}`, `300–500 ${pcs}`],
       [t('col.thLogo'), `$90–$100 (3-Yr Vault)`, `$80–$100 (3-Yr Vault)`, `$150–$200 (3-Yr Vault)`, `$80–$90`],
-      [t('pdp.trialBatch'), `$0.66–$2.70 / ${pc}`, `$0.47–$1.95 / ${pc}`, `$0.99–$6.35 / ${pc}`, `$0.39–$1.65 / ${pc}`],
-      [t('col.stat4Label'), '12h Proof · 9–12d', '12h Proof · 7–10d', '12h Proof · 10–15d', '12h Proof · 7–10d']
+      [t('pdp.trialBatch'), `$0.99–$3.74 / ${pc}`, `$0.76–$2.65 / ${pc}`, `$1.25–$6.61 / ${pc}`, `$0.52–$1.50 / ${pc}`],
+      [t('col.stat4Label'), '24h Proof · 15–18d', '24h Proof · 15–18d', '24h Proof · 18–25d', '24h Proof · 12–15d']
     ]
   };
 }
@@ -145,19 +145,19 @@ export function getPackagingBullets(lang: SupportedLanguage) {
   const pcs = t('unit.pcs');
   if (lang === 'en') {
     return {
-      price1: '+$0.17–$0.55 / pc · MOQ 300',
+      price1: '+$0.24–$0.32 / pc · MOQ 500',
       bullets1: [
         '✓ Heavy 400gsm Matte or Gloss Paper Card',
         '✓ Double-Sided CMYK Print + Optional Gold Foil',
         '✓ Pin Mounted & Sealed in Euro-Slot OPP Bag'
       ],
-      price2: '+$0.24–$0.68 / pc · 38–60mm Fit',
+      price2: '+$0.33–$0.44 / pc · MOQ 500',
       bullets2: [
         '✓ Optical Virgin Polystyrene (Zero PVC Yellowing)',
         '✓ Precision 38mm–60mm Fit + Black Foam Ring',
         '✓ Scratch-Proof Edge Protection for Coins & Trolley Tokens'
       ],
-      price3: '+$1.35–$2.80 / pc · MOQ 100',
+      price3: '+$1.63–$2.19 / pc · MOQ 200',
       bullets3: [
         '✓ Hinged Velvet Clamshell or Leatherette Case',
         '✓ Metallic Hot-Foil Lid Logo Stamping',
@@ -166,11 +166,11 @@ export function getPackagingBullets(lang: SupportedLanguage) {
     };
   }
   return {
-    price1: `+$0.17–$0.55 / ${pc} · MOQ 300 ${pcs}`,
+    price1: `+$0.24–$0.32 / ${pc} · MOQ 500 ${pcs}`,
     bullets1: [`✓ ${t('pkg.card1Title')}`, `✓ ${t('pdp.trust3')}`, `✓ Euro-Slot OPP Bag`],
-    price2: `+$0.24–$0.68 / ${pc} · 38–60mm`,
+    price2: `+$0.33–$0.44 / ${pc} · MOQ 500 ${pcs}`,
     bullets2: [`✓ ${t('pkg.card2Title')}`, `✓ 38mm–60mm EVA Ring`, `✓ ${t('pdp.trust1')}`],
-    price3: `+$1.35–$2.80 / ${pc} · MOQ 100 ${pcs}`,
+    price3: `+$1.63–$2.19 / ${pc} · MOQ 200 ${pcs}`,
     bullets3: [`✓ ${t('pkg.card3Title')}`, `✓ ${t('pdp.opt3Desc')}`, `✓ ${t('pdp.trust2')}`]
   };
 }

@@ -18,9 +18,9 @@ relatedSkus: ["MPS-016","MPS-017","MPS-048","MPS-049","MPS-058","MPS-070","MPS-0
 
 <p><strong>Direct Answer:</strong> MedalPinSupply electroplates custom pins, medals, and coins across 12 industrial bath finishes—spanning 18K gold, rhodium silver, mirror black nickel, brushed antique bronze, dyed black matte, and PVD rainbow—sealed with clear protective lacquer.</p>
 
-<p>Wholesale buyers access factory-direct pricing from <strong>$0.66 to $1.75/pc</strong> on custom options like <a href="/products/black-nickel-enamel-lapel-pins">Custom Black-Nickel Dyed Metal Enamel Pins</a>. Every custom production run includes complimentary 12-hour vector proofs.</p>
+<p>Wholesale buyers access factory-direct pricing from <strong>$0.86 to $1.15/pc</strong> on custom options like <a href="/products/black-nickel-enamel-lapel-pins">Custom Black-Nickel Dyed Metal Enamel Pins</a>. Every custom production run includes complimentary 24-hour vector proofs.</p>
 
-<p>At our Zhongshan Xiaolan metalworking foundry, production begins with 1:1 Pantone die-line layouts before steel cutting starts. Pre-production samples ship in 7–10 Days so procurement teams confirm weight and finish luster early.</p>
+<p>At our Zhongshan Xiaolan metalworking foundry, production begins with 1:1 Pantone die-line layouts before steel cutting starts. Pre-production samples ship in 7–10 business days so procurement teams confirm weight and finish luster early.</p>
 
 <p>When teams evaluate crafts across <a href="/collections/custom-enamel-pins">Custom Enamel & Lapel Pins</a>, <a href="/collections/custom-challenge-coins">Custom Challenge Coins</a>, and <a href="/collections/executive-cufflinks-tie-bars">Executive Cufflinks & Belt Buckles</a>, subtle shifts in alloy thickness and plating adhesion affect land-cost efficiency.</p>
 
@@ -47,7 +47,7 @@ relatedSkus: ["MPS-016","MPS-017","MPS-048","MPS-049","MPS-058","MPS-070","MPS-0
         <th>Base Alloy &amp; Craft</th>
         <th>Standard Size &amp; Weight</th>
         <th>MOQ &amp; Custom Tooling</th>
-        <th>Wholesale Tier (MOQ / 500 / 2k+ pcs)</th>
+        <th>Wholesale Tier (MOQ / Mid / 2k+ pcs)</th>
       </tr>
     </thead>
     <tbody>
@@ -56,42 +56,42 @@ relatedSkus: ["MPS-016","MPS-017","MPS-048","MPS-049","MPS-058","MPS-070","MPS-0
         <td>Die-Struck Iron / Brass<br/><small>Black Nickel Electroplating or Black-Dyed Finish</small></td>
         <td>30×30×1.5mm · 11g</td>
         <td>300 pcs<br/><small>$90 One-Time 2D Stamping Die</small></td>
-        <td>$1.75 / $1.00 / <strong>$0.66</strong></td>
+        <td>$1.15 / $1.00 / <strong>$0.86</strong></td>
       </tr>
       <tr>
         <td><a href="/products/rainbow-plated-enamel-pins"><strong>Custom Rainbow Anodized Plating Enamel Pins</strong></a></td>
         <td>Stamped Brass / Zinc Alloy<br/><small>Vacuum PVD Iridescent Rainbow Plating + Hard Enamel</small></td>
         <td>32×30×1.6mm · 12g</td>
         <td>300 pcs<br/><small>$90 One-Time 2D Stamping Die</small></td>
-        <td>$2.25 / $1.30 / <strong>$0.89</strong></td>
+        <td>$1.50 / $1.30 / <strong>$1.12</strong></td>
       </tr>
       <tr>
         <td><a href="/products/dual-plated-challenge-coins"><strong>Custom Dual-Plated Gold & Silver Challenge Coins</strong></a></td>
         <td>Solid Brass / Zinc Alloy<br/><small>Hand-Masked Two-Tone Dual Electroplating</small></td>
         <td>Ø44.5×3.5mm (1.75") · 46g</td>
-        <td>50 pcs<br/><small>$180 One-Time 3D Mold</small></td>
-        <td>$5.55 / $3.55 / <strong>$2.65</strong></td>
+        <td>200 pcs<br/><small>$180 One-Time 3D Mold</small></td>
+        <td>$4.08 / $3.55 / <strong>$3.05</strong></td>
       </tr>
       <tr>
         <td><a href="/products/antique-bronze-commemorative-coins"><strong>Custom Antique Bronze & Copper Commemorative Coins</strong></a></td>
         <td>Brass / High-Density Zinc<br/><small>Deep 3D Relief Sculpting + Hand-Brushed Patina</small></td>
         <td>Ø44.5×3.5mm (1.75") · 48g</td>
-        <td>50 pcs<br/><small>$150 One-Time 3D Mold</small></td>
-        <td>$3.70 / $2.35 / <strong>$1.70</strong></td>
+        <td>200 pcs<br/><small>$150 One-Time 3D Mold</small></td>
+        <td>$2.70 / $2.35 / <strong>$2.02</strong></td>
       </tr>
       <tr>
         <td><a href="/products/24k-gold-plated-proof-coins"><strong>Custom 24K Gold-Plated Proof Collector Coins</strong></a></td>
         <td>Solid Mint Brass<br/><small>Real 24K Gold Flash Plating + Frosted Relief + Capsule</small></td>
         <td>Ø40×3.0mm (1.57") · 36g</td>
-        <td>50 pcs<br/><small>$180 One-Time 3D Mold</small></td>
-        <td>$7.00 / $4.80 / <strong>$3.65</strong></td>
+        <td>200 pcs<br/><small>$180 One-Time 3D Mold</small></td>
+        <td>$5.52 / $4.80 / <strong>$4.13</strong></td>
       </tr>
       <tr>
         <td><a href="/products/antique-vintage-metal-keychains"><strong>Custom Antique Vintage Brass & Pewter Keychains</strong></a></td>
         <td>Zinc Alloy / Brass<br/><small>Aged Hand-Brushed Patina Relief + Recessed Detail</small></td>
         <td>48×30×3.2mm · 36g</td>
-        <td>100 pcs<br/><small>$150 One-Time 3D Mold</small></td>
-        <td>$2.15 / $1.30 / <strong>$0.88</strong></td>
+        <td>300 pcs<br/><small>$150 One-Time 3D Mold</small></td>
+        <td>$1.50 / $1.30 / <strong>$1.12</strong></td>
       </tr>
     </tbody>
   </table>
@@ -150,7 +150,7 @@ relatedSkus: ["MPS-016","MPS-017","MPS-048","MPS-049","MPS-058","MPS-070","MPS-0
     <tbody>
       <tr>
         <td><strong>1. Digital Vector Proof</strong> (12 Electroplating & PVD Finishes for Metal Pins)</td>
-        <td>12–24 Hours Free Turnaround</td>
+        <td>Within 24 Hours Free Turnaround</td>
         <td>Pantone Solid Coated PMS callouts &amp; dimensions locked</td>
         <td><strong>$0.00</strong> (Unlimited pre-mold edits)</td>
       </tr>
@@ -162,13 +162,13 @@ relatedSkus: ["MPS-016","MPS-017","MPS-048","MPS-049","MPS-058","MPS-070","MPS-0
       </tr>
       <tr>
         <td><strong>3. Physical Pre-Prod Sample</strong></td>
-        <td>7–10 Days</td>
+        <td>7–10 Business Days</td>
         <td>Enamel match, plating luster &amp; attachment pull verification</td>
         <td>Buyer-paid custom mold/sample fee</td>
       </tr>
       <tr>
         <td><strong>4. Mass Production &amp; Packaging</strong></td>
-        <td>7–15 Business Days Bulk</td>
+        <td>15–18 Business Days Bulk</td>
         <td>US CPSIA (&lt;90 ppm Pb), CA Prop 65, EU REACH / EN 1811</td>
         <td>Polybag $0.00 · Card/Capsule/Velvet Opt.</td>
       </tr>
@@ -176,7 +176,7 @@ relatedSkus: ["MPS-016","MPS-017","MPS-048","MPS-049","MPS-058","MPS-070","MPS-0
         <td><strong>5. Related Custom Styles</strong></td>
         <td><a href="/products/3d-pewter-lapel-pins">Custom 3D Spin-Cast Pewter Lapel Pins</a>, <a href="/products/custom-glitter-enamel-pins">Custom Glitter Enamel Lapel Pins</a></td>
         <td>Dual Clutch Pins / Safety Catch / Shiny Gold / Rose Gold / Black Nickel</td>
-        <td>From $0.70 – $3.00/pc</td>
+        <td>From $0.90 – $2.07/pc</td>
       </tr>
     </tbody>
   </table>
@@ -190,7 +190,7 @@ relatedSkus: ["MPS-016","MPS-017","MPS-048","MPS-049","MPS-058","MPS-070","MPS-0
 
 <p>Wholesale buyers hit avoidable enamel cross-bleeding, brittle rear post snaps, or dull recessed plating when artwork wall clearances drop below factory minimums before engraving.</p>
 
-<p>Our tooling desk enforces >= 0.15mm metal walls on pins (>= 0.35mm on sculpted coins) during free 12-hour proofs and verifies XRF lead safety on every melt.</p>
+<p>Our tooling desk enforces >= 0.15mm metal walls on pins (>= 0.35mm on sculpted coins) during free 24-hour proofs and verifies XRF lead safety on every melt.</p>
 
 <h3>Mandatory Foundry QC Checkpoints Before Bulk Release</h3>
 
@@ -212,7 +212,7 @@ relatedSkus: ["MPS-016","MPS-017","MPS-048","MPS-049","MPS-058","MPS-070","MPS-0
 </ul>
 
 <div class="sourcing-cta-box">
-  <h3>Request Your Free 12-Hour Artwork Proof &amp; Factory Quote (12 Electroplating & PVD Finishes for Metal Pins)</h3>
+  <h3>Request Your Free 24-hour Artwork Proof &amp; Factory Quote (12 Electroplating & PVD Finishes for Metal Pins)</h3>
   <p>Send your artwork and target quantity to our Zhongshan desk. Compare <a href="/products/black-nickel-enamel-lapel-pins">Custom Black-Nickel Dyed Metal Enamel Pins</a>, <a href="/products/rainbow-plated-enamel-pins">Custom Rainbow Anodized Plating Enamel Pins</a>, and <a href="/products/dual-plated-challenge-coins">Custom Dual-Plated Gold & Silver Challenge Coins</a> with itemized one-time die pricing and DDP estimates.</p>
   <a href="/contact" data-rfq-sku="Custom Black-Nickel Dyed Metal Enamel Pins, Custom Rainbow Anodized Plating Enamel Pins" data-rfq-qty="500" class="btn btn-primary">Request Wholesale Quote &amp; Proof →</a>
 </div>

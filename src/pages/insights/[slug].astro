@@ -43,13 +43,13 @@ const localizedGuideHtml =
 function buildDefaultGuideFaqs(g: any, relProds: any[]): { question: string; answer: string }[] {
   const topic = (g.metaTitle || g.title || '').split(':')[0].trim();
   const styleList = relProds && relProds.length ? relProds.slice(0, 3).map((rp: any) => rp.data.title).join(', ') : 'Custom Hard Enamel Lapel Pins, 3D Marathon Medals & Challenge Coins';
-  const lowP = relProds && relProds.length ? relProds[0].data.tier2000 : '0.45';
-  const moqP = relProds && relProds.length ? (relProds[0].data.moqNum || 100) : 100;
+  const lowP = relProds && relProds.length ? relProds[0].data.tier2000 : '0.57';
+  const moqP = relProds && relProds.length ? (relProds[0].data.moqNum || 300) : 300;
 
   return [
     {
       question: `What is the factory MOQ and unit price range covered in "${topic}"?`,
-      answer: `Custom production batches across these craft formats (${styleList}) typically start at ${moqP} pcs per artwork design (from $0.19/pc on buttons/clips to $${lowP}+/pc at 2,000+ pcs on heavy die-struck and 3D cast formats). Exact ex-works USD pricing depends on custom dimensions, metal thickness, and plating finish.`
+      answer: `Custom production batches across these craft formats (${styleList}) typically start at ${moqP} pcs per artwork design (200 pcs for challenge coins/badges/cufflinks, 300 pcs core pins/medals/keychains, 500 pcs trolley coins/high-volume accessories—starting from $0.24/pc to $${lowP}+/pc at 2,000+ pcs). Exact ex-works USD pricing depends on custom dimensions, metal thickness, and plating finish.`
     },
     {
       question: 'What do custom stamping dies and 3D casting molds cost, and how does 3-year storage work?',
@@ -61,7 +61,7 @@ function buildDefaultGuideFaqs(g: any, relProds: any[]): { question: string; ans
     },
     {
       question: 'How fast can I receive a digital artwork proof before opening custom tooling?',
-      answer: 'Upload your vector (.AI, .EPS, .PDF, .SVG) or sketch via /contact or WhatsApp (+86 187 5012 6315). Our Zhongshan artwork team returns a scaled 1:1 Pantone color and die-line proof completely free within 12 hours prior to production.'
+      answer: 'Upload your vector (.AI, .EPS, .PDF, .SVG) or sketch via /contact or WhatsApp (+86 187 5012 6315). Our Zhongshan artwork team returns a scaled 1:1 Pantone color and die-line proof completely free within 24 hours prior to production.'
     },
     {
       question: 'What electroplating finishes and specialty color effects are available?',
@@ -69,7 +69,7 @@ function buildDefaultGuideFaqs(g: any, relProds: any[]): { question: string; ans
     },
     {
       question: 'Can I request a paid pre-production physical sample before bulk mass production?',
-      answer: 'Yes. Physical sample strikes ship within 7–10 business days via DHL/FedEx express once custom tooling is engraved, allowing race directors, uniform officers, and brands to inspect color fidelity, weight, and attachment hardware before approving full batch finishing.'
+      answer: 'Yes. Physical sample strikes ship within 7–12 business days via DHL/FedEx express once custom tooling is engraved, allowing race directors, uniform officers, and brands to inspect color fidelity, weight, and attachment hardware before approving full batch finishing.'
     },
     {
       question: `How are attachments and hardware configured for these custom styles (${styleList})?`,
@@ -79,7 +79,7 @@ function buildDefaultGuideFaqs(g: any, relProds: any[]): { question: string; ans
     },
     {
       question: 'What retail and gift packaging upgrades are manufactured in-house?',
-      answer: 'Standard items ship individually polybagged at $0.00 extra cost. Optional retail upgrades include 400gsm matte or foil-stamped backing cards (+$0.17–$0.55/pc), crystal-clear non-PVC acrylic coin capsules (+$0.24–$0.68/pc), and hinged velvet clamshell gift boxes (+$1.35–$2.80/pc).'
+      answer: 'Standard items ship individually polybagged at $0.00 extra cost. Optional retail upgrades include 400gsm matte or foil-stamped backing cards (+$0.24–$0.32/pc, MOQ 500), crystal-clear non-PVC acrylic coin capsules (+$0.33–$0.44/pc, MOQ 500), and hinged velvet clamshell gift boxes (+$1.63–$2.19/pc, MOQ 200).'
     },
     {
       question: 'Do MedalPinSupply alloys, enamels, and electroplatings meet US CPSIA and EU REACH standards?',
@@ -87,7 +87,7 @@ function buildDefaultGuideFaqs(g: any, relProds: any[]): { question: string; ans
     },
     {
       question: 'What are standard bulk production lead times and DDP international air shipping speeds?',
-      answer: 'Bulk production runs 7–12 business days for stamped pins and coins and 10–15 business days for 3D die-cast medals or badges. Turnkey DDP air courier delivers door-to-door in 5–7 business days directly from Guangdong.'
+      answer: 'Bulk production runs 12–18 business days for stamped pins, trolley tokens, and standard keychains and 18–25 business days for 3D die-cast medals, coins, or curved badges (after 7–12 day sample approval). Turnkey DDP air courier delivers door-to-door in 5–8 business days directly from Guangdong.'
     }
   ];
 }
@@ -111,8 +111,8 @@ const firstProdLoc = firstProd ? localizeProduct(firstProd.data, currentLang) : 
 const firstProdMaterial = firstProdLoc?.material || firstProd?.data?.material || (currentLang === 'en' ? 'Zamak #3 zinc alloy, C26000 brass, or iron' : 'Zamak #3 / Brass / Iron');
 const execTakeawayAnswer =
   currentLang === 'en'
-    ? `(1) Factory Pricing & MOQ: Custom wholesale runs start at ${firstProd ? `${firstProd.data.moqNum} pcs ($${firstProd.data.tier2000}–$${firstProd.data.tier100}/pc EXW)` : '50–300 pcs ($0.19–$2.95/pc EXW)'} with free 12-hour 1:1 Pantone vector proofs. (2) Direct Factory Tooling & Alloy Spec: Fabricated in ${firstProdMaterial} (${firstProd ? firstProd.data.toolingFee : '2D dies $80–$100; 3D molds $150–$200'}) with free 3-year die archiving. (3) Turnaround & Compliance: Pre-production samples ship in ${firstProd ? firstProd.data.sampleTime : '7–10 days'}, bulk runs complete in 7–15 business days, certified to US CPSIA (<90 ppm Pb), Prop 65, and EU REACH / EN71-3.`
-    : `(1) ${t('pdp.pricingTitle')}: MOQ ${firstProd ? firstProd.data.moqNum : 100} ${t('unit.pcs')} ($${firstProd ? firstProd.data.tier2000 : '0.58'}–$${firstProd ? firstProd.data.tier100 : '2.35'}/${t('unit.pc')} EXW) · ${microHooks.freeLogoProof}. (2) ${t('geo.metricTooling')}: ${t('geo.metricToolingVal')} · ${firstProdMaterial}. (3) ${t('geo.metricSafety')}: ${t('geo.metricSafetyVal')} · ${t('footer.trust4Sub')}.`;
+    ? `(1) Factory Pricing & MOQ: Custom wholesale runs start at ${firstProd ? `${firstProd.data.moqNum} pcs ($${firstProd.data.tier2000}–$${firstProd.data.tier100}/pc EXW)` : '200–500 pcs ($0.24–$9.32/pc EXW)'} with free 24-hour 1:1 Pantone vector proofs. (2) Direct Factory Tooling & Alloy Spec: Fabricated in ${firstProdMaterial} (${firstProd ? firstProd.data.toolingFee : '2D dies $80–$100; 3D molds $150–$200'}) with free 3-year die archiving. (3) Turnaround & Compliance: Pre-production samples ship in ${firstProd ? firstProd.data.sampleTime : '7–12 days'}, bulk runs complete in ${firstProd ? firstProd.data.leadTime : '12–25 business days'}, certified to US CPSIA (<90 ppm Pb), Prop 65, and EU REACH / EN71-3.`
+    : `(1) ${t('pdp.pricingTitle')}: MOQ ${firstProd ? firstProd.data.moqNum : 300} ${t('unit.pcs')} ($${firstProd ? firstProd.data.tier2000 : '0.86'}–$${firstProd ? firstProd.data.tier100 : '1.15'}/${t('unit.pc')} EXW) · ${microHooks.freeLogoProof}. (2) ${t('geo.metricTooling')}: ${t('geo.metricToolingVal')} · ${firstProdMaterial}. (3) ${t('geo.metricSafety')}: ${t('geo.metricSafetyVal')} · ${t('footer.trust4Sub')}.`;
 
 const articleSchema = {
   '@context': 'https://schema.org',

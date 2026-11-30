@@ -18,9 +18,9 @@ relatedSkus: ["MPS-100","MPS-101","MPS-102","MPS-018","MPS-007","MPS-019","MPS-0
 
 <p><strong>Direct Answer:</strong> Three-magnet neodymium backing bars hold heavy hotel and airline uniform name plates securely without fabric pinholes, alongside beveled solid brass plates and reusable paper-insert window frames.</p>
 
-<p>Wholesale buyers access factory-direct pricing from <strong>$1.30 to $3.10/pc</strong> on custom options like <a href="/products/magnetic-metal-name-plates">Custom Magnetic Brushed Metal Employee Name Plates</a>. Every custom production run includes complimentary 12-hour vector proofs.</p>
+<p>Wholesale buyers access factory-direct pricing from <strong>$1.63 to $2.19/pc</strong> on custom options like <a href="/products/magnetic-metal-name-plates">Custom Magnetic Brushed Metal Employee Name Plates</a>. Every custom production run includes complimentary 24-hour vector proofs.</p>
 
-<p>At our Zhongshan Xiaolan metalworking foundry, production begins with 1:1 Pantone die-line layouts before steel cutting starts. Pre-production samples ship in 7–10 Days so procurement teams confirm weight and finish luster early.</p>
+<p>At our Zhongshan Xiaolan metalworking foundry, production begins with 1:1 Pantone die-line layouts before steel cutting starts. Pre-production samples ship in 7–10 business days so procurement teams confirm weight and finish luster early.</p>
 
 <p>When teams evaluate crafts across <a href="/collections/police-badges-insignia">Police, Security & Military Insignia</a> and <a href="/collections/custom-enamel-pins">Custom Enamel & Lapel Pins</a>, subtle shifts in alloy thickness and plating adhesion affect land-cost efficiency.</p>
 
@@ -47,7 +47,7 @@ relatedSkus: ["MPS-100","MPS-101","MPS-102","MPS-018","MPS-007","MPS-019","MPS-0
         <th>Base Alloy &amp; Craft</th>
         <th>Standard Size &amp; Weight</th>
         <th>MOQ &amp; Custom Tooling</th>
-        <th>Wholesale Tier (MOQ / 500 / 2k+ pcs)</th>
+        <th>Wholesale Tier (MOQ / Mid / 2k+ pcs)</th>
       </tr>
     </thead>
     <tbody>
@@ -55,43 +55,43 @@ relatedSkus: ["MPS-100","MPS-101","MPS-102","MPS-018","MPS-007","MPS-019","MPS-0
         <td><a href="/products/magnetic-metal-name-plates"><strong>Custom Magnetic Brushed Metal Employee Name Plates</strong></a></td>
         <td>Brushed Aluminum / Brass / 304SS<br/><small>Laser Etched or UV Printed Staff Name + 3-Magnet Bar</small></td>
         <td>75×25×1.2mm · 20g</td>
-        <td>50 pcs<br/><small>$80 One-Time 2D Setup Die</small></td>
-        <td>$3.10 / $1.90 / <strong>$1.30</strong></td>
+        <td>200 pcs<br/><small>$80 One-Time 2D Setup Die</small></td>
+        <td>$2.19 / $1.90 / <strong>$1.63</strong></td>
       </tr>
       <tr>
         <td><a href="/products/reusable-window-name-badges"><strong>Custom Window-Slot Reusable Metal Name Badges</strong></a></td>
         <td>Die-Cast Zinc / Stamped Brass<br/><small>Recessed Clear Window Frame for Replaceable Names</small></td>
         <td>75×32×2.5mm · 28g</td>
-        <td>50 pcs<br/><small>$90 One-Time 2D Stamping Die</small></td>
-        <td>$3.45 / $2.15 / <strong>$1.45</strong></td>
+        <td>200 pcs<br/><small>$90 One-Time 2D Stamping Die</small></td>
+        <td>$2.47 / $2.15 / <strong>$1.85</strong></td>
       </tr>
       <tr>
         <td><a href="/products/executive-engraved-name-bars"><strong>Custom Gold/Silver Executive Engraved Name Bars</strong></a></td>
         <td>1.6mm Heavy Beveled Brass<br/><small>Beveled Diamond-Cut Rim + Deep Engraved Name/Title</small></td>
         <td>70×20×1.6mm · 24g</td>
-        <td>50 pcs<br/><small>$90 One-Time 2D Stamping Die</small></td>
-        <td>$3.70 / $2.30 / <strong>$1.60</strong></td>
+        <td>200 pcs<br/><small>$90 One-Time 2D Stamping Die</small></td>
+        <td>$2.65 / $2.30 / <strong>$1.98</strong></td>
       </tr>
       <tr>
         <td><a href="/products/magnetic-back-lapel-pins"><strong>Custom Magnetic-Back Lapel Pins (No-Hole Clothing Safe)</strong></a></td>
         <td>Stamped Iron / Brass + NdFeB Magnet<br/><small>Hard/Soft Enamel + Dual-Magnet Clothing-Safe Clasp</small></td>
         <td>25×20×1.5mm · 14g</td>
         <td>300 pcs<br/><small>$90 One-Time 2D Stamping Die</small></td>
-        <td>$2.65 / $1.55 / <strong>$1.05</strong></td>
+        <td>$1.78 / $1.55 / <strong>$1.33</strong></td>
       </tr>
       <tr>
         <td><a href="/products/silk-screen-printed-metal-pins"><strong>Custom Silk-Screen Printed Metal Lapel Pins</strong></a></td>
         <td>Stamped Brass / Stainless Steel<br/><small>Spot Pantone Silk-Screen Printing + Clear Lacquer</small></td>
         <td>28×20×1.2mm · 7g</td>
         <td>300 pcs<br/><small>$90 One-Time 2D Stamping Die</small></td>
-        <td>$1.50 / $0.84 / <strong>$0.54</strong></td>
+        <td>$0.97 / $0.84 / <strong>$0.72</strong></td>
       </tr>
       <tr>
         <td><a href="/products/years-of-service-award-pins"><strong>Custom Corporate Years-of-Service Award Pins</strong></a></td>
         <td>Solid Die-Struck Brass + Zirconia<br/><small>Flush Hard Enamel + Hand-Set Genuine/CZ Stone</small></td>
         <td>22×18×1.6mm · 8g</td>
         <td>300 pcs<br/><small>$90 One-Time 2D Stamping Die</small></td>
-        <td>$2.05 / $1.20 / <strong>$0.78</strong></td>
+        <td>$1.38 / $1.20 / <strong>$1.03</strong></td>
       </tr>
     </tbody>
   </table>
@@ -150,7 +150,7 @@ relatedSkus: ["MPS-100","MPS-101","MPS-102","MPS-018","MPS-007","MPS-019","MPS-0
     <tbody>
       <tr>
         <td><strong>1. Digital Vector Proof</strong> (Magnetic vs Pin-Back Metal Name Plates)</td>
-        <td>12–24 Hours Free Turnaround</td>
+        <td>Within 24 Hours Free Turnaround</td>
         <td>Pantone Solid Coated PMS callouts &amp; dimensions locked</td>
         <td><strong>$0.00</strong> (Unlimited pre-mold edits)</td>
       </tr>
@@ -162,13 +162,13 @@ relatedSkus: ["MPS-100","MPS-101","MPS-102","MPS-018","MPS-007","MPS-019","MPS-0
       </tr>
       <tr>
         <td><strong>3. Physical Pre-Prod Sample</strong></td>
-        <td>7–10 Days</td>
+        <td>7–10 Business Days</td>
         <td>Enamel match, plating luster &amp; attachment pull verification</td>
         <td>Buyer-paid custom mold/sample fee</td>
       </tr>
       <tr>
         <td><strong>4. Mass Production &amp; Packaging</strong></td>
-        <td>7–15 Business Days Bulk</td>
+        <td>15–18 Business Days Bulk</td>
         <td>US CPSIA (&lt;90 ppm Pb), CA Prop 65, EU REACH / EN 1811</td>
         <td>Polybag $0.00 · Card/Capsule/Velvet Opt.</td>
       </tr>
@@ -176,7 +176,7 @@ relatedSkus: ["MPS-100","MPS-101","MPS-102","MPS-018","MPS-007","MPS-019","MPS-0
         <td><strong>5. Related Custom Styles</strong></td>
         <td><a href="/products/enamel-printed-dog-tags">Custom Soft Enamel & Printed Epoxy Dog Tags</a>, <a href="/products/custom-hard-enamel-lapel-pins">Custom Hard Enamel Lapel Pins (Cloisonne Finish)</a></td>
         <td>24" Ball Chain + Split Ring Option / Shiny Gold / Silver / Black Nickel</td>
-        <td>From $0.78 – $2.05/pc</td>
+        <td>From $0.99 – $1.38/pc</td>
       </tr>
     </tbody>
   </table>
@@ -212,7 +212,7 @@ relatedSkus: ["MPS-100","MPS-101","MPS-102","MPS-018","MPS-007","MPS-019","MPS-0
 </ul>
 
 <div class="sourcing-cta-box">
-  <h3>Request Your Free 12-Hour Artwork Proof &amp; Factory Quote (Magnetic vs Pin-Back Metal Name Plates)</h3>
+  <h3>Request Your Free 24-hour Artwork Proof &amp; Factory Quote (Magnetic vs Pin-Back Metal Name Plates)</h3>
   <p>Send your artwork and target quantity to our Zhongshan desk. Compare <a href="/products/magnetic-metal-name-plates">Custom Magnetic Brushed Metal Employee Name Plates</a>, <a href="/products/reusable-window-name-badges">Custom Window-Slot Reusable Metal Name Badges</a>, and <a href="/products/executive-engraved-name-bars">Custom Gold/Silver Executive Engraved Name Bars</a> with itemized one-time die pricing and DDP estimates.</p>
   <a href="/contact" data-rfq-sku="Custom Magnetic Brushed Metal Employee Name Plates, Custom Window-Slot Reusable Metal Name Badges" data-rfq-qty="500" class="btn btn-primary">Request Wholesale Quote &amp; Proof →</a>
 </div>

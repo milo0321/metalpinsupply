@@ -18,9 +18,9 @@ relatedSkus: ["MPS-105","MPS-106","MPS-107","MPS-108","MPS-109","MPS-110","MPS-1
 
 <p><strong>Direct Answer:</strong> Corporate and university menswear sets pair cloisonne hard enamel cufflinks on swivel bullet-back toggles with 55mm alligator or slide tie bars, engraved money clips, and two-piece velvet gift boxes.</p>
 
-<p>Wholesale buyers access factory-direct pricing from <strong>$2.40 to $4.95/pc</strong> on custom options like <a href="/products/custom-hard-enamel-cufflinks">Custom Hard Enamel Brass Cufflinks (Pair)</a>. Every custom production run includes complimentary 12-hour vector proofs.</p>
+<p>Wholesale buyers access factory-direct pricing from <strong>$2.80 to $3.74/pc</strong> on custom options like <a href="/products/custom-hard-enamel-cufflinks">Custom Hard Enamel Brass Cufflinks (Pair)</a>. Every custom production run includes complimentary 24-hour vector proofs.</p>
 
-<p>At our Zhongshan Xiaolan metalworking foundry, production begins with 1:1 Pantone die-line layouts before steel cutting starts. Pre-production samples ship in 7–10 Days so procurement teams confirm weight and finish luster early.</p>
+<p>At our Zhongshan Xiaolan metalworking foundry, production begins with 1:1 Pantone die-line layouts before steel cutting starts. Pre-production samples ship in 7–10 business days so procurement teams confirm weight and finish luster early.</p>
 
 <p>When teams evaluate crafts across <a href="/collections/executive-cufflinks-tie-bars">Executive Cufflinks & Belt Buckles</a> and <a href="/collections/patches-pvc-packaging">Custom Patches, PVC & Packaging</a>, subtle shifts in alloy thickness and plating adhesion affect land-cost efficiency.</p>
 
@@ -47,7 +47,7 @@ relatedSkus: ["MPS-105","MPS-106","MPS-107","MPS-108","MPS-109","MPS-110","MPS-1
         <th>Base Alloy &amp; Craft</th>
         <th>Standard Size &amp; Weight</th>
         <th>MOQ &amp; Custom Tooling</th>
-        <th>Wholesale Tier (MOQ / 500 / 2k+ pcs)</th>
+        <th>Wholesale Tier (MOQ / Mid / 2k+ pcs)</th>
       </tr>
     </thead>
     <tbody>
@@ -55,43 +55,43 @@ relatedSkus: ["MPS-105","MPS-106","MPS-107","MPS-108","MPS-109","MPS-110","MPS-1
         <td><a href="/products/custom-hard-enamel-cufflinks"><strong>Custom Hard Enamel Brass Cufflinks (Pair)</strong></a></td>
         <td>Solid Brass + Swivel Toggle<br/><small>Flush Polished Cloisonne Hard Enamel + Bullet Back</small></td>
         <td>18×18×2.0mm · 18g/pair</td>
-        <td>50 pcs<br/><small>$100 One-Time 2D Stamping Die</small></td>
-        <td>$4.95 / $3.25 / <strong>$2.40</strong></td>
+        <td>200 pcs<br/><small>$100 One-Time 2D Stamping Die</small></td>
+        <td>$3.74 / $3.25 / <strong>$2.80</strong></td>
       </tr>
       <tr>
         <td><a href="/products/3d-die-cast-logo-cufflinks"><strong>Custom 3D Die-Cast Sculpted Logo Cufflinks (Pair)</strong></a></td>
         <td>Zinc Alloy / Brass<br/><small>3D Relief Custom Shape Cufflinks + Swivel Toggle</small></td>
         <td>20×16×3.0mm · 20g/pair</td>
-        <td>50 pcs<br/><small>$150 One-Time 3D Mold</small></td>
-        <td>$5.30 / $3.50 / <strong>$2.60</strong></td>
+        <td>200 pcs<br/><small>$150 One-Time 3D Mold</small></td>
+        <td>$4.03 / $3.50 / <strong>$3.01</strong></td>
       </tr>
       <tr>
         <td><a href="/products/laser-engraved-silver-cufflinks"><strong>Custom Laser-Engraved Minimalist Silver Cufflinks</strong></a></td>
         <td>304 Stainless / Solid Brass<br/><small>Precision 50W Fiber Laser Crest on Mirror/Brushed Face</small></td>
         <td>18×18×2.2mm · 19g/pair</td>
-        <td>50 pcs<br/><small>$90 One-Time 2D Stamping Die</small></td>
-        <td>$4.40 / $2.85 / <strong>$2.05</strong></td>
+        <td>200 pcs<br/><small>$90 One-Time 2D Stamping Die</small></td>
+        <td>$3.28 / $2.85 / <strong>$2.45</strong></td>
       </tr>
       <tr>
         <td><a href="/products/printed-epoxy-corporate-cufflinks"><strong>Custom Printed Epoxy-Dome Corporate Cufflinks</strong></a></td>
         <td>Brass Base + Optical Dome<br/><small>CMYK Full-Color Crest Printed Under Clear Glass Dome</small></td>
         <td>Ø18×2.5mm · 16g/pair</td>
-        <td>50 pcs<br/><small>$90 One-Time 2D Stamping Die</small></td>
-        <td>$4.05 / $2.60 / <strong>$1.85</strong></td>
+        <td>200 pcs<br/><small>$90 One-Time 2D Stamping Die</small></td>
+        <td>$2.99 / $2.60 / <strong>$2.24</strong></td>
       </tr>
       <tr>
         <td><a href="/products/cufflink-tie-bar-gift-sets"><strong>Custom Cufflink & Tie Bar Executive Gift Box Sets</strong></a></td>
         <td>Solid Brass + Velvet Gift Box<br/><small>Matched Cufflink Pair + 55mm Tie Bar in Velvet Box</small></td>
         <td>18mm Cufflinks + 55mm Bar · 115g/set</td>
-        <td>50 pcs<br/><small>$90 One-Time 2D Stamping Die</small></td>
-        <td>$10.05 / $7.05 / <strong>$5.40</strong></td>
+        <td>200 pcs<br/><small>$90 One-Time 2D Stamping Die</small></td>
+        <td>$8.11 / $7.05 / <strong>$6.06</strong></td>
       </tr>
       <tr>
         <td><a href="/products/alligator-clip-brass-tie-bars"><strong>Custom Alligator-Clip Brass Tie Bars with Emblem</strong></a></td>
         <td>Solid Brass + Spring Clip<br/><small>55mm/60mm Brass Clip + Soldered Hard Enamel Crest</small></td>
         <td>55×6.0×2.0mm · 14g</td>
-        <td>50 pcs<br/><small>$90 One-Time 2D Stamping Die</small></td>
-        <td>$2.90 / $1.80 / <strong>$1.25</strong></td>
+        <td>200 pcs<br/><small>$90 One-Time 2D Stamping Die</small></td>
+        <td>$2.07 / $1.80 / <strong>$1.55</strong></td>
       </tr>
     </tbody>
   </table>
@@ -150,7 +150,7 @@ relatedSkus: ["MPS-105","MPS-106","MPS-107","MPS-108","MPS-109","MPS-110","MPS-1
     <tbody>
       <tr>
         <td><strong>1. Digital Vector Proof</strong> (Custom Cufflinks, Tie Bars & Executive Gift Sets)</td>
-        <td>12–24 Hours Free Turnaround</td>
+        <td>Within 24 Hours Free Turnaround</td>
         <td>Pantone Solid Coated PMS callouts &amp; dimensions locked</td>
         <td><strong>$0.00</strong> (Unlimited pre-mold edits)</td>
       </tr>
@@ -162,13 +162,13 @@ relatedSkus: ["MPS-105","MPS-106","MPS-107","MPS-108","MPS-109","MPS-110","MPS-1
       </tr>
       <tr>
         <td><strong>3. Physical Pre-Prod Sample</strong></td>
-        <td>7–10 Days</td>
+        <td>7–10 Business Days</td>
         <td>Enamel match, plating luster &amp; attachment pull verification</td>
         <td>Buyer-paid custom mold/sample fee</td>
       </tr>
       <tr>
         <td><strong>4. Mass Production &amp; Packaging</strong></td>
-        <td>7–15 Business Days Bulk</td>
+        <td>15–18 Business Days Bulk</td>
         <td>US CPSIA (&lt;90 ppm Pb), CA Prop 65, EU REACH / EN 1811</td>
         <td>Polybag $0.00 · Card/Capsule/Velvet Opt.</td>
       </tr>
@@ -176,7 +176,7 @@ relatedSkus: ["MPS-105","MPS-106","MPS-107","MPS-108","MPS-109","MPS-110","MPS-1
         <td><strong>5. Related Custom Styles</strong></td>
         <td><a href="/products/velvet-presentation-boxes">Custom Velvet Presentation Boxes (Medals, Coins & Cufflinks)</a>, <a href="/products/acrylic-coin-capsules-stands">Clear Acrylic Challenge Coin Capsules & Display Stands</a></td>
         <td>Custom Die-Cut Tray for Coin/Medal/Cufflinks / Crystal Clear Transparent</td>
-        <td>From $0.24 – $2.80/pc</td>
+        <td>From $0.33 – $2.19/pc</td>
       </tr>
     </tbody>
   </table>
@@ -212,7 +212,7 @@ relatedSkus: ["MPS-105","MPS-106","MPS-107","MPS-108","MPS-109","MPS-110","MPS-1
 </ul>
 
 <div class="sourcing-cta-box">
-  <h3>Request Your Free 12-Hour Artwork Proof &amp; Factory Quote (Custom Cufflinks, Tie Bars & Executive Gift Sets)</h3>
+  <h3>Request Your Free 24-hour Artwork Proof &amp; Factory Quote (Custom Cufflinks, Tie Bars & Executive Gift Sets)</h3>
   <p>Send your artwork and target quantity to our Zhongshan desk. Compare <a href="/products/custom-hard-enamel-cufflinks">Custom Hard Enamel Brass Cufflinks (Pair)</a>, <a href="/products/3d-die-cast-logo-cufflinks">Custom 3D Die-Cast Sculpted Logo Cufflinks (Pair)</a>, and <a href="/products/laser-engraved-silver-cufflinks">Custom Laser-Engraved Minimalist Silver Cufflinks</a> with itemized one-time die pricing and DDP estimates.</p>
   <a href="/contact" data-rfq-sku="Custom Hard Enamel Brass Cufflinks (Pair), Custom 3D Die-Cast Sculpted Logo Cufflinks (Pair)" data-rfq-qty="500" class="btn btn-primary">Request Wholesale Quote &amp; Proof →</a>
 </div>

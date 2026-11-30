@@ -18,9 +18,9 @@ relatedSkus: ["MPS-114","MPS-115","MPS-116","MPS-117","MPS-118","MPS-049","MPS-0
 
 <p><strong>Direct Answer:</strong> Heavyweight 4×3-inch 165g Zamak #3 western rodeo and biker club belt buckles feature reinforced rear structural ribs, 1.5–1.75-inch leather strap loops, cubic zirconia stones, and opener lips.</p>
 
-<p>Wholesale buyers access factory-direct pricing from <strong>$4.30 to $8.45/pc</strong> on custom options like <a href="/products/western-rodeo-trophy-belt-buckles">Custom 3D Western & Rodeo Trophy Belt Buckles</a>. Every custom production run includes complimentary 12-hour vector proofs.</p>
+<p>Wholesale buyers access factory-direct pricing from <strong>$4.95 to $6.61/pc</strong> on custom options like <a href="/products/western-rodeo-trophy-belt-buckles">Custom 3D Western & Rodeo Trophy Belt Buckles</a>. Every custom production run includes complimentary 24-hour vector proofs.</p>
 
-<p>At our Zhongshan Xiaolan metalworking foundry, production begins with 1:1 Pantone die-line layouts before steel cutting starts. Pre-production samples ship in 7–10 Days so procurement teams confirm weight and finish luster early.</p>
+<p>At our Zhongshan Xiaolan metalworking foundry, production begins with 1:1 Pantone die-line layouts before steel cutting starts. Pre-production samples ship in 10–12 business days so procurement teams confirm weight and finish luster early.</p>
 
 <p>When teams evaluate crafts across <a href="/collections/executive-cufflinks-tie-bars">Executive Cufflinks & Belt Buckles</a> and <a href="/collections/police-badges-insignia">Police, Security & Military Insignia</a>, subtle shifts in alloy thickness and plating adhesion affect land-cost efficiency.</p>
 
@@ -47,7 +47,7 @@ relatedSkus: ["MPS-114","MPS-115","MPS-116","MPS-117","MPS-118","MPS-049","MPS-0
         <th>Base Alloy &amp; Craft</th>
         <th>Standard Size &amp; Weight</th>
         <th>MOQ &amp; Custom Tooling</th>
-        <th>Wholesale Tier (MOQ / 500 / 2k+ pcs)</th>
+        <th>Wholesale Tier (MOQ / Mid / 2k+ pcs)</th>
       </tr>
     </thead>
     <tbody>
@@ -55,43 +55,43 @@ relatedSkus: ["MPS-114","MPS-115","MPS-116","MPS-117","MPS-118","MPS-049","MPS-0
         <td><a href="/products/western-rodeo-trophy-belt-buckles"><strong>Custom 3D Western & Rodeo Trophy Belt Buckles</strong></a></td>
         <td>Heavy Zamak #3 Zinc Alloy<br/><small>Oversized 4"×3" 3D Sculpted Buckle + Rope Edge + Stones</small></td>
         <td>102×76×12mm · 165g</td>
-        <td>50 pcs<br/><small>$200 One-Time Heavy 3D Mold</small></td>
-        <td>$8.45 / $5.75 / <strong>$4.30</strong></td>
+        <td>200 pcs<br/><small>$200 One-Time Heavy 3D Mold</small></td>
+        <td>$6.61 / $5.75 / <strong>$4.95</strong></td>
       </tr>
       <tr>
         <td><a href="/products/biker-club-heavy-belt-buckles"><strong>Custom Biker & Motorcycle Club Heavy Belt Buckles</strong></a></td>
         <td>Heavy Zinc Alloy / Pewter<br/><small>Deep 3D Skull/Crest Cast + Hand-Antiqued Soft Enamel</small></td>
         <td>95×68×10mm · 152g</td>
-        <td>50 pcs<br/><small>$185 One-Time 3D Mold</small></td>
-        <td>$8.05 / $5.50 / <strong>$4.10</strong></td>
+        <td>200 pcs<br/><small>$185 One-Time 3D Mold</small></td>
+        <td>$6.33 / $5.50 / <strong>$4.73</strong></td>
       </tr>
       <tr>
         <td><a href="/products/military-unit-enamel-belt-buckles"><strong>Custom Military & Police Unit Enamel Belt Buckles</strong></a></td>
         <td>Heavy Zinc Alloy / Brass<br/><small>Rectangular/Oval Framed Buckle + Cloisonne Crest</small></td>
         <td>88×60×9.0mm · 135g</td>
-        <td>50 pcs<br/><small>$180 One-Time 3D Mold</small></td>
-        <td>$7.60 / $5.20 / <strong>$3.85</strong></td>
+        <td>200 pcs<br/><small>$180 One-Time 3D Mold</small></td>
+        <td>$5.98 / $5.20 / <strong>$4.47</strong></td>
       </tr>
       <tr>
         <td><a href="/products/bottle-opener-metal-belt-buckles"><strong>Custom Bottle-Opener Utility Metal Belt Buckles</strong></a></td>
         <td>Reinforced 5.5mm Zinc Alloy<br/><small>Heavy 3D Buckle with Reinforced Rear Cap Pry Lip</small></td>
         <td>92×62×11mm · 148g</td>
-        <td>50 pcs<br/><small>$185 One-Time 3D Mold</small></td>
-        <td>$8.20 / $5.60 / <strong>$4.20</strong></td>
+        <td>200 pcs<br/><small>$185 One-Time 3D Mold</small></td>
+        <td>$6.44 / $5.60 / <strong>$4.82</strong></td>
       </tr>
       <tr>
         <td><a href="/products/streetwear-enamel-belt-buckles"><strong>Custom Fashion & Streetwear Enamel Belt Buckles</strong></a></td>
         <td>Zamak #3 Zinc Alloy<br/><small>Minimalist Plaque or Cut-Out Logo for 1.5" Fashion Belts</small></td>
         <td>78×48×7.5mm · 112g</td>
-        <td>50 pcs<br/><small>$150 One-Time 3D Mold</small></td>
-        <td>$7.15 / $4.90 / <strong>$3.60</strong></td>
+        <td>200 pcs<br/><small>$150 One-Time 3D Mold</small></td>
+        <td>$5.64 / $4.90 / <strong>$4.21</strong></td>
       </tr>
       <tr>
         <td><a href="/products/antique-bronze-commemorative-coins"><strong>Custom Antique Bronze & Copper Commemorative Coins</strong></a></td>
         <td>Brass / High-Density Zinc<br/><small>Deep 3D Relief Sculpting + Hand-Brushed Patina</small></td>
         <td>Ø44.5×3.5mm (1.75") · 48g</td>
-        <td>50 pcs<br/><small>$150 One-Time 3D Mold</small></td>
-        <td>$3.70 / $2.35 / <strong>$1.70</strong></td>
+        <td>200 pcs<br/><small>$150 One-Time 3D Mold</small></td>
+        <td>$2.70 / $2.35 / <strong>$2.02</strong></td>
       </tr>
     </tbody>
   </table>
@@ -150,7 +150,7 @@ relatedSkus: ["MPS-114","MPS-115","MPS-116","MPS-117","MPS-118","MPS-049","MPS-0
     <tbody>
       <tr>
         <td><strong>1. Digital Vector Proof</strong> (3D Western Rodeo & Club Belt Buckles)</td>
-        <td>12–24 Hours Free Turnaround</td>
+        <td>Within 24 Hours Free Turnaround</td>
         <td>Pantone Solid Coated PMS callouts &amp; dimensions locked</td>
         <td><strong>$0.00</strong> (Unlimited pre-mold edits)</td>
       </tr>
@@ -162,13 +162,13 @@ relatedSkus: ["MPS-114","MPS-115","MPS-116","MPS-117","MPS-118","MPS-049","MPS-0
       </tr>
       <tr>
         <td><strong>3. Physical Pre-Prod Sample</strong></td>
-        <td>7–10 Days</td>
+        <td>10–12 Business Days</td>
         <td>Enamel match, plating luster &amp; attachment pull verification</td>
         <td>Buyer-paid custom mold/sample fee</td>
       </tr>
       <tr>
         <td><strong>4. Mass Production &amp; Packaging</strong></td>
-        <td>7–15 Business Days Bulk</td>
+        <td>20–25 Business Days Bulk</td>
         <td>US CPSIA (&lt;90 ppm Pb), CA Prop 65, EU REACH / EN 1811</td>
         <td>Polybag $0.00 · Card/Capsule/Velvet Opt.</td>
       </tr>
@@ -176,7 +176,7 @@ relatedSkus: ["MPS-114","MPS-115","MPS-116","MPS-117","MPS-118","MPS-049","MPS-0
         <td><strong>5. Related Custom Styles</strong></td>
         <td><a href="/products/custom-brass-logo-money-clips">Custom Brass & Stainless Steel Logo Money Clips</a>, <a href="/products/3d-curved-police-security-badges">Custom 3D Curved Shield Police & Security Badges</a></td>
         <td>Individual Polybag / Velvet Pouch Opt. / 18K Gold / Rhodium Silver / Two-Tone</td>
-        <td>From $3.70 – $3.40/pc</td>
+        <td>From $1.85 – $5.52/pc</td>
       </tr>
     </tbody>
   </table>
@@ -212,7 +212,7 @@ relatedSkus: ["MPS-114","MPS-115","MPS-116","MPS-117","MPS-118","MPS-049","MPS-0
 </ul>
 
 <div class="sourcing-cta-box">
-  <h3>Request Your Free 12-Hour Artwork Proof &amp; Factory Quote (3D Western Rodeo & Club Belt Buckles)</h3>
+  <h3>Request Your Free 24-hour Artwork Proof &amp; Factory Quote (3D Western Rodeo & Club Belt Buckles)</h3>
   <p>Send your artwork and target quantity to our Zhongshan desk. Compare <a href="/products/western-rodeo-trophy-belt-buckles">Custom 3D Western & Rodeo Trophy Belt Buckles</a>, <a href="/products/biker-club-heavy-belt-buckles">Custom Biker & Motorcycle Club Heavy Belt Buckles</a>, and <a href="/products/military-unit-enamel-belt-buckles">Custom Military & Police Unit Enamel Belt Buckles</a> with itemized one-time die pricing and DDP estimates.</p>
   <a href="/contact" data-rfq-sku="Custom 3D Western & Rodeo Trophy Belt Buckles, Custom Biker & Motorcycle Club Heavy Belt Buckles" data-rfq-qty="500" class="btn btn-primary">Request Wholesale Quote &amp; Proof →</a>
 </div>

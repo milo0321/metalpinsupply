@@ -18,9 +18,9 @@ relatedSkus: ["MPS-035","MPS-038","MPS-041","MPS-044","MPS-045","MPS-147","MPS-1
 
 <p><strong>Direct Answer:</strong> Heirloom solid C26000 brass academic medallions and military commendation medals stamp with sharp 0.15mm seals, pairing with striped grosgrain pin-bar drape ribbons and hinged velvet award cases.</p>
 
-<p>Wholesale buyers access factory-direct pricing from <strong>$2.45 to $5.00/pc</strong> on custom options like <a href="/products/die-struck-brass-academic-medals">Custom Die-Struck Brass Academic & Graduation Medals</a>. Every custom production run includes complimentary 12-hour vector proofs.</p>
+<p>Wholesale buyers access factory-direct pricing from <strong>$2.88 to $3.85/pc</strong> on custom options like <a href="/products/die-struck-brass-academic-medals">Custom Die-Struck Brass Academic & Graduation Medals</a>. Every custom production run includes complimentary 24-hour vector proofs.</p>
 
-<p>At our Zhongshan Xiaolan metalworking foundry, production begins with 1:1 Pantone die-line layouts before steel cutting starts. Pre-production samples ship in 7–10 Days so procurement teams confirm weight and finish luster early.</p>
+<p>At our Zhongshan Xiaolan metalworking foundry, production begins with 1:1 Pantone die-line layouts before steel cutting starts. Pre-production samples ship in 7–10 business days so procurement teams confirm weight and finish luster early.</p>
 
 <p>When teams evaluate crafts across <a href="/collections/custom-medals">Custom Race Medals & Medallions</a>, <a href="/collections/police-badges-insignia">Police, Security & Military Insignia</a>, and <a href="/collections/patches-pvc-packaging">Custom Patches, PVC & Packaging</a>, subtle shifts in alloy thickness and plating adhesion affect land-cost efficiency.</p>
 
@@ -47,7 +47,7 @@ relatedSkus: ["MPS-035","MPS-038","MPS-041","MPS-044","MPS-045","MPS-147","MPS-1
         <th>Base Alloy &amp; Craft</th>
         <th>Standard Size &amp; Weight</th>
         <th>MOQ &amp; Custom Tooling</th>
-        <th>Wholesale Tier (MOQ / 500 / 2k+ pcs)</th>
+        <th>Wholesale Tier (MOQ / Mid / 2k+ pcs)</th>
       </tr>
     </thead>
     <tbody>
@@ -56,42 +56,42 @@ relatedSkus: ["MPS-035","MPS-038","MPS-041","MPS-044","MPS-045","MPS-147","MPS-1
         <td>Solid C26000 Brass<br/><small>Hydraulic High-Tonnage 2D/3D Coin Stamping</small></td>
         <td>Ø57×3.2mm (2.25") · 78g</td>
         <td>300 pcs<br/><small>$150 One-Time 3D Mold</small></td>
-        <td>$5.00 / $3.35 / <strong>$2.45</strong></td>
+        <td>$3.85 / $3.35 / <strong>$2.88</strong></td>
       </tr>
       <tr>
         <td><a href="/products/military-drape-ribbon-medals"><strong>Custom Military & Veteran Drape Ribbon Medals</strong></a></td>
         <td>Die-Struck Solid Brass<br/><small>Two-Sided Coin Strike + Top Pin-Bar Drape Ribbon</small></td>
         <td>Ø45×3.2mm (1.75") · 52g</td>
         <td>300 pcs<br/><small>$150 One-Time 3D Mold</small></td>
-        <td>$4.55 / $3.00 / <strong>$2.15</strong></td>
+        <td>$3.45 / $3.00 / <strong>$2.58</strong></td>
       </tr>
       <tr>
         <td><a href="/products/dual-plated-luxury-medallions"><strong>Custom Dual-Plated Two-Tone Luxury Medallions</strong></a></td>
         <td>Heavy Zinc Alloy / Brass<br/><small>Hand-Masked Dual Electroplating (Gold + Black/Silver)</small></td>
         <td>Ø80×4.0mm (3.15") · 128g</td>
         <td>300 pcs<br/><small>$180 One-Time 3D Mold</small></td>
-        <td>$4.70 / $3.10 / <strong>$2.25</strong></td>
+        <td>$3.57 / $3.10 / <strong>$2.67</strong></td>
       </tr>
       <tr>
         <td><a href="/products/custom-sublimated-medal-ribbons"><strong>Custom Full-Color Dye-Sublimated Medal Ribbons</strong></a></td>
         <td>100% High-Density Polyester Satin<br/><small>Double-Sided Edge-to-Edge CMYK Sublimation</small></td>
         <td>25mm / 38mm × 850mm · 18g</td>
-        <td>300 pcs<br/><small>$80 One-Time 2D Setup Die</small></td>
-        <td>$0.94 / $0.55 / <strong>$0.35</strong></td>
+        <td>500 pcs<br/><small>$80 One-Time 2D Setup Die</small></td>
+        <td>$0.63 / $0.55 / <strong>$0.47</strong></td>
       </tr>
       <tr>
         <td><a href="/products/military-3d-brass-challenge-coins"><strong>Custom Military 3D Die-Struck Brass Challenge Coins</strong></a></td>
         <td>Solid C26000 Brass<br/><small>High-Pressure Double-Sided 3D Brass Stamping</small></td>
         <td>Ø44.5×3.2mm (1.75") · 42g</td>
-        <td>50 pcs<br/><small>$165 One-Time 3D Mold</small></td>
-        <td>$4.50 / $2.85 / <strong>$2.10</strong></td>
+        <td>200 pcs<br/><small>$165 One-Time 3D Mold</small></td>
+        <td>$3.28 / $2.85 / <strong>$2.45</strong></td>
       </tr>
       <tr>
         <td><a href="/products/velvet-presentation-boxes"><strong>Custom Velvet Presentation Boxes (Medals, Coins & Cufflinks)</strong></a></td>
         <td>Flocked Velvet + EVA Foam Core<br/><small>Hinged Velvet Gift Box + Die-Cut Tray + Foil Logo</small></td>
         <td>90×90×30mm · 85g</td>
-        <td>100 pcs<br/><small>$80 One-Time 2D Setup Die</small></td>
-        <td>$2.80 / $1.90 / <strong>$1.35</strong></td>
+        <td>200 pcs<br/><small>$80 One-Time 2D Setup Die</small></td>
+        <td>$2.19 / $1.90 / <strong>$1.63</strong></td>
       </tr>
     </tbody>
   </table>
@@ -122,7 +122,7 @@ relatedSkus: ["MPS-035","MPS-038","MPS-041","MPS-044","MPS-045","MPS-147","MPS-1
 
 <p><strong>Why match specific crafts instead of defaulting to one base alloy?</strong></p>
 
-<p>Sharing one base 3D mold across 5K, 10K, and Half-Marathon finishes with ribbon swaps frequently lowers unit tooling cost below zero above 1,000 total pieces. Inspecting physical strikes across textures ensures balanced pocket heft and clean visual borders before full production stamping starts.</p>
+<p>Sharing one base 3D mold across 5K, 10K, and Half-Marathon finishes with ribbon swaps frequently spreads the single $150–$200 3D mold charge cleanly across every medal with $0.00 repeat-order tooling for 3 years. Inspecting physical strikes across textures ensures balanced pocket heft and clean visual borders before full production stamping starts.</p>
 
 <figure class="article-figure">
   <img src="/images/insights/academic-graduation-medallions-and-military-drape-ribbon-medals-guide-fig2.webp" alt="Three-panel custom manufacturing comparison featuring Custom Leatherette & Wooden Deluxe Award Cases, Custom Corporate Years-of-Service Award Pins, and Custom 3D Die-Cast Marathon Finisher Medals" width="1170" height="305" loading="lazy" />
@@ -150,7 +150,7 @@ relatedSkus: ["MPS-035","MPS-038","MPS-041","MPS-044","MPS-045","MPS-147","MPS-1
     <tbody>
       <tr>
         <td><strong>1. Digital Vector Proof</strong> (Academic Brass & Military Drape Medals)</td>
-        <td>12–24 Hours Free Turnaround</td>
+        <td>Within 24 Hours Free Turnaround</td>
         <td>Pantone Solid Coated PMS callouts &amp; dimensions locked</td>
         <td><strong>$0.00</strong> (Unlimited pre-mold edits)</td>
       </tr>
@@ -162,13 +162,13 @@ relatedSkus: ["MPS-035","MPS-038","MPS-041","MPS-044","MPS-045","MPS-147","MPS-1
       </tr>
       <tr>
         <td><strong>3. Physical Pre-Prod Sample</strong></td>
-        <td>7–10 Days</td>
+        <td>7–10 Business Days</td>
         <td>Enamel match, plating luster &amp; attachment pull verification</td>
         <td>Buyer-paid custom mold/sample fee</td>
       </tr>
       <tr>
         <td><strong>4. Mass Production &amp; Packaging</strong></td>
-        <td>7–15 Business Days Bulk</td>
+        <td>18–22 Business Days Bulk</td>
         <td>US CPSIA (&lt;90 ppm Pb), CA Prop 65, EU REACH / EN 1811</td>
         <td>Polybag $0.00 · Card/Capsule/Velvet Opt.</td>
       </tr>
@@ -176,7 +176,7 @@ relatedSkus: ["MPS-035","MPS-038","MPS-041","MPS-044","MPS-045","MPS-147","MPS-1
         <td><strong>5. Related Custom Styles</strong></td>
         <td><a href="/products/custom-triathlon-cycling-medals">Custom Triathlon & Cycling Heavyweight Medals</a>, <a href="/products/gold-silver-bronze-award-medals">Custom Gold Silver Bronze Antique Award Medals</a></td>
         <td>38×900mm Heavy Sublimated Ribbon / 1st Gold / 2nd Silver / 3rd Bronze</td>
-        <td>From $1.35 – $5.60/pc</td>
+        <td>From $1.68 – $4.31/pc</td>
       </tr>
     </tbody>
   </table>
@@ -212,7 +212,7 @@ relatedSkus: ["MPS-035","MPS-038","MPS-041","MPS-044","MPS-045","MPS-147","MPS-1
 </ul>
 
 <div class="sourcing-cta-box">
-  <h3>Request Your Free 12-Hour Artwork Proof &amp; Factory Quote (Academic Brass & Military Drape Medals)</h3>
+  <h3>Request Your Free 24-hour Artwork Proof &amp; Factory Quote (Academic Brass & Military Drape Medals)</h3>
   <p>Send your artwork and target quantity to our Zhongshan desk. Compare <a href="/products/die-struck-brass-academic-medals">Custom Die-Struck Brass Academic & Graduation Medals</a>, <a href="/products/military-drape-ribbon-medals">Custom Military & Veteran Drape Ribbon Medals</a>, and <a href="/products/dual-plated-luxury-medallions">Custom Dual-Plated Two-Tone Luxury Medallions</a> with itemized one-time die pricing and DDP estimates.</p>
   <a href="/contact" data-rfq-sku="Custom Die-Struck Brass Academic & Graduation Medals, Custom Military & Veteran Drape Ribbon Medals" data-rfq-qty="500" class="btn btn-primary">Request Wholesale Quote &amp; Proof →</a>
 </div>

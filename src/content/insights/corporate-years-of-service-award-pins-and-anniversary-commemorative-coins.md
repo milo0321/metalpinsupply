@@ -18,9 +18,9 @@ relatedSkus: ["MPS-019","MPS-055","MPS-058","MPS-105","MPS-109","MPS-112","MPS-1
 
 <p><strong>Direct Answer:</strong> Corporate HR teams run cost-efficient 5, 10, 15, and 25-year tenure award programs by sharing one master die across progressive silver/18K gold electroplatings and swappable cubic zirconia accents.</p>
 
-<p>Wholesale buyers access factory-direct pricing from <strong>$0.78 to $2.05/pc</strong> on custom options like <a href="/products/years-of-service-award-pins">Custom Corporate Years-of-Service Award Pins</a>. Every custom production run includes complimentary 12-hour vector proofs.</p>
+<p>Wholesale buyers access factory-direct pricing from <strong>$1.03 to $1.38/pc</strong> on custom options like <a href="/products/years-of-service-award-pins">Custom Corporate Years-of-Service Award Pins</a>. Every custom production run includes complimentary 24-hour vector proofs.</p>
 
-<p>At our Zhongshan Xiaolan metalworking foundry, production begins with 1:1 Pantone die-line layouts before steel cutting starts. Pre-production samples ship in 7–10 Days so procurement teams confirm weight and finish luster early.</p>
+<p>At our Zhongshan Xiaolan metalworking foundry, production begins with 1:1 Pantone die-line layouts before steel cutting starts. Pre-production samples ship in 7–10 business days so procurement teams confirm weight and finish luster early.</p>
 
 <p>When teams evaluate crafts across <a href="/collections/custom-enamel-pins">Custom Enamel & Lapel Pins</a>, <a href="/collections/custom-challenge-coins">Custom Challenge Coins</a>, and <a href="/collections/executive-cufflinks-tie-bars">Executive Cufflinks & Belt Buckles</a>, subtle shifts in alloy thickness and plating adhesion affect land-cost efficiency.</p>
 
@@ -47,7 +47,7 @@ relatedSkus: ["MPS-019","MPS-055","MPS-058","MPS-105","MPS-109","MPS-112","MPS-1
         <th>Base Alloy &amp; Craft</th>
         <th>Standard Size &amp; Weight</th>
         <th>MOQ &amp; Custom Tooling</th>
-        <th>Wholesale Tier (MOQ / 500 / 2k+ pcs)</th>
+        <th>Wholesale Tier (MOQ / Mid / 2k+ pcs)</th>
       </tr>
     </thead>
     <tbody>
@@ -56,42 +56,42 @@ relatedSkus: ["MPS-019","MPS-055","MPS-058","MPS-105","MPS-109","MPS-112","MPS-1
         <td>Solid Die-Struck Brass + Zirconia<br/><small>Flush Hard Enamel + Hand-Set Genuine/CZ Stone</small></td>
         <td>22×18×1.6mm · 8g</td>
         <td>300 pcs<br/><small>$90 One-Time 2D Stamping Die</small></td>
-        <td>$2.05 / $1.20 / <strong>$0.78</strong></td>
+        <td>$1.38 / $1.20 / <strong>$1.03</strong></td>
       </tr>
       <tr>
         <td><a href="/products/corporate-anniversary-coins"><strong>Custom Corporate Milestone & Anniversary Coins</strong></a></td>
         <td>Solid Brass / Zinc Alloy<br/><small>Mirror-Proof Dual Finish + Hard Enamel + Velvet Box</small></td>
         <td>Ø44.5×3.5mm (1.75") · 46g</td>
-        <td>50 pcs<br/><small>$165 One-Time 3D Mold</small></td>
-        <td>$5.60 / $3.65 / <strong>$2.65</strong></td>
+        <td>200 pcs<br/><small>$165 One-Time 3D Mold</small></td>
+        <td>$4.20 / $3.65 / <strong>$3.14</strong></td>
       </tr>
       <tr>
         <td><a href="/products/24k-gold-plated-proof-coins"><strong>Custom 24K Gold-Plated Proof Collector Coins</strong></a></td>
         <td>Solid Mint Brass<br/><small>Real 24K Gold Flash Plating + Frosted Relief + Capsule</small></td>
         <td>Ø40×3.0mm (1.57") · 36g</td>
-        <td>50 pcs<br/><small>$180 One-Time 3D Mold</small></td>
-        <td>$7.00 / $4.80 / <strong>$3.65</strong></td>
+        <td>200 pcs<br/><small>$180 One-Time 3D Mold</small></td>
+        <td>$5.52 / $4.80 / <strong>$4.13</strong></td>
       </tr>
       <tr>
         <td><a href="/products/custom-hard-enamel-cufflinks"><strong>Custom Hard Enamel Brass Cufflinks (Pair)</strong></a></td>
         <td>Solid Brass + Swivel Toggle<br/><small>Flush Polished Cloisonne Hard Enamel + Bullet Back</small></td>
         <td>18×18×2.0mm · 18g/pair</td>
-        <td>50 pcs<br/><small>$100 One-Time 2D Stamping Die</small></td>
-        <td>$4.95 / $3.25 / <strong>$2.40</strong></td>
+        <td>200 pcs<br/><small>$100 One-Time 2D Stamping Die</small></td>
+        <td>$3.74 / $3.25 / <strong>$2.80</strong></td>
       </tr>
       <tr>
         <td><a href="/products/cufflink-tie-bar-gift-sets"><strong>Custom Cufflink & Tie Bar Executive Gift Box Sets</strong></a></td>
         <td>Solid Brass + Velvet Gift Box<br/><small>Matched Cufflink Pair + 55mm Tie Bar in Velvet Box</small></td>
         <td>18mm Cufflinks + 55mm Bar · 115g/set</td>
-        <td>50 pcs<br/><small>$90 One-Time 2D Stamping Die</small></td>
-        <td>$10.05 / $7.05 / <strong>$5.40</strong></td>
+        <td>200 pcs<br/><small>$90 One-Time 2D Stamping Die</small></td>
+        <td>$8.11 / $7.05 / <strong>$6.06</strong></td>
       </tr>
       <tr>
         <td><a href="/products/die-struck-crest-tie-tacks"><strong>Custom Die-Struck Crest Tie Tacks with Chain</strong></a></td>
         <td>Solid Brass / Iron<br/><small>18mm Crest Emblem + Clutch Pin & Shirt-Button Chain</small></td>
         <td>Ø18×1.5mm · 9g</td>
-        <td>300 pcs<br/><small>$90 One-Time 2D Stamping Die</small></td>
-        <td>$2.30 / $1.35 / <strong>$0.94</strong></td>
+        <td>200 pcs<br/><small>$90 One-Time 2D Stamping Die</small></td>
+        <td>$1.55 / $1.35 / <strong>$1.16</strong></td>
       </tr>
     </tbody>
   </table>
@@ -150,7 +150,7 @@ relatedSkus: ["MPS-019","MPS-055","MPS-058","MPS-105","MPS-109","MPS-112","MPS-1
     <tbody>
       <tr>
         <td><strong>1. Digital Vector Proof</strong> (Corporate Service Award Pins & Milestone Coins)</td>
-        <td>12–24 Hours Free Turnaround</td>
+        <td>Within 24 Hours Free Turnaround</td>
         <td>Pantone Solid Coated PMS callouts &amp; dimensions locked</td>
         <td><strong>$0.00</strong> (Unlimited pre-mold edits)</td>
       </tr>
@@ -162,13 +162,13 @@ relatedSkus: ["MPS-019","MPS-055","MPS-058","MPS-105","MPS-109","MPS-112","MPS-1
       </tr>
       <tr>
         <td><strong>3. Physical Pre-Prod Sample</strong></td>
-        <td>7–10 Days</td>
+        <td>7–10 Business Days</td>
         <td>Enamel match, plating luster &amp; attachment pull verification</td>
         <td>Buyer-paid custom mold/sample fee</td>
       </tr>
       <tr>
         <td><strong>4. Mass Production &amp; Packaging</strong></td>
-        <td>7–15 Business Days Bulk</td>
+        <td>15–18 Business Days Bulk</td>
         <td>US CPSIA (&lt;90 ppm Pb), CA Prop 65, EU REACH / EN 1811</td>
         <td>Polybag $0.00 · Card/Capsule/Velvet Opt.</td>
       </tr>
@@ -176,7 +176,7 @@ relatedSkus: ["MPS-019","MPS-055","MPS-058","MPS-105","MPS-109","MPS-112","MPS-1
         <td><strong>5. Related Custom Styles</strong></td>
         <td><a href="/products/3d-pewter-lapel-pins">Custom 3D Spin-Cast Pewter Lapel Pins</a>, <a href="/products/custom-glitter-enamel-pins">Custom Glitter Enamel Lapel Pins</a></td>
         <td>Dual Clutch Pins / Safety Catch / Shiny Gold / Rose Gold / Black Nickel</td>
-        <td>From $0.70 – $3.00/pc</td>
+        <td>From $0.90 – $2.07/pc</td>
       </tr>
     </tbody>
   </table>
@@ -212,7 +212,7 @@ relatedSkus: ["MPS-019","MPS-055","MPS-058","MPS-105","MPS-109","MPS-112","MPS-1
 </ul>
 
 <div class="sourcing-cta-box">
-  <h3>Request Your Free 12-Hour Artwork Proof &amp; Factory Quote (Corporate Service Award Pins & Milestone Coins)</h3>
+  <h3>Request Your Free 24-hour Artwork Proof &amp; Factory Quote (Corporate Service Award Pins & Milestone Coins)</h3>
   <p>Send your artwork and target quantity to our Zhongshan desk. Compare <a href="/products/years-of-service-award-pins">Custom Corporate Years-of-Service Award Pins</a>, <a href="/products/corporate-anniversary-coins">Custom Corporate Milestone & Anniversary Coins</a>, and <a href="/products/24k-gold-plated-proof-coins">Custom 24K Gold-Plated Proof Collector Coins</a> with itemized one-time die pricing and DDP estimates.</p>
   <a href="/contact" data-rfq-sku="Custom Corporate Years-of-Service Award Pins, Custom Corporate Milestone & Anniversary Coins" data-rfq-qty="500" class="btn btn-primary">Request Wholesale Quote &amp; Proof →</a>
 </div>

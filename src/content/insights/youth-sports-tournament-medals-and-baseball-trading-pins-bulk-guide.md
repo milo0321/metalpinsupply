@@ -5,9 +5,9 @@ publishDate: "2026-10-20"
 updatedDate: "2026-11-30"
 author: "MedalPinSupply Engineering Team"
 category: "Medals & Sports Events"
-summary: "Optimize league budgets with $0.82–$1.85 tournament medals and oversized 1.75 to 2-inch glitter or spinner baseball trading pins in 8–12 days."
+summary: "Optimize league budgets with $1.38–$1.84/pc tournament medals and oversized 1.75 to 2-inch glitter or spinner baseball trading pins in 15–18 days."
 metaTitle: "Youth Sports Medals & Baseball Trading Pins (MOQ 300)"
-metaDescription: "Optimize league budgets with $0.82–$1.85 tournament medals and oversized 1.75 to 2-inch glitter or spinner baseball trading pins in 8–12 days."
+metaDescription: "Optimize league budgets with $1.38–$1.84/pc tournament medals and oversized 1.75 to 2-inch glitter or spinner baseball trading pins in 15–18 days."
 featuredImage: "/images/insights/youth-sports-tournament-medals-and-baseball-trading-pins-bulk-guide-hero.webp"
 readTime: "10 min read"
 tags: ["Baseball Trading Pins","Youth Medals","Tournaments","Sports Leagues"]
@@ -16,11 +16,11 @@ relatedSkus: ["MPS-037","MPS-034","MPS-020","MPS-010","MPS-012","MPS-014","MPS-0
 
 <h2 id="engineering-overview-14">1. Engineering Overview: Youth Sports Medals & Baseball Trading Pins</h2>
 
-<p><strong>Direct Answer:</strong> Youth leagues stretch seasonal budgets by combining $0.82–$1.85 tournament medallions with oversized 1.75–2.0-inch glitter, slider, and spinner baseball trading pins delivered in 8–12 business days.</p>
+<p><strong>Direct Answer:</strong> Youth leagues stretch seasonal budgets by combining $1.38–$1.84/pc tournament medallions with oversized 1.75–2.0-inch glitter, slider, and spinner baseball trading pins produced in 15–18 business days bulk (300 pcs MOQ).</p>
 
-<p>Wholesale buyers access factory-direct pricing from <strong>$1.15 to $2.60/pc</strong> on custom options like <a href="/products/youth-sports-tournament-medals">Custom Youth Soccer, Baseball & Basketball Medals</a>. Every custom production run includes complimentary 12-hour vector proofs.</p>
+<p>Wholesale buyers access factory-direct pricing from <strong>$1.38 to $1.84/pc</strong> on custom options like <a href="/products/youth-sports-tournament-medals">Custom Youth Soccer, Baseball & Basketball Medals</a>. Every custom production run includes complimentary 24-hour vector proofs.</p>
 
-<p>At our Zhongshan Xiaolan metalworking foundry, production begins with 1:1 Pantone die-line layouts before steel cutting starts. Pre-production samples ship in 7–10 Days so procurement teams confirm weight and finish luster early.</p>
+<p>At our Zhongshan Xiaolan metalworking foundry, production begins with 1:1 Pantone die-line layouts before steel cutting starts. Pre-production samples ship in 7–10 business days so procurement teams confirm weight and finish luster early.</p>
 
 <p>When teams evaluate crafts across <a href="/collections/custom-medals">Custom Race Medals & Medallions</a> and <a href="/collections/custom-enamel-pins">Custom Enamel & Lapel Pins</a>, subtle shifts in alloy thickness and plating adhesion affect land-cost efficiency.</p>
 
@@ -47,7 +47,7 @@ relatedSkus: ["MPS-037","MPS-034","MPS-020","MPS-010","MPS-012","MPS-014","MPS-0
         <th>Base Alloy &amp; Craft</th>
         <th>Standard Size &amp; Weight</th>
         <th>MOQ &amp; Custom Tooling</th>
-        <th>Wholesale Tier (MOQ / 500 / 2k+ pcs)</th>
+        <th>Wholesale Tier (MOQ / Mid / 2k+ pcs)</th>
       </tr>
     </thead>
     <tbody>
@@ -56,42 +56,42 @@ relatedSkus: ["MPS-037","MPS-034","MPS-020","MPS-010","MPS-012","MPS-014","MPS-0
         <td>Die-Cast Zinc Alloy<br/><small>High-Volume 2"–2.5" Tournament Soft Enamel</small></td>
         <td>Ø55×2.8mm (2.2") · 54g</td>
         <td>300 pcs<br/><small>$150 One-Time 3D Mold</small></td>
-        <td>$2.60 / $1.60 / <strong>$1.15</strong></td>
+        <td>$1.84 / $1.60 / <strong>$1.38</strong></td>
       </tr>
       <tr>
         <td><a href="/products/gold-silver-bronze-award-medals"><strong>Custom Gold Silver Bronze Antique Award Medals</strong></a></td>
         <td>Die-Cast Zinc Alloy<br/><small>Shared Mold 1st/2nd/3rd Place Plating Split</small></td>
         <td>Ø65×3.0mm (2.5") · 68g</td>
         <td>300 pcs<br/><small>$150 One-Time 3D Mold</small></td>
-        <td>$3.00 / $1.95 / <strong>$1.35</strong></td>
+        <td>$2.24 / $1.95 / <strong>$1.68</strong></td>
       </tr>
       <tr>
         <td><a href="/products/custom-baseball-trading-pins"><strong>Custom Baseball & Youth Sports Trading Pins</strong></a></td>
         <td>Die-Struck Iron / Zinc Alloy<br/><small>Oversized Soft Enamel + Glitter / Spinner / Dangle</small></td>
         <td>45×40×1.8mm · 22g</td>
         <td>300 pcs<br/><small>$100 One-Time 2D Stamping Die</small></td>
-        <td>$2.45 / $1.40 / <strong>$0.96</strong></td>
+        <td>$1.61 / $1.40 / <strong>$1.20</strong></td>
       </tr>
       <tr>
         <td><a href="/products/custom-glitter-enamel-pins"><strong>Custom Glitter Enamel Lapel Pins</strong></a></td>
         <td>Die-Struck Iron / Zinc Alloy<br/><small>Recessed Soft Enamel Infused with Metallic Glitter</small></td>
         <td>35×35×1.6mm · 13g</td>
         <td>300 pcs<br/><small>$90 One-Time 2D Stamping Die</small></td>
-        <td>$1.80 / $1.05 / <strong>$0.70</strong></td>
+        <td>$1.21 / $1.05 / <strong>$0.90</strong></td>
       </tr>
       <tr>
         <td><a href="/products/custom-spinner-enamel-pins"><strong>Custom Spinner Interactive Enamel Pins</strong></a></td>
         <td>2-Layer Zinc Alloy + Brass Rivet<br/><small>360° Riveted Spinning Center Wheel + Enamel</small></td>
         <td>45×45×3.5mm · 28g</td>
         <td>300 pcs<br/><small>$180 One-Time 3D Mold</small></td>
-        <td>$3.50 / $2.15 / <strong>$1.50</strong></td>
+        <td>$2.47 / $2.15 / <strong>$1.85</strong></td>
       </tr>
       <tr>
         <td><a href="/products/hinged-dangle-enamel-pins"><strong>Custom Hinged & Dangle Chain Enamel Pins</strong></a></td>
         <td>Zinc Alloy / Brass + Jump Rings<br/><small>2-Part Hinged Window or Suspended Dangle Charm</small></td>
         <td>42×35×2.5mm · 21g</td>
         <td>300 pcs<br/><small>$180 One-Time 3D Mold</small></td>
-        <td>$3.35 / $2.05 / <strong>$1.40</strong></td>
+        <td>$2.36 / $2.05 / <strong>$1.76</strong></td>
       </tr>
     </tbody>
   </table>
@@ -122,7 +122,7 @@ relatedSkus: ["MPS-037","MPS-034","MPS-020","MPS-010","MPS-012","MPS-014","MPS-0
 
 <p><strong>Why match specific crafts instead of defaulting to one base alloy?</strong></p>
 
-<p>Sharing one base 3D mold across 5K, 10K, and Half-Marathon finishes with ribbon swaps frequently lowers unit tooling cost below zero above 1,000 total pieces. Inspecting physical strikes across textures ensures balanced pocket heft and clean visual borders before full production stamping starts.</p>
+<p>Sharing one base 3D mold across 5K, 10K, and Half-Marathon finishes with ribbon swaps frequently spreads the single $150–$200 3D mold charge cleanly across every medal with $0.00 repeat-order tooling for 3 years. Inspecting physical strikes across textures ensures balanced pocket heft and clean visual borders before full production stamping starts.</p>
 
 <figure class="article-figure">
   <img src="/images/insights/youth-sports-tournament-medals-and-baseball-trading-pins-bulk-guide-fig2.webp" alt="Three-panel custom manufacturing comparison featuring Custom Martial Arts, Karate & Jiu-Jitsu Medals, Custom Sports Championship & Tournament Rings, and Custom 3D Die-Cast Marathon Finisher Medals" width="1170" height="305" loading="lazy" />
@@ -150,7 +150,7 @@ relatedSkus: ["MPS-037","MPS-034","MPS-020","MPS-010","MPS-012","MPS-014","MPS-0
     <tbody>
       <tr>
         <td><strong>1. Digital Vector Proof</strong> (Youth Sports Medals & Baseball Trading Pins)</td>
-        <td>12–24 Hours Free Turnaround</td>
+        <td>Within 24 Hours Free Turnaround</td>
         <td>Pantone Solid Coated PMS callouts &amp; dimensions locked</td>
         <td><strong>$0.00</strong> (Unlimited pre-mold edits)</td>
       </tr>
@@ -162,13 +162,13 @@ relatedSkus: ["MPS-037","MPS-034","MPS-020","MPS-010","MPS-012","MPS-014","MPS-0
       </tr>
       <tr>
         <td><strong>3. Physical Pre-Prod Sample</strong></td>
-        <td>7–10 Days</td>
+        <td>7–10 Business Days</td>
         <td>Enamel match, plating luster &amp; attachment pull verification</td>
         <td>Buyer-paid custom mold/sample fee</td>
       </tr>
       <tr>
         <td><strong>4. Mass Production &amp; Packaging</strong></td>
-        <td>7–15 Business Days Bulk</td>
+        <td>18–22 Business Days Bulk</td>
         <td>US CPSIA (&lt;90 ppm Pb), CA Prop 65, EU REACH / EN 1811</td>
         <td>Polybag $0.00 · Card/Capsule/Velvet Opt.</td>
       </tr>
@@ -176,7 +176,7 @@ relatedSkus: ["MPS-037","MPS-034","MPS-020","MPS-010","MPS-012","MPS-014","MPS-0
         <td><strong>5. Related Custom Styles</strong></td>
         <td><a href="/products/custom-triathlon-cycling-medals">Custom Triathlon & Cycling Heavyweight Medals</a>, <a href="/products/custom-hard-enamel-lapel-pins">Custom Hard Enamel Lapel Pins (Cloisonne Finish)</a></td>
         <td>38×900mm Heavy Sublimated Ribbon / Shiny Gold / Silver / Black Nickel</td>
-        <td>From $0.78 – $5.60/pc</td>
+        <td>From $0.99 – $4.31/pc</td>
       </tr>
     </tbody>
   </table>
@@ -212,7 +212,7 @@ relatedSkus: ["MPS-037","MPS-034","MPS-020","MPS-010","MPS-012","MPS-014","MPS-0
 </ul>
 
 <div class="sourcing-cta-box">
-  <h3>Request Your Free 12-Hour Artwork Proof &amp; Factory Quote (Youth Sports Medals & Baseball Trading Pins)</h3>
+  <h3>Request Your Free 24-hour Artwork Proof &amp; Factory Quote (Youth Sports Medals & Baseball Trading Pins)</h3>
   <p>Send your artwork and target quantity to our Zhongshan desk. Compare <a href="/products/youth-sports-tournament-medals">Custom Youth Soccer, Baseball & Basketball Medals</a>, <a href="/products/gold-silver-bronze-award-medals">Custom Gold Silver Bronze Antique Award Medals</a>, and <a href="/products/custom-baseball-trading-pins">Custom Baseball & Youth Sports Trading Pins</a> with itemized one-time die pricing and DDP estimates.</p>
   <a href="/contact" data-rfq-sku="Custom Youth Soccer, Baseball & Basketball Medals, Custom Gold Silver Bronze Antique Award Medals" data-rfq-qty="500" class="btn btn-primary">Request Wholesale Quote &amp; Proof →</a>
 </div>

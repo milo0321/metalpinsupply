@@ -18,9 +18,9 @@ relatedSkus: ["MPS-141","MPS-142","MPS-143","MPS-144","MPS-145","MPS-146","MPS-0
 
 <p><strong>Direct Answer:</strong> Uniform and outdoor brands select 50%–100% merrowed embroidery for textured twill crests, high-density woven threads for crisp sub-2mm typography, and waterproof 3D soft PVC morale patches with Velcro backs.</p>
 
-<p>Wholesale buyers access factory-direct pricing from <strong>$0.65 to $1.80/pc</strong> on custom options like <a href="/products/custom-embroidered-patches">Custom Embroidered Uniform & Club Patches</a>. Every custom production run includes complimentary 12-hour vector proofs.</p>
+<p>Wholesale buyers access factory-direct pricing from <strong>$0.86 to $1.15/pc</strong> on custom options like <a href="/products/custom-embroidered-patches">Custom Embroidered Uniform & Club Patches</a>. Every custom production run includes complimentary 24-hour vector proofs.</p>
 
-<p>At our Zhongshan Xiaolan metalworking foundry, production begins with 1:1 Pantone die-line layouts before steel cutting starts. Pre-production samples ship in 7–10 Days so procurement teams confirm weight and finish luster early.</p>
+<p>At our Zhongshan Xiaolan metalworking foundry, production begins with 1:1 Pantone die-line layouts before steel cutting starts. Pre-production samples ship in 7–10 business days so procurement teams confirm weight and finish luster early.</p>
 
 <p>When teams evaluate crafts across <a href="/collections/patches-pvc-packaging">Custom Patches, PVC & Packaging</a> and <a href="/collections/police-badges-insignia">Police, Security & Military Insignia</a>, subtle shifts in alloy thickness and plating adhesion affect land-cost efficiency.</p>
 
@@ -47,7 +47,7 @@ relatedSkus: ["MPS-141","MPS-142","MPS-143","MPS-144","MPS-145","MPS-146","MPS-0
         <th>Base Alloy &amp; Craft</th>
         <th>Standard Size &amp; Weight</th>
         <th>MOQ &amp; Custom Tooling</th>
-        <th>Wholesale Tier (MOQ / 500 / 2k+ pcs)</th>
+        <th>Wholesale Tier (MOQ / Mid / 2k+ pcs)</th>
       </tr>
     </thead>
     <tbody>
@@ -55,43 +55,43 @@ relatedSkus: ["MPS-141","MPS-142","MPS-143","MPS-144","MPS-145","MPS-146","MPS-0
         <td><a href="/products/custom-embroidered-patches"><strong>Custom Embroidered Uniform & Club Patches</strong></a></td>
         <td>Heavy Twill + Rayon Thread<br/><small>50%–100% Embroidery + Merrowed or Laser-Cut Edge</small></td>
         <td>75×75×2.0mm (3.0") · 8g</td>
-        <td>100 pcs<br/><small>$80 One-Time 2D Setup Die</small></td>
-        <td>$1.80 / $1.00 / <strong>$0.65</strong></td>
+        <td>300 pcs<br/><small>$80 One-Time 2D Setup Die</small></td>
+        <td>$1.15 / $1.00 / <strong>$0.86</strong></td>
       </tr>
       <tr>
         <td><a href="/products/bullion-wire-crest-patches"><strong>Custom Gold/Silver Bullion Wire Military & Blazer Patches</strong></a></td>
         <td>Wool Felt + Metallic Bullion Wire<br/><small>Hand-Stitched Coiled Gold/Silver Metallic Wire Crest</small></td>
         <td>85×75×4.0mm · 22g</td>
-        <td>50 pcs<br/><small>$90 One-Time 2D Stamping Die</small></td>
-        <td>$7.00 / $4.80 / <strong>$3.65</strong></td>
+        <td>200 pcs<br/><small>$90 One-Time 2D Stamping Die</small></td>
+        <td>$5.52 / $4.80 / <strong>$4.13</strong></td>
       </tr>
       <tr>
         <td><a href="/products/custom-woven-logo-patches"><strong>Custom Woven High-Detail Logo Patches</strong></a></td>
         <td>High-Density 100D Polyester Yarn<br/><small>Fine Flat Woven Threads for Tiny Text & Gradients</small></td>
         <td>75×50×1.0mm · 5g</td>
-        <td>100 pcs<br/><small>$80 One-Time 2D Setup Die</small></td>
-        <td>$1.60 / $0.88 / <strong>$0.57</strong></td>
+        <td>300 pcs<br/><small>$80 One-Time 2D Setup Die</small></td>
+        <td>$1.01 / $0.88 / <strong>$0.76</strong></td>
       </tr>
       <tr>
         <td><a href="/products/3d-soft-pvc-keychains"><strong>Custom 3D Soft PVC Rubber Keychains</strong></a></td>
         <td>Eco Non-Phthalate Soft PVC<br/><small>Multi-Layer 2D/3D Micro-Injection PVC Molding</small></td>
         <td>50×40×4.5mm · 16g</td>
-        <td>200 pcs<br/><small>$150 One-Time 3D Mold</small></td>
-        <td>$1.50 / $0.78 / <strong>$0.49</strong></td>
+        <td>500 pcs<br/><small>$150 One-Time 3D Mold</small></td>
+        <td>$0.90 / $0.78 / <strong>$0.67</strong></td>
       </tr>
       <tr>
         <td><a href="/products/soft-pvc-morale-patches-pins"><strong>Custom Soft PVC Lapel Pins & Tactical Morale Patches</strong></a></td>
         <td>Waterproof Eco Soft PVC<br/><small>Flexible 3D Molded Tactical Patch w/ Sewing Channel</small></td>
         <td>80×50×3.5mm · 14g</td>
-        <td>300 pcs<br/><small>$150 One-Time 3D Mold</small></td>
-        <td>$1.70 / $0.92 / <strong>$0.59</strong></td>
+        <td>500 pcs<br/><small>$150 One-Time 3D Mold</small></td>
+        <td>$1.06 / $0.92 / <strong>$0.79</strong></td>
       </tr>
       <tr>
         <td><a href="/products/soft-pvc-coasters-luggage-tags"><strong>Custom Soft PVC Promotional Coasters & Luggage Tags</strong></a></td>
         <td>Heavy Non-Phthalate Soft PVC<br/><small>3D Molded Bar Coasters (90mm) or Strap Luggage Tags</small></td>
         <td>Ø90×4.0mm / 105×65mm · 42g</td>
-        <td>200 pcs<br/><small>$150 One-Time 3D Mold</small></td>
-        <td>$2.10 / $1.25 / <strong>$0.84</strong></td>
+        <td>300 pcs<br/><small>$150 One-Time 3D Mold</small></td>
+        <td>$1.44 / $1.25 / <strong>$1.08</strong></td>
       </tr>
     </tbody>
   </table>
@@ -150,7 +150,7 @@ relatedSkus: ["MPS-141","MPS-142","MPS-143","MPS-144","MPS-145","MPS-146","MPS-0
     <tbody>
       <tr>
         <td><strong>1. Digital Vector Proof</strong> (Embroidered vs Woven & Soft PVC Patches)</td>
-        <td>12–24 Hours Free Turnaround</td>
+        <td>Within 24 Hours Free Turnaround</td>
         <td>Pantone Solid Coated PMS callouts &amp; dimensions locked</td>
         <td><strong>$0.00</strong> (Unlimited pre-mold edits)</td>
       </tr>
@@ -162,13 +162,13 @@ relatedSkus: ["MPS-141","MPS-142","MPS-143","MPS-144","MPS-145","MPS-146","MPS-0
       </tr>
       <tr>
         <td><strong>3. Physical Pre-Prod Sample</strong></td>
-        <td>7–10 Days</td>
+        <td>7–10 Business Days</td>
         <td>Enamel match, plating luster &amp; attachment pull verification</td>
         <td>Buyer-paid custom mold/sample fee</td>
       </tr>
       <tr>
         <td><strong>4. Mass Production &amp; Packaging</strong></td>
-        <td>7–15 Business Days Bulk</td>
+        <td>15–18 Business Days Bulk</td>
         <td>US CPSIA (&lt;90 ppm Pb), CA Prop 65, EU REACH / EN 1811</td>
         <td>Polybag $0.00 · Card/Capsule/Velvet Opt.</td>
       </tr>
@@ -176,7 +176,7 @@ relatedSkus: ["MPS-141","MPS-142","MPS-143","MPS-144","MPS-145","MPS-146","MPS-0
         <td><strong>5. Related Custom Styles</strong></td>
         <td><a href="/products/miniature-collar-hat-police-badges">Custom Miniature Collar & Hat Police Badges</a>, <a href="/products/embossed-stainless-military-dog-tags">Custom Embossed Stainless Steel Military Dog Tags</a></td>
         <td>2× Heavy Military Clutch Posts / Matte Brushed or Mirror 304 Stainless</td>
-        <td>From $0.59 – $3.35/pc</td>
+        <td>From $0.78 – $2.36/pc</td>
       </tr>
     </tbody>
   </table>
@@ -212,7 +212,7 @@ relatedSkus: ["MPS-141","MPS-142","MPS-143","MPS-144","MPS-145","MPS-146","MPS-0
 </ul>
 
 <div class="sourcing-cta-box">
-  <h3>Request Your Free 12-Hour Artwork Proof &amp; Factory Quote (Embroidered vs Woven & Soft PVC Patches)</h3>
+  <h3>Request Your Free 24-hour Artwork Proof &amp; Factory Quote (Embroidered vs Woven & Soft PVC Patches)</h3>
   <p>Send your artwork and target quantity to our Zhongshan desk. Compare <a href="/products/custom-embroidered-patches">Custom Embroidered Uniform & Club Patches</a>, <a href="/products/bullion-wire-crest-patches">Custom Gold/Silver Bullion Wire Military & Blazer Patches</a>, and <a href="/products/custom-woven-logo-patches">Custom Woven High-Detail Logo Patches</a> with itemized one-time die pricing and DDP estimates.</p>
   <a href="/contact" data-rfq-sku="Custom Embroidered Uniform & Club Patches, Custom Gold/Silver Bullion Wire Military & Blazer Patches" data-rfq-qty="500" class="btn btn-primary">Request Wholesale Quote &amp; Proof →</a>
 </div>

@@ -18,9 +18,9 @@ relatedSkus: ["MPS-001","MPS-002","MPS-018","MPS-024","MPS-091","MPS-096","MPS-1
 
 <p><strong>Direct Answer:</strong> Pin back hardware determines garments retention and fabric safety—comparing standard brass butterfly clutches, color-matched PVC caps, tool-free locking mechanisms, and triple-magnet suit bars.</p>
 
-<p>Wholesale buyers access factory-direct pricing from <strong>$0.78 to $1.95/pc</strong> on custom options like <a href="/products/custom-hard-enamel-lapel-pins">Custom Hard Enamel Lapel Pins (Cloisonne Finish)</a>. Every custom production run includes complimentary 12-hour vector proofs.</p>
+<p>Wholesale buyers access factory-direct pricing from <strong>$0.99 to $1.32/pc</strong> on custom options like <a href="/products/custom-hard-enamel-lapel-pins">Custom Hard Enamel Lapel Pins (Cloisonne Finish)</a>. Every custom production run includes complimentary 24-hour vector proofs.</p>
 
-<p>At our Zhongshan Xiaolan metalworking foundry, production begins with 1:1 Pantone die-line layouts before steel cutting starts. Pre-production samples ship in 7–10 Days so procurement teams confirm weight and finish luster early.</p>
+<p>At our Zhongshan Xiaolan metalworking foundry, production begins with 1:1 Pantone die-line layouts before steel cutting starts. Pre-production samples ship in 7–10 business days so procurement teams confirm weight and finish luster early.</p>
 
 <p>When teams evaluate crafts across <a href="/collections/custom-enamel-pins">Custom Enamel & Lapel Pins</a> and <a href="/collections/police-badges-insignia">Police, Security & Military Insignia</a>, subtle shifts in alloy thickness and plating adhesion affect land-cost efficiency.</p>
 
@@ -47,7 +47,7 @@ relatedSkus: ["MPS-001","MPS-002","MPS-018","MPS-024","MPS-091","MPS-096","MPS-1
         <th>Base Alloy &amp; Craft</th>
         <th>Standard Size &amp; Weight</th>
         <th>MOQ &amp; Custom Tooling</th>
-        <th>Wholesale Tier (MOQ / 500 / 2k+ pcs)</th>
+        <th>Wholesale Tier (MOQ / Mid / 2k+ pcs)</th>
       </tr>
     </thead>
     <tbody>
@@ -56,42 +56,42 @@ relatedSkus: ["MPS-001","MPS-002","MPS-018","MPS-024","MPS-091","MPS-096","MPS-1
         <td>Stamped Brass / Iron<br/><small>Kiln-Cured & Flush Stone-Polished Cloisonne Hard Enamel</small></td>
         <td>25.4×25.4×1.5mm · 10g</td>
         <td>300 pcs<br/><small>$90 One-Time 2D Stamping Die</small></td>
-        <td>$1.95 / $1.15 / <strong>$0.78</strong></td>
+        <td>$1.32 / $1.15 / <strong>$0.99</strong></td>
       </tr>
       <tr>
         <td><a href="/products/custom-soft-enamel-lapel-pins"><strong>Custom Die-Struck Soft Enamel Lapel Pins</strong></a></td>
         <td>Die-Struck Iron / Brass<br/><small>Recessed 180°C Baked Pantone Soft Enamel</small></td>
         <td>25×25×1.2mm · 8g</td>
         <td>300 pcs<br/><small>$90 One-Time 2D Stamping Die</small></td>
-        <td>$1.55 / $0.88 / <strong>$0.57</strong></td>
+        <td>$1.01 / $0.88 / <strong>$0.76</strong></td>
       </tr>
       <tr>
         <td><a href="/products/magnetic-back-lapel-pins"><strong>Custom Magnetic-Back Lapel Pins (No-Hole Clothing Safe)</strong></a></td>
         <td>Stamped Iron / Brass + NdFeB Magnet<br/><small>Hard/Soft Enamel + Dual-Magnet Clothing-Safe Clasp</small></td>
         <td>25×20×1.5mm · 14g</td>
         <td>300 pcs<br/><small>$90 One-Time 2D Stamping Die</small></td>
-        <td>$2.65 / $1.55 / <strong>$1.05</strong></td>
+        <td>$1.78 / $1.55 / <strong>$1.33</strong></td>
       </tr>
       <tr>
         <td><a href="/products/enamel-collar-hat-pins"><strong>Custom Enamel Collar Pins & Hat Lapel Tacks</strong></a></td>
         <td>Stamped Brass / Iron<br/><small>Hard Enamel + Heavy-Duty Locking Pin Post</small></td>
         <td>20×20×1.5mm · 9g</td>
         <td>300 pcs<br/><small>$90 One-Time 2D Stamping Die</small></td>
-        <td>$1.90 / $1.10 / <strong>$0.73</strong></td>
+        <td>$1.27 / $1.10 / <strong>$0.95</strong></td>
       </tr>
       <tr>
         <td><a href="/products/3d-curved-police-security-badges"><strong>Custom 3D Curved Shield Police & Security Badges</strong></a></td>
         <td>Solid Brass / Heavy Zinc Alloy<br/><small>Hydraulic Curved Dome + Cloisonne Hard Enamel</small></td>
         <td>72×54×3.5mm · 58g</td>
-        <td>50 pcs<br/><small>$185 One-Time 3D Mold</small></td>
-        <td>$7.20 / $4.80 / <strong>$3.70</strong></td>
+        <td>200 pcs<br/><small>$185 One-Time 3D Mold</small></td>
+        <td>$5.52 / $4.80 / <strong>$4.13</strong></td>
       </tr>
       <tr>
         <td><a href="/products/miniature-collar-hat-police-badges"><strong>Custom Miniature Collar & Hat Police Badges</strong></a></td>
         <td>Die-Struck Brass / Zinc<br/><small>1.0"–1.5" Scaled Cap/Collar Replica + Hard Enamel</small></td>
         <td>32×25×2.2mm · 16g</td>
-        <td>300 pcs<br/><small>$90 One-Time 2D Stamping Die</small></td>
-        <td>$3.35 / $2.05 / <strong>$1.45</strong></td>
+        <td>200 pcs<br/><small>$90 One-Time 2D Stamping Die</small></td>
+        <td>$2.36 / $2.05 / <strong>$1.76</strong></td>
       </tr>
     </tbody>
   </table>
@@ -150,7 +150,7 @@ relatedSkus: ["MPS-001","MPS-002","MPS-018","MPS-024","MPS-091","MPS-096","MPS-1
     <tbody>
       <tr>
         <td><strong>1. Digital Vector Proof</strong> (Lapel Pin Backs — Clutches, Locking & Magnets)</td>
-        <td>12–24 Hours Free Turnaround</td>
+        <td>Within 24 Hours Free Turnaround</td>
         <td>Pantone Solid Coated PMS callouts &amp; dimensions locked</td>
         <td><strong>$0.00</strong> (Unlimited pre-mold edits)</td>
       </tr>
@@ -162,13 +162,13 @@ relatedSkus: ["MPS-001","MPS-002","MPS-018","MPS-024","MPS-091","MPS-096","MPS-1
       </tr>
       <tr>
         <td><strong>3. Physical Pre-Prod Sample</strong></td>
-        <td>7–10 Days</td>
+        <td>7–10 Business Days</td>
         <td>Enamel match, plating luster &amp; attachment pull verification</td>
         <td>Buyer-paid custom mold/sample fee</td>
       </tr>
       <tr>
         <td><strong>4. Mass Production &amp; Packaging</strong></td>
-        <td>7–15 Business Days Bulk</td>
+        <td>15–18 Business Days Bulk</td>
         <td>US CPSIA (&lt;90 ppm Pb), CA Prop 65, EU REACH / EN 1811</td>
         <td>Polybag $0.00 · Card/Capsule/Velvet Opt.</td>
       </tr>
@@ -176,7 +176,7 @@ relatedSkus: ["MPS-001","MPS-002","MPS-018","MPS-024","MPS-091","MPS-096","MPS-1
         <td><strong>5. Related Custom Styles</strong></td>
         <td><a href="/products/custom-sheriff-star-badges">Custom 5-Point, 6-Point & 7-Point Sheriff Star Badges</a>, <a href="/products/fire-department-maltese-cross-badges">Custom Fire Department Maltese Cross Badges</a></td>
         <td>Heavy Safety Bar Pin / Leather Holder / Gold / Rhodium Silver / Dual-Plated</td>
-        <td>From $3.75 – $6.90/pc</td>
+        <td>From $4.00 – $5.69/pc</td>
       </tr>
     </tbody>
   </table>
@@ -212,7 +212,7 @@ relatedSkus: ["MPS-001","MPS-002","MPS-018","MPS-024","MPS-091","MPS-096","MPS-1
 </ul>
 
 <div class="sourcing-cta-box">
-  <h3>Request Your Free 12-Hour Artwork Proof &amp; Factory Quote (Lapel Pin Backs — Clutches, Locking & Magnets)</h3>
+  <h3>Request Your Free 24-hour Artwork Proof &amp; Factory Quote (Lapel Pin Backs — Clutches, Locking & Magnets)</h3>
   <p>Send your artwork and target quantity to our Zhongshan desk. Compare <a href="/products/custom-hard-enamel-lapel-pins">Custom Hard Enamel Lapel Pins (Cloisonne Finish)</a>, <a href="/products/custom-soft-enamel-lapel-pins">Custom Die-Struck Soft Enamel Lapel Pins</a>, and <a href="/products/magnetic-back-lapel-pins">Custom Magnetic-Back Lapel Pins (No-Hole Clothing Safe)</a> with itemized one-time die pricing and DDP estimates.</p>
   <a href="/contact" data-rfq-sku="Custom Hard Enamel Lapel Pins (Cloisonne Finish), Custom Die-Struck Soft Enamel Lapel Pins" data-rfq-qty="500" class="btn btn-primary">Request Wholesale Quote &amp; Proof →</a>
 </div>

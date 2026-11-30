@@ -18,9 +18,9 @@ relatedSkus: ["MPS-091","MPS-092","MPS-093","MPS-094","MPS-095","MPS-096","MPS-0
 
 <p><strong>Direct Answer:</strong> Curved brass and zinc police shields, 5-to-7-point sheriff stars, and Maltese crosses undergo hydraulic dome forming, flush cloisonne polishing, silver-soldered safety catches, and cowhide belt clip fitting.</p>
 
-<p>Wholesale buyers access factory-direct pricing from <strong>$3.70 to $7.20/pc</strong> on custom options like <a href="/products/3d-curved-police-security-badges">Custom 3D Curved Shield Police & Security Badges</a>. Every custom production run includes complimentary 12-hour vector proofs.</p>
+<p>Wholesale buyers access factory-direct pricing from <strong>$4.13 to $5.52/pc</strong> on custom options like <a href="/products/3d-curved-police-security-badges">Custom 3D Curved Shield Police & Security Badges</a>. Every custom production run includes complimentary 24-hour vector proofs.</p>
 
-<p>At our Zhongshan Xiaolan metalworking foundry, production begins with 1:1 Pantone die-line layouts before steel cutting starts. Pre-production samples ship in 7–10 Days so procurement teams confirm weight and finish luster early.</p>
+<p>At our Zhongshan Xiaolan metalworking foundry, production begins with 1:1 Pantone die-line layouts before steel cutting starts. Pre-production samples ship in 10–12 business days so procurement teams confirm weight and finish luster early.</p>
 
 <p>When teams evaluate crafts across <a href="/collections/police-badges-insignia">Police, Security & Military Insignia</a> and <a href="/collections/custom-enamel-pins">Custom Enamel & Lapel Pins</a>, subtle shifts in alloy thickness and plating adhesion affect land-cost efficiency.</p>
 
@@ -47,7 +47,7 @@ relatedSkus: ["MPS-091","MPS-092","MPS-093","MPS-094","MPS-095","MPS-096","MPS-0
         <th>Base Alloy &amp; Craft</th>
         <th>Standard Size &amp; Weight</th>
         <th>MOQ &amp; Custom Tooling</th>
-        <th>Wholesale Tier (MOQ / 500 / 2k+ pcs)</th>
+        <th>Wholesale Tier (MOQ / Mid / 2k+ pcs)</th>
       </tr>
     </thead>
     <tbody>
@@ -55,43 +55,43 @@ relatedSkus: ["MPS-091","MPS-092","MPS-093","MPS-094","MPS-095","MPS-096","MPS-0
         <td><a href="/products/3d-curved-police-security-badges"><strong>Custom 3D Curved Shield Police & Security Badges</strong></a></td>
         <td>Solid Brass / Heavy Zinc Alloy<br/><small>Hydraulic Curved Dome + Cloisonne Hard Enamel</small></td>
         <td>72×54×3.5mm · 58g</td>
-        <td>50 pcs<br/><small>$185 One-Time 3D Mold</small></td>
-        <td>$7.20 / $4.80 / <strong>$3.70</strong></td>
+        <td>200 pcs<br/><small>$185 One-Time 3D Mold</small></td>
+        <td>$5.52 / $4.80 / <strong>$4.13</strong></td>
       </tr>
       <tr>
         <td><a href="/products/custom-sheriff-star-badges"><strong>Custom 5-Point, 6-Point & 7-Point Sheriff Star Badges</strong></a></td>
         <td>Solid Brass / Zinc Alloy<br/><small>Ball-Tipped Star Die Strike + Domed Center Seal</small></td>
         <td>68×68×3.5mm · 54g</td>
-        <td>50 pcs<br/><small>$180 One-Time 3D Mold</small></td>
-        <td>$6.90 / $4.65 / <strong>$3.55</strong></td>
+        <td>200 pcs<br/><small>$180 One-Time 3D Mold</small></td>
+        <td>$5.35 / $4.65 / <strong>$4.00</strong></td>
       </tr>
       <tr>
         <td><a href="/products/fire-department-maltese-cross-badges"><strong>Custom Fire Department Maltese Cross Badges</strong></a></td>
         <td>Solid Brass / Heavy Zinc<br/><small>Curved Maltese Cross + Hard Enamel Banner Panels</small></td>
         <td>65×65×3.5mm · 56g</td>
-        <td>50 pcs<br/><small>$185 One-Time 3D Mold</small></td>
-        <td>$7.35 / $4.95 / <strong>$3.75</strong></td>
+        <td>200 pcs<br/><small>$185 One-Time 3D Mold</small></td>
+        <td>$5.69 / $4.95 / <strong>$4.26</strong></td>
       </tr>
       <tr>
         <td><a href="/products/security-guard-uniform-badges"><strong>Custom Security Guard & Patrol Uniform Chest Badges</strong></a></td>
         <td>Zamak #3 Zinc Alloy<br/><small>Flat or Curved Uniform Shield + Sequential Guard ID #</small></td>
         <td>65×50×3.0mm · 45g</td>
-        <td>50 pcs<br/><small>$150 One-Time 3D Mold</small></td>
-        <td>$4.90 / $3.15 / <strong>$2.30</strong></td>
+        <td>200 pcs<br/><small>$150 One-Time 3D Mold</small></td>
+        <td>$3.62 / $3.15 / <strong>$2.71</strong></td>
       </tr>
       <tr>
         <td><a href="/products/police-badge-leather-belt-clip"><strong>Custom Police Badges with Recessed Leather Belt Clip</strong></a></td>
         <td>Top-Grain Cowhide + Brass/Zinc<br/><small>Custom Die-Cut Recessed Leather Holster + Shield Badge</small></td>
         <td>92×72×8.0mm · 88g</td>
-        <td>50 pcs<br/><small>$200 One-Time Heavy 3D Mold</small></td>
-        <td>$11.25 / $8.10 / <strong>$6.30</strong></td>
+        <td>200 pcs<br/><small>$200 One-Time Heavy 3D Mold</small></td>
+        <td>$9.32 / $8.10 / <strong>$6.97</strong></td>
       </tr>
       <tr>
         <td><a href="/products/miniature-collar-hat-police-badges"><strong>Custom Miniature Collar & Hat Police Badges</strong></a></td>
         <td>Die-Struck Brass / Zinc<br/><small>1.0"–1.5" Scaled Cap/Collar Replica + Hard Enamel</small></td>
         <td>32×25×2.2mm · 16g</td>
-        <td>300 pcs<br/><small>$90 One-Time 2D Stamping Die</small></td>
-        <td>$3.35 / $2.05 / <strong>$1.45</strong></td>
+        <td>200 pcs<br/><small>$90 One-Time 2D Stamping Die</small></td>
+        <td>$2.36 / $2.05 / <strong>$1.76</strong></td>
       </tr>
     </tbody>
   </table>
@@ -150,7 +150,7 @@ relatedSkus: ["MPS-091","MPS-092","MPS-093","MPS-094","MPS-095","MPS-096","MPS-0
     <tbody>
       <tr>
         <td><strong>1. Digital Vector Proof</strong> (3D Curved Police, Security & Fire Badges)</td>
-        <td>12–24 Hours Free Turnaround</td>
+        <td>Within 24 Hours Free Turnaround</td>
         <td>Pantone Solid Coated PMS callouts &amp; dimensions locked</td>
         <td><strong>$0.00</strong> (Unlimited pre-mold edits)</td>
       </tr>
@@ -162,13 +162,13 @@ relatedSkus: ["MPS-091","MPS-092","MPS-093","MPS-094","MPS-095","MPS-096","MPS-0
       </tr>
       <tr>
         <td><strong>3. Physical Pre-Prod Sample</strong></td>
-        <td>7–10 Days</td>
+        <td>10–12 Business Days</td>
         <td>Enamel match, plating luster &amp; attachment pull verification</td>
         <td>Buyer-paid custom mold/sample fee</td>
       </tr>
       <tr>
         <td><strong>4. Mass Production &amp; Packaging</strong></td>
-        <td>7–15 Business Days Bulk</td>
+        <td>20–25 Business Days Bulk</td>
         <td>US CPSIA (&lt;90 ppm Pb), CA Prop 65, EU REACH / EN 1811</td>
         <td>Polybag $0.00 · Card/Capsule/Velvet Opt.</td>
       </tr>
@@ -176,7 +176,7 @@ relatedSkus: ["MPS-091","MPS-092","MPS-093","MPS-094","MPS-095","MPS-096","MPS-0
         <td><strong>5. Related Custom Styles</strong></td>
         <td><a href="/products/die-struck-antique-brass-pins">Custom Die-Struck Antique Brass Lapel Pins (No Color)</a>, <a href="/products/offset-printed-photo-lapel-pins">Custom Offset Printed Lapel Pins (Full-Color Photo)</a></td>
         <td>Tie Tack Clutch / Butterfly Clutch / Bright Stainless / Gold Trim Edge</td>
-        <td>From $0.46 – $1.60/pc</td>
+        <td>From $0.60 – $1.06/pc</td>
       </tr>
     </tbody>
   </table>
@@ -212,7 +212,7 @@ relatedSkus: ["MPS-091","MPS-092","MPS-093","MPS-094","MPS-095","MPS-096","MPS-0
 </ul>
 
 <div class="sourcing-cta-box">
-  <h3>Request Your Free 12-Hour Artwork Proof &amp; Factory Quote (3D Curved Police, Security & Fire Badges)</h3>
+  <h3>Request Your Free 24-hour Artwork Proof &amp; Factory Quote (3D Curved Police, Security & Fire Badges)</h3>
   <p>Send your artwork and target quantity to our Zhongshan desk. Compare <a href="/products/3d-curved-police-security-badges">Custom 3D Curved Shield Police & Security Badges</a>, <a href="/products/custom-sheriff-star-badges">Custom 5-Point, 6-Point & 7-Point Sheriff Star Badges</a>, and <a href="/products/fire-department-maltese-cross-badges">Custom Fire Department Maltese Cross Badges</a> with itemized one-time die pricing and DDP estimates.</p>
   <a href="/contact" data-rfq-sku="Custom 3D Curved Shield Police & Security Badges, Custom 5-Point, 6-Point & 7-Point Sheriff Star Badges" data-rfq-qty="500" class="btn btn-primary">Request Wholesale Quote &amp; Proof →</a>
 </div>

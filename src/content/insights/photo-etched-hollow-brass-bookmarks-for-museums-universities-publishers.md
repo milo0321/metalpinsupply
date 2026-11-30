@@ -5,9 +5,9 @@ publishDate: "2026-10-20"
 updatedDate: "2026-11-30"
 author: "MedalPinSupply Engineering Team"
 category: "Executive, Golf & Souvenirs"
-summary: "Engineer delicate 0.4mm photo-etched solid brass filigree bookmarks with pantone tassels, enamel accents, and 350gsm retail cards at 100 pcs MOQ."
+summary: "Engineer delicate 0.4mm photo-etched solid brass filigree bookmarks with pantone tassels, enamel accents, and 350gsm retail cards at 300 pcs MOQ."
 metaTitle: "Photo-Etched Brass Bookmarks for Museums Guide"
-metaDescription: "Engineer delicate 0.4mm photo-etched solid brass filigree bookmarks with pantone tassels, enamel accents, and 350gsm retail cards at 100 pcs MOQ."
+metaDescription: "Engineer delicate 0.4mm photo-etched solid brass filigree bookmarks with pantone tassels, enamel accents, and 350gsm retail cards at 300 pcs MOQ."
 featuredImage: "/images/insights/photo-etched-hollow-brass-bookmarks-for-museums-universities-publishers-hero.webp"
 readTime: "10 min read"
 tags: ["Metal Bookmarks","Photo-Etched Brass","Museum Merch","Publishing"]
@@ -18,9 +18,9 @@ relatedSkus: ["MPS-129","MPS-130","MPS-131","MPS-004","MPS-139","MPS-149","MPS-1
 
 <p><strong>Direct Answer:</strong> Acid photo-etched 0.4mm solid C26000 brass museum bookmarks preserve ultra-fine hollow filigree bridges (>= 0.35mm width) free of stamping burrs, paired with Pantone silk tassels on 350gsm retail cards.</p>
 
-<p>Wholesale buyers access factory-direct pricing from <strong>$0.84 to $2.25/pc</strong> on custom options like <a href="/products/photo-etched-brass-bookmarks">Custom Photo-Etched Gold Brass Hollow Bookmarks</a>. Every custom production run includes complimentary 12-hour vector proofs.</p>
+<p>Wholesale buyers access factory-direct pricing from <strong>$1.12 to $1.50/pc</strong> on custom options like <a href="/products/photo-etched-brass-bookmarks">Custom Photo-Etched Gold Brass Hollow Bookmarks</a>. Every custom production run includes complimentary 24-hour vector proofs.</p>
 
-<p>At our Zhongshan Xiaolan metalworking foundry, production begins with 1:1 Pantone die-line layouts before steel cutting starts. Pre-production samples ship in 7–10 Days so procurement teams confirm weight and finish luster early.</p>
+<p>At our Zhongshan Xiaolan metalworking foundry, production begins with 1:1 Pantone die-line layouts before steel cutting starts. Pre-production samples ship in 7–10 business days so procurement teams confirm weight and finish luster early.</p>
 
 <p>When teams evaluate crafts across <a href="/collections/metal-bookmarks-openers-souvenirs">Metal Bookmarks, Openers & Souvenirs</a> and <a href="/collections/custom-enamel-pins">Custom Enamel & Lapel Pins</a>, subtle shifts in alloy thickness and plating adhesion affect land-cost efficiency.</p>
 
@@ -47,7 +47,7 @@ relatedSkus: ["MPS-129","MPS-130","MPS-131","MPS-004","MPS-139","MPS-149","MPS-1
         <th>Base Alloy &amp; Craft</th>
         <th>Standard Size &amp; Weight</th>
         <th>MOQ &amp; Custom Tooling</th>
-        <th>Wholesale Tier (MOQ / 500 / 2k+ pcs)</th>
+        <th>Wholesale Tier (MOQ / Mid / 2k+ pcs)</th>
       </tr>
     </thead>
     <tbody>
@@ -55,43 +55,43 @@ relatedSkus: ["MPS-129","MPS-130","MPS-131","MPS-004","MPS-139","MPS-149","MPS-1
         <td><a href="/products/photo-etched-brass-bookmarks"><strong>Custom Photo-Etched Gold Brass Hollow Bookmarks</strong></a></td>
         <td>0.4mm Solid C26000 Brass<br/><small>Intricate Chemical Cut-Out Filigree + Silk Tassel</small></td>
         <td>115×35×0.4mm · 12g</td>
-        <td>100 pcs<br/><small>$90 One-Time 2D Stamping Die</small></td>
-        <td>$2.25 / $1.30 / <strong>$0.84</strong></td>
+        <td>300 pcs<br/><small>$90 One-Time 2D Stamping Die</small></td>
+        <td>$1.50 / $1.30 / <strong>$1.12</strong></td>
       </tr>
       <tr>
         <td><a href="/products/enamel-museum-metal-bookmarks"><strong>Custom Soft Enamel Museum & Bookstore Metal Bookmarks</strong></a></td>
         <td>0.8mm Etched Brass / Stainless<br/><small>Etched Filigree + Vibrant Soft Enamel + Card Sleeve</small></td>
         <td>120×38×0.8mm · 16g</td>
-        <td>100 pcs<br/><small>$90 One-Time 2D Stamping Die</small></td>
-        <td>$2.50 / $1.50 / <strong>$1.00</strong></td>
+        <td>300 pcs<br/><small>$90 One-Time 2D Stamping Die</small></td>
+        <td>$1.73 / $1.50 / <strong>$1.29</strong></td>
       </tr>
       <tr>
         <td><a href="/products/paperclip-enamel-charm-bookmarks"><strong>Custom Metal Paperclip Bookmarks with Enamel Charm</strong></a></td>
         <td>Brass Clip + Enamel Pin Charm<br/><small>Spring Brass Page Clip + Dangling Enamel Crest Charm</small></td>
         <td>65×22×1.5mm · 14g</td>
         <td>300 pcs<br/><small>$90 One-Time 2D Stamping Die</small></td>
-        <td>$1.95 / $1.15 / <strong>$0.76</strong></td>
+        <td>$1.32 / $1.15 / <strong>$0.99</strong></td>
       </tr>
       <tr>
         <td><a href="/products/photo-etched-brass-enamel-pins"><strong>Custom Photo-Etched Brass Enamel Pins</strong></a></td>
         <td>0.8mm Solid C26000 Brass<br/><small>Acid Photo-Etching + Soft Enamel + Epoxy Option</small></td>
         <td>30×22×0.8mm · 6g</td>
         <td>300 pcs<br/><small>$90 One-Time 2D Stamping Die</small></td>
-        <td>$1.40 / $0.78 / <strong>$0.51</strong></td>
+        <td>$0.90 / $0.78 / <strong>$0.67</strong></td>
       </tr>
       <tr>
         <td><a href="/products/custom-metal-bag-charms"><strong>Custom Luxury Metal Bag Charms & Purse Pendants</strong></a></td>
         <td>Polished Brass / Zinc Alloy<br/><small>Hard Enamel Double-Sided Pendant + Heavy Clasp</small></td>
         <td>45×35×3.0mm · 35g</td>
-        <td>100 pcs<br/><small>$150 One-Time 3D Mold</small></td>
-        <td>$2.65 / $1.60 / <strong>$1.10</strong></td>
+        <td>300 pcs<br/><small>$150 One-Time 3D Mold</small></td>
+        <td>$1.84 / $1.60 / <strong>$1.38</strong></td>
       </tr>
       <tr>
         <td><a href="/products/custom-pin-backing-cards"><strong>Custom Printed Retail Backing Cards for Enamel Pins</strong></a></td>
         <td>350gsm–400gsm Art Cardstock<br/><small>CMYK Offset Card Print + Euro-Slot Polybag + Pre-Mount</small></td>
         <td>85×55mm / 100×70mm · 6g</td>
-        <td>300 pcs<br/><small>$80 One-Time 2D Setup Die</small></td>
-        <td>$0.55 / $0.28 / <strong>$0.17</strong></td>
+        <td>500 pcs<br/><small>$80 One-Time 2D Setup Die</small></td>
+        <td>$0.32 / $0.28 / <strong>$0.24</strong></td>
       </tr>
     </tbody>
   </table>
@@ -150,7 +150,7 @@ relatedSkus: ["MPS-129","MPS-130","MPS-131","MPS-004","MPS-139","MPS-149","MPS-1
     <tbody>
       <tr>
         <td><strong>1. Digital Vector Proof</strong> (Photo-Etched Brass Bookmarks for Museums)</td>
-        <td>12–24 Hours Free Turnaround</td>
+        <td>Within 24 Hours Free Turnaround</td>
         <td>Pantone Solid Coated PMS callouts &amp; dimensions locked</td>
         <td><strong>$0.00</strong> (Unlimited pre-mold edits)</td>
       </tr>
@@ -162,13 +162,13 @@ relatedSkus: ["MPS-129","MPS-130","MPS-131","MPS-004","MPS-139","MPS-149","MPS-1
       </tr>
       <tr>
         <td><strong>3. Physical Pre-Prod Sample</strong></td>
-        <td>7–10 Days</td>
+        <td>7–10 Business Days</td>
         <td>Enamel match, plating luster &amp; attachment pull verification</td>
         <td>Buyer-paid custom mold/sample fee</td>
       </tr>
       <tr>
         <td><strong>4. Mass Production &amp; Packaging</strong></td>
-        <td>7–15 Business Days Bulk</td>
+        <td>15–18 Business Days Bulk</td>
         <td>US CPSIA (&lt;90 ppm Pb), CA Prop 65, EU REACH / EN 1811</td>
         <td>Polybag $0.00 · Card/Capsule/Velvet Opt.</td>
       </tr>
@@ -176,7 +176,7 @@ relatedSkus: ["MPS-129","MPS-130","MPS-131","MPS-004","MPS-139","MPS-149","MPS-1
         <td><strong>5. Related Custom Styles</strong></td>
         <td><a href="/products/die-struck-antique-brass-pins">Custom Die-Struck Antique Brass Lapel Pins (No Color)</a>, <a href="/products/offset-printed-photo-lapel-pins">Custom Offset Printed Lapel Pins (Full-Color Photo)</a></td>
         <td>Tie Tack Clutch / Butterfly Clutch / Bright Stainless / Gold Trim Edge</td>
-        <td>From $0.46 – $1.60/pc</td>
+        <td>From $0.60 – $1.06/pc</td>
       </tr>
     </tbody>
   </table>
@@ -212,7 +212,7 @@ relatedSkus: ["MPS-129","MPS-130","MPS-131","MPS-004","MPS-139","MPS-149","MPS-1
 </ul>
 
 <div class="sourcing-cta-box">
-  <h3>Request Your Free 12-Hour Artwork Proof &amp; Factory Quote (Photo-Etched Brass Bookmarks for Museums)</h3>
+  <h3>Request Your Free 24-hour Artwork Proof &amp; Factory Quote (Photo-Etched Brass Bookmarks for Museums)</h3>
   <p>Send your artwork and target quantity to our Zhongshan desk. Compare <a href="/products/photo-etched-brass-bookmarks">Custom Photo-Etched Gold Brass Hollow Bookmarks</a>, <a href="/products/enamel-museum-metal-bookmarks">Custom Soft Enamel Museum & Bookstore Metal Bookmarks</a>, and <a href="/products/paperclip-enamel-charm-bookmarks">Custom Metal Paperclip Bookmarks with Enamel Charm</a> with itemized one-time die pricing and DDP estimates.</p>
   <a href="/contact" data-rfq-sku="Custom Photo-Etched Gold Brass Hollow Bookmarks, Custom Soft Enamel Museum & Bookstore Metal Bookmarks" data-rfq-qty="500" class="btn btn-primary">Request Wholesale Quote &amp; Proof →</a>
 </div>

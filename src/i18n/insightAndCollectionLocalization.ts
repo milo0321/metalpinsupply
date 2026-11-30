@@ -425,7 +425,7 @@ const INSIGHT_META_ALL: Record<string, Record<SupportedLanguage, { title: string
   "china-direct-custom-pins-and-medals-manufacturing-lead-times-ddp-air-shipping": {
     "en": {
       "title": "China Direct Custom Pins & Medals Sourcing: Zhongshan Foundry Lead Times, HS Codes & DDP Air Freight",
-      "summary": "Plan production from Zhongshan Xiaolan hardware hub: 12-hour proofs, 7–15 day fabrication, export HS codes (7117/8308), and DHL/FedEx DDP air freight."
+      "summary": "Plan production from Zhongshan Xiaolan hardware hub: 24-hour proofs, 7–12 day samples, 12–25 day fabrication, export HS codes (7117/8308), and DDP air freight."
     },
     "de": {
       "title": "Lieferzeiten Zhongshan, HS-Zollcodes & DDP-Luftfracht",
@@ -943,7 +943,7 @@ const INSIGHT_META_ALL: Record<string, Record<SupportedLanguage, { title: string
   "custom-championship-rings-vs-trophy-medals-for-sports-tournaments": {
     "en": {
       "title": "Custom Sports Championship Rings vs. Heavy Trophy Medals: Tooling, Ring Sizing & Athlete Perception",
-      "summary": "Compare 3D sculpted championship tournament rings set with cubic zirconia stones (MOQ 50 pcs) vs 4\" heavy trophy medals across cost and player hype."
+      "summary": "Compare 3D sculpted championship tournament rings set with cubic zirconia stones (MOQ 200 pcs) vs 4\" heavy trophy medals across cost and player hype."
     },
     "de": {
       "title": "Meisterschaftsringe vs. Schwere Turnier-Medaillen",
@@ -3489,8 +3489,8 @@ export function localizeCollectionContent(col: any, lang: SupportedLanguage) {
   const shortName = t(`col.${col.slug}.short` as any);
   const pcs = t('unit.pcs');
   const pc = t('unit.pc');
-  const moq = String(col.moq || '50–300 pcs').replace(/\bpcs\b/gi, pcs);
-  const leadTime = '7–15d';
+  const moq = String(col.moq || '200–500 pcs').replace(/\bpcs\b/gi, pcs);
+  const leadTime = col.leadTime ? col.leadTime : '12–25d';
 
   const heroSubtitle = `${name} (${col.skuCount} ${t('nav.modelsCount')} · ${col.priceRangeUsd}). ${t('pdp.declQuote')}`;
   const geoDirectAnswer = `${name} (${col.skuCount} ${t('nav.modelsCount')}, ${col.priceRangeUsd}): ${t('pdp.declQuote')} ${t('brand.geoAnswer')}`;
@@ -3588,7 +3588,7 @@ export function localizeInsightFaqs(slug: string, defaultFaqs: { question: strin
     },
     {
       question: `${t('pkg.heroTitle')}?`,
-      answer: `${t('pkg.card1Title')} (+$0.17–$0.55/${pc}), ${t('pkg.card2Title')} (+$0.24–$0.68/${pc}), ${t('pkg.card3Title')} (+$1.35–$2.80/${pc}).`
+      answer: `${t('pkg.card1Title')} (+$0.24–$0.32/${pc}), ${t('pkg.card2Title')} (+$0.33–$0.44/${pc}), ${t('pkg.card3Title')} (+$1.63–$2.19/${pc}).`
     },
     {
       question: `${t('home.section4.title')}?`,
@@ -3653,7 +3653,7 @@ export function localizeInsightHtml(rawHtml: string, guideData: any, lang: Suppo
           return `<tr>
         <td><a href="${pUrl}"><strong>${pTitle}</strong></a></td>
         <td>${pMat} · ${p.size} (${p.weight})</td>
-        <td>${p.moqNum || 100} ${pcs} · ${p.toolingFee}</td>
+        <td>${p.moqNum || 300} ${pcs} · ${p.toolingFee}</td>
         <td>$${p.tier100} / $${p.tier500} / <strong>$${p.tier2000}</strong></td>
       </tr>`;
         })
@@ -3754,22 +3754,22 @@ ${skuCraftBulletsHtml}
     <tbody>
       <tr>
         <td><strong>${t('pdp.opt1Title')}</strong></td>
-        <td>${(guideData.cols && (guideData.cols[0] === 'custom-enamel-pins' || guideData.cols[0] === 'custom-medals')) ? '300' : '50–300'} ${t('unit.pcs')}</td>
+        <td>${(guideData.cols && (guideData.cols[0] === 'custom-enamel-pins' || guideData.cols[0] === 'custom-medals')) ? '300' : '200–500'} ${t('unit.pcs')}</td>
         <td>${t('pdp.opt1Desc')}</td>
       </tr>
       <tr>
         <td><strong>${t('pdp.opt2Title')}</strong></td>
-        <td>100 ${t('unit.pcs')}</td>
+        <td>200–300 ${t('unit.pcs')}</td>
         <td>${t('pdp.opt2Desc')}</td>
       </tr>
       <tr>
         <td><strong>${t('pdp.opt3Title')}</strong></td>
-        <td>100 ${t('unit.pcs')}</td>
+        <td>200–500 ${t('unit.pcs')}</td>
         <td>${t('pdp.opt3Desc')}</td>
       </tr>
       <tr>
         <td><strong>${t('pdp.opt4Title')}</strong></td>
-        <td>7–10d</td>
+        <td>7–12d</td>
         <td>${t('pdp.opt4Desc')}</td>
       </tr>
     </tbody>
@@ -3779,9 +3779,9 @@ ${skuCraftBulletsHtml}
 <h2 id="section-3">3. ${t('home.section5.title')}</h2>
 <p>${t('home.section5.sub')}</p>
 <ul>
-  <li><strong>${t('catalog.matStainless')}</strong>: $0.51 – $4.05 / ${t('unit.pc')}</li>
-  <li><strong>${t('catalog.matZinc')}</strong>: $0.66 – $6.35 / ${t('unit.pc')}</li>
-  <li><strong>${t('catalog.matAluminum')}</strong>: $0.39 – $3.30 / ${t('unit.pc')}</li>
+  <li><strong>${t('catalog.matStainless')}</strong>: $0.60 – $3.74 / ${t('unit.pc')}</li>
+  <li><strong>${t('catalog.matZinc')}</strong>: $0.78 – $7.94 / ${t('unit.pc')}</li>
+  <li><strong>${t('catalog.matAluminum')}</strong>: $0.52 – $2.36 / ${t('unit.pc')}</li>
   <li><strong>${t('catalog.matExotic')}</strong>: Pewter / Soft PVC / Leather / Fabric</li>
 </ul>
 
@@ -3802,25 +3802,25 @@ ${fig2}
     <tbody>
       <tr>
         <td><strong>${t('pkg.card1Title')}</strong></td>
-        <td>100 ${t('unit.pcs')}</td>
-        <td>+$0.17–$0.55 / ${t('unit.pc')}</td>
+        <td>500 ${t('unit.pcs')}</td>
+        <td>+$0.24–$0.32 / ${t('unit.pc')}</td>
       </tr>
       <tr>
         <td><strong>${t('pkg.card2Title')}</strong></td>
-        <td>100 ${t('unit.pcs')}</td>
-        <td>+$0.24–$0.68 / ${t('unit.pc')}</td>
+        <td>500 ${t('unit.pcs')}</td>
+        <td>+$0.33–$0.44 / ${t('unit.pc')}</td>
       </tr>
       <tr>
         <td><strong>${t('pkg.card3Title')}</strong></td>
-        <td>100 ${t('unit.pcs')}</td>
-        <td>+$1.35–$2.80 / ${t('unit.pc')}</td>
+        <td>200 ${t('unit.pcs')}</td>
+        <td>+$1.63–$2.19 / ${t('unit.pc')}</td>
       </tr>
     </tbody>
   </table>
 </div>
 ${meshLinksHtml}
 <ul class="editorial-guide-links">
-  <li><a href="${productsUrl}"><span class="guide-link-text">${t('nav.allCatalog')} ($0.17+)</span><span class="guide-link-arrow" aria-hidden="true">→</span></a></li>
+  <li><a href="${productsUrl}"><span class="guide-link-text">${t('nav.allCatalog')} ($0.24+)</span><span class="guide-link-arrow" aria-hidden="true">→</span></a></li>
   <li><a href="${pinsGuideUrl}"><span class="guide-link-text">${INSIGHT_META_ALL[pinsGuideSlug]?.[lang]?.title || 'Hard vs. Soft Enamel Pins'}</span><span class="guide-link-arrow" aria-hidden="true">→</span></a></li>
   <li><a href="${medalsGuideUrl}"><span class="guide-link-text">${INSIGHT_META_ALL[medalsGuideSlug]?.[lang]?.title || 'Marathon Finisher Medals'}</span><span class="guide-link-arrow" aria-hidden="true">→</span></a></li>
   <li><a href="${toolingGuideUrl}"><span class="guide-link-text">${INSIGHT_META_ALL[toolingGuideSlug]?.[lang]?.title || 'Mold & Tooling Fees'}</span><span class="guide-link-arrow" aria-hidden="true">→</span></a></li>
@@ -3832,7 +3832,7 @@ ${meshLinksHtml}
 <div class="sourcing-cta-box">
   <h3>${t('home.cta.title')}</h3>
   <p>${t('home.cta.desc')}</p>
-  <a href="${contactUrl}" data-rfq-sku="${meta.title}" data-rfq-qty="${(guideData.cols && (guideData.cols[0] === 'custom-enamel-pins' || guideData.cols[0] === 'custom-medals')) ? '300' : '100'}" class="btn btn-primary">${t('nav.requestQuote')} →</a>
+  <a href="${contactUrl}" data-rfq-sku="${meta.title}" data-rfq-qty="${(guideData.cols && (guideData.cols[0] === 'custom-enamel-pins' || guideData.cols[0] === 'custom-medals')) ? '300' : '200'}" class="btn btn-primary">${t('nav.requestQuote')} →</a>
 </div>
 `;
 }
