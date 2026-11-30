@@ -55,42 +55,42 @@ relatedSkus: ["MPS-019","MPS-055","MPS-058","MPS-105","MPS-109","MPS-112","MPS-1
         <td><a href="/products/years-of-service-award-pins"><strong>Custom Corporate Years-of-Service Award Pins</strong></a></td>
         <td>Solid Die-Struck Brass + Zirconia<br/><small>Flush Hard Enamel + Hand-Set Genuine/CZ Stone</small></td>
         <td>22×18×1.6mm · 8g</td>
-        <td>300 pcs<br/><small>$90 One-Time 2D Stamping Die</small></td>
+        <td>300 pcs<br/><small>$150 One-Time 2D Stamping Die</small></td>
         <td>$1.38 / $1.20 / <strong>$1.03</strong></td>
       </tr>
       <tr>
         <td><a href="/products/corporate-anniversary-coins"><strong>Custom Corporate Milestone & Anniversary Coins</strong></a></td>
         <td>Solid Brass / Zinc Alloy<br/><small>Mirror-Proof Dual Finish + Hard Enamel + Velvet Box</small></td>
         <td>Ø44.5×3.5mm (1.75") · 46g</td>
-        <td>200 pcs<br/><small>$165 One-Time 3D Mold</small></td>
+        <td>200 pcs<br/><small>$350 One-Time 3D Mold</small></td>
         <td>$4.20 / $3.65 / <strong>$3.14</strong></td>
       </tr>
       <tr>
         <td><a href="/products/24k-gold-plated-proof-coins"><strong>Custom 24K Gold-Plated Proof Collector Coins</strong></a></td>
         <td>Solid Mint Brass<br/><small>Real 24K Gold Flash Plating + Frosted Relief + Capsule</small></td>
         <td>Ø40×3.0mm (1.57") · 36g</td>
-        <td>200 pcs<br/><small>$180 One-Time 3D Mold</small></td>
+        <td>200 pcs<br/><small>$380 One-Time 3D Mold</small></td>
         <td>$5.52 / $4.80 / <strong>$4.13</strong></td>
       </tr>
       <tr>
         <td><a href="/products/custom-hard-enamel-cufflinks"><strong>Custom Hard Enamel Brass Cufflinks (Pair)</strong></a></td>
         <td>Solid Brass + Swivel Toggle<br/><small>Flush Polished Cloisonne Hard Enamel + Bullet Back</small></td>
         <td>18×18×2.0mm · 18g/pair</td>
-        <td>200 pcs<br/><small>$100 One-Time 2D Stamping Die</small></td>
+        <td>200 pcs<br/><small>$180 One-Time 2D Stamping Die</small></td>
         <td>$3.74 / $3.25 / <strong>$2.80</strong></td>
       </tr>
       <tr>
         <td><a href="/products/cufflink-tie-bar-gift-sets"><strong>Custom Cufflink & Tie Bar Executive Gift Box Sets</strong></a></td>
         <td>Solid Brass + Velvet Gift Box<br/><small>Matched Cufflink Pair + 55mm Tie Bar in Velvet Box</small></td>
         <td>18mm Cufflinks + 55mm Bar · 115g/set</td>
-        <td>200 pcs<br/><small>$90 One-Time 2D Stamping Die</small></td>
+        <td>200 pcs<br/><small>$150 One-Time 2D Stamping Die</small></td>
         <td>$8.11 / $7.05 / <strong>$6.06</strong></td>
       </tr>
       <tr>
         <td><a href="/products/die-struck-crest-tie-tacks"><strong>Custom Die-Struck Crest Tie Tacks with Chain</strong></a></td>
         <td>Solid Brass / Iron<br/><small>18mm Crest Emblem + Clutch Pin & Shirt-Button Chain</small></td>
         <td>Ø18×1.5mm · 9g</td>
-        <td>200 pcs<br/><small>$90 One-Time 2D Stamping Die</small></td>
+        <td>200 pcs<br/><small>$150 One-Time 2D Stamping Die</small></td>
         <td>$1.55 / $1.35 / <strong>$1.16</strong></td>
       </tr>
     </tbody>
@@ -98,12 +98,12 @@ relatedSkus: ["MPS-019","MPS-055","MPS-058","MPS-105","MPS-109","MPS-112","MPS-1
 </div>
 
 <div class="exec-callout-box">
-  <strong>Key Procurement Takeaway:</strong> One-time custom factory tooling costs <strong>$80–$100</strong> for 2D stamping dies and <strong>$150–$200</strong> for 3D sculpted molds—stored free for 3 years so identical repeat reorders pay <strong>$0.00</strong> tooling.
+  <strong>Key Procurement Takeaway:</strong> One-time custom factory tooling costs <strong>$120–$180</strong> for 2D stamping dies and <strong>$280–$420</strong> for 3D sculpted molds—stored free for 3 years so identical repeat reorders pay <strong>$0.00</strong> tooling.
 </div>
 
 <p><strong>How do one-time custom factory dies reduce repeat reorder costs?</strong></p>
 
-<p>Paying once for a shared master steel die ($80–$100 2D or $150–$200 3D) allows split plating editions across the same mold and guarantees $0.00 repeat setup fees for 3 years. Styles like <a href="/products/velvet-presentation-boxes">Custom Velvet Presentation Boxes (Medals, Coins & Cufflinks)</a> and <a href="/products/deluxe-award-display-cases">Custom Leatherette & Wooden Deluxe Award Cases</a> also retain free 3-year die storage.</p>
+<p>Paying once for a shared master steel die ($120–$180 2D or $280–$420 3D) allows split plating editions across the same mold and guarantees $0.00 repeat setup fees for 3 years. Styles like <a href="/products/velvet-presentation-boxes">Custom Velvet Presentation Boxes (Medals, Coins & Cufflinks)</a> and <a href="/products/deluxe-award-display-cases">Custom Leatherette & Wooden Deluxe Award Cases</a> also retain free 3-year die storage.</p>
 
 <h2 id="metallurgy-plating-workflow-24">3. Corporate Service Award Pins & Milestone Coins — Substrate Metallurgy, Electroplating &amp; Workflow</h2>
 
@@ -158,7 +158,7 @@ relatedSkus: ["MPS-019","MPS-055","MPS-058","MPS-105","MPS-109","MPS-112","MPS-1
         <td><strong>2. Custom Tooling / Mold</strong></td>
         <td>2–3 Days CNC Die Engraving</td>
         <td>Free 3-Year Vault Storage for Reorders</td>
-        <td>$90 One-Time 2D Stamping Die · 3-Yr Vault ($0 Reorders)</td>
+        <td>$150 One-Time 2D Stamping Die · 3-Yr Vault ($0 Reorders)</td>
       </tr>
       <tr>
         <td><strong>3. Physical Pre-Prod Sample</strong></td>

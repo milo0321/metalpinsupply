@@ -55,42 +55,42 @@ relatedSkus: ["MPS-084","MPS-081","MPS-087","MPS-089","MPS-090","MPS-085","MPS-0
         <td><a href="/products/magnetic-trolley-coin-holders"><strong>Custom Magnetic Detachable Trolley Coin Holders</strong></a></td>
         <td>Zinc Alloy Frame + Iron Token<br/><small>Embedded Flat Magnet Inside Zinc Holder (Slide-Out)</small></td>
         <td>38×28×4.5mm · 28g</td>
-        <td>500 pcs<br/><small>$150 One-Time 3D Mold</small></td>
+        <td>500 pcs<br/><small>$280 One-Time 3D Mold</small></td>
         <td>$1.44 / $1.25 / <strong>$1.08</strong></td>
       </tr>
       <tr>
         <td><a href="/products/1-euro-trolley-coin-keyrings"><strong>Custom 1 Euro Size Trolley Coin Keyrings (23.25mm)</strong></a></td>
         <td>Die-Struck Iron / Brass<br/><small>Exact €1 Mint Diameter (23.25×2.33mm) + Lobster Clip</small></td>
         <td>Ø23.25×2.33mm · 14g</td>
-        <td>500 pcs<br/><small>$90 One-Time 2D Stamping Die</small></td>
+        <td>500 pcs<br/><small>$150 One-Time 2D Stamping Die</small></td>
         <td>$0.86 / $0.75 / <strong>$0.65</strong></td>
       </tr>
       <tr>
         <td><a href="/products/key-shaped-trolley-unlockers"><strong>Custom Removable Key-Shaped Trolley Unlockers</strong></a></td>
         <td>2.0mm Stainless Steel / Zinc<br/><small>Front-Load Push-Pull Cart Unlocker Tool + Laser</small></td>
         <td>55×23×2.0mm · 16g</td>
-        <td>500 pcs<br/><small>$90 One-Time 2D Stamping Die</small></td>
+        <td>500 pcs<br/><small>$150 One-Time 2D Stamping Die</small></td>
         <td>$1.01 / $0.88 / <strong>$0.76</strong></td>
       </tr>
       <tr>
         <td><a href="/products/bottle-opener-trolley-coin-keyring"><strong>Custom Double-Sided Trolley Coin with Bottle Opener Holder</strong></a></td>
         <td>Zinc Alloy Holder + Iron Coin<br/><small>Dual-Function Opener Holder + Removable €1/£1 Coin</small></td>
         <td>56×32×4.2mm · 34g</td>
-        <td>500 pcs<br/><small>$150 One-Time 3D Mold</small></td>
+        <td>500 pcs<br/><small>$280 One-Time 3D Mold</small></td>
         <td>$1.55 / $1.35 / <strong>$1.16</strong></td>
       </tr>
       <tr>
         <td><a href="/products/leather-loop-trolley-coin-keychains"><strong>Custom Leather-Loop Trolley Coin Keychains</strong></a></td>
         <td>PU / Genuine Leather + Iron Coin<br/><small>Stitched Snap-Strap Leather Loop + €1/£1 Metal Token</small></td>
         <td>72×30×4.8mm · 24g</td>
-        <td>500 pcs<br/><small>$90 One-Time 2D Stamping Die</small></td>
+        <td>500 pcs<br/><small>$150 One-Time 2D Stamping Die</small></td>
         <td>$1.44 / $1.25 / <strong>$1.08</strong></td>
       </tr>
       <tr>
         <td><a href="/products/printed-epoxy-trolley-coins"><strong>Custom Offset Printed Epoxy-Dome Trolley Coins</strong></a></td>
         <td>Die-Struck Iron Blank<br/><small>CMYK Full-Color Offset Artwork + Clear Epoxy Dome</small></td>
         <td>Ø23.25×2.33mm · 14g</td>
-        <td>500 pcs<br/><small>$90 One-Time 2D Stamping Die</small></td>
+        <td>500 pcs<br/><small>$150 One-Time 2D Stamping Die</small></td>
         <td>$0.83 / $0.72 / <strong>$0.62</strong></td>
       </tr>
     </tbody>
@@ -98,12 +98,12 @@ relatedSkus: ["MPS-084","MPS-081","MPS-087","MPS-089","MPS-090","MPS-085","MPS-0
 </div>
 
 <div class="exec-callout-box">
-  <strong>Key Procurement Takeaway:</strong> One-time custom factory tooling costs <strong>$80–$100</strong> for 2D stamping dies and <strong>$150–$200</strong> for 3D sculpted molds—stored free for 3 years so identical repeat reorders pay <strong>$0.00</strong> tooling.
+  <strong>Key Procurement Takeaway:</strong> One-time custom factory tooling costs <strong>$120–$180</strong> for 2D stamping dies and <strong>$280–$420</strong> for 3D sculpted molds—stored free for 3 years so identical repeat reorders pay <strong>$0.00</strong> tooling.
 </div>
 
 <p><strong>How do one-time custom factory dies reduce repeat reorder costs?</strong></p>
 
-<p>Paying once for a shared master steel die ($80–$100 2D or $150–$200 3D) allows split plating editions across the same mold and guarantees $0.00 repeat setup fees for 3 years. Styles like <a href="/products/stamped-metal-trolley-tokens">Custom Die-Struck Uncolored Stamped Trolley Tokens</a> and <a href="/products/custom-pin-backing-cards">Custom Printed Retail Backing Cards for Enamel Pins</a> also retain free 3-year die storage.</p>
+<p>Paying once for a shared master steel die ($120–$180 2D or $280–$420 3D) allows split plating editions across the same mold and guarantees $0.00 repeat setup fees for 3 years. Styles like <a href="/products/stamped-metal-trolley-tokens">Custom Die-Struck Uncolored Stamped Trolley Tokens</a> and <a href="/products/custom-pin-backing-cards">Custom Printed Retail Backing Cards for Enamel Pins</a> also retain free 3-year die storage.</p>
 
 <h2 id="metallurgy-plating-workflow-26">3. Magnetic vs Clasp vs Key Trolley Coin Holders — Substrate Metallurgy, Electroplating &amp; Workflow</h2>
 
@@ -158,7 +158,7 @@ relatedSkus: ["MPS-084","MPS-081","MPS-087","MPS-089","MPS-090","MPS-085","MPS-0
         <td><strong>2. Custom Tooling / Mold</strong></td>
         <td>2–3 Days CNC Die Engraving</td>
         <td>Free 3-Year Vault Storage for Reorders</td>
-        <td>2–3 Days CNC Die Engraving · $150 One-Time 3D Mold · 3-Yr Vault ($0 Reorders)</td>
+        <td>2–3 Days CNC Die Engraving · $280 One-Time 3D Mold · 3-Yr Vault ($0 Reorders)</td>
       </tr>
       <tr>
         <td><strong>3. Physical Pre-Prod Sample</strong></td>

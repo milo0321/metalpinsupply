@@ -55,42 +55,42 @@ relatedSkus: ["MPS-114","MPS-115","MPS-116","MPS-117","MPS-118","MPS-049","MPS-0
         <td><a href="/products/western-rodeo-trophy-belt-buckles"><strong>Custom 3D Western & Rodeo Trophy Belt Buckles</strong></a></td>
         <td>Heavy Zamak #3 Zinc Alloy<br/><small>Oversized 4"×3" 3D Sculpted Buckle + Rope Edge + Stones</small></td>
         <td>102×76×12mm · 165g</td>
-        <td>200 pcs<br/><small>$200 One-Time Heavy 3D Mold</small></td>
+        <td>200 pcs<br/><small>$420 One-Time Heavy 3D Mold</small></td>
         <td>$6.61 / $5.75 / <strong>$4.95</strong></td>
       </tr>
       <tr>
         <td><a href="/products/biker-club-heavy-belt-buckles"><strong>Custom Biker & Motorcycle Club Heavy Belt Buckles</strong></a></td>
         <td>Heavy Zinc Alloy / Pewter<br/><small>Deep 3D Skull/Crest Cast + Hand-Antiqued Soft Enamel</small></td>
         <td>95×68×10mm · 152g</td>
-        <td>200 pcs<br/><small>$185 One-Time 3D Mold</small></td>
+        <td>200 pcs<br/><small>$400 One-Time 3D Mold</small></td>
         <td>$6.33 / $5.50 / <strong>$4.73</strong></td>
       </tr>
       <tr>
         <td><a href="/products/military-unit-enamel-belt-buckles"><strong>Custom Military & Police Unit Enamel Belt Buckles</strong></a></td>
         <td>Heavy Zinc Alloy / Brass<br/><small>Rectangular/Oval Framed Buckle + Cloisonne Crest</small></td>
         <td>88×60×9.0mm · 135g</td>
-        <td>200 pcs<br/><small>$180 One-Time 3D Mold</small></td>
+        <td>200 pcs<br/><small>$380 One-Time 3D Mold</small></td>
         <td>$5.98 / $5.20 / <strong>$4.47</strong></td>
       </tr>
       <tr>
         <td><a href="/products/bottle-opener-metal-belt-buckles"><strong>Custom Bottle-Opener Utility Metal Belt Buckles</strong></a></td>
         <td>Reinforced 5.5mm Zinc Alloy<br/><small>Heavy 3D Buckle with Reinforced Rear Cap Pry Lip</small></td>
         <td>92×62×11mm · 148g</td>
-        <td>200 pcs<br/><small>$185 One-Time 3D Mold</small></td>
+        <td>200 pcs<br/><small>$400 One-Time 3D Mold</small></td>
         <td>$6.44 / $5.60 / <strong>$4.82</strong></td>
       </tr>
       <tr>
         <td><a href="/products/streetwear-enamel-belt-buckles"><strong>Custom Fashion & Streetwear Enamel Belt Buckles</strong></a></td>
         <td>Zamak #3 Zinc Alloy<br/><small>Minimalist Plaque or Cut-Out Logo for 1.5" Fashion Belts</small></td>
         <td>78×48×7.5mm · 112g</td>
-        <td>200 pcs<br/><small>$150 One-Time 3D Mold</small></td>
+        <td>200 pcs<br/><small>$280 One-Time 3D Mold</small></td>
         <td>$5.64 / $4.90 / <strong>$4.21</strong></td>
       </tr>
       <tr>
         <td><a href="/products/antique-bronze-commemorative-coins"><strong>Custom Antique Bronze & Copper Commemorative Coins</strong></a></td>
         <td>Brass / High-Density Zinc<br/><small>Deep 3D Relief Sculpting + Hand-Brushed Patina</small></td>
         <td>Ø44.5×3.5mm (1.75") · 48g</td>
-        <td>200 pcs<br/><small>$150 One-Time 3D Mold</small></td>
+        <td>200 pcs<br/><small>$280 One-Time 3D Mold</small></td>
         <td>$2.70 / $2.35 / <strong>$2.02</strong></td>
       </tr>
     </tbody>
@@ -98,12 +98,12 @@ relatedSkus: ["MPS-114","MPS-115","MPS-116","MPS-117","MPS-118","MPS-049","MPS-0
 </div>
 
 <div class="exec-callout-box">
-  <strong>Key Procurement Takeaway:</strong> One-time custom factory tooling costs <strong>$80–$100</strong> for 2D stamping dies and <strong>$150–$200</strong> for 3D sculpted molds—stored free for 3 years so identical repeat reorders pay <strong>$0.00</strong> tooling.
+  <strong>Key Procurement Takeaway:</strong> One-time custom factory tooling costs <strong>$120–$180</strong> for 2D stamping dies and <strong>$280–$420</strong> for 3D sculpted molds—stored free for 3 years so identical repeat reorders pay <strong>$0.00</strong> tooling.
 </div>
 
 <p><strong>How do one-time custom factory dies reduce repeat reorder costs?</strong></p>
 
-<p>Paying once for a shared master steel die ($80–$100 2D or $150–$200 3D) allows split plating editions across the same mold and guarantees $0.00 repeat setup fees for 3 years. Styles like <a href="/products/security-guard-uniform-badges">Custom Security Guard & Patrol Uniform Chest Badges</a> and <a href="/products/deluxe-award-display-cases">Custom Leatherette & Wooden Deluxe Award Cases</a> also retain free 3-year die storage.</p>
+<p>Paying once for a shared master steel die ($120–$180 2D or $280–$420 3D) allows split plating editions across the same mold and guarantees $0.00 repeat setup fees for 3 years. Styles like <a href="/products/security-guard-uniform-badges">Custom Security Guard & Patrol Uniform Chest Badges</a> and <a href="/products/deluxe-award-display-cases">Custom Leatherette & Wooden Deluxe Award Cases</a> also retain free 3-year die storage.</p>
 
 <h2 id="metallurgy-plating-workflow-32">3. 3D Western Rodeo & Club Belt Buckles — Substrate Metallurgy, Electroplating &amp; Workflow</h2>
 

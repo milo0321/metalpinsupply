@@ -6,7 +6,7 @@ updatedDate: "2026-11-30"
 author: "MedalPinSupply Engineering Team"
 category: "Materials & Manufacturing"
 summary: "Engineering rules for open inner cut-out windows in race medals, shield coins, and metal keychains: minimum bridge width, trim dies, and pricing."
-metaTitle: "Cut-Out Medal & Coin 3D Mold Fees Explained ($150+)"
+metaTitle: "Cut-Out Medal & Coin 3D Mold Fees Explained ($280+)"
 metaDescription: "Engineering rules for open inner cut-out windows in race medals, shield coins, and metal keychains: minimum bridge width, trim dies, and pricing."
 featuredImage: "/images/insights/cut-out-hollow-design-and-inner-cut-mold-fees-for-medals-and-coins-hero.webp"
 readTime: "10 min read"
@@ -26,7 +26,7 @@ relatedSkus: ["MPS-015","MPS-028","MPS-031","MPS-050","MPS-051","MPS-061","MPS-0
 
 <p><strong>Here is what separates reliable custom tooling from cheap shortcuts:</strong></p>
 
-<p>Pin, medal, and coin unit economics depend on relief depth, 2D ($80–$100) vs 3D ($150–$200) factory tooling amortization, and rear clasp or attachment geometry.</p>
+<p>Pin, medal, and coin unit economics depend on relief depth, 2D ($120–$180) vs 3D ($280–$420) factory tooling amortization, and rear clasp or attachment geometry.</p>
 
 <p>Below, we benchmark factory specifications across <a href="/products/cut-out-hollow-sports-medals">Custom Cut-Out Hollow Zinc Alloy Sports Medals</a>, <a href="/products/stained-glass-enamel-medals">Custom Translucent Stained-Glass Enamel Medals</a>, and <a href="/products/bottle-opener-challenge-coins">Custom Bottle Opener Challenge Coins</a>.</p>
 
@@ -55,42 +55,42 @@ relatedSkus: ["MPS-015","MPS-028","MPS-031","MPS-050","MPS-051","MPS-061","MPS-0
         <td><a href="/products/stained-glass-translucent-enamel-pins"><strong>Custom Translucent Stained-Glass Enamel Pins</strong></a></td>
         <td>Cut-Out Brass / Zinc Alloy<br/><small>Open-Back Window Cut-Out + Translucent Resin</small></td>
         <td>38×32×2.0mm · 14g</td>
-        <td>300 pcs<br/><small>$100 One-Time 2D Stamping Die</small></td>
+        <td>300 pcs<br/><small>$180 One-Time 2D Stamping Die</small></td>
         <td>$1.50 / $1.30 / <strong>$1.12</strong></td>
       </tr>
       <tr>
         <td><a href="/products/cut-out-hollow-sports-medals"><strong>Custom Cut-Out Hollow Zinc Alloy Sports Medals</strong></a></td>
         <td>Die-Cast Zamak #3 Zinc Alloy<br/><small>Multi-Window Hollow Cut-Outs + 3D Relief</small></td>
         <td>Ø76×3.8mm (3.0") · 96g</td>
-        <td>300 pcs<br/><small>$165 One-Time 3D Mold</small></td>
+        <td>300 pcs<br/><small>$350 One-Time 3D Mold</small></td>
         <td>$2.76 / $2.40 / <strong>$2.06</strong></td>
       </tr>
       <tr>
         <td><a href="/products/stained-glass-enamel-medals"><strong>Custom Translucent Stained-Glass Enamel Medals</strong></a></td>
         <td>Cut-Out Zinc Alloy + Resin<br/><small>Open-Back Translucent Stained-Glass Enamel Fill</small></td>
         <td>Ø76×3.8mm (3.0") · 98g</td>
-        <td>300 pcs<br/><small>$165 One-Time 3D Mold</small></td>
+        <td>300 pcs<br/><small>$350 One-Time 3D Mold</small></td>
         <td>$3.28 / $2.85 / <strong>$2.45</strong></td>
       </tr>
       <tr>
         <td><a href="/products/bottle-opener-challenge-coins"><strong>Custom Bottle Opener Challenge Coins</strong></a></td>
         <td>Reinforced 4mm Zinc Alloy<br/><small>Double-Sided Coin Relief + Integrated Opener Slot</small></td>
         <td>Ø54×4.0mm (2.15") · 64g</td>
-        <td>200 pcs<br/><small>$150 One-Time 3D Mold</small></td>
+        <td>200 pcs<br/><small>$280 One-Time 3D Mold</small></td>
         <td>$3.16 / $2.75 / <strong>$2.37</strong></td>
       </tr>
       <tr>
         <td><a href="/products/custom-shape-shield-challenge-coins"><strong>Custom Cut-Out Shape & Shield Challenge Coins</strong></a></td>
         <td>Zamak #3 Zinc Alloy<br/><small>Custom Die-Cut Perimeter (Shield, Skull, Aircraft, Star)</small></td>
         <td>50×45×3.5mm · 52g</td>
-        <td>200 pcs<br/><small>$165 One-Time 3D Mold</small></td>
+        <td>200 pcs<br/><small>$350 One-Time 3D Mold</small></td>
         <td>$3.11 / $2.70 / <strong>$2.32</strong></td>
       </tr>
       <tr>
         <td><a href="/products/3d-zinc-alloy-keychains"><strong>Custom 3D Zinc Alloy Die-Cast Keychains</strong></a></td>
         <td>Zamak #3 Zinc Alloy<br/><small>3D Sculpted Multi-Level Die-Casting + Cut-Out</small></td>
         <td>48×35×4.0mm · 38g</td>
-        <td>300 pcs<br/><small>$150 One-Time 3D Mold</small></td>
+        <td>300 pcs<br/><small>$280 One-Time 3D Mold</small></td>
         <td>$1.50 / $1.30 / <strong>$1.12</strong></td>
       </tr>
     </tbody>
@@ -98,12 +98,12 @@ relatedSkus: ["MPS-015","MPS-028","MPS-031","MPS-050","MPS-051","MPS-061","MPS-0
 </div>
 
 <div class="exec-callout-box">
-  <strong>Key Procurement Takeaway:</strong> One-time custom factory tooling costs <strong>$80–$100</strong> for 2D stamping dies and <strong>$150–$200</strong> for 3D sculpted molds—stored free for 3 years so identical repeat reorders pay <strong>$0.00</strong> tooling.
+  <strong>Key Procurement Takeaway:</strong> One-time custom factory tooling costs <strong>$120–$180</strong> for 2D stamping dies and <strong>$280–$420</strong> for 3D sculpted molds—stored free for 3 years so identical repeat reorders pay <strong>$0.00</strong> tooling.
 </div>
 
 <p><strong>How do one-time custom factory dies reduce repeat reorder costs?</strong></p>
 
-<p>Paying once for a shared master steel die ($80–$100 2D or $150–$200 3D) allows split plating editions across the same mold and guarantees $0.00 repeat setup fees for 3 years. Styles like <a href="/products/3d-zinc-alloy-dog-tags">Custom 3D Zinc Alloy Cut-Out Dog Tag Pendants</a> and <a href="/products/photo-etched-brass-bookmarks">Custom Photo-Etched Gold Brass Hollow Bookmarks</a> also retain free 3-year die storage.</p>
+<p>Paying once for a shared master steel die ($120–$180 2D or $280–$420 3D) allows split plating editions across the same mold and guarantees $0.00 repeat setup fees for 3 years. Styles like <a href="/products/3d-zinc-alloy-dog-tags">Custom 3D Zinc Alloy Cut-Out Dog Tag Pendants</a> and <a href="/products/photo-etched-brass-bookmarks">Custom Photo-Etched Gold Brass Hollow Bookmarks</a> also retain free 3-year die storage.</p>
 
 <h2 id="metallurgy-plating-workflow-7">3. Cut-Out Hollow Medal & Coin Mold Rules — Substrate Metallurgy, Electroplating &amp; Workflow</h2>
 
@@ -158,7 +158,7 @@ relatedSkus: ["MPS-015","MPS-028","MPS-031","MPS-050","MPS-051","MPS-061","MPS-0
         <td><strong>2. Custom Tooling / Mold</strong></td>
         <td>2–3 Days CNC Die Engraving</td>
         <td>Free 3-Year Vault Storage for Reorders</td>
-        <td>2–3 Days CNC Die Engraving · $100 One-Time 2D Stamping Die · 3-Yr Vault ($0 Reorders)</td>
+        <td>2–3 Days CNC Die Engraving · $180 One-Time 2D Stamping Die · 3-Yr Vault ($0 Reorders)</td>
       </tr>
       <tr>
         <td><strong>3. Physical Pre-Prod Sample</strong></td>

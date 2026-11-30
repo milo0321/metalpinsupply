@@ -55,42 +55,42 @@ relatedSkus: ["MPS-119","MPS-120","MPS-121","MPS-122","MPS-123","MPS-124","MPS-1
         <td><a href="/products/magnetic-golf-divot-tools"><strong>Custom Magnetic Golf Divot Repair Tools</strong></a></td>
         <td>Zinc Alloy + Iron Marker + NdFeB<br/><small>2-Prong Ergonomic Fork + Embedded Magnet + 25mm Marker</small></td>
         <td>82×30×5.0mm · 48g</td>
-        <td>300 pcs<br/><small>$150 One-Time 3D Mold</small></td>
+        <td>300 pcs<br/><small>$280 One-Time 3D Mold</small></td>
         <td>$2.42 / $2.10 / <strong>$1.81</strong></td>
       </tr>
       <tr>
         <td><a href="/products/switchblade-golf-divot-tools"><strong>Custom Switchblade Folding Golf Divot Tools</strong></a></td>
         <td>6063 Aluminum / Stainless + Zinc<br/><small>Push-Button Spring-Release Folding Prongs + Marker</small></td>
         <td>115×32×12mm · 62g</td>
-        <td>300 pcs<br/><small>$90 One-Time 2D Stamping Die</small></td>
+        <td>300 pcs<br/><small>$150 One-Time 2D Stamping Die</small></td>
         <td>$4.26 / $3.70 / <strong>$3.18</strong></td>
       </tr>
       <tr>
         <td><a href="/products/golf-hat-clip-ball-markers"><strong>Custom Golf Hat Clip & Magnetic Ball Marker Sets</strong></a></td>
         <td>Spring Steel Clip + Iron Marker<br/><small>Recessed Magnet Visor Clip + 25mm Enamel Marker</small></td>
         <td>32×25×6.0mm · 22g</td>
-        <td>300 pcs<br/><small>$90 One-Time 2D Stamping Die</small></td>
+        <td>300 pcs<br/><small>$150 One-Time 2D Stamping Die</small></td>
         <td>$1.55 / $1.35 / <strong>$1.16</strong></td>
       </tr>
       <tr>
         <td><a href="/products/antique-brass-golf-ball-markers"><strong>Custom Die-Struck Antique Brass Golf Ball Markers</strong></a></td>
         <td>2.5mm Brass-Plated Iron<br/><small>Deep Relief Stamped Magnetic Coin Ball Marker</small></td>
         <td>Ø28×2.5mm · 12g</td>
-        <td>300 pcs<br/><small>$90 One-Time 2D Stamping Die</small></td>
+        <td>300 pcs<br/><small>$150 One-Time 2D Stamping Die</small></td>
         <td>$1.38 / $1.20 / <strong>$1.03</strong></td>
       </tr>
       <tr>
         <td><a href="/products/poker-chip-golf-ball-markers"><strong>Custom Heavy Metal Poker Chip Golf Ball Markers</strong></a></td>
         <td>Zinc Alloy / Weighted Clay + Iron<br/><small>40mm Weighted Chip + Removable 25mm Magnetic Marker</small></td>
         <td>Ø40×3.3mm · 28g</td>
-        <td>300 pcs<br/><small>$90 One-Time 2D Stamping Die</small></td>
+        <td>300 pcs<br/><small>$150 One-Time 2D Stamping Die</small></td>
         <td>$2.13 / $1.85 / <strong>$1.59</strong></td>
       </tr>
       <tr>
         <td><a href="/products/divot-tool-bottle-opener"><strong>Custom Multi-Function Divot Tool with Bottle Opener</strong></a></td>
         <td>Heavy Zamak #3 Zinc Alloy<br/><small>Divot Repair Fork + Built-In Opener + Magnetic Marker</small></td>
         <td>90×32×5.5mm · 54g</td>
-        <td>300 pcs<br/><small>$150 One-Time 3D Mold</small></td>
+        <td>300 pcs<br/><small>$280 One-Time 3D Mold</small></td>
         <td>$2.65 / $2.30 / <strong>$1.98</strong></td>
       </tr>
     </tbody>
@@ -98,12 +98,12 @@ relatedSkus: ["MPS-119","MPS-120","MPS-121","MPS-122","MPS-123","MPS-124","MPS-1
 </div>
 
 <div class="exec-callout-box">
-  <strong>Key Procurement Takeaway:</strong> One-time custom factory tooling costs <strong>$80–$100</strong> for 2D stamping dies and <strong>$150–$200</strong> for 3D sculpted molds—stored free for 3 years so identical repeat reorders pay <strong>$0.00</strong> tooling.
+  <strong>Key Procurement Takeaway:</strong> One-time custom factory tooling costs <strong>$120–$180</strong> for 2D stamping dies and <strong>$280–$420</strong> for 3D sculpted molds—stored free for 3 years so identical repeat reorders pay <strong>$0.00</strong> tooling.
 </div>
 
 <p><strong>How do one-time custom factory dies reduce repeat reorder costs?</strong></p>
 
-<p>Paying once for a shared master steel die ($80–$100 2D or $150–$200 3D) allows split plating editions across the same mold and guarantees $0.00 repeat setup fees for 3 years. Styles like <a href="/products/golf-tournament-tin-gift-sets">Custom Golf Tournament Tin Gift Sets (Divot + 2 Markers)</a> and <a href="/products/metal-golf-bag-tags">Custom Metal Golf Bag Tags with Leather Strap</a> also retain free 3-year die storage.</p>
+<p>Paying once for a shared master steel die ($120–$180 2D or $280–$420 3D) allows split plating editions across the same mold and guarantees $0.00 repeat setup fees for 3 years. Styles like <a href="/products/golf-tournament-tin-gift-sets">Custom Golf Tournament Tin Gift Sets (Divot + 2 Markers)</a> and <a href="/products/metal-golf-bag-tags">Custom Metal Golf Bag Tags with Leather Strap</a> also retain free 3-year die storage.</p>
 
 <h2 id="metallurgy-plating-workflow-33">3. Custom Golf Divot Tools & Ball Markers — Substrate Metallurgy, Electroplating &amp; Workflow</h2>
 
@@ -160,7 +160,7 @@ relatedSkus: ["MPS-119","MPS-120","MPS-121","MPS-122","MPS-123","MPS-124","MPS-1
         <td><strong>2. Custom Tooling / Mold</strong></td>
         <td>2–3 Days CNC Die Engraving</td>
         <td>Free 3-Year Vault Storage for Reorders</td>
-        <td>2–3 Days CNC Die Engraving · $150 One-Time 3D Mold · 3-Yr Vault ($0 Reorders)</td>
+        <td>2–3 Days CNC Die Engraving · $280 One-Time 3D Mold · 3-Yr Vault ($0 Reorders)</td>
       </tr>
       <tr>
         <td><strong>3. Physical Pre-Prod Sample</strong></td>

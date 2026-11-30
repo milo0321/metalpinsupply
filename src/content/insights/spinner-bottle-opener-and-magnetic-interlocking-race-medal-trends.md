@@ -55,42 +55,42 @@ relatedSkus: ["MPS-027","MPS-029","MPS-030","MPS-031","MPS-032","MPS-040","MPS-0
         <td><a href="/products/custom-spinner-race-medals"><strong>Custom Rotating Spinner Race Medals</strong></a></td>
         <td>2-Piece Zamak #3 Zinc Alloy<br/><small>360° Bearing/Pin Spinning Center Medallion</small></td>
         <td>Ø80×4.5mm (3.15") · 132g</td>
-        <td>300 pcs<br/><small>$185 One-Time 3D Mold</small></td>
+        <td>300 pcs<br/><small>$400 One-Time 3D Mold</small></td>
         <td>$4.08 / $3.55 / <strong>$3.05</strong></td>
       </tr>
       <tr>
         <td><a href="/products/bottle-opener-finisher-medals"><strong>Custom Bottle Opener Finisher Medals</strong></a></td>
         <td>Reinforced 4mm Zinc Alloy<br/><small>High-Strength Cast Pry Tab + Soft Enamel Logo</small></td>
         <td>Ø80×4.0mm (3.15") · 115g</td>
-        <td>300 pcs<br/><small>$150 One-Time 3D Mold</small></td>
+        <td>300 pcs<br/><small>$280 One-Time 3D Mold</small></td>
         <td>$3.11 / $2.70 / <strong>$2.32</strong></td>
       </tr>
       <tr>
         <td><a href="/products/magnetic-interlocking-race-medals"><strong>Custom Magnetic Interlocking Race Series Medals</strong></a></td>
         <td>Zinc Alloy + N45 NdFeB Magnets<br/><small>2-to-4 Piece Puzzle Series with Alignment Magnets</small></td>
         <td>Ø75×4.0mm per piece · 105g</td>
-        <td>300 pcs<br/><small>$185 One-Time 3D Mold</small></td>
+        <td>300 pcs<br/><small>$400 One-Time 3D Mold</small></td>
         <td>$3.91 / $3.40 / <strong>$2.92</strong></td>
       </tr>
       <tr>
         <td><a href="/products/stained-glass-enamel-medals"><strong>Custom Translucent Stained-Glass Enamel Medals</strong></a></td>
         <td>Cut-Out Zinc Alloy + Resin<br/><small>Open-Back Translucent Stained-Glass Enamel Fill</small></td>
         <td>Ø76×3.8mm (3.0") · 98g</td>
-        <td>300 pcs<br/><small>$165 One-Time 3D Mold</small></td>
+        <td>300 pcs<br/><small>$350 One-Time 3D Mold</small></td>
         <td>$3.28 / $2.85 / <strong>$2.45</strong></td>
       </tr>
       <tr>
         <td><a href="/products/glow-in-the-dark-night-run-medals"><strong>Custom Glow-in-the-Dark Night Run Medals</strong></a></td>
         <td>Die-Cast Zinc Alloy<br/><small>Long-Afterglow Luminous Phosphorescent Enamel</small></td>
         <td>Ø75×3.5mm (3.0") · 95g</td>
-        <td>300 pcs<br/><small>$150 One-Time 3D Mold</small></td>
+        <td>300 pcs<br/><small>$280 One-Time 3D Mold</small></td>
         <td>$2.70 / $2.35 / <strong>$2.02</strong></td>
       </tr>
       <tr>
         <td><a href="/products/sliding-charm-race-medals"><strong>Custom Sliding-Charm Interactive Race Medals</strong></a></td>
         <td>2-Piece Zinc Alloy<br/><small>Milled Curved Rail Track + Sliding Runner/Bike</small></td>
         <td>Ø85×4.5mm (3.35") · 138g</td>
-        <td>300 pcs<br/><small>$200 One-Time Heavy 3D Mold</small></td>
+        <td>300 pcs<br/><small>$420 One-Time Heavy 3D Mold</small></td>
         <td>$4.43 / $3.85 / <strong>$3.31</strong></td>
       </tr>
     </tbody>
@@ -98,12 +98,12 @@ relatedSkus: ["MPS-027","MPS-029","MPS-030","MPS-031","MPS-032","MPS-040","MPS-0
 </div>
 
 <div class="exec-callout-box">
-  <strong>Key Procurement Takeaway:</strong> One-time custom factory tooling costs <strong>$80–$100</strong> for 2D stamping dies and <strong>$150–$200</strong> for 3D sculpted molds—stored free for 3 years so identical repeat reorders pay <strong>$0.00</strong> tooling.
+  <strong>Key Procurement Takeaway:</strong> One-time custom factory tooling costs <strong>$120–$180</strong> for 2D stamping dies and <strong>$280–$420</strong> for 3D sculpted molds—stored free for 3 years so identical repeat reorders pay <strong>$0.00</strong> tooling.
 </div>
 
 <p><strong>How do one-time custom factory dies reduce repeat reorder costs?</strong></p>
 
-<p>Paying once for a shared master steel die ($80–$100 2D or $150–$200 3D) allows split plating editions across the same mold and guarantees $0.00 repeat setup fees for 3 years. Styles like <a href="/products/dual-plated-luxury-medallions">Custom Dual-Plated Two-Tone Luxury Medallions</a> and <a href="/products/led-light-up-event-medals">Custom Acrylic-Insert & LED Light-Up Medals</a> also retain free 3-year die storage.</p>
+<p>Paying once for a shared master steel die ($120–$180 2D or $280–$420 3D) allows split plating editions across the same mold and guarantees $0.00 repeat setup fees for 3 years. Styles like <a href="/products/dual-plated-luxury-medallions">Custom Dual-Plated Two-Tone Luxury Medallions</a> and <a href="/products/led-light-up-event-medals">Custom Acrylic-Insert & LED Light-Up Medals</a> also retain free 3-year die storage.</p>
 
 <h2 id="metallurgy-plating-workflow-12">3. Spinner, Opener & Magnetic Race Medal Trends — Substrate Metallurgy, Electroplating &amp; Workflow</h2>
 
@@ -122,7 +122,7 @@ relatedSkus: ["MPS-027","MPS-029","MPS-030","MPS-031","MPS-032","MPS-040","MPS-0
 
 <p><strong>Why match specific crafts instead of defaulting to one base alloy?</strong></p>
 
-<p>Sharing one base 3D mold across 5K, 10K, and Half-Marathon finishes with ribbon swaps frequently spreads the single $150–$200 3D mold charge cleanly across every medal with $0.00 repeat-order tooling for 3 years. Inspecting physical strikes across textures ensures balanced pocket heft and clean visual borders before full production stamping starts.</p>
+<p>Sharing one base 3D mold across 5K, 10K, and Half-Marathon finishes with ribbon swaps frequently spreads the single $280–$420 3D mold charge cleanly across every medal with $0.00 repeat-order tooling for 3 years. Inspecting physical strikes across textures ensures balanced pocket heft and clean visual borders before full production stamping starts.</p>
 
 <figure class="article-figure">
   <img src="/images/insights/spinner-bottle-opener-and-magnetic-interlocking-race-medal-trends-fig2.webp" alt="Three-panel custom manufacturing comparison featuring Custom Dual-Plated Two-Tone Luxury Medallions, Custom Acrylic-Insert & LED Light-Up Medals, and Custom 3D Die-Cast Marathon Finisher Medals" width="1170" height="305" loading="lazy" />
@@ -158,7 +158,7 @@ relatedSkus: ["MPS-027","MPS-029","MPS-030","MPS-031","MPS-032","MPS-040","MPS-0
         <td><strong>2. Custom Tooling / Mold</strong></td>
         <td>2–3 Days CNC Die Engraving</td>
         <td>Free 3-Year Vault Storage for Reorders</td>
-        <td>2–3 Days CNC Die Engraving · $185 One-Time 3D Mold · 3-Yr Vault ($0 Reorders)</td>
+        <td>2–3 Days CNC Die Engraving · $400 One-Time 3D Mold · 3-Yr Vault ($0 Reorders)</td>
       </tr>
       <tr>
         <td><strong>3. Physical Pre-Prod Sample</strong></td>

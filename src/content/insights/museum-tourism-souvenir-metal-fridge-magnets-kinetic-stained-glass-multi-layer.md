@@ -26,7 +26,7 @@ relatedSkus: ["MPS-154","MPS-155","MPS-156","MPS-136","MPS-157","MPS-158","MPS-1
 
 <p><strong>Here is what separates reliable custom tooling from cheap shortcuts:</strong></p>
 
-<p>Fridge magnet unit cost depends on 3D relief depth, 2D ($80–$100) vs 3D ($150–$200) mold amortization, and rear magnet pull hold on brushed stainless doors.</p>
+<p>Fridge magnet unit cost depends on 3D relief depth, 2D ($120–$180) vs 3D ($280–$420) mold amortization, and rear magnet pull hold on brushed stainless doors.</p>
 
 <p>Below, we benchmark factory specifications across <a href="/products/stained-glass-cutout-metal-fridge-magnets">Custom Stained-Glass Translucent Cut-Out Fridge Magnets</a>, <a href="/products/multi-layer-3d-stacked-fridge-magnets">Custom Multi-Layer 3D Stacked Architectural Fridge Magnets</a>, and <a href="/products/3d-metal-souvenir-fridge-magnets">Custom 3D Metal Souvenir Fridge Magnets</a>.</p>
 
@@ -55,42 +55,42 @@ relatedSkus: ["MPS-154","MPS-155","MPS-156","MPS-136","MPS-157","MPS-158","MPS-1
         <td><a href="/products/interactive-spinner-slider-fridge-magnets"><strong>Custom Interactive Spinner & Slider Kinetic Fridge Magnets</strong></a></td>
         <td>2-Layer Zamak #3 Zinc + N45<br/><small>360° Riveted Spinner Wheel or Curved Linear Slider Track</small></td>
         <td>68×52×4.8mm · 66g</td>
-        <td>300 pcs<br/><small>$185 One-Time 3D Mold</small></td>
+        <td>300 pcs<br/><small>$400 One-Time 3D Mold</small></td>
         <td>$3.11 / $2.70 / <strong>$2.32</strong></td>
       </tr>
       <tr>
         <td><a href="/products/stained-glass-cutout-metal-fridge-magnets"><strong>Custom Stained-Glass Translucent Cut-Out Fridge Magnets</strong></a></td>
         <td>Cut-Out Zinc Alloy + Resin<br/><small>Pierced Open-Window Cut-Outs + Translucent Stained-Glass Enamel</small></td>
         <td>65×50×3.0mm · 48g</td>
-        <td>300 pcs<br/><small>$165 One-Time 3D Mold</small></td>
+        <td>300 pcs<br/><small>$350 One-Time 3D Mold</small></td>
         <td>$2.36 / $2.05 / <strong>$1.76</strong></td>
       </tr>
       <tr>
         <td><a href="/products/multi-layer-3d-stacked-fridge-magnets"><strong>Custom Multi-Layer 3D Stacked Architectural Fridge Magnets</strong></a></td>
         <td>2-to-3 Layer Riveted Zamak #3 Zinc<br/><small>Multi-Tier Stacked Metal Relief Assembly + Soft Enamel</small></td>
         <td>75×55×5.5mm · 78g</td>
-        <td>300 pcs<br/><small>$200 One-Time Heavy 3D Mold</small></td>
+        <td>300 pcs<br/><small>$420 One-Time Heavy 3D Mold</small></td>
         <td>$3.39 / $2.95 / <strong>$2.54</strong></td>
       </tr>
       <tr>
         <td><a href="/products/3d-metal-souvenir-fridge-magnets"><strong>Custom 3D Metal Souvenir Fridge Magnets</strong></a></td>
         <td>Zamak #3 Zinc Alloy + Magnet<br/><small>3D City/Museum Landmark Relief + Soft Enamel</small></td>
         <td>70×50×3.5mm · 58g</td>
-        <td>300 pcs<br/><small>$150 One-Time 3D Mold</small></td>
+        <td>300 pcs<br/><small>$280 One-Time 3D Mold</small></td>
         <td>$1.67 / $1.45 / <strong>$1.25</strong></td>
       </tr>
       <tr>
         <td><a href="/products/antique-brass-relief-museum-fridge-magnets"><strong>Custom Antique Brass & Bronze Relief Museum Fridge Magnets</strong></a></td>
         <td>Solid C26000 Brass / Heavy Zinc<br/><small>Deep Uncolored 3D Heritage Relief + Hand-Brushed Patina</small></td>
         <td>62×48×3.5mm · 64g</td>
-        <td>300 pcs<br/><small>$150 One-Time 3D Mold</small></td>
+        <td>300 pcs<br/><small>$280 One-Time 3D Mold</small></td>
         <td>$2.07 / $1.80 / <strong>$1.55</strong></td>
       </tr>
       <tr>
         <td><a href="/products/glow-glitter-specialty-metal-fridge-magnets"><strong>Custom Glow-in-the-Dark & Glitter Metal Fridge Magnets</strong></a></td>
         <td>Die-Cast Zinc Alloy + Luminous Fill<br/><small>Phosphorescent Afterglow & Metallic Glitter Enamel Fill</small></td>
         <td>60×48×2.8mm · 44g</td>
-        <td>300 pcs<br/><small>$150 One-Time 3D Mold</small></td>
+        <td>300 pcs<br/><small>$280 One-Time 3D Mold</small></td>
         <td>$1.84 / $1.60 / <strong>$1.38</strong></td>
       </tr>
     </tbody>
@@ -98,12 +98,12 @@ relatedSkus: ["MPS-154","MPS-155","MPS-156","MPS-136","MPS-157","MPS-158","MPS-1
 </div>
 
 <div class="exec-callout-box">
-  <strong>Key Procurement Takeaway:</strong> One-time custom factory tooling costs <strong>$80–$100</strong> for 2D stamping dies and <strong>$150–$200</strong> for 3D sculpted molds—stored free for 3 years so identical repeat reorders pay <strong>$0.00</strong> tooling.
+  <strong>Key Procurement Takeaway:</strong> One-time custom factory tooling costs <strong>$120–$180</strong> for 2D stamping dies and <strong>$280–$420</strong> for 3D sculpted molds—stored free for 3 years so identical repeat reorders pay <strong>$0.00</strong> tooling.
 </div>
 
 <p><strong>How do one-time custom factory dies reduce repeat reorder costs?</strong></p>
 
-<p>Paying once for a shared master steel die ($80–$100 2D or $150–$200 3D) allows split plating editions across the same mold and guarantees $0.00 repeat setup fees for 3 years. Styles like <a href="/products/photo-etched-brass-bookmarks">Custom Photo-Etched Gold Brass Hollow Bookmarks</a> and <a href="/products/souvenir-collector-metal-spoons">Custom Souvenir Collector Metal Tea Spoons</a> also retain free 3-year die storage.</p>
+<p>Paying once for a shared master steel die ($120–$180 2D or $280–$420 3D) allows split plating editions across the same mold and guarantees $0.00 repeat setup fees for 3 years. Styles like <a href="/products/photo-etched-brass-bookmarks">Custom Photo-Etched Gold Brass Hollow Bookmarks</a> and <a href="/products/souvenir-collector-metal-spoons">Custom Souvenir Collector Metal Tea Spoons</a> also retain free 3-year die storage.</p>
 
 <h2 id="metallurgy-plating-workflow-42">3. Museum & Tourism Kinetic & 3D Metal Fridge Magnets — Substrate Metallurgy, Electroplating &amp; Workflow</h2>
 
@@ -158,7 +158,7 @@ relatedSkus: ["MPS-154","MPS-155","MPS-156","MPS-136","MPS-157","MPS-158","MPS-1
         <td><strong>2. Custom Tooling / Mold</strong></td>
         <td>2–3 Days CNC Die Engraving</td>
         <td>Free 3-Year Vault Storage for Reorders</td>
-        <td>2–3 Days CNC Die Engraving · $185 One-Time 3D Mold · 3-Yr Vault ($0 Reorders)</td>
+        <td>2–3 Days CNC Die Engraving · $400 One-Time 3D Mold · 3-Yr Vault ($0 Reorders)</td>
       </tr>
       <tr>
         <td><strong>3. Physical Pre-Prod Sample</strong></td>

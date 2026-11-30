@@ -2694,7 +2694,7 @@ const INSIGHT_DEFAULT_TITLES: Record<string, string> = {
   "custom-golf-divot-repair-tools-and-magnetic-hat-clip-ball-markers-guide": "Custom Golf Divot Repair Tools & Magnetic Ball Markers: Charity Tournament & Pro-Shop Playbook",
   "custom-marathon-and-5k-10k-finisher-medals-race-director-sourcing-guide": "Custom Marathon & 5K/10K Finisher Medals: Sizing, Thickness, Weight & Lead Time Planning for Race Directors",
   "custom-military-and-law-enforcement-challenge-coins-sizing-edge-guide": "Military & Law Enforcement Challenge Coins: Standard Diameters (1.75\"–2\"), Thickness & 6 Edge Cuts",
-  "custom-mold-tooling-fees-explained-how-to-get-zero-mold-fee-wholesale": "Custom Mold & Tooling Fees Explained: 2D ($80–$100) vs 3D ($150–$200) & 3-Year Storage",
+  "custom-mold-tooling-fees-explained-how-to-get-zero-mold-fee-wholesale": "Custom Mold & Tooling Fees Explained: 2D ($120–$180) vs 3D ($280–$420) & 3-Year Storage",
   "custom-retail-backing-cards-velvet-boxes-and-acrylic-display-packaging": "Retail Pin Backing Cards, Velvet Gift Boxes & Acrylic Coin Capsules: Boosting Margin 35%+ at Checkout",
   "cut-out-hollow-design-and-inner-cut-mold-fees-for-medals-and-coins": "Cut-Out Hollow Design Engineering for Race Medals, Challenge Coins & Keychains: Wall Thickness Rules",
   "dual-plated-two-tone-gold-silver-challenge-coins-masking-process": "Dual-Plated Two-Tone Challenge Coins & Badges: How Selective Electroplating Masking Creates Contrast",
@@ -2908,7 +2908,7 @@ const EDITORIAL_TEMPLATES: Record<string, any> = {
     h3Logo: "2. Werkzeugkosten, Entwurf & Verpackung",
     logoBullets: [
   "<strong>24h Gratis-Vektorentwurf:</strong> Vorabansicht mit Ihren Pantone-Farben & Abmessungen kostenlos vor Werkzeugbau.",
-  "<strong>Direkte Werkzeugkosten:</strong> Einmalige 2D-Prägestempel ($80–$100) bzw. 3D-Druckgussformen ($150–$200) direkt ab Werk.",
+  "<strong>Direkte Werkzeugkosten:</strong> Einmalige 2D-Prägestempel ($120–$180) bzw. 3D-Druckgussformen ($280–$420) direkt ab Werk.",
   "<strong>3 Jahre Gratis-Formlagerung:</strong> Nachbestellungen desselben Motivs innerhalb von 3 Jahren ohne erneute Formkosten.",
   "<strong>Einzelhandelsverpackung:</strong> Einzel-Polybag kostenlos, 400g Trägerkarten (+$0,24), Acrylkapseln (+$0,33) oder Samtbox (+$1,63)."
 ],
@@ -2927,7 +2927,7 @@ const EDITORIAL_TEMPLATES: Record<string, any> = {
     h3Logo: "2. Outillage, BAT Numérique & Conditionnement",
     logoBullets: [
   "<strong>BAT Vectoriel Gratuit en 24h :</strong> Validation des couleurs Pantone et dimensions sans engagement.",
-  "<strong>Outillage Direct Usine :</strong> Matrices 2D (80–100 $) ou moules 3D sculptés (150–200 $) facturés une fois à la création.",
+  "<strong>Outillage Direct Usine :</strong> Matrices 2D (120–180 $) ou moules 3D sculptés (280–420 $) facturés une fois à la création.",
   "<strong>Conservation Gratuite 3 Ans :</strong> Réassorts sans aucun frais d’outillage pendant 36 mois.",
   "<strong>Options Packaging :</strong> Sachet individuel gratuit, cartes 400g (+0,24 $), capsules (+0,33 $) ou écrins velours (+1,63 $)."
 ],
@@ -2946,7 +2946,7 @@ const EDITORIAL_TEMPLATES: Record<string, any> = {
     h3Logo: "2. Matrijskosten, Proef & Verpakking",
     logoBullets: [
   "<strong>Gratis 24u Proefdruk:</strong> Vrijblijvende vectorproef met uw Pantone-kleuren binnen 24 uur.",
-  "<strong>Directe Matrijskosten:</strong> Eenmalige 2D stempels ($80–$100) en 3D matrijzen ($150–$200) direct vanaf onze fabriek.",
+  "<strong>Directe Matrijskosten:</strong> Eenmalige 2D stempels ($120–$180) en 3D matrijzen ($280–$420) direct vanaf onze fabriek.",
   "<strong>3 Jaar Matrijsopslag:</strong> Nabestellingen binnen 3 jaar zonder nieuwe opstartkosten.",
   "<strong>Verpakkingsopties:</strong> Gratis polybag, 400g backcards (+$0,24), muntcapsules (+$0,33) of fluwelen doosje (+$1,63)."
 ],
@@ -2965,7 +2965,7 @@ const EDITORIAL_TEMPLATES: Record<string, any> = {
     h3Logo: "2. Política de Troqueles, Pruebas y Empaque",
     logoBullets: [
   "<strong>Prueba Vectorial Gratis en 24h:</strong> Confirmación de colores Pantone y medidas antes de abrir molde.",
-  "<strong>Tarifa Directa de Molde:</strong> Troqueles 2D ($80–$100) y moldes 3D esculpidos ($150–$200) en un pago único directo de fábrica.",
+  "<strong>Tarifa Directa de Molde:</strong> Troqueles 2D ($120–$180) y moldes 3D esculpidos ($280–$420) en un pago único directo de fábrica.",
   "<strong>Custodia Gratuita 3 Años:</strong> Repeticiones exactas sin volver a pagar matricería.",
   "<strong>Empaque Opcional:</strong> Bolsa individual gratis, tarjetas 400g (+$0.24), cápsulas (+$0.33) o estuches (+$1.63)."
 ],
@@ -2984,7 +2984,7 @@ const EDITORIAL_TEMPLATES: Record<string, any> = {
     h3Logo: "2. Stampi, Bozza Gratuita e Packaging",
     logoBullets: [
   "<strong>Bozza Vettoriale Gratis in 24h:</strong> Verifica grafica Pantone gratuita prima della coniatura.",
-  "<strong>Costi Stampo Diretti:</strong> Conii 2D ($80–$100) e stampi 3D ($150–$200) applicati una sola volta in fabbrica.",
+  "<strong>Costi Stampo Diretti:</strong> Conii 2D ($120–$180) e stampi 3D ($280–$420) applicati una sola volta in fabbrica.",
   "<strong>Archivio Stampo 3 Anni:</strong> Ristampe senza nuovi costi di attrezzatura per 36 mesi.",
   "<strong>Packaging Retail:</strong> Bustina inclusa gratis, cartoncini 400g (+$0,24), capsule (+$0,33) o box velluto (+$1,63)."
 ],
@@ -3003,7 +3003,7 @@ const EDITORIAL_TEMPLATES: Record<string, any> = {
     h3Logo: "2. Política de Moldes, Prova Digital e Embalagem",
     logoBullets: [
   "<strong>Prova Digital Grátis em 24h:</strong> Aprovação Pantone completa antes da abertura do molde.",
-  "<strong>Tarifa Direta de Molde:</strong> Cunhos 2D ($80–$100) e moldes 3D ($150–$200) cobrados uma única vez pela fábrica.",
+  "<strong>Tarifa Direta de Molde:</strong> Cunhos 2D ($120–$180) e moldes 3D ($280–$420) cobrados uma única vez pela fábrica.",
   "<strong>Guarda Gratuita 3 Anos:</strong> Reproduções futuras sem custo de matriz por 36 meses.",
   "<strong>Embalagens:</strong> Saquinho individual grátis, cartões 400g (+$0,24), cápsulas (+$0,33) ou estojos (+$1,63)."
 ],
@@ -3022,7 +3022,7 @@ const EDITORIAL_TEMPLATES: Record<string, any> = {
     h3Logo: "2. 工場直請求の金型費・無料校正・パッケージ",
     logoBullets: [
   "<strong>24時間無料デザイン校正：</strong> Pantone指定・サイズ図面を無料作成して事前確認いただけます。",
-  "<strong>金型製作費（初回のみ）：</strong> 2Dプレス型($80〜$100)・3D彫刻金型($150〜$200)を工場直接料金で製作いたします。",
+  "<strong>金型製作費（初回のみ）：</strong> 2Dプレス型($120〜$180)・3D彫刻金型($280〜$420)を工場直接料金で製作いたします。",
   "<strong>金型3年間無料保管：</strong> 同一デザインの追加リピート発注時は型代$0で再生産可能です。",
   "<strong>OEMパッケージ：</strong> 個別PP袋($0)、400gオリジナル台紙(+$0.24)、コインカプセル(+$0.33)、ベルベット箱(+$1.63)。"
 ],
@@ -3041,7 +3041,7 @@ const EDITORIAL_TEMPLATES: Record<string, any> = {
     h3Logo: "2. 공장 직접 금형비, 무료 시안 및 패키징",
     logoBullets: [
   "<strong>24시간 무료 벡터 시안:</strong> 제작 전 팬톤 컬러와 규격 도면을 무료로 검토하실 수 있습니다.",
-  "<strong>공장 직접 금형비:</strong> 2D 프레스 금형($80–$100) 및 3D 입체 금형($150–$200)은 신규 디자인 제작 시 1회 부과됩니다.",
+  "<strong>공장 직접 금형비:</strong> 2D 프레스 금형($120–$180) 및 3D 입체 금형($280–$420)은 신규 디자인 제작 시 1회 부과됩니다.",
   "<strong>금형 3년 무료 보관:</strong> 동일 디자인 재주문 시 추가 금형 비용 없이 3년간 보관해 드립니다.",
   "<strong>패키징 옵션:</strong> 기본 폴리백($0), 400g 백킹 카드(+$0.24), 아크릴 캡슐(+$0.33), 벨벳 케이스(+$1.63)."
 ],
@@ -3060,7 +3060,7 @@ const EDITORIAL_TEMPLATES: Record<string, any> = {
     h3Logo: "2. سياسة القوالب والتصميم المجاني والتغليف",
     logoBullets: [
   "<strong>تصميم مجاني خلال 24 ساعة:</strong> بروفة فيكتور كاملة بألوان بانتون قبل حفر القالب.",
-  "<strong>رسوم القالب المباشرة:</strong> تبلغ قوالب 2D ($80–$100) وقوالب 3D ($150–$200) دفعة واحدة مباشرة من المصنع.",
+  "<strong>رسوم القالب المباشرة:</strong> تبلغ قوالب 2D ($120–$180) وقوالب 3D ($280–$420) دفعة واحدة مباشرة من المصنع.",
   "<strong>حفظ القالب مجاناً 3 سنوات:</strong> إعادة الطلب بدون أي رسوم قالب جديدة.",
   "<strong>خيارات التغليف:</strong> تغليف فردي مجاني، بطاقات عرض 400 جم (+0.24$)، كبسولات (+0.33$) أو علب مخملية (+1.63$)."
 ],
@@ -3079,7 +3079,7 @@ const EDITORIAL_TEMPLATES: Record<string, any> = {
     h3Logo: "2. Direct Factory Tooling, 24h Proofs & Packaging",
     logoBullets: [
   "<strong>24-Hour Free Vector Proof:</strong> Pantone color layout and die-line proof included before production.",
-  "<strong>Direct Factory Tooling:</strong> One-time 2D dies cost $80–$100 USD; sculpted 3D molds cost $150–$200 USD.",
+  "<strong>Direct Factory Tooling:</strong> One-time 2D dies cost $120–$180 USD; sculpted 3D molds cost $280–$420 USD.",
   "<strong>3-Year Free Mold Storage:</strong> All custom dies archived 3 years for zero-fee reorders.",
   "<strong>Packaging Upgrades:</strong> Free polybag, 400gsm pin cards (+$0.24), capsules (+$0.33), or velvet boxes (+$1.63)."
 ],

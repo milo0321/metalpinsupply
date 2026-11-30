@@ -55,42 +55,42 @@ relatedSkus: ["MPS-100","MPS-101","MPS-102","MPS-018","MPS-007","MPS-019","MPS-0
         <td><a href="/products/magnetic-metal-name-plates"><strong>Custom Magnetic Brushed Metal Employee Name Plates</strong></a></td>
         <td>Brushed Aluminum / Brass / 304SS<br/><small>Laser Etched or UV Printed Staff Name + 3-Magnet Bar</small></td>
         <td>75×25×1.2mm · 20g</td>
-        <td>200 pcs<br/><small>$80 One-Time 2D Setup Die</small></td>
+        <td>200 pcs<br/><small>$120 One-Time 2D Setup Die</small></td>
         <td>$2.19 / $1.90 / <strong>$1.63</strong></td>
       </tr>
       <tr>
         <td><a href="/products/reusable-window-name-badges"><strong>Custom Window-Slot Reusable Metal Name Badges</strong></a></td>
         <td>Die-Cast Zinc / Stamped Brass<br/><small>Recessed Clear Window Frame for Replaceable Names</small></td>
         <td>75×32×2.5mm · 28g</td>
-        <td>200 pcs<br/><small>$90 One-Time 2D Stamping Die</small></td>
+        <td>200 pcs<br/><small>$150 One-Time 2D Stamping Die</small></td>
         <td>$2.47 / $2.15 / <strong>$1.85</strong></td>
       </tr>
       <tr>
         <td><a href="/products/executive-engraved-name-bars"><strong>Custom Gold/Silver Executive Engraved Name Bars</strong></a></td>
         <td>1.6mm Heavy Beveled Brass<br/><small>Beveled Diamond-Cut Rim + Deep Engraved Name/Title</small></td>
         <td>70×20×1.6mm · 24g</td>
-        <td>200 pcs<br/><small>$90 One-Time 2D Stamping Die</small></td>
+        <td>200 pcs<br/><small>$150 One-Time 2D Stamping Die</small></td>
         <td>$2.65 / $2.30 / <strong>$1.98</strong></td>
       </tr>
       <tr>
         <td><a href="/products/magnetic-back-lapel-pins"><strong>Custom Magnetic-Back Lapel Pins (No-Hole Clothing Safe)</strong></a></td>
         <td>Stamped Iron / Brass + NdFeB Magnet<br/><small>Hard/Soft Enamel + Dual-Magnet Clothing-Safe Clasp</small></td>
         <td>25×20×1.5mm · 14g</td>
-        <td>300 pcs<br/><small>$90 One-Time 2D Stamping Die</small></td>
+        <td>300 pcs<br/><small>$150 One-Time 2D Stamping Die</small></td>
         <td>$1.78 / $1.55 / <strong>$1.33</strong></td>
       </tr>
       <tr>
         <td><a href="/products/silk-screen-printed-metal-pins"><strong>Custom Silk-Screen Printed Metal Lapel Pins</strong></a></td>
         <td>Stamped Brass / Stainless Steel<br/><small>Spot Pantone Silk-Screen Printing + Clear Lacquer</small></td>
         <td>28×20×1.2mm · 7g</td>
-        <td>300 pcs<br/><small>$90 One-Time 2D Stamping Die</small></td>
+        <td>300 pcs<br/><small>$150 One-Time 2D Stamping Die</small></td>
         <td>$0.97 / $0.84 / <strong>$0.72</strong></td>
       </tr>
       <tr>
         <td><a href="/products/years-of-service-award-pins"><strong>Custom Corporate Years-of-Service Award Pins</strong></a></td>
         <td>Solid Die-Struck Brass + Zirconia<br/><small>Flush Hard Enamel + Hand-Set Genuine/CZ Stone</small></td>
         <td>22×18×1.6mm · 8g</td>
-        <td>300 pcs<br/><small>$90 One-Time 2D Stamping Die</small></td>
+        <td>300 pcs<br/><small>$150 One-Time 2D Stamping Die</small></td>
         <td>$1.38 / $1.20 / <strong>$1.03</strong></td>
       </tr>
     </tbody>
@@ -98,12 +98,12 @@ relatedSkus: ["MPS-100","MPS-101","MPS-102","MPS-018","MPS-007","MPS-019","MPS-0
 </div>
 
 <div class="exec-callout-box">
-  <strong>Key Procurement Takeaway:</strong> One-time custom factory tooling costs <strong>$80–$100</strong> for 2D stamping dies and <strong>$150–$200</strong> for 3D sculpted molds—stored free for 3 years so identical repeat reorders pay <strong>$0.00</strong> tooling.
+  <strong>Key Procurement Takeaway:</strong> One-time custom factory tooling costs <strong>$120–$180</strong> for 2D stamping dies and <strong>$280–$420</strong> for 3D sculpted molds—stored free for 3 years so identical repeat reorders pay <strong>$0.00</strong> tooling.
 </div>
 
 <p><strong>How do one-time custom factory dies reduce repeat reorder costs?</strong></p>
 
-<p>Paying once for a shared master steel die ($80–$100 2D or $150–$200 3D) allows split plating editions across the same mold and guarantees $0.00 repeat setup fees for 3 years. Styles like <a href="/products/enamel-collar-hat-pins">Custom Enamel Collar Pins & Hat Lapel Tacks</a> and <a href="/products/custom-embroidered-patches">Custom Embroidered Uniform & Club Patches</a> also retain free 3-year die storage.</p>
+<p>Paying once for a shared master steel die ($120–$180 2D or $280–$420 3D) allows split plating editions across the same mold and guarantees $0.00 repeat setup fees for 3 years. Styles like <a href="/products/enamel-collar-hat-pins">Custom Enamel Collar Pins & Hat Lapel Tacks</a> and <a href="/products/custom-embroidered-patches">Custom Embroidered Uniform & Club Patches</a> also retain free 3-year die storage.</p>
 
 <h2 id="metallurgy-plating-workflow-23">3. Magnetic vs Pin-Back Metal Name Plates — Substrate Metallurgy, Electroplating &amp; Workflow</h2>
 
@@ -158,7 +158,7 @@ relatedSkus: ["MPS-100","MPS-101","MPS-102","MPS-018","MPS-007","MPS-019","MPS-0
         <td><strong>2. Custom Tooling / Mold</strong></td>
         <td>2–3 Days CNC Die Engraving</td>
         <td>Free 3-Year Vault Storage for Reorders</td>
-        <td>$80 One-Time 2D Setup Die · 3-Yr Vault ($0 Reorders)</td>
+        <td>$120 One-Time 2D Setup Die · 3-Yr Vault ($0 Reorders)</td>
       </tr>
       <tr>
         <td><strong>3. Physical Pre-Prod Sample</strong></td>

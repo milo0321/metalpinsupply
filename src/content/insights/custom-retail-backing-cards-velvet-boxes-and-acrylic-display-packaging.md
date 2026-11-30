@@ -55,42 +55,42 @@ relatedSkus: ["MPS-147","MPS-148","MPS-149","MPS-150","MPS-151","MPS-109","MPS-1
         <td><a href="/products/velvet-presentation-boxes"><strong>Custom Velvet Presentation Boxes (Medals, Coins & Cufflinks)</strong></a></td>
         <td>Flocked Velvet + EVA Foam Core<br/><small>Hinged Velvet Gift Box + Die-Cut Tray + Foil Logo</small></td>
         <td>90×90×30mm · 85g</td>
-        <td>200 pcs<br/><small>$80 One-Time 2D Setup Die</small></td>
+        <td>200 pcs<br/><small>$120 One-Time 2D Setup Die</small></td>
         <td>$2.19 / $1.90 / <strong>$1.63</strong></td>
       </tr>
       <tr>
         <td><a href="/products/acrylic-coin-capsules-stands"><strong>Clear Acrylic Challenge Coin Capsules & Display Stands</strong></a></td>
         <td>Optical Virgin Polystyrene/Acrylic<br/><small>Snap-Tight Crystal Protective Capsule + EVA Sizing Ring</small></td>
         <td>Ø38mm / Ø44.5mm / Ø50.8mm · 14g</td>
-        <td>500 pcs<br/><small>$80 One-Time 2D Setup Die</small></td>
+        <td>500 pcs<br/><small>$120 One-Time 2D Setup Die</small></td>
         <td>$0.44 / $0.38 / <strong>$0.33</strong></td>
       </tr>
       <tr>
         <td><a href="/products/custom-pin-backing-cards"><strong>Custom Printed Retail Backing Cards for Enamel Pins</strong></a></td>
         <td>350gsm–400gsm Art Cardstock<br/><small>CMYK Offset Card Print + Euro-Slot Polybag + Pre-Mount</small></td>
         <td>85×55mm / 100×70mm · 6g</td>
-        <td>500 pcs<br/><small>$80 One-Time 2D Setup Die</small></td>
+        <td>500 pcs<br/><small>$120 One-Time 2D Setup Die</small></td>
         <td>$0.32 / $0.28 / <strong>$0.24</strong></td>
       </tr>
       <tr>
         <td><a href="/products/deluxe-award-display-cases"><strong>Custom Leatherette & Wooden Deluxe Award Cases</strong></a></td>
         <td>MDF Mahogany / Stitched PU Leather<br/><small>Satin Lid Lining + Custom Cut Velvet Foam Insert</small></td>
         <td>120×120×38mm · 220g</td>
-        <td>200 pcs<br/><small>$80 One-Time 2D Setup Die</small></td>
+        <td>200 pcs<br/><small>$120 One-Time 2D Setup Die</small></td>
         <td>$5.35 / $4.65 / <strong>$4.00</strong></td>
       </tr>
       <tr>
         <td><a href="/products/hard-enamel-metal-fridge-magnets"><strong>Custom Hard Enamel Metal Fridge Magnets (Cloisonne)</strong></a></td>
         <td>Solid Brass / Iron + N45 Magnet<br/><small>Kiln-Cured & Flush Stone-Polished Cloisonne Enamel</small></td>
         <td>55×45×2.2mm · 38g</td>
-        <td>300 pcs<br/><small>$100 One-Time 2D Stamping Die</small></td>
+        <td>300 pcs<br/><small>$180 One-Time 2D Stamping Die</small></td>
         <td>$1.90 / $1.65 / <strong>$1.42</strong></td>
       </tr>
       <tr>
         <td><a href="/products/cufflink-tie-bar-gift-sets"><strong>Custom Cufflink & Tie Bar Executive Gift Box Sets</strong></a></td>
         <td>Solid Brass + Velvet Gift Box<br/><small>Matched Cufflink Pair + 55mm Tie Bar in Velvet Box</small></td>
         <td>18mm Cufflinks + 55mm Bar · 115g/set</td>
-        <td>200 pcs<br/><small>$90 One-Time 2D Stamping Die</small></td>
+        <td>200 pcs<br/><small>$150 One-Time 2D Stamping Die</small></td>
         <td>$8.11 / $7.05 / <strong>$6.06</strong></td>
       </tr>
     </tbody>
@@ -98,12 +98,12 @@ relatedSkus: ["MPS-147","MPS-148","MPS-149","MPS-150","MPS-151","MPS-109","MPS-1
 </div>
 
 <div class="exec-callout-box">
-  <strong>Key Procurement Takeaway:</strong> One-time custom factory tooling costs <strong>$80–$100</strong> for 2D stamping dies and <strong>$150–$200</strong> for 3D sculpted molds—stored free for 3 years so identical repeat reorders pay <strong>$0.00</strong> tooling.
+  <strong>Key Procurement Takeaway:</strong> One-time custom factory tooling costs <strong>$120–$180</strong> for 2D stamping dies and <strong>$280–$420</strong> for 3D sculpted molds—stored free for 3 years so identical repeat reorders pay <strong>$0.00</strong> tooling.
 </div>
 
 <p><strong>How do one-time custom factory dies reduce repeat reorder costs?</strong></p>
 
-<p>Paying once for a shared master steel die ($80–$100 2D or $150–$200 3D) allows split plating editions across the same mold and guarantees $0.00 repeat setup fees for 3 years. Styles like <a href="/products/golf-tournament-tin-gift-sets">Custom Golf Tournament Tin Gift Sets (Divot + 2 Markers)</a> and <a href="/products/corporate-anniversary-coins">Custom Corporate Milestone & Anniversary Coins</a> also retain free 3-year die storage.</p>
+<p>Paying once for a shared master steel die ($120–$180 2D or $280–$420 3D) allows split plating editions across the same mold and guarantees $0.00 repeat setup fees for 3 years. Styles like <a href="/products/golf-tournament-tin-gift-sets">Custom Golf Tournament Tin Gift Sets (Divot + 2 Markers)</a> and <a href="/products/corporate-anniversary-coins">Custom Corporate Milestone & Anniversary Coins</a> also retain free 3-year die storage.</p>
 
 <h2 id="metallurgy-plating-workflow-38">3. Pin Backing Cards, Velvet Boxes & Coin Capsules — Substrate Metallurgy, Electroplating &amp; Workflow</h2>
 
@@ -158,7 +158,7 @@ relatedSkus: ["MPS-147","MPS-148","MPS-149","MPS-150","MPS-151","MPS-109","MPS-1
         <td><strong>2. Custom Tooling / Mold</strong></td>
         <td>2–3 Days CNC Die Engraving</td>
         <td>Free 3-Year Vault Storage for Reorders</td>
-        <td>$80 One-Time 2D Setup Die · 3-Yr Vault ($0 Reorders)</td>
+        <td>$120 One-Time 2D Setup Die · 3-Yr Vault ($0 Reorders)</td>
       </tr>
       <tr>
         <td><strong>3. Physical Pre-Prod Sample</strong></td>

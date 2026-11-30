@@ -55,42 +55,42 @@ relatedSkus: ["MPS-132","MPS-133","MPS-134","MPS-135","MPS-136","MPS-154","MPS-1
         <td><a href="/products/brewery-zinc-bottle-openers"><strong>Custom Heavy-Duty Zinc Alloy Brewery Bottle Openers</strong></a></td>
         <td>4.2mm Heavy Zamak #3 Zinc<br/><small>Custom 3D Die-Cast Shape + Thickened Opener Jaw</small></td>
         <td>95×42×4.2mm · 68g</td>
-        <td>300 pcs<br/><small>$150 One-Time 3D Mold</small></td>
+        <td>300 pcs<br/><small>$280 One-Time 3D Mold</small></td>
         <td>$2.42 / $2.10 / <strong>$1.81</strong></td>
       </tr>
       <tr>
         <td><a href="/products/credit-card-bottle-openers"><strong>Custom Stainless Steel Credit-Card Bottle Openers</strong></a></td>
         <td>1.5mm 304 Stainless Steel<br/><small>Laser Engraved or UV Printed Wallet Card Opener</small></td>
         <td>85.5×54×1.5mm · 42g</td>
-        <td>300 pcs<br/><small>$80 One-Time 2D Setup Die</small></td>
+        <td>300 pcs<br/><small>$120 One-Time 2D Setup Die</small></td>
         <td>$0.97 / $0.84 / <strong>$0.72</strong></td>
       </tr>
       <tr>
         <td><a href="/products/magnetic-fridge-bottle-openers"><strong>Custom Magnetic Fridge-Back Metal Bottle Openers</strong></a></td>
         <td>Zinc Alloy + N45 NdFeB Magnets<br/><small>3D Die-Cast Opener + 2× Recessed High-Hold Magnets</small></td>
         <td>92×45×4.5mm · 74g</td>
-        <td>300 pcs<br/><small>$150 One-Time 3D Mold</small></td>
+        <td>300 pcs<br/><small>$280 One-Time 3D Mold</small></td>
         <td>$2.65 / $2.30 / <strong>$1.98</strong></td>
       </tr>
       <tr>
         <td><a href="/products/bartender-speed-bottle-openers"><strong>Custom Bartender Speed Rail Metal Bottle Openers</strong></a></td>
         <td>2.0mm Hardened 304 Stainless<br/><small>Flat Bar Paddle Opener + Vinyl Dip or Laser Logo</small></td>
         <td>178×40×2.0mm · 95g</td>
-        <td>300 pcs<br/><small>$80 One-Time 2D Setup Die</small></td>
+        <td>300 pcs<br/><small>$120 One-Time 2D Setup Die</small></td>
         <td>$1.73 / $1.50 / <strong>$1.29</strong></td>
       </tr>
       <tr>
         <td><a href="/products/3d-metal-souvenir-fridge-magnets"><strong>Custom 3D Metal Souvenir Fridge Magnets</strong></a></td>
         <td>Zamak #3 Zinc Alloy + Magnet<br/><small>3D City/Museum Landmark Relief + Soft Enamel</small></td>
         <td>70×50×3.5mm · 58g</td>
-        <td>300 pcs<br/><small>$150 One-Time 3D Mold</small></td>
+        <td>300 pcs<br/><small>$280 One-Time 3D Mold</small></td>
         <td>$1.67 / $1.45 / <strong>$1.25</strong></td>
       </tr>
       <tr>
         <td><a href="/products/interactive-spinner-slider-fridge-magnets"><strong>Custom Interactive Spinner & Slider Kinetic Fridge Magnets</strong></a></td>
         <td>2-Layer Zamak #3 Zinc + N45<br/><small>360° Riveted Spinner Wheel or Curved Linear Slider Track</small></td>
         <td>68×52×4.8mm · 66g</td>
-        <td>300 pcs<br/><small>$185 One-Time 3D Mold</small></td>
+        <td>300 pcs<br/><small>$400 One-Time 3D Mold</small></td>
         <td>$3.11 / $2.70 / <strong>$2.32</strong></td>
       </tr>
     </tbody>
@@ -98,12 +98,12 @@ relatedSkus: ["MPS-132","MPS-133","MPS-134","MPS-135","MPS-136","MPS-154","MPS-1
 </div>
 
 <div class="exec-callout-box">
-  <strong>Key Procurement Takeaway:</strong> One-time custom factory tooling costs <strong>$80–$100</strong> for 2D stamping dies and <strong>$150–$200</strong> for 3D sculpted molds—stored free for 3 years so identical repeat reorders pay <strong>$0.00</strong> tooling.
+  <strong>Key Procurement Takeaway:</strong> One-time custom factory tooling costs <strong>$120–$180</strong> for 2D stamping dies and <strong>$280–$420</strong> for 3D sculpted molds—stored free for 3 years so identical repeat reorders pay <strong>$0.00</strong> tooling.
 </div>
 
 <p><strong>How do one-time custom factory dies reduce repeat reorder costs?</strong></p>
 
-<p>Paying once for a shared master steel die ($80–$100 2D or $150–$200 3D) allows split plating editions across the same mold and guarantees $0.00 repeat setup fees for 3 years. Styles like <a href="/products/multi-layer-3d-stacked-fridge-magnets">Custom Multi-Layer 3D Stacked Architectural Fridge Magnets</a> and <a href="/products/bottle-opener-metal-keychains">Custom Bottle Opener Metal Keychains</a> also retain free 3-year die storage.</p>
+<p>Paying once for a shared master steel die ($120–$180 2D or $280–$420 3D) allows split plating editions across the same mold and guarantees $0.00 repeat setup fees for 3 years. Styles like <a href="/products/multi-layer-3d-stacked-fridge-magnets">Custom Multi-Layer 3D Stacked Architectural Fridge Magnets</a> and <a href="/products/bottle-opener-metal-keychains">Custom Bottle Opener Metal Keychains</a> also retain free 3-year die storage.</p>
 
 <h2 id="metallurgy-plating-workflow-35">3. Brewery Bottle Openers & 3D Metal Magnets — Substrate Metallurgy, Electroplating &amp; Workflow</h2>
 
@@ -158,7 +158,7 @@ relatedSkus: ["MPS-132","MPS-133","MPS-134","MPS-135","MPS-136","MPS-154","MPS-1
         <td><strong>2. Custom Tooling / Mold</strong></td>
         <td>2–3 Days CNC Die Engraving</td>
         <td>Free 3-Year Vault Storage for Reorders</td>
-        <td>2–3 Days CNC Die Engraving · $150 One-Time 3D Mold · 3-Yr Vault ($0 Reorders)</td>
+        <td>2–3 Days CNC Die Engraving · $280 One-Time 3D Mold · 3-Yr Vault ($0 Reorders)</td>
       </tr>
       <tr>
         <td><strong>3. Physical Pre-Prod Sample</strong></td>

@@ -16,7 +16,7 @@ relatedSkus: ["MPS-075","MPS-076","MPS-074","MPS-077","MPS-071","MPS-087","MPS-1
 
 <h2 id="engineering-overview-30">1. Engineering Overview: Aluminum Carabiner vs Laser Stainless Keychains</h2>
 
-<p><strong>Direct Answer:</strong> Urgent conferences source anodized aluminum carabiner loops ($0.52–$0.70/pc, 500 pcs MOQ) and brushed 304 stainless steel laser keyrings ($0.79–$1.06/pc, 300 pcs MOQ) with one-time $80–$90 fixture setups (stored free 3 years) and 12–15 business day bulk turnarounds.</p>
+<p><strong>Direct Answer:</strong> Urgent conferences source anodized aluminum carabiner loops ($0.52–$0.70/pc, 500 pcs MOQ) and brushed 304 stainless steel laser keyrings ($0.79–$1.06/pc, 300 pcs MOQ) with one-time $120–$150 fixture setups (stored free 3 years) and 12–15 business day bulk turnarounds.</p>
 
 <p>Wholesale buyers access factory-direct pricing from <strong>$0.52 to $0.70/pc</strong> on custom options like <a href="/products/aluminum-carabiner-keychains">Custom Anodized Aluminum Carabiner Climb-Loops</a>. Every custom production run includes complimentary 24-hour vector proofs.</p>
 
@@ -55,42 +55,42 @@ relatedSkus: ["MPS-075","MPS-076","MPS-074","MPS-077","MPS-071","MPS-087","MPS-1
         <td><a href="/products/aluminum-carabiner-keychains"><strong>Custom Anodized Aluminum Carabiner Climb-Loops</strong></a></td>
         <td>6063 Anodized Aluminum Alloy<br/><small>D-Shape Spring-Gate Carabiner + Crisp White Laser</small></td>
         <td>58×30×5.0mm · 16g</td>
-        <td>500 pcs<br/><small>$80 One-Time 2D Setup Die</small></td>
+        <td>500 pcs<br/><small>$120 One-Time 2D Setup Die</small></td>
         <td>$0.70 / $0.61 / <strong>$0.52</strong></td>
       </tr>
       <tr>
         <td><a href="/products/carabiner-strap-metal-keychains"><strong>Custom Carabiner Strap Keychains with Metal Emblem</strong></a></td>
         <td>Aluminum Clip + Nylon/Leather + Zinc<br/><small>Carabiner Clip + Woven Webbing Strap + Stamped Plate</small></td>
         <td>110×25×6.0mm · 30g</td>
-        <td>300 pcs<br/><small>$90 One-Time 2D Stamping Die</small></td>
+        <td>300 pcs<br/><small>$150 One-Time 2D Stamping Die</small></td>
         <td>$1.21 / $1.05 / <strong>$0.90</strong></td>
       </tr>
       <tr>
         <td><a href="/products/laser-engraved-stainless-keychains"><strong>Custom Laser-Engraved Stainless Steel Keychains</strong></a></td>
         <td>2.0mm 304 Stainless Steel<br/><small>Permanent 50W Fiber Laser Logo + Brushed Finish</small></td>
         <td>50×28×2.0mm · 28g</td>
-        <td>300 pcs<br/><small>$80 One-Time 2D Setup Die</small></td>
+        <td>300 pcs<br/><small>$120 One-Time 2D Setup Die</small></td>
         <td>$1.06 / $0.92 / <strong>$0.79</strong></td>
       </tr>
       <tr>
         <td><a href="/products/custom-flat-split-keyrings"><strong>Custom Flat Split Keyrings & Custom-Stamped Rings</strong></a></td>
         <td>1.8mm Spring Steel / Brass<br/><small>Flat Profile Rim Stamped or Laser-Etched with URL</small></td>
         <td>Ø28mm / Ø32mm × 2.5mm · 12g</td>
-        <td>500 pcs<br/><small>$90 One-Time 2D Stamping Die</small></td>
+        <td>500 pcs<br/><small>$150 One-Time 2D Stamping Die</small></td>
         <td>$0.37 / $0.32 / <strong>$0.28</strong></td>
       </tr>
       <tr>
         <td><a href="/products/custom-acrylic-keychains"><strong>Custom Clear Acrylic Keychains with Metal Ring</strong></a></td>
         <td>3.5mm Optical Cast Acrylic<br/><small>Double-Sided UV Printed Graphic + Laser Cut Shape</small></td>
         <td>50×45×3.5mm · 18g</td>
-        <td>300 pcs<br/><small>$80 One-Time 2D Setup Die</small></td>
+        <td>300 pcs<br/><small>$120 One-Time 2D Setup Die</small></td>
         <td>$0.81 / $0.70 / <strong>$0.60</strong></td>
       </tr>
       <tr>
         <td><a href="/products/key-shaped-trolley-unlockers"><strong>Custom Removable Key-Shaped Trolley Unlockers</strong></a></td>
         <td>2.0mm Stainless Steel / Zinc<br/><small>Front-Load Push-Pull Cart Unlocker Tool + Laser</small></td>
         <td>55×23×2.0mm · 16g</td>
-        <td>500 pcs<br/><small>$90 One-Time 2D Stamping Die</small></td>
+        <td>500 pcs<br/><small>$150 One-Time 2D Stamping Die</small></td>
         <td>$1.01 / $0.88 / <strong>$0.76</strong></td>
       </tr>
     </tbody>
@@ -98,12 +98,12 @@ relatedSkus: ["MPS-075","MPS-076","MPS-074","MPS-077","MPS-071","MPS-087","MPS-1
 </div>
 
 <div class="exec-callout-box">
-  <strong>Key Procurement Takeaway:</strong> One-time custom factory tooling costs <strong>$80–$100</strong> for 2D stamping dies and <strong>$150–$200</strong> for 3D sculpted molds—stored free for 3 years so identical repeat reorders pay <strong>$0.00</strong> tooling.
+  <strong>Key Procurement Takeaway:</strong> One-time custom factory tooling costs <strong>$120–$180</strong> for 2D stamping dies and <strong>$280–$420</strong> for 3D sculpted molds—stored free for 3 years so identical repeat reorders pay <strong>$0.00</strong> tooling.
 </div>
 
 <p><strong>How do one-time custom factory dies reduce repeat reorder costs?</strong></p>
 
-<p>Paying once for a shared master steel die ($80–$100 2D or $150–$200 3D) allows split plating editions across the same mold and guarantees $0.00 repeat setup fees for 3 years. Styles like <a href="/products/credit-card-bottle-openers">Custom Stainless Steel Credit-Card Bottle Openers</a> and <a href="/products/3d-soft-pvc-keychains">Custom 3D Soft PVC Rubber Keychains</a> also retain free 3-year die storage.</p>
+<p>Paying once for a shared master steel die ($120–$180 2D or $280–$420 3D) allows split plating editions across the same mold and guarantees $0.00 repeat setup fees for 3 years. Styles like <a href="/products/credit-card-bottle-openers">Custom Stainless Steel Credit-Card Bottle Openers</a> and <a href="/products/3d-soft-pvc-keychains">Custom 3D Soft PVC Rubber Keychains</a> also retain free 3-year die storage.</p>
 
 <h2 id="metallurgy-plating-workflow-30">3. Aluminum Carabiner vs Laser Stainless Keychains — Substrate Metallurgy, Electroplating &amp; Workflow</h2>
 
@@ -158,7 +158,7 @@ relatedSkus: ["MPS-075","MPS-076","MPS-074","MPS-077","MPS-071","MPS-087","MPS-1
         <td><strong>2. Custom Tooling / Mold</strong></td>
         <td>2–3 Days CNC Die Engraving</td>
         <td>Free 3-Year Vault Storage for Reorders</td>
-        <td>$80 One-Time 2D Setup Die · 3-Yr Vault ($0 Reorders)</td>
+        <td>$120 One-Time 2D Setup Die · 3-Yr Vault ($0 Reorders)</td>
       </tr>
       <tr>
         <td><strong>3. Physical Pre-Prod Sample</strong></td>

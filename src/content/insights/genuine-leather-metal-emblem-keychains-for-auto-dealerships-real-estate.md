@@ -55,42 +55,42 @@ relatedSkus: ["MPS-066","MPS-073","MPS-080","MPS-065","MPS-090","MPS-113","MPS-1
         <td><a href="/products/leather-metal-emblem-keychains"><strong>Custom Genuine Leather & Metal Emblem Keychains</strong></a></td>
         <td>Top-Grain Cowhide / PU + Zinc<br/><small>Stitched Leather Fob + Recessed Metal Crest Emblem</small></td>
         <td>78×30×5.0mm · 32g</td>
-        <td>300 pcs<br/><small>$90 One-Time 2D Stamping Die</small></td>
+        <td>300 pcs<br/><small>$150 One-Time 2D Stamping Die</small></td>
         <td>$1.96 / $1.70 / <strong>$1.46</strong></td>
       </tr>
       <tr>
         <td><a href="/products/car-dealership-metal-keychains"><strong>Custom Auto Dealership & Car Brand Metal Keychains</strong></a></td>
         <td>Chrome Zamak #3 Zinc Alloy<br/><small>Auto Rim / Key Profile + Laser or Enamel Logo</small></td>
         <td>62×30×4.0mm · 40g</td>
-        <td>300 pcs<br/><small>$150 One-Time 3D Mold</small></td>
+        <td>300 pcs<br/><small>$280 One-Time 3D Mold</small></td>
         <td>$1.44 / $1.25 / <strong>$1.08</strong></td>
       </tr>
       <tr>
         <td><a href="/products/matte-black-minimalist-keychains"><strong>Custom Matte Black-Plated Minimalist Keychains</strong></a></td>
         <td>Zinc Alloy / Stainless Steel<br/><small>Matte Black Electrophoretic Coat + Precision Laser</small></td>
         <td>52×22×3.2mm · 34g</td>
-        <td>300 pcs<br/><small>$90 One-Time 2D Stamping Die</small></td>
+        <td>300 pcs<br/><small>$150 One-Time 2D Stamping Die</small></td>
         <td>$1.50 / $1.30 / <strong>$1.12</strong></td>
       </tr>
       <tr>
         <td><a href="/products/rotating-spinner-metal-keychains"><strong>Custom Rotating Spinner Metal Keychains</strong></a></td>
         <td>2-Part Zinc Alloy<br/><small>360° Double-Sided Spinning Inner Core Inside Frame</small></td>
         <td>Ø42×4.2mm · 42g</td>
-        <td>300 pcs<br/><small>$180 One-Time 3D Mold</small></td>
+        <td>300 pcs<br/><small>$380 One-Time 3D Mold</small></td>
         <td>$2.13 / $1.85 / <strong>$1.59</strong></td>
       </tr>
       <tr>
         <td><a href="/products/leather-loop-trolley-coin-keychains"><strong>Custom Leather-Loop Trolley Coin Keychains</strong></a></td>
         <td>PU / Genuine Leather + Iron Coin<br/><small>Stitched Snap-Strap Leather Loop + €1/£1 Metal Token</small></td>
         <td>72×30×4.8mm · 24g</td>
-        <td>500 pcs<br/><small>$90 One-Time 2D Stamping Die</small></td>
+        <td>500 pcs<br/><small>$150 One-Time 2D Stamping Die</small></td>
         <td>$1.44 / $1.25 / <strong>$1.08</strong></td>
       </tr>
       <tr>
         <td><a href="/products/custom-brass-logo-money-clips"><strong>Custom Brass & Stainless Steel Logo Money Clips</strong></a></td>
         <td>Spring Brass / 304 Stainless<br/><small>Tension-Spring Bill Clip + Laser Logo or Soldered Crest</small></td>
         <td>52×22×7.0mm · 28g</td>
-        <td>200 pcs<br/><small>$90 One-Time 2D Stamping Die</small></td>
+        <td>200 pcs<br/><small>$150 One-Time 2D Stamping Die</small></td>
         <td>$2.47 / $2.15 / <strong>$1.85</strong></td>
       </tr>
     </tbody>
@@ -98,12 +98,12 @@ relatedSkus: ["MPS-066","MPS-073","MPS-080","MPS-065","MPS-090","MPS-113","MPS-1
 </div>
 
 <div class="exec-callout-box">
-  <strong>Key Procurement Takeaway:</strong> One-time custom factory tooling costs <strong>$80–$100</strong> for 2D stamping dies and <strong>$150–$200</strong> for 3D sculpted molds—stored free for 3 years so identical repeat reorders pay <strong>$0.00</strong> tooling.
+  <strong>Key Procurement Takeaway:</strong> One-time custom factory tooling costs <strong>$120–$180</strong> for 2D stamping dies and <strong>$280–$420</strong> for 3D sculpted molds—stored free for 3 years so identical repeat reorders pay <strong>$0.00</strong> tooling.
 </div>
 
 <p><strong>How do one-time custom factory dies reduce repeat reorder costs?</strong></p>
 
-<p>Paying once for a shared master steel die ($80–$100 2D or $150–$200 3D) allows split plating editions across the same mold and guarantees $0.00 repeat setup fees for 3 years. Styles like <a href="/products/velvet-presentation-boxes">Custom Velvet Presentation Boxes (Medals, Coins & Cufflinks)</a> and <a href="/products/laser-engraved-stainless-keychains">Custom Laser-Engraved Stainless Steel Keychains</a> also retain free 3-year die storage.</p>
+<p>Paying once for a shared master steel die ($120–$180 2D or $280–$420 3D) allows split plating editions across the same mold and guarantees $0.00 repeat setup fees for 3 years. Styles like <a href="/products/velvet-presentation-boxes">Custom Velvet Presentation Boxes (Medals, Coins & Cufflinks)</a> and <a href="/products/laser-engraved-stainless-keychains">Custom Laser-Engraved Stainless Steel Keychains</a> also retain free 3-year die storage.</p>
 
 <h2 id="metallurgy-plating-workflow-28">3. Leather & Metal Keychains for Auto & Real Estate — Substrate Metallurgy, Electroplating &amp; Workflow</h2>
 
@@ -158,7 +158,7 @@ relatedSkus: ["MPS-066","MPS-073","MPS-080","MPS-065","MPS-090","MPS-113","MPS-1
         <td><strong>2. Custom Tooling / Mold</strong></td>
         <td>2–3 Days CNC Die Engraving</td>
         <td>Free 3-Year Vault Storage for Reorders</td>
-        <td>$90 One-Time 2D Stamping Die · 3-Yr Vault ($0 Reorders)</td>
+        <td>$150 One-Time 2D Stamping Die · 3-Yr Vault ($0 Reorders)</td>
       </tr>
       <tr>
         <td><strong>3. Physical Pre-Prod Sample</strong></td>

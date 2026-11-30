@@ -5,9 +5,9 @@ publishDate: "2026-10-20"
 updatedDate: "2026-11-30"
 author: "MedalPinSupply Engineering Team"
 category: "Materials & Manufacturing"
-summary: "Compare cloisonne hard enamel vs soft enamel lapel pins across kiln curing, flush polishing, unit cost ($0.57–$1.95), and $90 2D steel die durability."
+summary: "Compare cloisonne hard enamel vs soft enamel lapel pins across kiln curing, flush polishing, unit cost ($0.57–$1.95), and $150 2D steel die durability."
 metaTitle: "Hard vs Soft Enamel Pins: Cost & Finish Guide"
-metaDescription: "Compare cloisonne hard enamel vs soft enamel lapel pins across kiln curing, flush polishing, unit cost ($0.57–$1.95), and $90 2D steel die durability."
+metaDescription: "Compare cloisonne hard enamel vs soft enamel lapel pins across kiln curing, flush polishing, unit cost ($0.57–$1.95), and $150 2D steel die durability."
 featuredImage: "/images/insights/hard-enamel-vs-soft-enamel-pins-wholesale-cost-durability-guide-hero.webp"
 readTime: "10 min read"
 tags: ["Hard Enamel","Soft Enamel","Lapel Pins","Manufacturing"]
@@ -16,7 +16,7 @@ relatedSkus: ["MPS-001","MPS-002","MPS-003","MPS-004","MPS-010","MPS-016","MPS-0
 
 <h2 id="engineering-overview-1">1. Engineering Overview: Hard vs Soft Enamel Pins — Cost & Finish</h2>
 
-<p><strong>Direct Answer:</strong> MedalPinSupply produces flush stone-polished cloisonne hard enamel pins ($0.99–$1.32/pc EXW) and recessed 180°C baked soft enamel pins ($0.76–$1.01/pc EXW) at 300 pcs MOQ, plus a one-time $90 direct factory 2D steel die stored free for 3 years.</p>
+<p><strong>Direct Answer:</strong> MedalPinSupply produces flush stone-polished cloisonne hard enamel pins ($0.99–$1.32/pc EXW) and recessed 180°C baked soft enamel pins ($0.76–$1.01/pc EXW) at 300 pcs MOQ, plus a one-time $150 direct factory 2D steel die stored free for 3 years.</p>
 
 <p>Wholesale buyers access factory-direct pricing from <strong>$0.99 to $1.32/pc</strong> on custom options like <a href="/products/custom-hard-enamel-lapel-pins">Custom Hard Enamel Lapel Pins (Cloisonne Finish)</a>. Every custom production run includes complimentary 24-hour vector proofs.</p>
 
@@ -26,7 +26,7 @@ relatedSkus: ["MPS-001","MPS-002","MPS-003","MPS-004","MPS-010","MPS-016","MPS-0
 
 <p><strong>Here is what separates reliable custom tooling from cheap shortcuts:</strong></p>
 
-<p>Pin, medal, and coin unit economics depend on relief depth, 2D ($80–$100) vs 3D ($150–$200) factory tooling amortization, and rear clasp or attachment geometry.</p>
+<p>Pin, medal, and coin unit economics depend on relief depth, 2D ($120–$180) vs 3D ($280–$420) factory tooling amortization, and rear clasp or attachment geometry.</p>
 
 <p>Below, we benchmark factory specifications across <a href="/products/custom-soft-enamel-lapel-pins">Custom Die-Struck Soft Enamel Lapel Pins</a>, <a href="/products/soft-enamel-pins-epoxy-dome">Custom Soft Enamel Pins with Clear Epoxy Dome</a>, and <a href="/products/photo-etched-brass-enamel-pins">Custom Photo-Etched Brass Enamel Pins</a>.</p>
 
@@ -55,42 +55,42 @@ relatedSkus: ["MPS-001","MPS-002","MPS-003","MPS-004","MPS-010","MPS-016","MPS-0
         <td><a href="/products/custom-hard-enamel-lapel-pins"><strong>Custom Hard Enamel Lapel Pins (Cloisonne Finish)</strong></a></td>
         <td>Stamped Brass / Iron<br/><small>Kiln-Cured & Flush Stone-Polished Cloisonne Hard Enamel</small></td>
         <td>25.4×25.4×1.5mm · 10g</td>
-        <td>300 pcs<br/><small>$90 One-Time 2D Stamping Die</small></td>
+        <td>300 pcs<br/><small>$150 One-Time 2D Stamping Die</small></td>
         <td>$1.32 / $1.15 / <strong>$0.99</strong></td>
       </tr>
       <tr>
         <td><a href="/products/custom-soft-enamel-lapel-pins"><strong>Custom Die-Struck Soft Enamel Lapel Pins</strong></a></td>
         <td>Die-Struck Iron / Brass<br/><small>Recessed 180°C Baked Pantone Soft Enamel</small></td>
         <td>25×25×1.2mm · 8g</td>
-        <td>300 pcs<br/><small>$90 One-Time 2D Stamping Die</small></td>
+        <td>300 pcs<br/><small>$150 One-Time 2D Stamping Die</small></td>
         <td>$1.01 / $0.88 / <strong>$0.76</strong></td>
       </tr>
       <tr>
         <td><a href="/products/soft-enamel-pins-epoxy-dome"><strong>Custom Soft Enamel Pins with Clear Epoxy Dome</strong></a></td>
         <td>Die-Struck Iron / Brass<br/><small>Soft Enamel Fill + Clear Optical Epoxy Lens Dome</small></td>
         <td>28×28×1.8mm · 10g</td>
-        <td>300 pcs<br/><small>$90 One-Time 2D Stamping Die</small></td>
+        <td>300 pcs<br/><small>$150 One-Time 2D Stamping Die</small></td>
         <td>$1.12 / $0.97 / <strong>$0.83</strong></td>
       </tr>
       <tr>
         <td><a href="/products/photo-etched-brass-enamel-pins"><strong>Custom Photo-Etched Brass Enamel Pins</strong></a></td>
         <td>0.8mm Solid C26000 Brass<br/><small>Acid Photo-Etching + Soft Enamel + Epoxy Option</small></td>
         <td>30×22×0.8mm · 6g</td>
-        <td>300 pcs<br/><small>$90 One-Time 2D Stamping Die</small></td>
+        <td>300 pcs<br/><small>$150 One-Time 2D Stamping Die</small></td>
         <td>$0.90 / $0.78 / <strong>$0.67</strong></td>
       </tr>
       <tr>
         <td><a href="/products/custom-glitter-enamel-pins"><strong>Custom Glitter Enamel Lapel Pins</strong></a></td>
         <td>Die-Struck Iron / Zinc Alloy<br/><small>Recessed Soft Enamel Infused with Metallic Glitter</small></td>
         <td>35×35×1.6mm · 13g</td>
-        <td>300 pcs<br/><small>$90 One-Time 2D Stamping Die</small></td>
+        <td>300 pcs<br/><small>$150 One-Time 2D Stamping Die</small></td>
         <td>$1.21 / $1.05 / <strong>$0.90</strong></td>
       </tr>
       <tr>
         <td><a href="/products/black-nickel-enamel-lapel-pins"><strong>Custom Black-Nickel Dyed Metal Enamel Pins</strong></a></td>
         <td>Die-Struck Iron / Brass<br/><small>Black Nickel Electroplating or Black-Dyed Finish</small></td>
         <td>30×30×1.5mm · 11g</td>
-        <td>300 pcs<br/><small>$90 One-Time 2D Stamping Die</small></td>
+        <td>300 pcs<br/><small>$150 One-Time 2D Stamping Die</small></td>
         <td>$1.15 / $1.00 / <strong>$0.86</strong></td>
       </tr>
     </tbody>
@@ -98,12 +98,12 @@ relatedSkus: ["MPS-001","MPS-002","MPS-003","MPS-004","MPS-010","MPS-016","MPS-0
 </div>
 
 <div class="exec-callout-box">
-  <strong>Key Procurement Takeaway:</strong> One-time custom factory tooling costs <strong>$80–$100</strong> for 2D stamping dies and <strong>$150–$200</strong> for 3D sculpted molds—stored free for 3 years so identical repeat reorders pay <strong>$0.00</strong> tooling.
+  <strong>Key Procurement Takeaway:</strong> One-time custom factory tooling costs <strong>$120–$180</strong> for 2D stamping dies and <strong>$280–$420</strong> for 3D sculpted molds—stored free for 3 years so identical repeat reorders pay <strong>$0.00</strong> tooling.
 </div>
 
 <p><strong>How do one-time custom factory dies reduce repeat reorder costs?</strong></p>
 
-<p>Paying once for a shared master steel die ($80–$100 2D or $150–$200 3D) allows split plating editions across the same mold and guarantees $0.00 repeat setup fees for 3 years. Styles like <a href="/products/years-of-service-award-pins">Custom Corporate Years-of-Service Award Pins</a> and <a href="/products/custom-hard-enamel-cufflinks">Custom Hard Enamel Brass Cufflinks (Pair)</a> also retain free 3-year die storage.</p>
+<p>Paying once for a shared master steel die ($120–$180 2D or $280–$420 3D) allows split plating editions across the same mold and guarantees $0.00 repeat setup fees for 3 years. Styles like <a href="/products/years-of-service-award-pins">Custom Corporate Years-of-Service Award Pins</a> and <a href="/products/custom-hard-enamel-cufflinks">Custom Hard Enamel Brass Cufflinks (Pair)</a> also retain free 3-year die storage.</p>
 
 <h2 id="metallurgy-plating-workflow-1">3. Hard vs Soft Enamel Pins — Cost & Finish — Substrate Metallurgy, Electroplating &amp; Workflow</h2>
 
@@ -158,7 +158,7 @@ relatedSkus: ["MPS-001","MPS-002","MPS-003","MPS-004","MPS-010","MPS-016","MPS-0
         <td><strong>2. Custom Tooling / Mold</strong></td>
         <td>2–3 Days CNC Die Engraving</td>
         <td>Free 3-Year Vault Storage for Reorders</td>
-        <td>$90 One-Time 2D Stamping Die · 3-Yr Vault ($0 Reorders)</td>
+        <td>$150 One-Time 2D Stamping Die · 3-Yr Vault ($0 Reorders)</td>
       </tr>
       <tr>
         <td><strong>3. Physical Pre-Prod Sample</strong></td>

@@ -26,7 +26,7 @@ relatedSkus: ["MPS-012","MPS-013","MPS-014","MPS-154","MPS-027","MPS-040","MPS-0
 
 <p><strong>Here is what separates reliable custom tooling from cheap shortcuts:</strong></p>
 
-<p>Pin, medal, and coin unit economics depend on relief depth, 2D ($80–$100) vs 3D ($150–$200) factory tooling amortization, and rear clasp or attachment geometry.</p>
+<p>Pin, medal, and coin unit economics depend on relief depth, 2D ($120–$180) vs 3D ($280–$420) factory tooling amortization, and rear clasp or attachment geometry.</p>
 
 <p>Below, we benchmark factory specifications across <a href="/products/custom-slider-enamel-pins">Custom Sliding Mechanism Enamel Pins</a>, <a href="/products/hinged-dangle-enamel-pins">Custom Hinged & Dangle Chain Enamel Pins</a>, and <a href="/products/interactive-spinner-slider-fridge-magnets">Custom Interactive Spinner & Slider Kinetic Fridge Magnets</a>.</p>
 
@@ -55,42 +55,42 @@ relatedSkus: ["MPS-012","MPS-013","MPS-014","MPS-154","MPS-027","MPS-040","MPS-0
         <td><a href="/products/custom-spinner-enamel-pins"><strong>Custom Spinner Interactive Enamel Pins</strong></a></td>
         <td>2-Layer Zinc Alloy + Brass Rivet<br/><small>360° Riveted Spinning Center Wheel + Enamel</small></td>
         <td>45×45×3.5mm · 28g</td>
-        <td>300 pcs<br/><small>$180 One-Time 3D Mold</small></td>
+        <td>300 pcs<br/><small>$380 One-Time 3D Mold</small></td>
         <td>$2.47 / $2.15 / <strong>$1.85</strong></td>
       </tr>
       <tr>
         <td><a href="/products/custom-slider-enamel-pins"><strong>Custom Sliding Mechanism Enamel Pins</strong></a></td>
         <td>2-Piece Track Zinc Alloy<br/><small>Linear Sliding Slot Track + Hard/Soft Enamel</small></td>
         <td>45×30×3.6mm · 26g</td>
-        <td>300 pcs<br/><small>$180 One-Time 3D Mold</small></td>
+        <td>300 pcs<br/><small>$380 One-Time 3D Mold</small></td>
         <td>$2.65 / $2.30 / <strong>$1.98</strong></td>
       </tr>
       <tr>
         <td><a href="/products/hinged-dangle-enamel-pins"><strong>Custom Hinged & Dangle Chain Enamel Pins</strong></a></td>
         <td>Zinc Alloy / Brass + Jump Rings<br/><small>2-Part Hinged Window or Suspended Dangle Charm</small></td>
         <td>42×35×2.5mm · 21g</td>
-        <td>300 pcs<br/><small>$180 One-Time 3D Mold</small></td>
+        <td>300 pcs<br/><small>$380 One-Time 3D Mold</small></td>
         <td>$2.36 / $2.05 / <strong>$1.76</strong></td>
       </tr>
       <tr>
         <td><a href="/products/interactive-spinner-slider-fridge-magnets"><strong>Custom Interactive Spinner & Slider Kinetic Fridge Magnets</strong></a></td>
         <td>2-Layer Zamak #3 Zinc + N45<br/><small>360° Riveted Spinner Wheel or Curved Linear Slider Track</small></td>
         <td>68×52×4.8mm · 66g</td>
-        <td>300 pcs<br/><small>$185 One-Time 3D Mold</small></td>
+        <td>300 pcs<br/><small>$400 One-Time 3D Mold</small></td>
         <td>$3.11 / $2.70 / <strong>$2.32</strong></td>
       </tr>
       <tr>
         <td><a href="/products/custom-spinner-race-medals"><strong>Custom Rotating Spinner Race Medals</strong></a></td>
         <td>2-Piece Zamak #3 Zinc Alloy<br/><small>360° Bearing/Pin Spinning Center Medallion</small></td>
         <td>Ø80×4.5mm (3.15") · 132g</td>
-        <td>300 pcs<br/><small>$185 One-Time 3D Mold</small></td>
+        <td>300 pcs<br/><small>$400 One-Time 3D Mold</small></td>
         <td>$4.08 / $3.55 / <strong>$3.05</strong></td>
       </tr>
       <tr>
         <td><a href="/products/sliding-charm-race-medals"><strong>Custom Sliding-Charm Interactive Race Medals</strong></a></td>
         <td>2-Piece Zinc Alloy<br/><small>Milled Curved Rail Track + Sliding Runner/Bike</small></td>
         <td>Ø85×4.5mm (3.35") · 138g</td>
-        <td>300 pcs<br/><small>$200 One-Time Heavy 3D Mold</small></td>
+        <td>300 pcs<br/><small>$420 One-Time Heavy 3D Mold</small></td>
         <td>$4.43 / $3.85 / <strong>$3.31</strong></td>
       </tr>
     </tbody>
@@ -98,12 +98,12 @@ relatedSkus: ["MPS-012","MPS-013","MPS-014","MPS-154","MPS-027","MPS-040","MPS-0
 </div>
 
 <div class="exec-callout-box">
-  <strong>Key Procurement Takeaway:</strong> One-time custom factory tooling costs <strong>$80–$100</strong> for 2D stamping dies and <strong>$150–$200</strong> for 3D sculpted molds—stored free for 3 years so identical repeat reorders pay <strong>$0.00</strong> tooling.
+  <strong>Key Procurement Takeaway:</strong> One-time custom factory tooling costs <strong>$120–$180</strong> for 2D stamping dies and <strong>$280–$420</strong> for 3D sculpted molds—stored free for 3 years so identical repeat reorders pay <strong>$0.00</strong> tooling.
 </div>
 
 <p><strong>How do one-time custom factory dies reduce repeat reorder costs?</strong></p>
 
-<p>Paying once for a shared master steel die ($80–$100 2D or $150–$200 3D) allows split plating editions across the same mold and guarantees $0.00 repeat setup fees for 3 years. Styles like <a href="/products/spinner-center-challenge-coins">Custom Spinner Center Challenge Coins</a> and <a href="/products/rotating-spinner-metal-keychains">Custom Rotating Spinner Metal Keychains</a> also retain free 3-year die storage.</p>
+<p>Paying once for a shared master steel die ($120–$180 2D or $280–$420 3D) allows split plating editions across the same mold and guarantees $0.00 repeat setup fees for 3 years. Styles like <a href="/products/spinner-center-challenge-coins">Custom Spinner Center Challenge Coins</a> and <a href="/products/rotating-spinner-metal-keychains">Custom Rotating Spinner Metal Keychains</a> also retain free 3-year die storage.</p>
 
 <h2 id="metallurgy-plating-workflow-9">3. Interactive Spinner, Slider & Hinged Pins — Substrate Metallurgy, Electroplating &amp; Workflow</h2>
 
@@ -158,7 +158,7 @@ relatedSkus: ["MPS-012","MPS-013","MPS-014","MPS-154","MPS-027","MPS-040","MPS-0
         <td><strong>2. Custom Tooling / Mold</strong></td>
         <td>2–3 Days CNC Die Engraving</td>
         <td>Free 3-Year Vault Storage for Reorders</td>
-        <td>2–3 Days CNC Die Engraving · $180 One-Time 3D Mold · 3-Yr Vault ($0 Reorders)</td>
+        <td>2–3 Days CNC Die Engraving · $380 One-Time 3D Mold · 3-Yr Vault ($0 Reorders)</td>
       </tr>
       <tr>
         <td><strong>3. Physical Pre-Prod Sample</strong></td>

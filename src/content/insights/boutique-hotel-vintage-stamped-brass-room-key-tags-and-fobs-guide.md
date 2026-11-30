@@ -55,42 +55,42 @@ relatedSkus: ["MPS-078","MPS-068","MPS-070","MPS-077","MPS-074","MPS-080","MPS-1
         <td><a href="/products/hotel-brass-room-key-tags"><strong>Custom Boutique Hotel & Resort Brass Room Key Tags</strong></a></td>
         <td>2.0mm Solid C26000 Brass<br/><small>Diamond/Oval Vintage Stamped Brass + Room Numbers</small></td>
         <td>90×45×2.0mm · 38g</td>
-        <td>300 pcs<br/><small>$100 One-Time 2D Stamping Die</small></td>
+        <td>300 pcs<br/><small>$180 One-Time 2D Stamping Die</small></td>
         <td>$2.36 / $2.05 / <strong>$1.76</strong></td>
       </tr>
       <tr>
         <td><a href="/products/die-struck-brass-keychains"><strong>Custom Die-Struck Solid Brass Keychains</strong></a></td>
         <td>2.5mm Solid C26000 Brass<br/><small>Heavy Stamped Solid Brass + Deep Engraved Texture</small></td>
         <td>50×28×2.5mm · 34g</td>
-        <td>300 pcs<br/><small>$100 One-Time 2D Stamping Die</small></td>
+        <td>300 pcs<br/><small>$180 One-Time 2D Stamping Die</small></td>
         <td>$1.90 / $1.65 / <strong>$1.42</strong></td>
       </tr>
       <tr>
         <td><a href="/products/antique-vintage-metal-keychains"><strong>Custom Antique Vintage Brass & Pewter Keychains</strong></a></td>
         <td>Zinc Alloy / Brass<br/><small>Aged Hand-Brushed Patina Relief + Recessed Detail</small></td>
         <td>48×30×3.2mm · 36g</td>
-        <td>300 pcs<br/><small>$150 One-Time 3D Mold</small></td>
+        <td>300 pcs<br/><small>$280 One-Time 3D Mold</small></td>
         <td>$1.50 / $1.30 / <strong>$1.12</strong></td>
       </tr>
       <tr>
         <td><a href="/products/custom-flat-split-keyrings"><strong>Custom Flat Split Keyrings & Custom-Stamped Rings</strong></a></td>
         <td>1.8mm Spring Steel / Brass<br/><small>Flat Profile Rim Stamped or Laser-Etched with URL</small></td>
         <td>Ø28mm / Ø32mm × 2.5mm · 12g</td>
-        <td>500 pcs<br/><small>$90 One-Time 2D Stamping Die</small></td>
+        <td>500 pcs<br/><small>$150 One-Time 2D Stamping Die</small></td>
         <td>$0.37 / $0.32 / <strong>$0.28</strong></td>
       </tr>
       <tr>
         <td><a href="/products/laser-engraved-stainless-keychains"><strong>Custom Laser-Engraved Stainless Steel Keychains</strong></a></td>
         <td>2.0mm 304 Stainless Steel<br/><small>Permanent 50W Fiber Laser Logo + Brushed Finish</small></td>
         <td>50×28×2.0mm · 28g</td>
-        <td>300 pcs<br/><small>$80 One-Time 2D Setup Die</small></td>
+        <td>300 pcs<br/><small>$120 One-Time 2D Setup Die</small></td>
         <td>$1.06 / $0.92 / <strong>$0.79</strong></td>
       </tr>
       <tr>
         <td><a href="/products/matte-black-minimalist-keychains"><strong>Custom Matte Black-Plated Minimalist Keychains</strong></a></td>
         <td>Zinc Alloy / Stainless Steel<br/><small>Matte Black Electrophoretic Coat + Precision Laser</small></td>
         <td>52×22×3.2mm · 34g</td>
-        <td>300 pcs<br/><small>$90 One-Time 2D Stamping Die</small></td>
+        <td>300 pcs<br/><small>$150 One-Time 2D Stamping Die</small></td>
         <td>$1.50 / $1.30 / <strong>$1.12</strong></td>
       </tr>
     </tbody>
@@ -98,12 +98,12 @@ relatedSkus: ["MPS-078","MPS-068","MPS-070","MPS-077","MPS-074","MPS-080","MPS-1
 </div>
 
 <div class="exec-callout-box">
-  <strong>Key Procurement Takeaway:</strong> One-time custom factory tooling costs <strong>$80–$100</strong> for 2D stamping dies and <strong>$150–$200</strong> for 3D sculpted molds—stored free for 3 years so identical repeat reorders pay <strong>$0.00</strong> tooling.
+  <strong>Key Procurement Takeaway:</strong> One-time custom factory tooling costs <strong>$120–$180</strong> for 2D stamping dies and <strong>$280–$420</strong> for 3D sculpted molds—stored free for 3 years so identical repeat reorders pay <strong>$0.00</strong> tooling.
 </div>
 
 <p><strong>How do one-time custom factory dies reduce repeat reorder costs?</strong></p>
 
-<p>Paying once for a shared master steel die ($80–$100 2D or $150–$200 3D) allows split plating editions across the same mold and guarantees $0.00 repeat setup fees for 3 years. Styles like <a href="/products/magnetic-metal-name-plates">Custom Magnetic Brushed Metal Employee Name Plates</a> and <a href="/products/credit-card-bottle-openers">Custom Stainless Steel Credit-Card Bottle Openers</a> also retain free 3-year die storage.</p>
+<p>Paying once for a shared master steel die ($120–$180 2D or $280–$420 3D) allows split plating editions across the same mold and guarantees $0.00 repeat setup fees for 3 years. Styles like <a href="/products/magnetic-metal-name-plates">Custom Magnetic Brushed Metal Employee Name Plates</a> and <a href="/products/credit-card-bottle-openers">Custom Stainless Steel Credit-Card Bottle Openers</a> also retain free 3-year die storage.</p>
 
 <h2 id="metallurgy-plating-workflow-29">3. Vintage Brass Hotel Room Key Tags — Substrate Metallurgy, Electroplating &amp; Workflow</h2>
 
@@ -158,7 +158,7 @@ relatedSkus: ["MPS-078","MPS-068","MPS-070","MPS-077","MPS-074","MPS-080","MPS-1
         <td><strong>2. Custom Tooling / Mold</strong></td>
         <td>2–3 Days CNC Die Engraving</td>
         <td>Free 3-Year Vault Storage for Reorders</td>
-        <td>2–3 Days CNC Die Engraving · $100 One-Time 2D Stamping Die · 3-Yr Vault ($0 Reorders)</td>
+        <td>2–3 Days CNC Die Engraving · $180 One-Time 2D Stamping Die · 3-Yr Vault ($0 Reorders)</td>
       </tr>
       <tr>
         <td><strong>3. Physical Pre-Prod Sample</strong></td>

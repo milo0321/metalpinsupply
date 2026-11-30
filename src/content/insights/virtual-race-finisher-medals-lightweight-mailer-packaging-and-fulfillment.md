@@ -55,42 +55,42 @@ relatedSkus: ["MPS-042","MPS-026","MPS-028","MPS-044","MPS-149","MPS-002","MPS-0
         <td><a href="/products/virtual-race-mail-ready-medals"><strong>Custom Virtual Race Mail-Ready Medals</strong></a></td>
         <td>Lightweight 2.8mm Zinc Alloy<br/><small>Weight-Optimized 3.0" Profile for Flat Mailers</small></td>
         <td>Ø75×2.8mm (3.0") · 72g</td>
-        <td>300 pcs<br/><small>$150 One-Time 3D Mold</small></td>
+        <td>300 pcs<br/><small>$280 One-Time 3D Mold</small></td>
         <td>$2.19 / $1.90 / <strong>$1.63</strong></td>
       </tr>
       <tr>
         <td><a href="/products/custom-5k-10k-running-medals"><strong>Custom Soft Enamel 5K & 10K Running Medals</strong></a></td>
         <td>Zamak #3 Zinc Alloy<br/><small>2D Multi-Level Die-Casting + Pantone Soft Enamel</small></td>
         <td>Ø70×3.2mm (2.75") · 82g</td>
-        <td>300 pcs<br/><small>$150 One-Time 3D Mold</small></td>
+        <td>300 pcs<br/><small>$280 One-Time 3D Mold</small></td>
         <td>$2.36 / $2.05 / <strong>$1.76</strong></td>
       </tr>
       <tr>
         <td><a href="/products/cut-out-hollow-sports-medals"><strong>Custom Cut-Out Hollow Zinc Alloy Sports Medals</strong></a></td>
         <td>Die-Cast Zamak #3 Zinc Alloy<br/><small>Multi-Window Hollow Cut-Outs + 3D Relief</small></td>
         <td>Ø76×3.8mm (3.0") · 96g</td>
-        <td>300 pcs<br/><small>$165 One-Time 3D Mold</small></td>
+        <td>300 pcs<br/><small>$350 One-Time 3D Mold</small></td>
         <td>$2.76 / $2.40 / <strong>$2.06</strong></td>
       </tr>
       <tr>
         <td><a href="/products/custom-sublimated-medal-ribbons"><strong>Custom Full-Color Dye-Sublimated Medal Ribbons</strong></a></td>
         <td>100% High-Density Polyester Satin<br/><small>Double-Sided Edge-to-Edge CMYK Sublimation</small></td>
         <td>25mm / 38mm × 850mm · 18g</td>
-        <td>500 pcs<br/><small>$80 One-Time 2D Setup Die</small></td>
+        <td>500 pcs<br/><small>$120 One-Time 2D Setup Die</small></td>
         <td>$0.63 / $0.55 / <strong>$0.47</strong></td>
       </tr>
       <tr>
         <td><a href="/products/custom-pin-backing-cards"><strong>Custom Printed Retail Backing Cards for Enamel Pins</strong></a></td>
         <td>350gsm–400gsm Art Cardstock<br/><small>CMYK Offset Card Print + Euro-Slot Polybag + Pre-Mount</small></td>
         <td>85×55mm / 100×70mm · 6g</td>
-        <td>500 pcs<br/><small>$80 One-Time 2D Setup Die</small></td>
+        <td>500 pcs<br/><small>$120 One-Time 2D Setup Die</small></td>
         <td>$0.32 / $0.28 / <strong>$0.24</strong></td>
       </tr>
       <tr>
         <td><a href="/products/custom-soft-enamel-lapel-pins"><strong>Custom Die-Struck Soft Enamel Lapel Pins</strong></a></td>
         <td>Die-Struck Iron / Brass<br/><small>Recessed 180°C Baked Pantone Soft Enamel</small></td>
         <td>25×25×1.2mm · 8g</td>
-        <td>300 pcs<br/><small>$90 One-Time 2D Stamping Die</small></td>
+        <td>300 pcs<br/><small>$150 One-Time 2D Stamping Die</small></td>
         <td>$1.01 / $0.88 / <strong>$0.76</strong></td>
       </tr>
     </tbody>
@@ -98,12 +98,12 @@ relatedSkus: ["MPS-042","MPS-026","MPS-028","MPS-044","MPS-149","MPS-002","MPS-0
 </div>
 
 <div class="exec-callout-box">
-  <strong>Key Procurement Takeaway:</strong> One-time custom factory tooling costs <strong>$80–$100</strong> for 2D stamping dies and <strong>$150–$200</strong> for 3D sculpted molds—stored free for 3 years so identical repeat reorders pay <strong>$0.00</strong> tooling.
+  <strong>Key Procurement Takeaway:</strong> One-time custom factory tooling costs <strong>$120–$180</strong> for 2D stamping dies and <strong>$280–$420</strong> for 3D sculpted molds—stored free for 3 years so identical repeat reorders pay <strong>$0.00</strong> tooling.
 </div>
 
 <p><strong>How do one-time custom factory dies reduce repeat reorder costs?</strong></p>
 
-<p>Paying once for a shared master steel die ($80–$100 2D or $150–$200 3D) allows split plating editions across the same mold and guarantees $0.00 repeat setup fees for 3 years. Styles like <a href="/products/magnetic-interlocking-race-medals">Custom Magnetic Interlocking Race Series Medals</a> and <a href="/products/custom-embroidered-patches">Custom Embroidered Uniform & Club Patches</a> also retain free 3-year die storage.</p>
+<p>Paying once for a shared master steel die ($120–$180 2D or $280–$420 3D) allows split plating editions across the same mold and guarantees $0.00 repeat setup fees for 3 years. Styles like <a href="/products/magnetic-interlocking-race-medals">Custom Magnetic Interlocking Race Series Medals</a> and <a href="/products/custom-embroidered-patches">Custom Embroidered Uniform & Club Patches</a> also retain free 3-year die storage.</p>
 
 <h2 id="metallurgy-plating-workflow-17">3. Virtual Race Medals — Weight & Mailer — Substrate Metallurgy, Electroplating &amp; Workflow</h2>
 
@@ -122,7 +122,7 @@ relatedSkus: ["MPS-042","MPS-026","MPS-028","MPS-044","MPS-149","MPS-002","MPS-0
 
 <p><strong>Why match specific crafts instead of defaulting to one base alloy?</strong></p>
 
-<p>Sharing one base 3D mold across 5K, 10K, and Half-Marathon finishes with ribbon swaps frequently spreads the single $150–$200 3D mold charge cleanly across every medal with $0.00 repeat-order tooling for 3 years. Inspecting physical strikes across textures ensures balanced pocket heft and clean visual borders before full production stamping starts.</p>
+<p>Sharing one base 3D mold across 5K, 10K, and Half-Marathon finishes with ribbon swaps frequently spreads the single $280–$420 3D mold charge cleanly across every medal with $0.00 repeat-order tooling for 3 years. Inspecting physical strikes across textures ensures balanced pocket heft and clean visual borders before full production stamping starts.</p>
 
 <figure class="article-figure">
   <img src="/images/insights/virtual-race-finisher-medals-lightweight-mailer-packaging-and-fulfillment-fig2.webp" alt="Three-panel custom manufacturing comparison featuring Custom Magnetic Interlocking Race Series Medals, Custom Embroidered Uniform & Club Patches, and Custom 3D Die-Cast Marathon Finisher Medals" width="1170" height="305" loading="lazy" />
@@ -158,7 +158,7 @@ relatedSkus: ["MPS-042","MPS-026","MPS-028","MPS-044","MPS-149","MPS-002","MPS-0
         <td><strong>2. Custom Tooling / Mold</strong></td>
         <td>2–3 Days CNC Die Engraving</td>
         <td>Free 3-Year Vault Storage for Reorders</td>
-        <td>2–3 Days CNC Die Engraving · $150 One-Time 3D Mold · 3-Yr Vault ($0 Reorders)</td>
+        <td>2–3 Days CNC Die Engraving · $280 One-Time 3D Mold · 3-Yr Vault ($0 Reorders)</td>
       </tr>
       <tr>
         <td><strong>3. Physical Pre-Prod Sample</strong></td>

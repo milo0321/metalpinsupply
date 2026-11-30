@@ -55,42 +55,42 @@ relatedSkus: ["MPS-037","MPS-034","MPS-020","MPS-010","MPS-012","MPS-014","MPS-0
         <td><a href="/products/youth-sports-tournament-medals"><strong>Custom Youth Soccer, Baseball & Basketball Medals</strong></a></td>
         <td>Die-Cast Zinc Alloy<br/><small>High-Volume 2"–2.5" Tournament Soft Enamel</small></td>
         <td>Ø55×2.8mm (2.2") · 54g</td>
-        <td>300 pcs<br/><small>$150 One-Time 3D Mold</small></td>
+        <td>300 pcs<br/><small>$280 One-Time 3D Mold</small></td>
         <td>$1.84 / $1.60 / <strong>$1.38</strong></td>
       </tr>
       <tr>
         <td><a href="/products/gold-silver-bronze-award-medals"><strong>Custom Gold Silver Bronze Antique Award Medals</strong></a></td>
         <td>Die-Cast Zinc Alloy<br/><small>Shared Mold 1st/2nd/3rd Place Plating Split</small></td>
         <td>Ø65×3.0mm (2.5") · 68g</td>
-        <td>300 pcs<br/><small>$150 One-Time 3D Mold</small></td>
+        <td>300 pcs<br/><small>$280 One-Time 3D Mold</small></td>
         <td>$2.24 / $1.95 / <strong>$1.68</strong></td>
       </tr>
       <tr>
         <td><a href="/products/custom-baseball-trading-pins"><strong>Custom Baseball & Youth Sports Trading Pins</strong></a></td>
         <td>Die-Struck Iron / Zinc Alloy<br/><small>Oversized Soft Enamel + Glitter / Spinner / Dangle</small></td>
         <td>45×40×1.8mm · 22g</td>
-        <td>300 pcs<br/><small>$100 One-Time 2D Stamping Die</small></td>
+        <td>300 pcs<br/><small>$180 One-Time 2D Stamping Die</small></td>
         <td>$1.61 / $1.40 / <strong>$1.20</strong></td>
       </tr>
       <tr>
         <td><a href="/products/custom-glitter-enamel-pins"><strong>Custom Glitter Enamel Lapel Pins</strong></a></td>
         <td>Die-Struck Iron / Zinc Alloy<br/><small>Recessed Soft Enamel Infused with Metallic Glitter</small></td>
         <td>35×35×1.6mm · 13g</td>
-        <td>300 pcs<br/><small>$90 One-Time 2D Stamping Die</small></td>
+        <td>300 pcs<br/><small>$150 One-Time 2D Stamping Die</small></td>
         <td>$1.21 / $1.05 / <strong>$0.90</strong></td>
       </tr>
       <tr>
         <td><a href="/products/custom-spinner-enamel-pins"><strong>Custom Spinner Interactive Enamel Pins</strong></a></td>
         <td>2-Layer Zinc Alloy + Brass Rivet<br/><small>360° Riveted Spinning Center Wheel + Enamel</small></td>
         <td>45×45×3.5mm · 28g</td>
-        <td>300 pcs<br/><small>$180 One-Time 3D Mold</small></td>
+        <td>300 pcs<br/><small>$380 One-Time 3D Mold</small></td>
         <td>$2.47 / $2.15 / <strong>$1.85</strong></td>
       </tr>
       <tr>
         <td><a href="/products/hinged-dangle-enamel-pins"><strong>Custom Hinged & Dangle Chain Enamel Pins</strong></a></td>
         <td>Zinc Alloy / Brass + Jump Rings<br/><small>2-Part Hinged Window or Suspended Dangle Charm</small></td>
         <td>42×35×2.5mm · 21g</td>
-        <td>300 pcs<br/><small>$180 One-Time 3D Mold</small></td>
+        <td>300 pcs<br/><small>$380 One-Time 3D Mold</small></td>
         <td>$2.36 / $2.05 / <strong>$1.76</strong></td>
       </tr>
     </tbody>
@@ -98,12 +98,12 @@ relatedSkus: ["MPS-037","MPS-034","MPS-020","MPS-010","MPS-012","MPS-014","MPS-0
 </div>
 
 <div class="exec-callout-box">
-  <strong>Key Procurement Takeaway:</strong> One-time custom factory tooling costs <strong>$80–$100</strong> for 2D stamping dies and <strong>$150–$200</strong> for 3D sculpted molds—stored free for 3 years so identical repeat reorders pay <strong>$0.00</strong> tooling.
+  <strong>Key Procurement Takeaway:</strong> One-time custom factory tooling costs <strong>$120–$180</strong> for 2D stamping dies and <strong>$280–$420</strong> for 3D sculpted molds—stored free for 3 years so identical repeat reorders pay <strong>$0.00</strong> tooling.
 </div>
 
 <p><strong>How do one-time custom factory dies reduce repeat reorder costs?</strong></p>
 
-<p>Paying once for a shared master steel die ($80–$100 2D or $150–$200 3D) allows split plating editions across the same mold and guarantees $0.00 repeat setup fees for 3 years. Styles like <a href="/products/custom-martial-arts-bjj-medals">Custom Martial Arts, Karate & Jiu-Jitsu Medals</a> and <a href="/products/custom-championship-rings">Custom Sports Championship & Tournament Rings</a> also retain free 3-year die storage.</p>
+<p>Paying once for a shared master steel die ($120–$180 2D or $280–$420 3D) allows split plating editions across the same mold and guarantees $0.00 repeat setup fees for 3 years. Styles like <a href="/products/custom-martial-arts-bjj-medals">Custom Martial Arts, Karate & Jiu-Jitsu Medals</a> and <a href="/products/custom-championship-rings">Custom Sports Championship & Tournament Rings</a> also retain free 3-year die storage.</p>
 
 <h2 id="metallurgy-plating-workflow-14">3. Youth Sports Medals & Baseball Trading Pins — Substrate Metallurgy, Electroplating &amp; Workflow</h2>
 
@@ -122,7 +122,7 @@ relatedSkus: ["MPS-037","MPS-034","MPS-020","MPS-010","MPS-012","MPS-014","MPS-0
 
 <p><strong>Why match specific crafts instead of defaulting to one base alloy?</strong></p>
 
-<p>Sharing one base 3D mold across 5K, 10K, and Half-Marathon finishes with ribbon swaps frequently spreads the single $150–$200 3D mold charge cleanly across every medal with $0.00 repeat-order tooling for 3 years. Inspecting physical strikes across textures ensures balanced pocket heft and clean visual borders before full production stamping starts.</p>
+<p>Sharing one base 3D mold across 5K, 10K, and Half-Marathon finishes with ribbon swaps frequently spreads the single $280–$420 3D mold charge cleanly across every medal with $0.00 repeat-order tooling for 3 years. Inspecting physical strikes across textures ensures balanced pocket heft and clean visual borders before full production stamping starts.</p>
 
 <figure class="article-figure">
   <img src="/images/insights/youth-sports-tournament-medals-and-baseball-trading-pins-bulk-guide-fig2.webp" alt="Three-panel custom manufacturing comparison featuring Custom Martial Arts, Karate & Jiu-Jitsu Medals, Custom Sports Championship & Tournament Rings, and Custom 3D Die-Cast Marathon Finisher Medals" width="1170" height="305" loading="lazy" />
@@ -158,7 +158,7 @@ relatedSkus: ["MPS-037","MPS-034","MPS-020","MPS-010","MPS-012","MPS-014","MPS-0
         <td><strong>2. Custom Tooling / Mold</strong></td>
         <td>2–3 Days CNC Die Engraving</td>
         <td>Free 3-Year Vault Storage for Reorders</td>
-        <td>2–3 Days CNC Die Engraving · $150 One-Time 3D Mold · 3-Yr Vault ($0 Reorders)</td>
+        <td>2–3 Days CNC Die Engraving · $280 One-Time 3D Mold · 3-Yr Vault ($0 Reorders)</td>
       </tr>
       <tr>
         <td><strong>3. Physical Pre-Prod Sample</strong></td>

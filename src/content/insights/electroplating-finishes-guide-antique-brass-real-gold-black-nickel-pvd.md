@@ -26,7 +26,7 @@ relatedSkus: ["MPS-016","MPS-017","MPS-048","MPS-049","MPS-058","MPS-070","MPS-0
 
 <p><strong>Here is what separates reliable custom tooling from cheap shortcuts:</strong></p>
 
-<p>Pin, medal, and coin unit economics depend on relief depth, 2D ($80–$100) vs 3D ($150–$200) factory tooling amortization, and rear clasp or attachment geometry.</p>
+<p>Pin, medal, and coin unit economics depend on relief depth, 2D ($120–$180) vs 3D ($280–$420) factory tooling amortization, and rear clasp or attachment geometry.</p>
 
 <p>Below, we benchmark factory specifications across <a href="/products/rainbow-plated-enamel-pins">Custom Rainbow Anodized Plating Enamel Pins</a>, <a href="/products/dual-plated-challenge-coins">Custom Dual-Plated Gold & Silver Challenge Coins</a>, and <a href="/products/antique-bronze-commemorative-coins">Custom Antique Bronze & Copper Commemorative Coins</a>.</p>
 
@@ -55,42 +55,42 @@ relatedSkus: ["MPS-016","MPS-017","MPS-048","MPS-049","MPS-058","MPS-070","MPS-0
         <td><a href="/products/black-nickel-enamel-lapel-pins"><strong>Custom Black-Nickel Dyed Metal Enamel Pins</strong></a></td>
         <td>Die-Struck Iron / Brass<br/><small>Black Nickel Electroplating or Black-Dyed Finish</small></td>
         <td>30×30×1.5mm · 11g</td>
-        <td>300 pcs<br/><small>$90 One-Time 2D Stamping Die</small></td>
+        <td>300 pcs<br/><small>$150 One-Time 2D Stamping Die</small></td>
         <td>$1.15 / $1.00 / <strong>$0.86</strong></td>
       </tr>
       <tr>
         <td><a href="/products/rainbow-plated-enamel-pins"><strong>Custom Rainbow Anodized Plating Enamel Pins</strong></a></td>
         <td>Stamped Brass / Zinc Alloy<br/><small>Vacuum PVD Iridescent Rainbow Plating + Hard Enamel</small></td>
         <td>32×30×1.6mm · 12g</td>
-        <td>300 pcs<br/><small>$90 One-Time 2D Stamping Die</small></td>
+        <td>300 pcs<br/><small>$150 One-Time 2D Stamping Die</small></td>
         <td>$1.50 / $1.30 / <strong>$1.12</strong></td>
       </tr>
       <tr>
         <td><a href="/products/dual-plated-challenge-coins"><strong>Custom Dual-Plated Gold & Silver Challenge Coins</strong></a></td>
         <td>Solid Brass / Zinc Alloy<br/><small>Hand-Masked Two-Tone Dual Electroplating</small></td>
         <td>Ø44.5×3.5mm (1.75") · 46g</td>
-        <td>200 pcs<br/><small>$180 One-Time 3D Mold</small></td>
+        <td>200 pcs<br/><small>$380 One-Time 3D Mold</small></td>
         <td>$4.08 / $3.55 / <strong>$3.05</strong></td>
       </tr>
       <tr>
         <td><a href="/products/antique-bronze-commemorative-coins"><strong>Custom Antique Bronze & Copper Commemorative Coins</strong></a></td>
         <td>Brass / High-Density Zinc<br/><small>Deep 3D Relief Sculpting + Hand-Brushed Patina</small></td>
         <td>Ø44.5×3.5mm (1.75") · 48g</td>
-        <td>200 pcs<br/><small>$150 One-Time 3D Mold</small></td>
+        <td>200 pcs<br/><small>$280 One-Time 3D Mold</small></td>
         <td>$2.70 / $2.35 / <strong>$2.02</strong></td>
       </tr>
       <tr>
         <td><a href="/products/24k-gold-plated-proof-coins"><strong>Custom 24K Gold-Plated Proof Collector Coins</strong></a></td>
         <td>Solid Mint Brass<br/><small>Real 24K Gold Flash Plating + Frosted Relief + Capsule</small></td>
         <td>Ø40×3.0mm (1.57") · 36g</td>
-        <td>200 pcs<br/><small>$180 One-Time 3D Mold</small></td>
+        <td>200 pcs<br/><small>$380 One-Time 3D Mold</small></td>
         <td>$5.52 / $4.80 / <strong>$4.13</strong></td>
       </tr>
       <tr>
         <td><a href="/products/antique-vintage-metal-keychains"><strong>Custom Antique Vintage Brass & Pewter Keychains</strong></a></td>
         <td>Zinc Alloy / Brass<br/><small>Aged Hand-Brushed Patina Relief + Recessed Detail</small></td>
         <td>48×30×3.2mm · 36g</td>
-        <td>300 pcs<br/><small>$150 One-Time 3D Mold</small></td>
+        <td>300 pcs<br/><small>$280 One-Time 3D Mold</small></td>
         <td>$1.50 / $1.30 / <strong>$1.12</strong></td>
       </tr>
     </tbody>
@@ -98,12 +98,12 @@ relatedSkus: ["MPS-016","MPS-017","MPS-048","MPS-049","MPS-058","MPS-070","MPS-0
 </div>
 
 <div class="exec-callout-box">
-  <strong>Key Procurement Takeaway:</strong> One-time custom factory tooling costs <strong>$80–$100</strong> for 2D stamping dies and <strong>$150–$200</strong> for 3D sculpted molds—stored free for 3 years so identical repeat reorders pay <strong>$0.00</strong> tooling.
+  <strong>Key Procurement Takeaway:</strong> One-time custom factory tooling costs <strong>$120–$180</strong> for 2D stamping dies and <strong>$280–$420</strong> for 3D sculpted molds—stored free for 3 years so identical repeat reorders pay <strong>$0.00</strong> tooling.
 </div>
 
 <p><strong>How do one-time custom factory dies reduce repeat reorder costs?</strong></p>
 
-<p>Paying once for a shared master steel die ($80–$100 2D or $150–$200 3D) allows split plating editions across the same mold and guarantees $0.00 repeat setup fees for 3 years. Styles like <a href="/products/matte-black-minimalist-keychains">Custom Matte Black-Plated Minimalist Keychains</a> and <a href="/products/custom-hard-enamel-cufflinks">Custom Hard Enamel Brass Cufflinks (Pair)</a> also retain free 3-year die storage.</p>
+<p>Paying once for a shared master steel die ($120–$180 2D or $280–$420 3D) allows split plating editions across the same mold and guarantees $0.00 repeat setup fees for 3 years. Styles like <a href="/products/matte-black-minimalist-keychains">Custom Matte Black-Plated Minimalist Keychains</a> and <a href="/products/custom-hard-enamel-cufflinks">Custom Hard Enamel Brass Cufflinks (Pair)</a> also retain free 3-year die storage.</p>
 
 <h2 id="metallurgy-plating-workflow-4">3. 12 Electroplating & PVD Finishes for Metal Pins — Substrate Metallurgy, Electroplating &amp; Workflow</h2>
 
@@ -158,7 +158,7 @@ relatedSkus: ["MPS-016","MPS-017","MPS-048","MPS-049","MPS-058","MPS-070","MPS-0
         <td><strong>2. Custom Tooling / Mold</strong></td>
         <td>2–3 Days CNC Die Engraving</td>
         <td>Free 3-Year Vault Storage for Reorders</td>
-        <td>$90 One-Time 2D Stamping Die · 3-Yr Vault ($0 Reorders)</td>
+        <td>$150 One-Time 2D Stamping Die · 3-Yr Vault ($0 Reorders)</td>
       </tr>
       <tr>
         <td><strong>3. Physical Pre-Prod Sample</strong></td>

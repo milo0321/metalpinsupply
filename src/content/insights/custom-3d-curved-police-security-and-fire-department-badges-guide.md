@@ -55,42 +55,42 @@ relatedSkus: ["MPS-091","MPS-092","MPS-093","MPS-094","MPS-095","MPS-096","MPS-0
         <td><a href="/products/3d-curved-police-security-badges"><strong>Custom 3D Curved Shield Police & Security Badges</strong></a></td>
         <td>Solid Brass / Heavy Zinc Alloy<br/><small>Hydraulic Curved Dome + Cloisonne Hard Enamel</small></td>
         <td>72×54×3.5mm · 58g</td>
-        <td>200 pcs<br/><small>$185 One-Time 3D Mold</small></td>
+        <td>200 pcs<br/><small>$400 One-Time 3D Mold</small></td>
         <td>$5.52 / $4.80 / <strong>$4.13</strong></td>
       </tr>
       <tr>
         <td><a href="/products/custom-sheriff-star-badges"><strong>Custom 5-Point, 6-Point & 7-Point Sheriff Star Badges</strong></a></td>
         <td>Solid Brass / Zinc Alloy<br/><small>Ball-Tipped Star Die Strike + Domed Center Seal</small></td>
         <td>68×68×3.5mm · 54g</td>
-        <td>200 pcs<br/><small>$180 One-Time 3D Mold</small></td>
+        <td>200 pcs<br/><small>$380 One-Time 3D Mold</small></td>
         <td>$5.35 / $4.65 / <strong>$4.00</strong></td>
       </tr>
       <tr>
         <td><a href="/products/fire-department-maltese-cross-badges"><strong>Custom Fire Department Maltese Cross Badges</strong></a></td>
         <td>Solid Brass / Heavy Zinc<br/><small>Curved Maltese Cross + Hard Enamel Banner Panels</small></td>
         <td>65×65×3.5mm · 56g</td>
-        <td>200 pcs<br/><small>$185 One-Time 3D Mold</small></td>
+        <td>200 pcs<br/><small>$400 One-Time 3D Mold</small></td>
         <td>$5.69 / $4.95 / <strong>$4.26</strong></td>
       </tr>
       <tr>
         <td><a href="/products/security-guard-uniform-badges"><strong>Custom Security Guard & Patrol Uniform Chest Badges</strong></a></td>
         <td>Zamak #3 Zinc Alloy<br/><small>Flat or Curved Uniform Shield + Sequential Guard ID #</small></td>
         <td>65×50×3.0mm · 45g</td>
-        <td>200 pcs<br/><small>$150 One-Time 3D Mold</small></td>
+        <td>200 pcs<br/><small>$280 One-Time 3D Mold</small></td>
         <td>$3.62 / $3.15 / <strong>$2.71</strong></td>
       </tr>
       <tr>
         <td><a href="/products/police-badge-leather-belt-clip"><strong>Custom Police Badges with Recessed Leather Belt Clip</strong></a></td>
         <td>Top-Grain Cowhide + Brass/Zinc<br/><small>Custom Die-Cut Recessed Leather Holster + Shield Badge</small></td>
         <td>92×72×8.0mm · 88g</td>
-        <td>200 pcs<br/><small>$200 One-Time Heavy 3D Mold</small></td>
+        <td>200 pcs<br/><small>$420 One-Time Heavy 3D Mold</small></td>
         <td>$9.32 / $8.10 / <strong>$6.97</strong></td>
       </tr>
       <tr>
         <td><a href="/products/miniature-collar-hat-police-badges"><strong>Custom Miniature Collar & Hat Police Badges</strong></a></td>
         <td>Die-Struck Brass / Zinc<br/><small>1.0"–1.5" Scaled Cap/Collar Replica + Hard Enamel</small></td>
         <td>32×25×2.2mm · 16g</td>
-        <td>200 pcs<br/><small>$90 One-Time 2D Stamping Die</small></td>
+        <td>200 pcs<br/><small>$150 One-Time 2D Stamping Die</small></td>
         <td>$2.36 / $2.05 / <strong>$1.76</strong></td>
       </tr>
     </tbody>
@@ -98,12 +98,12 @@ relatedSkus: ["MPS-091","MPS-092","MPS-093","MPS-094","MPS-095","MPS-096","MPS-0
 </div>
 
 <div class="exec-callout-box">
-  <strong>Key Procurement Takeaway:</strong> One-time custom factory tooling costs <strong>$80–$100</strong> for 2D stamping dies and <strong>$150–$200</strong> for 3D sculpted molds—stored free for 3 years so identical repeat reorders pay <strong>$0.00</strong> tooling.
+  <strong>Key Procurement Takeaway:</strong> One-time custom factory tooling costs <strong>$120–$180</strong> for 2D stamping dies and <strong>$280–$420</strong> for 3D sculpted molds—stored free for 3 years so identical repeat reorders pay <strong>$0.00</strong> tooling.
 </div>
 
 <p><strong>How do one-time custom factory dies reduce repeat reorder costs?</strong></p>
 
-<p>Paying once for a shared master steel die ($80–$100 2D or $150–$200 3D) allows split plating editions across the same mold and guarantees $0.00 repeat setup fees for 3 years. Styles like <a href="/products/enamel-collar-hat-pins">Custom Enamel Collar Pins & Hat Lapel Tacks</a> and <a href="/products/military-unit-enamel-belt-buckles">Custom Military & Police Unit Enamel Belt Buckles</a> also retain free 3-year die storage.</p>
+<p>Paying once for a shared master steel die ($120–$180 2D or $280–$420 3D) allows split plating editions across the same mold and guarantees $0.00 repeat setup fees for 3 years. Styles like <a href="/products/enamel-collar-hat-pins">Custom Enamel Collar Pins & Hat Lapel Tacks</a> and <a href="/products/military-unit-enamel-belt-buckles">Custom Military & Police Unit Enamel Belt Buckles</a> also retain free 3-year die storage.</p>
 
 <h2 id="metallurgy-plating-workflow-21">3. 3D Curved Police, Security & Fire Badges — Substrate Metallurgy, Electroplating &amp; Workflow</h2>
 
@@ -158,7 +158,7 @@ relatedSkus: ["MPS-091","MPS-092","MPS-093","MPS-094","MPS-095","MPS-096","MPS-0
         <td><strong>2. Custom Tooling / Mold</strong></td>
         <td>2–3 Days CNC Die Engraving</td>
         <td>Free 3-Year Vault Storage for Reorders</td>
-        <td>2–3 Days CNC Die Engraving · $185 One-Time 3D Mold · 3-Yr Vault ($0 Reorders)</td>
+        <td>2–3 Days CNC Die Engraving · $400 One-Time 3D Mold · 3-Yr Vault ($0 Reorders)</td>
       </tr>
       <tr>
         <td><strong>3. Physical Pre-Prod Sample</strong></td>

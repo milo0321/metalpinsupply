@@ -98,7 +98,7 @@ function main() {
       skuCount: 28,
       priceRange: '$0.24 – $2.65',
       moq: '300 pcs',
-      summary: 'Direct enamel pin manufacturer, supplier, and Zhongshan factory producing custom lapel pin styles for wholesale runs (MOQ 300 pcs; 500 pcs for tinplate buttons; $0.24–$2.65/pc EXW; $80–$100 one-time 2D dies, 3-yr vault)—covering Cloisonne hard enamel, soft enamel, photo-etched brass, 3D zinc/pewter, glitter, glow, spinners & buttons.'
+      summary: 'Direct enamel pin manufacturer, supplier, and Zhongshan factory producing custom lapel pin styles for wholesale runs (MOQ 300 pcs; 500 pcs for tinplate buttons; $0.24–$2.65/pc EXW; $120–$180 one-time 2D dies, 3-yr vault)—covering Cloisonne hard enamel, soft enamel, photo-etched brass, 3D zinc/pewter, glitter, glow, spinners & buttons.'
     },
     {
       num: 2,
@@ -107,7 +107,7 @@ function main() {
       skuCount: 20,
       priceRange: '$0.47 – $5.00',
       moq: '300 pcs',
-      summary: '20 heavyweight custom race and award medal styles (300 pcs MOQ; 500 pcs standalone ribbons) in 3mm–5mm die-cast zinc alloy and die-struck brass from 2.0" tournament medallions to 4.5" 3D marathon medals with custom dye-sublimated satin neck ribbons ($150–$200 one-time 3D molds, free 3-yr vault).'
+      summary: '20 heavyweight custom race and award medal styles (300 pcs MOQ; 500 pcs standalone ribbons) in 3mm–5mm die-cast zinc alloy and die-struck brass from 2.0" tournament medallions to 4.5" 3D marathon medals with custom dye-sublimated satin neck ribbons ($280–$420 one-time 3D molds, free 3-yr vault).'
     },
     {
       num: 3,
@@ -116,7 +116,7 @@ function main() {
       skuCount: 16,
       priceRange: '$1.68 – $5.52',
       moq: '200 pcs',
-      summary: 'Specialized challenge coin manufacturers and challenge coin maker for 16 custom coins bulk styles (MOQ 200 pcs) in heavy brass and zinc alloy (3mm–4mm thick) supporting double-sided 3D relief, dual two-tone gold/silver plating, 6 diamond-cut edge styles, and sequential laser edge numbering ($150–$185 one-time 3D molds).'
+      summary: 'Specialized challenge coin manufacturers and challenge coin maker for 16 custom coins bulk styles (MOQ 200 pcs) in heavy brass and zinc alloy (3mm–4mm thick) supporting double-sided 3D relief, dual two-tone gold/silver plating, 6 diamond-cut edge styles, and sequential laser edge numbering ($280–$400 one-time 3D molds).'
     },
     {
       num: 4,
@@ -134,7 +134,7 @@ function main() {
       skuCount: 10,
       priceRange: '$0.53 – $1.55',
       moq: '500 pcs',
-      summary: '10 European and international supermarket trolley token keyrings (MOQ 500 pcs) matching 23.25mm €1 Euro, 12-sided 23.43mm UK £1, 26.5mm CAD, and 25.0mm AUD lock tolerances with one-time custom 2D coin dies ($90) or 3D holder frames ($150).'
+      summary: '10 European and international supermarket trolley token keyrings (MOQ 500 pcs) matching 23.25mm €1 Euro, 12-sided 23.43mm UK £1, 26.5mm CAD, and 25.0mm AUD lock tolerances with one-time custom 2D coin dies ($150) or 3D holder frames ($280).'
     },
     {
       num: 6,
@@ -207,8 +207,8 @@ function main() {
     '',
     '## 1. Core Factory Capabilities, Direct 2D/3D Tooling Policy & QC Standards',
     '- **Transparent Mold & Stamping Die Policy (One-Time Direct Factory Tooling)**:',
-    '  1. **2D Custom Stamping & Plate Dies ($80 – $100 USD)**: Billed as a one-time direct factory tooling setup charge per custom artwork for lapel pins, €1/£1 trolley coins, cufflinks, and badges.',
-    '  2. **3D Sculpted Zinc Die-Cast Molds ($150 – $200 USD)**: Billed one-time directly from the factory for sculpted marathon medals, challenge coins, police shields, and heavy belt buckles.',
+    '  1. **2D Custom Stamping & Plate Dies ($120 – $180 USD)**: Billed as a one-time direct factory tooling setup charge per custom artwork for lapel pins, €1/£1 trolley coins, cufflinks, and badges.',
+    '  2. **3D Sculpted Zinc Die-Cast Molds ($280 – $420 USD)**: Billed one-time directly from the factory for sculpted marathon medals, challenge coins, police shields, and heavy belt buckles.',
     '  3. **3-Year Free Die Vault & $0 Identical Reorder Tooling**: All paid custom steel dies and 3D molds are archived free of charge for **3 years** in Zhongshan, making identical repeat reorders `$0.00` in setup fees.',
     '- **9 In-House Craft Processes & 12 Electroplating Finishes**:',
     '  - Processes: Cloisonne Hard Enamel (diamond-stone flush polish), Die-Struck Soft Enamel (tactile recessed Pantone wells), Zamak #3 3D High-Pressure Die-Casting, Photo-Etched Brass (`0.8mm`), CMYK Offset Litho + Clear Epoxy Dome, Spin-Cast Pewter, Antique Die-Struck Relief, 3D Non-Phthalate PVC, and Woven/Embroidered/Bullion Patches.',
@@ -274,8 +274,8 @@ function main() {
     '',
     '### 1.1 Transparent Direct Factory Tooling & 3-Year Vault Policy',
     'MedalPinSupply.com custom-manufactures **158 core metal craft specifications** strictly to each buyer’s logo artwork (no pre-made off-the-shelf models or stock inventory) in Zhongshan Xiaolan, combining rapid pre-press vector proofing (`24 hours`), unified factory MOQ minimums (`200 pcs` for challenge coins, police/fire insignia, executive cufflinks & presentation cases; `300 pcs` core pins, medals, keychains, magnets & golf tools; `500 pcs` high-volume trolley coins, buttons & backing cards), custom physical sampling (`7–12 working days`), and bulk mass production (`12–25 business days`):',
-    '- **2D Stamping Dies, Laser & Plate Setups (`$80 – $100 USD`)**: Transparent one-time direct factory tooling charge for lapel pins, trolley coins, cufflinks, dog tags, keychains, and DST embroidery/packaging plates.',
-    '- **3D Sculpted Zinc Die-Casting Molds (`$150 – $200 USD`)**: Transparent one-time direct factory mold charge for 3D marathon medals, military challenge coins, police shields, kinetic spinners, and trophy belt buckles.',
+    '- **2D Stamping Dies, Laser & Plate Setups (`$120 – $180 USD`)**: Transparent one-time direct factory tooling charge for lapel pins, trolley coins, cufflinks, dog tags, keychains, and DST embroidery/packaging plates.',
+    '- **3D Sculpted Zinc Die-Casting Molds (`$280 – $420 USD`)**: Transparent one-time direct factory mold charge for 3D marathon medals, military challenge coins, police shields, kinetic spinners, and trophy belt buckles.',
     '- **3-Year Free Reorder Die Vault (`$0 Identical Reorder Tooling`)**: All paid custom client dies are archived cleanly in our Zhongshan vault for **3 years**, so identical annual race or corporate repeat reorders cost `$0.00` in setup fees.',
     '- **Split-Plating On One Shared Die**: Race directors and HR directors can run Gold, Silver, and Bronze platings (1st/2nd/3rd place awards or 1/5/10-year service milestones) across a single cut die paying only one mold setup charge.',
     '',

@@ -55,42 +55,42 @@ relatedSkus: ["MPS-054","MPS-058","MPS-055","MPS-048","MPS-148","MPS-147","MPS-1
         <td><a href="/products/sequential-numbered-challenge-coins"><strong>Custom Sequential Laser-Numbered Edition Coins</strong></a></td>
         <td>Solid Brass / Zinc Alloy<br/><small>Galvo Fiber Laser Edge or Face Serialization (001/500)</small></td>
         <td>Ø44.5×3.5mm (1.75") · 45g</td>
-        <td>200 pcs<br/><small>$150 One-Time 3D Mold</small></td>
+        <td>200 pcs<br/><small>$280 One-Time 3D Mold</small></td>
         <td>$3.39 / $2.95 / <strong>$2.54</strong></td>
       </tr>
       <tr>
         <td><a href="/products/24k-gold-plated-proof-coins"><strong>Custom 24K Gold-Plated Proof Collector Coins</strong></a></td>
         <td>Solid Mint Brass<br/><small>Real 24K Gold Flash Plating + Frosted Relief + Capsule</small></td>
         <td>Ø40×3.0mm (1.57") · 36g</td>
-        <td>200 pcs<br/><small>$180 One-Time 3D Mold</small></td>
+        <td>200 pcs<br/><small>$380 One-Time 3D Mold</small></td>
         <td>$5.52 / $4.80 / <strong>$4.13</strong></td>
       </tr>
       <tr>
         <td><a href="/products/corporate-anniversary-coins"><strong>Custom Corporate Milestone & Anniversary Coins</strong></a></td>
         <td>Solid Brass / Zinc Alloy<br/><small>Mirror-Proof Dual Finish + Hard Enamel + Velvet Box</small></td>
         <td>Ø44.5×3.5mm (1.75") · 46g</td>
-        <td>200 pcs<br/><small>$165 One-Time 3D Mold</small></td>
+        <td>200 pcs<br/><small>$350 One-Time 3D Mold</small></td>
         <td>$4.20 / $3.65 / <strong>$3.14</strong></td>
       </tr>
       <tr>
         <td><a href="/products/dual-plated-challenge-coins"><strong>Custom Dual-Plated Gold & Silver Challenge Coins</strong></a></td>
         <td>Solid Brass / Zinc Alloy<br/><small>Hand-Masked Two-Tone Dual Electroplating</small></td>
         <td>Ø44.5×3.5mm (1.75") · 46g</td>
-        <td>200 pcs<br/><small>$180 One-Time 3D Mold</small></td>
+        <td>200 pcs<br/><small>$380 One-Time 3D Mold</small></td>
         <td>$4.08 / $3.55 / <strong>$3.05</strong></td>
       </tr>
       <tr>
         <td><a href="/products/acrylic-coin-capsules-stands"><strong>Clear Acrylic Challenge Coin Capsules & Display Stands</strong></a></td>
         <td>Optical Virgin Polystyrene/Acrylic<br/><small>Snap-Tight Crystal Protective Capsule + EVA Sizing Ring</small></td>
         <td>Ø38mm / Ø44.5mm / Ø50.8mm · 14g</td>
-        <td>500 pcs<br/><small>$80 One-Time 2D Setup Die</small></td>
+        <td>500 pcs<br/><small>$120 One-Time 2D Setup Die</small></td>
         <td>$0.44 / $0.38 / <strong>$0.33</strong></td>
       </tr>
       <tr>
         <td><a href="/products/velvet-presentation-boxes"><strong>Custom Velvet Presentation Boxes (Medals, Coins & Cufflinks)</strong></a></td>
         <td>Flocked Velvet + EVA Foam Core<br/><small>Hinged Velvet Gift Box + Die-Cut Tray + Foil Logo</small></td>
         <td>90×90×30mm · 85g</td>
-        <td>200 pcs<br/><small>$80 One-Time 2D Setup Die</small></td>
+        <td>200 pcs<br/><small>$120 One-Time 2D Setup Die</small></td>
         <td>$2.19 / $1.90 / <strong>$1.63</strong></td>
       </tr>
     </tbody>
@@ -98,12 +98,12 @@ relatedSkus: ["MPS-054","MPS-058","MPS-055","MPS-048","MPS-148","MPS-147","MPS-1
 </div>
 
 <div class="exec-callout-box">
-  <strong>Key Procurement Takeaway:</strong> One-time custom factory tooling costs <strong>$80–$100</strong> for 2D stamping dies and <strong>$150–$200</strong> for 3D sculpted molds—stored free for 3 years so identical repeat reorders pay <strong>$0.00</strong> tooling.
+  <strong>Key Procurement Takeaway:</strong> One-time custom factory tooling costs <strong>$120–$180</strong> for 2D stamping dies and <strong>$280–$420</strong> for 3D sculpted molds—stored free for 3 years so identical repeat reorders pay <strong>$0.00</strong> tooling.
 </div>
 
 <p><strong>How do one-time custom factory dies reduce repeat reorder costs?</strong></p>
 
-<p>Paying once for a shared master steel die ($80–$100 2D or $150–$200 3D) allows split plating editions across the same mold and guarantees $0.00 repeat setup fees for 3 years. Styles like <a href="/products/deluxe-award-display-cases">Custom Leatherette & Wooden Deluxe Award Cases</a> and <a href="/products/custom-sobriety-recovery-coins">Custom Sobriety & Recovery AA Medallion Coins</a> also retain free 3-year die storage.</p>
+<p>Paying once for a shared master steel die ($120–$180 2D or $280–$420 3D) allows split plating editions across the same mold and guarantees $0.00 repeat setup fees for 3 years. Styles like <a href="/products/deluxe-award-display-cases">Custom Leatherette & Wooden Deluxe Award Cases</a> and <a href="/products/custom-sobriety-recovery-coins">Custom Sobriety & Recovery AA Medallion Coins</a> also retain free 3-year die storage.</p>
 
 <h2 id="metallurgy-plating-workflow-20">3. Numbered Challenge Coins & Capsule Packaging — Substrate Metallurgy, Electroplating &amp; Workflow</h2>
 
@@ -158,7 +158,7 @@ relatedSkus: ["MPS-054","MPS-058","MPS-055","MPS-048","MPS-148","MPS-147","MPS-1
         <td><strong>2. Custom Tooling / Mold</strong></td>
         <td>2–3 Days CNC Die Engraving</td>
         <td>Free 3-Year Vault Storage for Reorders</td>
-        <td>2–3 Days CNC Die Engraving · $150 One-Time 3D Mold · 3-Yr Vault ($0 Reorders)</td>
+        <td>2–3 Days CNC Die Engraving · $280 One-Time 3D Mold · 3-Yr Vault ($0 Reorders)</td>
       </tr>
       <tr>
         <td><strong>3. Physical Pre-Prod Sample</strong></td>

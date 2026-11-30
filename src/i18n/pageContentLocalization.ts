@@ -99,10 +99,10 @@ export function getBrandingTableData(lang: SupportedLanguage) {
         ],
         [
           'Custom Die / Mold Tooling Fee',
-          '$90 – $100 One-Time 2D Die (3-Yr Vault)',
-          '$80 – $100 One-Time 2D Die (3-Yr Vault)',
-          '$150 – $200 One-Time 3D Mold (3-Yr Vault)',
-          '$80 – $90 One-Time Plate / Laser Setup'
+          '$150 – $180 One-Time 2D Die (3-Yr Vault)',
+          '$120 – $180 One-Time 2D Die (3-Yr Vault)',
+          '$280 – $420 One-Time 3D Mold (3-Yr Vault)',
+          '$120 – $150 One-Time Plate / Laser Setup'
         ],
         [
           'Digital Proof & Bulk Lead Time',
@@ -132,7 +132,7 @@ export function getBrandingTableData(lang: SupportedLanguage) {
     rows: [
       [t('col.thMaterial'), `${t('catalog.matStainless')}`, `${t('catalog.matStainless')} / ${t('catalog.matAluminum')}`, `${t('catalog.matZinc')}`, `${t('catalog.matStainless')} / ${t('catalog.matAluminum')}`],
       [t('pdp.blankMoq'), `300 ${pcs} (Pins) · 200 ${pcs}`, `300 ${pcs} (Pins) · 200 ${pcs}`, `300 ${pcs} (Medals) · 200 ${pcs}`, `300–500 ${pcs}`],
-      [t('col.thLogo'), `$90–$100 (3-Yr Vault)`, `$80–$100 (3-Yr Vault)`, `$150–$200 (3-Yr Vault)`, `$80–$90`],
+      [t('col.thLogo'), `$150–$180 (3-Yr Vault)`, `$120–$180 (3-Yr Vault)`, `$280–$420 (3-Yr Vault)`, `$120–$150`],
       [t('pdp.trialBatch'), `$0.99–$3.74 / ${pc}`, `$0.76–$2.65 / ${pc}`, `$1.25–$6.61 / ${pc}`, `$0.52–$1.50 / ${pc}`],
       [t('col.stat4Label'), '24h Proof · 15–18d', '24h Proof · 15–18d', '24h Proof · 18–25d', '24h Proof · 12–15d']
     ]
@@ -232,7 +232,7 @@ export function getAboutTableData(lang: SupportedLanguage) {
       col1: 'Foundry Dimension',
       col2: 'Zhongshan Xiaolan Metal Craft Manufacturing Standard',
       row1Label: 'Custom-To-Order Tooling Policy (150 Craft Specs)',
-      row1Val: '100% custom-tooled from buyer artwork · Custom 2D dies cost $80–$100 and 3D medal/coin molds cost $150–$200 one-time · Free 3-year die storage for $0 identical reorders',
+      row1Val: '100% custom-tooled from buyer artwork · Custom 2D dies cost $120–$180 and 3D medal/coin molds cost $280–$420 one-time · Free 3-year die storage for $0 identical reorders',
       row2Label: 'Equipment & Compliance Stack',
       row2Val: 'CNC steel die carving, 300T–800T stamping presses, hot-chamber Zamak #3 die-casting, kiln enamel curing, 12 plating finishes, CPSIA/EN71-3/REACH'
     };

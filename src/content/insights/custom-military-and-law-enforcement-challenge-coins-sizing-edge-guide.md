@@ -55,42 +55,42 @@ relatedSkus: ["MPS-045","MPS-046","MPS-047","MPS-052","MPS-051","MPS-054","MPS-0
         <td><a href="/products/military-3d-brass-challenge-coins"><strong>Custom Military 3D Die-Struck Brass Challenge Coins</strong></a></td>
         <td>Solid C26000 Brass<br/><small>High-Pressure Double-Sided 3D Brass Stamping</small></td>
         <td>Ø44.5×3.2mm (1.75") · 42g</td>
-        <td>200 pcs<br/><small>$165 One-Time 3D Mold</small></td>
+        <td>200 pcs<br/><small>$350 One-Time 3D Mold</small></td>
         <td>$3.28 / $2.85 / <strong>$2.45</strong></td>
       </tr>
       <tr>
         <td><a href="/products/police-hard-enamel-challenge-coins"><strong>Custom Hard Enamel Law Enforcement Challenge Coins</strong></a></td>
         <td>Solid Brass / Zinc Alloy<br/><small>Flush Stone-Polished Hard Enamel Crest + Reeded Edge</small></td>
         <td>Ø44.5×3.5mm (1.75") · 45g</td>
-        <td>200 pcs<br/><small>$165 One-Time 3D Mold</small></td>
+        <td>200 pcs<br/><small>$350 One-Time 3D Mold</small></td>
         <td>$3.51 / $3.05 / <strong>$2.62</strong></td>
       </tr>
       <tr>
         <td><a href="/products/firefighter-ems-challenge-coins"><strong>Custom Soft Enamel Firefighter & EMS Challenge Coins</strong></a></td>
         <td>Die-Cast Zinc Alloy / Brass<br/><small>Maltese Cross or Round Shape + Recessed Soft Enamel</small></td>
         <td>Ø50.8×3.5mm (2.0") · 54g</td>
-        <td>200 pcs<br/><small>$150 One-Time 3D Mold</small></td>
+        <td>200 pcs<br/><small>$280 One-Time 3D Mold</small></td>
         <td>$2.82 / $2.45 / <strong>$2.11</strong></td>
       </tr>
       <tr>
         <td><a href="/products/diamond-cut-rope-edge-coins"><strong>Custom Diamond-Cut & Rope-Edge Challenge Coins</strong></a></td>
         <td>Solid C26000 Brass<br/><small>CNC Diamond-Cut Oblique, Wave, Spur or Rope Edge</small></td>
         <td>Ø50.8×3.5mm (2.0") · 56g</td>
-        <td>200 pcs<br/><small>$180 One-Time 3D Mold</small></td>
+        <td>200 pcs<br/><small>$380 One-Time 3D Mold</small></td>
         <td>$3.57 / $3.10 / <strong>$2.67</strong></td>
       </tr>
       <tr>
         <td><a href="/products/custom-shape-shield-challenge-coins"><strong>Custom Cut-Out Shape & Shield Challenge Coins</strong></a></td>
         <td>Zamak #3 Zinc Alloy<br/><small>Custom Die-Cut Perimeter (Shield, Skull, Aircraft, Star)</small></td>
         <td>50×45×3.5mm · 52g</td>
-        <td>200 pcs<br/><small>$165 One-Time 3D Mold</small></td>
+        <td>200 pcs<br/><small>$350 One-Time 3D Mold</small></td>
         <td>$3.11 / $2.70 / <strong>$2.32</strong></td>
       </tr>
       <tr>
         <td><a href="/products/sequential-numbered-challenge-coins"><strong>Custom Sequential Laser-Numbered Edition Coins</strong></a></td>
         <td>Solid Brass / Zinc Alloy<br/><small>Galvo Fiber Laser Edge or Face Serialization (001/500)</small></td>
         <td>Ø44.5×3.5mm (1.75") · 45g</td>
-        <td>200 pcs<br/><small>$150 One-Time 3D Mold</small></td>
+        <td>200 pcs<br/><small>$280 One-Time 3D Mold</small></td>
         <td>$3.39 / $2.95 / <strong>$2.54</strong></td>
       </tr>
     </tbody>
@@ -98,12 +98,12 @@ relatedSkus: ["MPS-045","MPS-046","MPS-047","MPS-052","MPS-051","MPS-054","MPS-0
 </div>
 
 <div class="exec-callout-box">
-  <strong>Key Procurement Takeaway:</strong> One-time custom factory tooling costs <strong>$80–$100</strong> for 2D stamping dies and <strong>$150–$200</strong> for 3D sculpted molds—stored free for 3 years so identical repeat reorders pay <strong>$0.00</strong> tooling.
+  <strong>Key Procurement Takeaway:</strong> One-time custom factory tooling costs <strong>$120–$180</strong> for 2D stamping dies and <strong>$280–$420</strong> for 3D sculpted molds—stored free for 3 years so identical repeat reorders pay <strong>$0.00</strong> tooling.
 </div>
 
 <p><strong>How do one-time custom factory dies reduce repeat reorder costs?</strong></p>
 
-<p>Paying once for a shared master steel die ($80–$100 2D or $150–$200 3D) allows split plating editions across the same mold and guarantees $0.00 repeat setup fees for 3 years. Styles like <a href="/products/3d-curved-police-security-badges">Custom 3D Curved Shield Police & Security Badges</a> and <a href="/products/acrylic-coin-capsules-stands">Clear Acrylic Challenge Coin Capsules & Display Stands</a> also retain free 3-year die storage.</p>
+<p>Paying once for a shared master steel die ($120–$180 2D or $280–$420 3D) allows split plating editions across the same mold and guarantees $0.00 repeat setup fees for 3 years. Styles like <a href="/products/3d-curved-police-security-badges">Custom 3D Curved Shield Police & Security Badges</a> and <a href="/products/acrylic-coin-capsules-stands">Clear Acrylic Challenge Coin Capsules & Display Stands</a> also retain free 3-year die storage.</p>
 
 <h2 id="metallurgy-plating-workflow-18">3. Challenge Coins — Sizing, Thickness & Edge — Substrate Metallurgy, Electroplating &amp; Workflow</h2>
 
@@ -158,7 +158,7 @@ relatedSkus: ["MPS-045","MPS-046","MPS-047","MPS-052","MPS-051","MPS-054","MPS-0
         <td><strong>2. Custom Tooling / Mold</strong></td>
         <td>2–3 Days CNC Die Engraving</td>
         <td>Free 3-Year Vault Storage for Reorders</td>
-        <td>2–3 Days CNC Die Engraving · $165 One-Time 3D Mold · 3-Yr Vault ($0 Reorders)</td>
+        <td>2–3 Days CNC Die Engraving · $350 One-Time 3D Mold · 3-Yr Vault ($0 Reorders)</td>
       </tr>
       <tr>
         <td><strong>3. Physical Pre-Prod Sample</strong></td>

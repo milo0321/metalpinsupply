@@ -26,7 +26,7 @@ relatedSkus: ["MPS-003","MPS-006","MPS-021","MPS-022","MPS-064","MPS-069","MPS-0
 
 <p><strong>Here is what separates reliable custom tooling from cheap shortcuts:</strong></p>
 
-<p>Pin, medal, and coin unit economics depend on relief depth, 2D ($80–$100) vs 3D ($150–$200) factory tooling amortization, and rear clasp or attachment geometry.</p>
+<p>Pin, medal, and coin unit economics depend on relief depth, 2D ($120–$180) vs 3D ($280–$420) factory tooling amortization, and rear clasp or attachment geometry.</p>
 
 <p>Below, we benchmark factory specifications across <a href="/products/offset-printed-photo-lapel-pins">Custom Offset Printed Lapel Pins (Full-Color Photo)</a>, <a href="/products/crossed-friendship-flag-pins">Custom Crossed Friendship Flag Lapel Pins</a>, and <a href="/products/waving-national-flag-pins">Custom Waving National & State Flag Pins</a>.</p>
 
@@ -55,42 +55,42 @@ relatedSkus: ["MPS-003","MPS-006","MPS-021","MPS-022","MPS-064","MPS-069","MPS-0
         <td><a href="/products/soft-enamel-pins-epoxy-dome"><strong>Custom Soft Enamel Pins with Clear Epoxy Dome</strong></a></td>
         <td>Die-Struck Iron / Brass<br/><small>Soft Enamel Fill + Clear Optical Epoxy Lens Dome</small></td>
         <td>28×28×1.8mm · 10g</td>
-        <td>300 pcs<br/><small>$90 One-Time 2D Stamping Die</small></td>
+        <td>300 pcs<br/><small>$150 One-Time 2D Stamping Die</small></td>
         <td>$1.12 / $0.97 / <strong>$0.83</strong></td>
       </tr>
       <tr>
         <td><a href="/products/offset-printed-photo-lapel-pins"><strong>Custom Offset Printed Lapel Pins (Full-Color Photo)</strong></a></td>
         <td>0.8mm Stainless Steel / Brass<br/><small>4-Color CMYK Litho Offset Printing + Epoxy Dome</small></td>
         <td>30×25×1.5mm · 7g</td>
-        <td>300 pcs<br/><small>$80 One-Time 2D Setup Die</small></td>
+        <td>300 pcs<br/><small>$120 One-Time 2D Setup Die</small></td>
         <td>$0.81 / $0.70 / <strong>$0.60</strong></td>
       </tr>
       <tr>
         <td><a href="/products/crossed-friendship-flag-pins"><strong>Custom Crossed Friendship Flag Lapel Pins</strong></a></td>
         <td>Die-Struck Brass / Iron<br/><small>Dual Crossed National/State Flags + Epoxy Dome</small></td>
         <td>25×19×1.2mm · 7g</td>
-        <td>300 pcs<br/><small>$90 One-Time 2D Stamping Die</small></td>
+        <td>300 pcs<br/><small>$150 One-Time 2D Stamping Die</small></td>
         <td>$0.81 / $0.70 / <strong>$0.60</strong></td>
       </tr>
       <tr>
         <td><a href="/products/waving-national-flag-pins"><strong>Custom Waving National & State Flag Pins</strong></a></td>
         <td>Die-Struck Brass / Iron<br/><small>3D Waving Flag Silhouette + Enamel + Clear Epoxy</small></td>
         <td>22×16×1.2mm · 6g</td>
-        <td>300 pcs<br/><small>$90 One-Time 2D Stamping Die</small></td>
+        <td>300 pcs<br/><small>$150 One-Time 2D Stamping Die</small></td>
         <td>$0.70 / $0.61 / <strong>$0.52</strong></td>
       </tr>
       <tr>
         <td><a href="/products/photo-etched-enamel-keychains"><strong>Custom Photo-Etched Brass Enamel Keychains</strong></a></td>
         <td>1.5mm Brass / Iron<br/><small>Fine-Line Acid Photo-Etching + Enamel + Clear Epoxy</small></td>
         <td>45×25×1.8mm · 20g</td>
-        <td>300 pcs<br/><small>$90 One-Time 2D Stamping Die</small></td>
+        <td>300 pcs<br/><small>$150 One-Time 2D Stamping Die</small></td>
         <td>$1.21 / $1.05 / <strong>$0.90</strong></td>
       </tr>
       <tr>
         <td><a href="/products/offset-printed-epoxy-keychains"><strong>Custom Offset Printed Epoxy-Dome Keychains</strong></a></td>
         <td>Stamped Zinc / Brass Base<br/><small>CMYK Full-Color Offset Print + Clear Epoxy Dome</small></td>
         <td>45×28×2.2mm · 24g</td>
-        <td>300 pcs<br/><small>$90 One-Time 2D Stamping Die</small></td>
+        <td>300 pcs<br/><small>$150 One-Time 2D Stamping Die</small></td>
         <td>$1.12 / $0.97 / <strong>$0.83</strong></td>
       </tr>
     </tbody>
@@ -98,12 +98,12 @@ relatedSkus: ["MPS-003","MPS-006","MPS-021","MPS-022","MPS-064","MPS-069","MPS-0
 </div>
 
 <div class="exec-callout-box">
-  <strong>Key Procurement Takeaway:</strong> One-time custom factory tooling costs <strong>$80–$100</strong> for 2D stamping dies and <strong>$150–$200</strong> for 3D sculpted molds—stored free for 3 years so identical repeat reorders pay <strong>$0.00</strong> tooling.
+  <strong>Key Procurement Takeaway:</strong> One-time custom factory tooling costs <strong>$120–$180</strong> for 2D stamping dies and <strong>$280–$420</strong> for 3D sculpted molds—stored free for 3 years so identical repeat reorders pay <strong>$0.00</strong> tooling.
 </div>
 
 <p><strong>How do one-time custom factory dies reduce repeat reorder costs?</strong></p>
 
-<p>Paying once for a shared master steel die ($80–$100 2D or $150–$200 3D) allows split plating editions across the same mold and guarantees $0.00 repeat setup fees for 3 years. Styles like <a href="/products/printed-epoxy-trolley-coins">Custom Offset Printed Epoxy-Dome Trolley Coins</a> and <a href="/products/printed-epoxy-corporate-cufflinks">Custom Printed Epoxy-Dome Corporate Cufflinks</a> also retain free 3-year die storage.</p>
+<p>Paying once for a shared master steel die ($120–$180 2D or $280–$420 3D) allows split plating editions across the same mold and guarantees $0.00 repeat setup fees for 3 years. Styles like <a href="/products/printed-epoxy-trolley-coins">Custom Offset Printed Epoxy-Dome Trolley Coins</a> and <a href="/products/printed-epoxy-corporate-cufflinks">Custom Printed Epoxy-Dome Corporate Cufflinks</a> also retain free 3-year die storage.</p>
 
 <h2 id="metallurgy-plating-workflow-5">3. Epoxy Dome on Soft Enamel Pins — Pros & Cons — Substrate Metallurgy, Electroplating &amp; Workflow</h2>
 
@@ -158,7 +158,7 @@ relatedSkus: ["MPS-003","MPS-006","MPS-021","MPS-022","MPS-064","MPS-069","MPS-0
         <td><strong>2. Custom Tooling / Mold</strong></td>
         <td>2–3 Days CNC Die Engraving</td>
         <td>Free 3-Year Vault Storage for Reorders</td>
-        <td>$90 One-Time 2D Stamping Die · 3-Yr Vault ($0 Reorders)</td>
+        <td>$150 One-Time 2D Stamping Die · 3-Yr Vault ($0 Reorders)</td>
       </tr>
       <tr>
         <td><strong>3. Physical Pre-Prod Sample</strong></td>
