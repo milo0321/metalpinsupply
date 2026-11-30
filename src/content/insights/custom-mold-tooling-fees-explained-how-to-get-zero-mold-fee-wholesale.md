@@ -1,24 +1,24 @@
 ---
-title: "Custom Mold & Tooling Fees Explained: 2D vs. 3D Die Costs, 500+ Bulk Waivers & 3-Year Storage"
+title: "Custom Mold & Tooling Fees Explained: 2D ($80–$100) vs 3D ($150–$200) & 3-Year Storage"
 slug: "custom-mold-tooling-fees-explained-how-to-get-zero-mold-fee-wholesale"
 publishDate: "2026-10-20"
-updatedDate: "2026-11-25"
+updatedDate: "2026-11-30"
 author: "MedalPinSupply Engineering Team"
 category: "Materials & Manufacturing"
-summary: "Compare custom 2D stamping dies ($45–$85) and 3D zinc molds ($95–$150), bulk fee waivers at 500–1,000+ pcs, and free 3-year reorder storage."
-metaTitle: "Custom Pin + Medal Mold Fees & $0 Tooling Waiver Rules"
-metaDescription: "Compare custom 2D stamping dies ($45–$85) and 3D zinc molds ($95–$150), bulk fee waivers at 500–1,000+ pcs, and free 3-year reorder storage."
+summary: "Compare one-time custom 2D stamping dies ($80–$100) and 3D zinc molds ($150–$200), direct factory billing & free 3-year reorder vault storage."
+metaTitle: "Custom Pin & Medal 2D/3D Tooling Fees ($80–$200)"
+metaDescription: "Compare one-time custom 2D stamping dies ($80–$100) and 3D zinc molds ($150–$200), direct factory billing & free 3-year reorder vault storage."
 featuredImage: "/images/insights/custom-mold-tooling-fees-explained-how-to-get-zero-mold-fee-wholesale-hero.webp"
 readTime: "10 min read"
-tags: ["Mold Fees","Bulk Waivers","Factory Tooling","Procurement"]
+tags: ["Mold Fees","2D vs 3D Dies","Factory Tooling","3-Year Vault"]
 relatedSkus: ["MPS-006","MPS-021","MPS-066","MPS-074","MPS-081","MPS-097","MPS-119","MPS-133"]
 ---
 
-<h2 id="engineering-overview-10">1. Engineering Overview: Custom Pin & Medal Mold Fees & Bulk Waivers</h2>
+<h2 id="engineering-overview-10">1. Engineering Overview: 2D ($80–$100) vs 3D ($150–$200) Direct Factory Tooling</h2>
 
-<p><strong>Direct Answer:</strong> Standard 2D stamping dies ($45–$85) waive 100% automatically at 500+ pcs per artwork, and 3D zinc die-cast molds ($95–$150) waive 100% at 1,000+ pcs, with free 3-year reorder vault storage.</p>
+<p><strong>Direct Answer:</strong> Standard 2D stamping dies cost $80–$100 USD per custom artwork and multi-level 3D zinc die-cast molds cost $150–$200 USD as a transparent one-time direct factory tooling charge, archived free for 3 years so identical repeat reorders pay $0.00 tooling.</p>
 
-<p>Wholesale buyers access factory-direct pricing from <strong>$0.34 to $0.95/pc</strong> on custom options like <a href="/products/offset-printed-photo-lapel-pins">Custom Offset Printed Lapel Pins (Full-Color Photo)</a>. Every custom production run includes complimentary 12-hour vector proofs.</p>
+<p>Wholesale buyers access factory-direct pricing from <strong>$0.46 to $1.30/pc</strong> on custom options like <a href="/products/offset-printed-photo-lapel-pins">Custom Offset Printed Lapel Pins (Full-Color Photo)</a>. Every custom production run includes complimentary 12-hour vector proofs.</p>
 
 <p>At our Zhongshan Xiaolan metalworking foundry, production begins with 1:1 Pantone die-line layouts before steel cutting starts. Pre-production samples ship in 7–10 Days so procurement teams confirm weight and finish luster early.</p>
 
@@ -26,18 +26,18 @@ relatedSkus: ["MPS-006","MPS-021","MPS-066","MPS-074","MPS-081","MPS-097","MPS-1
 
 <p><strong>Here is what separates reliable custom tooling from cheap shortcuts:</strong></p>
 
-<p>Pin, medal, and coin unit economics depend on relief depth, die waiver volume breaks, and rear clasp or attachment geometry.</p>
+<p>Pin, medal, and coin unit economics depend on relief depth, 2D ($80–$100) vs 3D ($150–$200) factory tooling amortization, and rear clasp or attachment geometry.</p>
 
 <p>Below, we benchmark factory specifications across <a href="/products/crossed-friendship-flag-pins">Custom Crossed Friendship Flag Lapel Pins</a>, <a href="/products/leather-metal-emblem-keychains">Custom Genuine Leather & Metal Emblem Keychains</a>, and <a href="/products/laser-engraved-stainless-keychains">Custom Laser-Engraved Stainless Steel Keychains</a>.</p>
 
 <figure class="article-figure">
   <img src="/images/insights/custom-mold-tooling-fees-explained-how-to-get-zero-mold-fee-wholesale-fig1.webp" alt="Side-by-side custom craft comparison of Custom Offset Printed Lapel Pins (Full-Color Photo) and Custom Crossed Friendship Flag Lapel Pins" width="800" height="310" loading="lazy" />
-  <figcaption>Figure 1: Factory process comparison pairing Custom Offset Printed Lapel Pins (Full-Color Photo) (0.8mm Stainless Steel / Brass, left) with Custom Crossed Friendship Flag Lapel Pins (Die-Struck Brass / Iron, right) for Custom Pin & Medal Mold Fees & Bulk Waivers.</figcaption>
+  <figcaption>Figure 1: Factory process comparison pairing Custom Offset Printed Lapel Pins (Full-Color Photo) (0.8mm Stainless Steel / Brass, left) with Custom Crossed Friendship Flag Lapel Pins (Die-Struck Brass / Iron, right) for 2D ($80–$100) vs 3D ($150–$200) Direct Factory Tooling.</figcaption>
 </figure>
 
-<h2 id="technical-specification-matrix-10">2. Custom Pin & Medal Mold Fees & Bulk Waivers — Unit Cost, Material &amp; Tooling Comparison Matrix</h2>
+<h2 id="technical-specification-matrix-10">2. 2D ($80–$100) vs 3D ($150–$200) Direct Factory Tooling — Unit Cost, Material &amp; Tooling Comparison Matrix</h2>
 
-<p>Opaque quotes often conceal mold amortization and extra Pantone fees until the final invoice. The engineering matrix below benchmarks exact alloys, weights, MOQs, and wholesale pricing tiers for Custom Pin & Medal Mold Fees & Bulk Waivers.</p>
+<p>Opaque quotes often conceal mold amortization and extra Pantone fees until the final invoice. The engineering matrix below benchmarks exact alloys, weights, MOQs, and wholesale pricing tiers for 2D ($80–$100) vs 3D ($150–$200) Direct Factory Tooling.</p>
 
 <div class="geo-table-wrap">
   <table class="geo-table">
@@ -55,57 +55,57 @@ relatedSkus: ["MPS-006","MPS-021","MPS-066","MPS-074","MPS-081","MPS-097","MPS-1
         <td><a href="/products/offset-printed-photo-lapel-pins"><strong>Custom Offset Printed Lapel Pins (Full-Color Photo)</strong></a></td>
         <td>0.8mm Stainless Steel / Brass<br/><small>4-Color CMYK Litho Offset Printing + Epoxy Dome</small></td>
         <td>30×25×1.5mm · 7g</td>
-        <td>300 pcs<br/><small>$45 Custom Die (Waived @ 500+ pcs)</small></td>
-        <td>$0.95 / $0.52 / <strong>$0.34</strong></td>
+        <td>300 pcs<br/><small>$80 One-Time 2D Setup Die</small></td>
+        <td>$1.30 / $0.70 / <strong>$0.46</strong></td>
       </tr>
       <tr>
         <td><a href="/products/crossed-friendship-flag-pins"><strong>Custom Crossed Friendship Flag Lapel Pins</strong></a></td>
         <td>Die-Struck Brass / Iron<br/><small>Dual Crossed National/State Flags + Epoxy Dome</small></td>
         <td>25×19×1.2mm · 7g</td>
-        <td>300 pcs<br/><small>$55 Custom Die (Waived @ 500+ pcs)</small></td>
-        <td>$0.95 / $0.52 / <strong>$0.35</strong></td>
+        <td>300 pcs<br/><small>$90 One-Time 2D Stamping Die</small></td>
+        <td>$1.30 / $0.70 / <strong>$0.47</strong></td>
       </tr>
       <tr>
         <td><a href="/products/leather-metal-emblem-keychains"><strong>Custom Genuine Leather & Metal Emblem Keychains</strong></a></td>
         <td>Top-Grain Cowhide / PU + Zinc<br/><small>Stitched Leather Fob + Recessed Metal Crest Emblem</small></td>
         <td>78×30×5.0mm · 32g</td>
-        <td>100 pcs<br/><small>$65 Emblem Die (Waived @ 500+ pcs)</small></td>
-        <td>$1.85 / $1.15 / <strong>$0.78</strong></td>
+        <td>100 pcs<br/><small>$90 One-Time 2D Stamping Die</small></td>
+        <td>$2.70 / $1.70 / <strong>$1.15</strong></td>
       </tr>
       <tr>
         <td><a href="/products/laser-engraved-stainless-keychains"><strong>Custom Laser-Engraved Stainless Steel Keychains</strong></a></td>
         <td>2.0mm 304 Stainless Steel<br/><small>Permanent 50W Fiber Laser Logo + Brushed Finish</small></td>
         <td>50×28×2.0mm · 28g</td>
-        <td>100 pcs<br/><small>$45 Laser Fixture (Waived @ 500+ pcs)</small></td>
-        <td>$1.20 / $0.68 / <strong>$0.44</strong></td>
+        <td>100 pcs<br/><small>$80 One-Time 2D Setup Die</small></td>
+        <td>$1.60 / $0.92 / <strong>$0.59</strong></td>
       </tr>
       <tr>
         <td><a href="/products/1-euro-trolley-coin-keyrings"><strong>Custom 1 Euro Size Trolley Coin Keyrings (23.25mm)</strong></a></td>
         <td>Die-Struck Iron / Brass<br/><small>Exact €1 Mint Diameter (23.25×2.33mm) + Lobster Clip</small></td>
         <td>Ø23.25×2.33mm · 14g</td>
-        <td>200 pcs<br/><small>$55 Coin Stamping Die (Waived @ 500+)</small></td>
-        <td>$1.10 / $0.58 / <strong>$0.36</strong></td>
+        <td>200 pcs<br/><small>$90 One-Time 2D Stamping Die</small></td>
+        <td>$1.45 / $0.75 / <strong>$0.47</strong></td>
       </tr>
       <tr>
         <td><a href="/products/embossed-stainless-military-dog-tags"><strong>Custom Embossed Stainless Steel Military Dog Tags</strong></a></td>
         <td>0.4mm Rolled-Edge 304 Stainless<br/><small>5-Line Mechanical Embossing + Rubber Silencers + Chain</small></td>
         <td>50×28×0.4mm · 18g</td>
-        <td>100 pcs<br/><small>$45 Embossing Wheel Setup (Waived @ 500+)</small></td>
-        <td>$1.15 / $0.65 / <strong>$0.42</strong></td>
+        <td>100 pcs<br/><small>$80 One-Time 2D Setup Die</small></td>
+        <td>$1.60 / $0.91 / <strong>$0.59</strong></td>
       </tr>
     </tbody>
   </table>
 </div>
 
 <div class="exec-callout-box">
-  <strong>Key Procurement Takeaway (Custom Pin & Medal Mold Fees & Bulk Waivers):</strong> Consolidating colorway variants onto a single steel die—or ordering <strong>500+</strong> 2D brass or <strong>1,000+</strong> 3D zinc units—waives the custom mold fee down to <strong>$0.00/pc</strong>. Fast-setup craft formats like <a href="/products/magnetic-golf-divot-tools">Custom Magnetic Golf Divot Repair Tools</a> shorten lead times immediately.
+  <strong>Key Procurement Takeaway:</strong> One-time custom factory tooling costs <strong>$80–$100</strong> for 2D stamping dies and <strong>$150–$200</strong> for 3D sculpted molds—stored free for 3 years so identical repeat reorders pay <strong>$0.00</strong> tooling.
 </div>
 
-<p><strong>How can purchasing teams unlock zero mold cost right away?</strong></p>
+<p><strong>How do one-time custom factory dies reduce repeat reorder costs?</strong></p>
 
-<p>Pairing color-swapped editions on one master die—or crossing 500+ pcs on 2D brass—automatically reduces mold setup to $0.00. Styles like <a href="/products/magnetic-golf-divot-tools">Custom Magnetic Golf Divot Repair Tools</a> and <a href="/products/credit-card-bottle-openers">Custom Stainless Steel Credit-Card Bottle Openers</a> also retain free 3-year die storage.</p>
+<p>Paying once for a shared master steel die ($80–$100 2D or $150–$200 3D) allows split plating editions across the same mold and guarantees $0.00 repeat setup fees for 3 years. Styles like <a href="/products/magnetic-golf-divot-tools">Custom Magnetic Golf Divot Repair Tools</a> and <a href="/products/credit-card-bottle-openers">Custom Stainless Steel Credit-Card Bottle Openers</a> also retain free 3-year die storage.</p>
 
-<h2 id="metallurgy-plating-workflow-10">3. Custom Pin & Medal Mold Fees & Bulk Waivers — Substrate Metallurgy, Electroplating &amp; Workflow</h2>
+<h2 id="metallurgy-plating-workflow-10">3. 2D ($80–$100) vs 3D ($150–$200) Direct Factory Tooling — Substrate Metallurgy, Electroplating &amp; Workflow</h2>
 
 <p><strong>The engineering principle is straightforward:</strong> substrate ductility governs detail sharpness. Flat two-dimensional crests stamp crisply in solid brass or iron, whereas deep sculpted forms flow cleanly in hot-chamber Zamak #3 zinc.</p>
 
@@ -129,7 +129,7 @@ relatedSkus: ["MPS-006","MPS-021","MPS-066","MPS-074","MPS-081","MPS-097","MPS-1
   <figcaption>Figure 2: Multi-craft hardware comparison spanning Custom Magnetic Golf Divot Repair Tools (left), Custom Stainless Steel Credit-Card Bottle Openers (center), and Custom New 12-Sided £1 UK Pound Trolley Coin Keyrings (right) across plating and attachment configurations.</figcaption>
 </figure>
 
-<h2 id="procurement-timeline-packaging-10">4. Tooling Economics, Retail Packaging &amp; Pre-Shipment Milestones (Custom Pin & Medal Mold Fees & Bulk Waivers)</h2>
+<h2 id="procurement-timeline-packaging-10">4. Tooling Economics, Retail Packaging &amp; Pre-Shipment Milestones (2D ($80–$100) vs 3D ($150–$200) Direct Factory Tooling)</h2>
 
 <p>Experienced buyers look beyond ex-works unit pricing to cut downstream kitting labor and boost retail margins. Pre-mounted factory packaging arrives shelf-ready straight from Guangdong.</p>
 
@@ -144,12 +144,12 @@ relatedSkus: ["MPS-006","MPS-021","MPS-066","MPS-074","MPS-081","MPS-097","MPS-1
         <th>Procurement Stage &amp; Craft Focus</th>
         <th>Standard Schedule / Spec</th>
         <th>Compliance &amp; Hardware Check</th>
-        <th>Cost / Waiver Impact</th>
+        <th>Tooling &amp; Delivery Impact</th>
       </tr>
     </thead>
     <tbody>
       <tr>
-        <td><strong>1. Digital Vector Proof</strong> (Custom Pin & Medal Mold Fees & Bulk Waivers)</td>
+        <td><strong>1. Digital Vector Proof</strong> (2D ($80–$100) vs 3D ($150–$200) Direct Factory Tooling)</td>
         <td>12–24 Hours Free Turnaround</td>
         <td>Pantone Solid Coated PMS callouts &amp; dimensions locked</td>
         <td><strong>$0.00</strong> (Unlimited pre-mold edits)</td>
@@ -158,7 +158,7 @@ relatedSkus: ["MPS-006","MPS-021","MPS-066","MPS-074","MPS-081","MPS-097","MPS-1
         <td><strong>2. Custom Tooling / Mold</strong></td>
         <td>2–3 Days CNC Die Engraving</td>
         <td>Free 3-Year Vault Storage for Reorders</td>
-        <td>Waived @ 500+ (2D) or 1,000+ (3D) · Est. $45 Custom Die (Waived @ 500+ pcs)</td>
+        <td>$80 One-Time 2D Setup Die · 3-Yr Vault ($0 Reorders)</td>
       </tr>
       <tr>
         <td><strong>3. Physical Pre-Prod Sample</strong></td>
@@ -176,7 +176,7 @@ relatedSkus: ["MPS-006","MPS-021","MPS-066","MPS-074","MPS-081","MPS-097","MPS-1
         <td><strong>5. Related Custom Styles</strong></td>
         <td><a href="/products/leather-loop-trolley-coin-keychains">Custom Leather-Loop Trolley Coin Keychains</a>, <a href="/products/3d-zinc-alloy-keychains">Custom 3D Zinc Alloy Die-Cast Keychains</a></td>
         <td>28mm Nickel Split Keyring / Antique Silver / Gold / Gunmetal / Chrome</td>
-        <td>From $0.64 – $1.65/pc</td>
+        <td>From $0.92 – $2.10/pc</td>
       </tr>
     </tbody>
   </table>
@@ -186,7 +186,7 @@ relatedSkus: ["MPS-006","MPS-021","MPS-066","MPS-074","MPS-081","MPS-097","MPS-1
 
 <p>Every paid custom stamping die or 3D brass master stays archived inside our Zhongshan tool vault for three years at zero fee. Future restocks skip engraving completely and enter production within 24 hours.</p>
 
-<h2 id="field-failure-prevention-10">5. Field Failure Prevention &amp; Pre-Shipment Inspection Protocol (Custom Pin & Medal Mold Fees & Bulk Waivers)</h2>
+<h2 id="field-failure-prevention-10">5. Field Failure Prevention &amp; Pre-Shipment Inspection Protocol (2D ($80–$100) vs 3D ($150–$200) Direct Factory Tooling)</h2>
 
 <p>Wholesale buyers hit avoidable enamel cross-bleeding, brittle rear post snaps, or dull recessed plating when artwork wall clearances drop below factory minimums before engraving.</p>
 
@@ -212,7 +212,7 @@ relatedSkus: ["MPS-006","MPS-021","MPS-066","MPS-074","MPS-081","MPS-097","MPS-1
 </ul>
 
 <div class="sourcing-cta-box">
-  <h3>Request Your Free 12-Hour Artwork Proof &amp; Factory Quote (Custom Pin & Medal Mold Fees & Bulk Waivers)</h3>
-  <p>Send your artwork and target quantity to our Zhongshan desk. Compare <a href="/products/offset-printed-photo-lapel-pins">Custom Offset Printed Lapel Pins (Full-Color Photo)</a>, <a href="/products/crossed-friendship-flag-pins">Custom Crossed Friendship Flag Lapel Pins</a>, and <a href="/products/leather-metal-emblem-keychains">Custom Genuine Leather & Metal Emblem Keychains</a> with mold waivers and DDP estimates.</p>
+  <h3>Request Your Free 12-Hour Artwork Proof &amp; Factory Quote (2D ($80–$100) vs 3D ($150–$200) Direct Factory Tooling)</h3>
+  <p>Send your artwork and target quantity to our Zhongshan desk. Compare <a href="/products/offset-printed-photo-lapel-pins">Custom Offset Printed Lapel Pins (Full-Color Photo)</a>, <a href="/products/crossed-friendship-flag-pins">Custom Crossed Friendship Flag Lapel Pins</a>, and <a href="/products/leather-metal-emblem-keychains">Custom Genuine Leather & Metal Emblem Keychains</a> with itemized one-time die pricing and DDP estimates.</p>
   <a href="/contact" data-rfq-sku="Custom Offset Printed Lapel Pins (Full-Color Photo), Custom Crossed Friendship Flag Lapel Pins" data-rfq-qty="500" class="btn btn-primary">Request Wholesale Quote &amp; Proof →</a>
 </div>

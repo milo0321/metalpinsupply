@@ -2,7 +2,7 @@
 title: "Lapel Pin Backs & Hardware Attachments Guide: Butterfly Clutches, Rubber Caps, Locking Backs & Magnets"
 slug: "lapel-pin-backs-and-attachments-butterfly-clutch-rubber-magnet-locking"
 publishDate: "2026-10-20"
-updatedDate: "2026-11-25"
+updatedDate: "2026-11-30"
 author: "MedalPinSupply Engineering Team"
 category: "Sourcing, Packaging & Compliance"
 summary: "Compare 6 pin backing options—military butterfly clutches, colored PVC rubber caps, spring locking pin backs, safety pins, and no-hole bar magnets."
@@ -18,7 +18,7 @@ relatedSkus: ["MPS-001","MPS-002","MPS-018","MPS-024","MPS-091","MPS-096","MPS-1
 
 <p><strong>Direct Answer:</strong> Pin back hardware determines garments retention and fabric safety—comparing standard brass butterfly clutches, color-matched PVC caps, tool-free locking mechanisms, and triple-magnet suit bars.</p>
 
-<p>Wholesale buyers access factory-direct pricing from <strong>$0.58 to $1.45/pc</strong> on custom options like <a href="/products/custom-hard-enamel-lapel-pins">Custom Hard Enamel Lapel Pins (Cloisonne Finish)</a>. Every custom production run includes complimentary 12-hour vector proofs.</p>
+<p>Wholesale buyers access factory-direct pricing from <strong>$0.78 to $1.95/pc</strong> on custom options like <a href="/products/custom-hard-enamel-lapel-pins">Custom Hard Enamel Lapel Pins (Cloisonne Finish)</a>. Every custom production run includes complimentary 12-hour vector proofs.</p>
 
 <p>At our Zhongshan Xiaolan metalworking foundry, production begins with 1:1 Pantone die-line layouts before steel cutting starts. Pre-production samples ship in 7–10 Days so procurement teams confirm weight and finish luster early.</p>
 
@@ -55,55 +55,55 @@ relatedSkus: ["MPS-001","MPS-002","MPS-018","MPS-024","MPS-091","MPS-096","MPS-1
         <td><a href="/products/custom-hard-enamel-lapel-pins"><strong>Custom Hard Enamel Lapel Pins (Cloisonne Finish)</strong></a></td>
         <td>Stamped Brass / Iron<br/><small>Kiln-Cured & Flush Stone-Polished Cloisonne Hard Enamel</small></td>
         <td>25.4×25.4×1.5mm · 10g</td>
-        <td>300 pcs<br/><small>$65 Die (Waived @ 500+ pcs)</small></td>
-        <td>$1.45 / $0.85 / <strong>$0.58</strong></td>
+        <td>300 pcs<br/><small>$90 One-Time 2D Stamping Die</small></td>
+        <td>$1.95 / $1.15 / <strong>$0.78</strong></td>
       </tr>
       <tr>
         <td><a href="/products/custom-soft-enamel-lapel-pins"><strong>Custom Die-Struck Soft Enamel Lapel Pins</strong></a></td>
         <td>Die-Struck Iron / Brass<br/><small>Recessed 180°C Baked Pantone Soft Enamel</small></td>
         <td>25×25×1.2mm · 8g</td>
-        <td>300 pcs<br/><small>$55 Die (Waived @ 500+ pcs)</small></td>
-        <td>$1.15 / $0.65 / <strong>$0.42</strong></td>
+        <td>300 pcs<br/><small>$90 One-Time 2D Stamping Die</small></td>
+        <td>$1.55 / $0.88 / <strong>$0.57</strong></td>
       </tr>
       <tr>
         <td><a href="/products/magnetic-back-lapel-pins"><strong>Custom Magnetic-Back Lapel Pins (No-Hole Clothing Safe)</strong></a></td>
         <td>Stamped Iron / Brass + NdFeB Magnet<br/><small>Hard/Soft Enamel + Dual-Magnet Clothing-Safe Clasp</small></td>
         <td>25×20×1.5mm · 14g</td>
-        <td>300 pcs<br/><small>$55 Die (Waived @ 500+ pcs)</small></td>
-        <td>$1.60 / $0.95 / <strong>$0.65</strong></td>
+        <td>300 pcs<br/><small>$90 One-Time 2D Stamping Die</small></td>
+        <td>$2.65 / $1.55 / <strong>$1.05</strong></td>
       </tr>
       <tr>
         <td><a href="/products/enamel-collar-hat-pins"><strong>Custom Enamel Collar Pins & Hat Lapel Tacks</strong></a></td>
         <td>Stamped Brass / Iron<br/><small>Hard Enamel + Heavy-Duty Locking Pin Post</small></td>
         <td>20×20×1.5mm · 9g</td>
-        <td>300 pcs<br/><small>$55 Die (Waived @ 500+ pcs)</small></td>
-        <td>$1.40 / $0.82 / <strong>$0.54</strong></td>
+        <td>300 pcs<br/><small>$90 One-Time 2D Stamping Die</small></td>
+        <td>$1.90 / $1.10 / <strong>$0.73</strong></td>
       </tr>
       <tr>
         <td><a href="/products/3d-curved-police-security-badges"><strong>Custom 3D Curved Shield Police & Security Badges</strong></a></td>
         <td>Solid Brass / Heavy Zinc Alloy<br/><small>Hydraulic Curved Dome + Cloisonne Hard Enamel</small></td>
         <td>72×54×3.5mm · 58g</td>
-        <td>50 pcs<br/><small>$135 Curved 3D Badge Mold</small></td>
-        <td>$4.80 / $3.20 / <strong>$2.45</strong></td>
+        <td>50 pcs<br/><small>$185 One-Time 3D Mold</small></td>
+        <td>$7.20 / $4.80 / <strong>$3.70</strong></td>
       </tr>
       <tr>
         <td><a href="/products/miniature-collar-hat-police-badges"><strong>Custom Miniature Collar & Hat Police Badges</strong></a></td>
         <td>Die-Struck Brass / Zinc<br/><small>1.0"–1.5" Scaled Cap/Collar Replica + Hard Enamel</small></td>
         <td>32×25×2.2mm · 16g</td>
-        <td>300 pcs<br/><small>$65 Mini Die (Waived @ 500+)</small></td>
-        <td>$2.40 / $1.48 / <strong>$1.05</strong></td>
+        <td>300 pcs<br/><small>$90 One-Time 2D Stamping Die</small></td>
+        <td>$3.35 / $2.05 / <strong>$1.45</strong></td>
       </tr>
     </tbody>
   </table>
 </div>
 
 <div class="exec-callout-box">
-  <strong>Key Procurement Takeaway (Lapel Pin Backs — Clutches, Locking & Magnets):</strong> Consolidating colorway variants onto a single steel die—or ordering <strong>500+</strong> 2D brass or <strong>1,000+</strong> 3D zinc units—waives the custom mold fee down to <strong>$0.00/pc</strong>. Fast-setup craft formats like <a href="/products/magnetic-metal-name-plates">Custom Magnetic Brushed Metal Employee Name Plates</a> shorten lead times immediately.
+  <strong>Key Procurement Takeaway:</strong> One-time custom factory tooling costs <strong>$80–$100</strong> for 2D stamping dies and <strong>$150–$200</strong> for 3D sculpted molds—stored free for 3 years so identical repeat reorders pay <strong>$0.00</strong> tooling.
 </div>
 
-<p><strong>How can purchasing teams unlock zero mold cost right away?</strong></p>
+<p><strong>How do one-time custom factory dies reduce repeat reorder costs?</strong></p>
 
-<p>Pairing color-swapped editions on one master die—or crossing 500+ pcs on 2D brass—automatically reduces mold setup to $0.00. Styles like <a href="/products/magnetic-metal-name-plates">Custom Magnetic Brushed Metal Employee Name Plates</a> and <a href="/products/die-struck-crest-tie-tacks">Custom Die-Struck Crest Tie Tacks with Chain</a> also retain free 3-year die storage.</p>
+<p>Paying once for a shared master steel die ($80–$100 2D or $150–$200 3D) allows split plating editions across the same mold and guarantees $0.00 repeat setup fees for 3 years. Styles like <a href="/products/magnetic-metal-name-plates">Custom Magnetic Brushed Metal Employee Name Plates</a> and <a href="/products/die-struck-crest-tie-tacks">Custom Die-Struck Crest Tie Tacks with Chain</a> also retain free 3-year die storage.</p>
 
 <h2 id="metallurgy-plating-workflow-37">3. Lapel Pin Backs — Clutches, Locking & Magnets — Substrate Metallurgy, Electroplating &amp; Workflow</h2>
 
@@ -144,7 +144,7 @@ relatedSkus: ["MPS-001","MPS-002","MPS-018","MPS-024","MPS-091","MPS-096","MPS-1
         <th>Procurement Stage &amp; Craft Focus</th>
         <th>Standard Schedule / Spec</th>
         <th>Compliance &amp; Hardware Check</th>
-        <th>Cost / Waiver Impact</th>
+        <th>Tooling &amp; Delivery Impact</th>
       </tr>
     </thead>
     <tbody>
@@ -158,7 +158,7 @@ relatedSkus: ["MPS-001","MPS-002","MPS-018","MPS-024","MPS-091","MPS-096","MPS-1
         <td><strong>2. Custom Tooling / Mold</strong></td>
         <td>2–3 Days CNC Die Engraving</td>
         <td>Free 3-Year Vault Storage for Reorders</td>
-        <td>Waived @ 500+ (2D) or 1,000+ (3D) · Est. $65 Die (Waived @ 500+ pcs)</td>
+        <td>$90 One-Time 2D Stamping Die · 3-Yr Vault ($0 Reorders)</td>
       </tr>
       <tr>
         <td><strong>3. Physical Pre-Prod Sample</strong></td>
@@ -176,7 +176,7 @@ relatedSkus: ["MPS-001","MPS-002","MPS-018","MPS-024","MPS-091","MPS-096","MPS-1
         <td><strong>5. Related Custom Styles</strong></td>
         <td><a href="/products/custom-sheriff-star-badges">Custom 5-Point, 6-Point & 7-Point Sheriff Star Badges</a>, <a href="/products/fire-department-maltese-cross-badges">Custom Fire Department Maltese Cross Badges</a></td>
         <td>Heavy Safety Bar Pin / Leather Holder / Gold / Rhodium Silver / Dual-Plated</td>
-        <td>From $2.35 – $4.90/pc</td>
+        <td>From $3.75 – $6.90/pc</td>
       </tr>
     </tbody>
   </table>
@@ -213,6 +213,6 @@ relatedSkus: ["MPS-001","MPS-002","MPS-018","MPS-024","MPS-091","MPS-096","MPS-1
 
 <div class="sourcing-cta-box">
   <h3>Request Your Free 12-Hour Artwork Proof &amp; Factory Quote (Lapel Pin Backs — Clutches, Locking & Magnets)</h3>
-  <p>Send your artwork and target quantity to our Zhongshan desk. Compare <a href="/products/custom-hard-enamel-lapel-pins">Custom Hard Enamel Lapel Pins (Cloisonne Finish)</a>, <a href="/products/custom-soft-enamel-lapel-pins">Custom Die-Struck Soft Enamel Lapel Pins</a>, and <a href="/products/magnetic-back-lapel-pins">Custom Magnetic-Back Lapel Pins (No-Hole Clothing Safe)</a> with mold waivers and DDP estimates.</p>
+  <p>Send your artwork and target quantity to our Zhongshan desk. Compare <a href="/products/custom-hard-enamel-lapel-pins">Custom Hard Enamel Lapel Pins (Cloisonne Finish)</a>, <a href="/products/custom-soft-enamel-lapel-pins">Custom Die-Struck Soft Enamel Lapel Pins</a>, and <a href="/products/magnetic-back-lapel-pins">Custom Magnetic-Back Lapel Pins (No-Hole Clothing Safe)</a> with itemized one-time die pricing and DDP estimates.</p>
   <a href="/contact" data-rfq-sku="Custom Hard Enamel Lapel Pins (Cloisonne Finish), Custom Die-Struck Soft Enamel Lapel Pins" data-rfq-qty="500" class="btn btn-primary">Request Wholesale Quote &amp; Proof →</a>
 </div>

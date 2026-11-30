@@ -2,7 +2,7 @@
 title: "Retail Pin Backing Cards, Velvet Gift Boxes & Acrylic Coin Capsules: Boosting Margin 35%+ at Checkout"
 slug: "custom-retail-backing-cards-velvet-boxes-and-acrylic-display-packaging"
 publishDate: "2026-10-20"
-updatedDate: "2026-11-25"
+updatedDate: "2026-11-30"
 author: "MedalPinSupply Engineering Team"
 category: "Sourcing, Packaging & Compliance"
 summary: "Turn wholesale pins, medals, and challenge coins into retail-ready gifts with 350gsm foil backing cards, 38–50mm acrylic capsules, and velvet boxes."
@@ -18,7 +18,7 @@ relatedSkus: ["MPS-147","MPS-148","MPS-149","MPS-150","MPS-151","MPS-109","MPS-1
 
 <p><strong>Direct Answer:</strong> Foundry-direct pre-mounting onto 350–400gsm Euro-slot backing cards, custom magnet blister headers, 38–50mm acrylic coin capsules, and velvet clamshell gift boxes raises retail shelf margins by 35%+.</p>
 
-<p>Wholesale buyers access factory-direct pricing from <strong>$0.88 to $1.85/pc</strong> on custom options like <a href="/products/velvet-presentation-boxes">Custom Velvet Presentation Boxes (Medals, Coins & Cufflinks)</a>. Every custom production run includes complimentary 12-hour vector proofs.</p>
+<p>Wholesale buyers access factory-direct pricing from <strong>$1.35 to $2.80/pc</strong> on custom options like <a href="/products/velvet-presentation-boxes">Custom Velvet Presentation Boxes (Medals, Coins & Cufflinks)</a>. Every custom production run includes complimentary 12-hour vector proofs.</p>
 
 <p>At our Zhongshan Xiaolan metalworking foundry, production begins with 1:1 Pantone die-line layouts before steel cutting starts. Pre-production samples ship in 7–10 Days so procurement teams confirm weight and finish luster early.</p>
 
@@ -55,55 +55,55 @@ relatedSkus: ["MPS-147","MPS-148","MPS-149","MPS-150","MPS-151","MPS-109","MPS-1
         <td><a href="/products/velvet-presentation-boxes"><strong>Custom Velvet Presentation Boxes (Medals, Coins & Cufflinks)</strong></a></td>
         <td>Flocked Velvet + EVA Foam Core<br/><small>Hinged Velvet Gift Box + Die-Cut Tray + Foil Logo</small></td>
         <td>90×90×30mm · 85g</td>
-        <td>100 pcs<br/><small>$35 Foil Stamp Plate (Waived @ 500+)</small></td>
-        <td>$1.85 / $1.25 / <strong>$0.88</strong></td>
+        <td>100 pcs<br/><small>$80 One-Time 2D Setup Die</small></td>
+        <td>$2.80 / $1.90 / <strong>$1.35</strong></td>
       </tr>
       <tr>
         <td><a href="/products/acrylic-coin-capsules-stands"><strong>Clear Acrylic Challenge Coin Capsules & Display Stands</strong></a></td>
         <td>Optical Virgin Polystyrene/Acrylic<br/><small>Snap-Tight Crystal Protective Capsule + EVA Sizing Ring</small></td>
         <td>Ø38mm / Ø44.5mm / Ø50.8mm · 14g</td>
-        <td>100 pcs<br/><small>$35 Custom Ring Cutter (Waived @ 500+)</small></td>
-        <td>$0.45 / $0.25 / <strong>$0.16</strong></td>
+        <td>100 pcs<br/><small>$80 One-Time 2D Setup Die</small></td>
+        <td>$0.68 / $0.38 / <strong>$0.24</strong></td>
       </tr>
       <tr>
         <td><a href="/products/custom-pin-backing-cards"><strong>Custom Printed Retail Backing Cards for Enamel Pins</strong></a></td>
         <td>350gsm–400gsm Art Cardstock<br/><small>CMYK Offset Card Print + Euro-Slot Polybag + Pre-Mount</small></td>
         <td>85×55mm / 100×70mm · 6g</td>
-        <td>300 pcs<br/><small>$35 Die-Cut & Proof Plate (Waived @ 500+)</small></td>
-        <td>$0.35 / $0.18 / <strong>$0.11</strong></td>
+        <td>300 pcs<br/><small>$80 One-Time 2D Setup Die</small></td>
+        <td>$0.55 / $0.28 / <strong>$0.17</strong></td>
       </tr>
       <tr>
         <td><a href="/products/deluxe-award-display-cases"><strong>Custom Leatherette & Wooden Deluxe Award Cases</strong></a></td>
         <td>MDF Mahogany / Stitched PU Leather<br/><small>Satin Lid Lining + Custom Cut Velvet Foam Insert</small></td>
         <td>120×120×38mm · 220g</td>
-        <td>50 pcs<br/><small>$40 Foil & Insert Die (Waived @ 500+)</small></td>
-        <td>$4.20 / $2.95 / <strong>$2.25</strong></td>
+        <td>50 pcs<br/><small>$80 One-Time 2D Setup Die</small></td>
+        <td>$6.65 / $4.65 / <strong>$3.55</strong></td>
       </tr>
       <tr>
         <td><a href="/products/hard-enamel-metal-fridge-magnets"><strong>Custom Hard Enamel Metal Fridge Magnets (Cloisonne)</strong></a></td>
         <td>Solid Brass / Iron + N45 Magnet<br/><small>Kiln-Cured & Flush Stone-Polished Cloisonne Enamel</small></td>
         <td>55×45×2.2mm · 38g</td>
-        <td>100 pcs<br/><small>$75 2D Die (Waived @ 500+ pcs)</small></td>
-        <td>$1.95 / $1.18 / <strong>$0.82</strong></td>
+        <td>100 pcs<br/><small>$100 One-Time 2D Stamping Die</small></td>
+        <td>$2.70 / $1.65 / <strong>$1.15</strong></td>
       </tr>
       <tr>
         <td><a href="/products/cufflink-tie-bar-gift-sets"><strong>Custom Cufflink & Tie Bar Executive Gift Box Sets</strong></a></td>
         <td>Solid Brass + Velvet Gift Box<br/><small>Matched Cufflink Pair + 55mm Tie Bar in Velvet Box</small></td>
         <td>18mm Cufflinks + 55mm Bar · 115g/set</td>
-        <td>50 pcs<br/><small>$65 Die (Velvet Box Included)</small></td>
-        <td>$6.80 / $4.75 / <strong>$3.65</strong></td>
+        <td>50 pcs<br/><small>$90 One-Time 2D Stamping Die</small></td>
+        <td>$10.05 / $7.05 / <strong>$5.40</strong></td>
       </tr>
     </tbody>
   </table>
 </div>
 
 <div class="exec-callout-box">
-  <strong>Key Procurement Takeaway (Pin Backing Cards, Velvet Boxes & Coin Capsules):</strong> Consolidating colorway variants onto a single steel die—or ordering <strong>500+</strong> 2D brass or <strong>1,000+</strong> 3D zinc units—waives the custom mold fee down to <strong>$0.00/pc</strong>. Fast-setup craft formats like <a href="/products/golf-tournament-tin-gift-sets">Custom Golf Tournament Tin Gift Sets (Divot + 2 Markers)</a> shorten lead times immediately.
+  <strong>Key Procurement Takeaway:</strong> One-time custom factory tooling costs <strong>$80–$100</strong> for 2D stamping dies and <strong>$150–$200</strong> for 3D sculpted molds—stored free for 3 years so identical repeat reorders pay <strong>$0.00</strong> tooling.
 </div>
 
-<p><strong>How can purchasing teams unlock zero mold cost right away?</strong></p>
+<p><strong>How do one-time custom factory dies reduce repeat reorder costs?</strong></p>
 
-<p>Pairing color-swapped editions on one master die—or crossing 500+ pcs on 2D brass—automatically reduces mold setup to $0.00. Styles like <a href="/products/golf-tournament-tin-gift-sets">Custom Golf Tournament Tin Gift Sets (Divot + 2 Markers)</a> and <a href="/products/corporate-anniversary-coins">Custom Corporate Milestone & Anniversary Coins</a> also retain free 3-year die storage.</p>
+<p>Paying once for a shared master steel die ($80–$100 2D or $150–$200 3D) allows split plating editions across the same mold and guarantees $0.00 repeat setup fees for 3 years. Styles like <a href="/products/golf-tournament-tin-gift-sets">Custom Golf Tournament Tin Gift Sets (Divot + 2 Markers)</a> and <a href="/products/corporate-anniversary-coins">Custom Corporate Milestone & Anniversary Coins</a> also retain free 3-year die storage.</p>
 
 <h2 id="metallurgy-plating-workflow-38">3. Pin Backing Cards, Velvet Boxes & Coin Capsules — Substrate Metallurgy, Electroplating &amp; Workflow</h2>
 
@@ -144,7 +144,7 @@ relatedSkus: ["MPS-147","MPS-148","MPS-149","MPS-150","MPS-151","MPS-109","MPS-1
         <th>Procurement Stage &amp; Craft Focus</th>
         <th>Standard Schedule / Spec</th>
         <th>Compliance &amp; Hardware Check</th>
-        <th>Cost / Waiver Impact</th>
+        <th>Tooling &amp; Delivery Impact</th>
       </tr>
     </thead>
     <tbody>
@@ -158,7 +158,7 @@ relatedSkus: ["MPS-147","MPS-148","MPS-149","MPS-150","MPS-151","MPS-109","MPS-1
         <td><strong>2. Custom Tooling / Mold</strong></td>
         <td>2–3 Days CNC Die Engraving</td>
         <td>Free 3-Year Vault Storage for Reorders</td>
-        <td>Waived @ 500+ (2D) or 1,000+ (3D) · Est. $35 Foil Stamp Plate (Waived @ 500+)</td>
+        <td>$80 One-Time 2D Setup Die · 3-Yr Vault ($0 Reorders)</td>
       </tr>
       <tr>
         <td><strong>3. Physical Pre-Prod Sample</strong></td>
@@ -176,7 +176,7 @@ relatedSkus: ["MPS-147","MPS-148","MPS-149","MPS-150","MPS-151","MPS-109","MPS-1
         <td><strong>5. Related Custom Styles</strong></td>
         <td><a href="/products/soft-enamel-die-struck-fridge-magnets">Custom Die-Struck Soft Enamel Metal Fridge Magnets</a>, <a href="/products/epoxy-dome-printed-metal-fridge-magnets">Custom Full-Color Offset Epoxy-Dome Metal Fridge Magnets</a></td>
         <td>Flush Ferrite or Recessed N45 Magnet / Bright Chrome / Satin Silver / Gold Trim</td>
-        <td>From $0.58 – $1.25/pc</td>
+        <td>From $0.66 – $2.00/pc</td>
       </tr>
     </tbody>
   </table>
@@ -213,6 +213,6 @@ relatedSkus: ["MPS-147","MPS-148","MPS-149","MPS-150","MPS-151","MPS-109","MPS-1
 
 <div class="sourcing-cta-box">
   <h3>Request Your Free 12-Hour Artwork Proof &amp; Factory Quote (Pin Backing Cards, Velvet Boxes & Coin Capsules)</h3>
-  <p>Send your artwork and target quantity to our Zhongshan desk. Compare <a href="/products/velvet-presentation-boxes">Custom Velvet Presentation Boxes (Medals, Coins & Cufflinks)</a>, <a href="/products/acrylic-coin-capsules-stands">Clear Acrylic Challenge Coin Capsules & Display Stands</a>, and <a href="/products/custom-pin-backing-cards">Custom Printed Retail Backing Cards for Enamel Pins</a> with mold waivers and DDP estimates.</p>
+  <p>Send your artwork and target quantity to our Zhongshan desk. Compare <a href="/products/velvet-presentation-boxes">Custom Velvet Presentation Boxes (Medals, Coins & Cufflinks)</a>, <a href="/products/acrylic-coin-capsules-stands">Clear Acrylic Challenge Coin Capsules & Display Stands</a>, and <a href="/products/custom-pin-backing-cards">Custom Printed Retail Backing Cards for Enamel Pins</a> with itemized one-time die pricing and DDP estimates.</p>
   <a href="/contact" data-rfq-sku="Custom Velvet Presentation Boxes (Medals, Coins & Cufflinks), Clear Acrylic Challenge Coin Capsules & Display Stands" data-rfq-qty="500" class="btn btn-primary">Request Wholesale Quote &amp; Proof →</a>
 </div>

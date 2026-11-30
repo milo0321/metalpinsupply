@@ -26,8 +26,8 @@ const brandingFaqs = [
     answer: 'Choose hot-chamber Zamak #3 Zinc Die-Casting whenever your design features contoured multi-level 3D human faces, mascots, topography mountains, internal cut-out windows, or thickness over 3.0mm—ideal for marathon finisher medals, challenge coins, police shields, and belt buckles.'
   },
   {
-    question: 'How do mold and die setup fees work and how do we qualify for waived mold fees?',
-    answer: 'Custom 2D stamping dies ($45–$85 pins, trolley coins, cufflinks, and badges) are waived 100% at 500+ pcs per design, while 3D sculpted molds ($95–$150 race medals, challenge coins, and buckles) are waived 100% at 1,000+ pcs. Paid dies are archived free for 3 years for zero-fee reorders.'
+    question: 'How do direct 2D and 3D custom mold and die fees work?',
+    answer: 'Custom 2D stamping dies cost $80–$100 USD per artwork for pins, trolley coins, cufflinks, and badges, while 3D sculpted zinc molds cost $150–$200 USD for marathon medals, challenge coins, and heavy belt buckles. Every paid steel die is archived free for 3 years so identical repeat reorders pay $0.00 tooling.'
   },
   {
     question: 'Why does MedalPinSupply recommend Photo-Etched or CMYK Offset Printed pins for photorealistic artwork?',
@@ -55,7 +55,7 @@ const brandingFaqs = [
   },
   {
     question: 'What is the pre-production sample cost and turnaround time for custom metal crafts?',
-    answer: 'Before bulk run approval, physical pre-production samples require tool cutting and take 7–10 days ($55–$95 for 2D dies, $95–$150 for 3D molds). Once bulk volume hits our 500+ or 1,000+ pcs waiver threshold, mold fees drop to $0 automatically.'
+    answer: 'Before bulk run approval, physical pre-production samples require tool cutting and ship in 7–10 days ($80–$100 for 2D dies, $150–$200 for 3D molds, plus express shipping). All paid custom molds store free in our Zhongshan vault for 3 years.'
   }
 ];
 
@@ -80,36 +80,36 @@ const serviceSchema = {
     url: 'https://medalpinsupply.com'
   },
   serviceType: 'Cloisonne Hard Enamel, Soft Enamel, 3D Zinc Die-Casting, Photo-Etched Brass & CMYK Offset Printing',
-  description: 'Factory-direct metal craft production across 158 specs. Hard enamel, soft enamel, 3D zinc medals, and custom challenge coins with $55–$150 tooling fees waived at 500–1,000+ pcs.',
+  description: 'Factory-direct metal craft production across 158 specs. Hard enamel, soft enamel, 3D zinc medals, and custom challenge coins with direct 2D ($80–$100) and 3D ($150–$200) factory tooling.',
   hasOfferCatalog: {
     '@type': 'OfferCatalog',
     name: 'Custom Metal Craft Engineering Tiers',
     itemListElement: [
-      { '@type': 'Offer', name: 'Die-Struck Soft Enamel Lapel Pins (MOQ 300 pcs)', price: '0.28', priceCurrency: 'USD' },
-      { '@type': 'Offer', name: '3D Sculpted Zinc Marathon Medals (MOQ 300 pcs) & Challenge Coins (MOQ 50 pcs)', price: '0.78', priceCurrency: 'USD' }
+      { '@type': 'Offer', name: 'Die-Struck Soft Enamel Lapel Pins (MOQ 300 pcs)', price: '0.57', priceCurrency: 'USD' },
+      { '@type': 'Offer', name: '3D Sculpted Zinc Marathon Medals (MOQ 300 pcs) & Challenge Coins (MOQ 50 pcs)', price: '1.90', priceCurrency: 'USD' }
     ]
   }
 };
 
 const BRANDING_META_DESC_MAP: Record<string, string> = {
-  en: 'Hard enamel, soft enamel, 3D zinc die-casting & offset printing on 158 pin, medal & coin specs. 500+ 2D die waivers, 3-yr mold hold & 12h proof.',
-  es: 'Esmalte duro cloisonné, esmalte blando, fundición 3D en zinc e impresión offset CMYK en 158 especificaciones de pines, medallas y monedas. Exención 500+ uds.',
-  de: 'Hart-Emaille, Weich-Emaille, 3D-Zinkdruckguss & Offsetdruck für 158 Pin-, Medaillen- & Coin-Specs. Werkzeugbefreiung ab 500/1.000 Stk. & 12h-Entwurf.',
-  fr: 'Émail dur cloisonné, émail doux, fonderie 3D zinc et impression offset sur 158 styles de pins, médailles et jetons. Moules offerts dès 500/1000 pièces.',
-  ja: 'ハードエナメル（七宝）、ソフトエナメル、3D亜鉛合金ダイカスト、オフセット印刷を158種のバッジ・メダル・コインで工場直販。500個以上で金型代免除。',
-  ko: '하드 에나멜(칠보), 소프트 에나멜, 3D 아연합금 다이캐스팅, 오프셋 인쇄 158종 핀·메달·코인 맞춤 제작. 500/1,000개 이상 주문 시 금형비 무료.',
-  ar: 'طلاء المينا الصلب والناعم، الصب ثلاثي الأبعاد بالزنك، وطباعة أوفست عبر 158 مواصفة دبابيس وميداليات وعملات تذكارية مع إعفاء القالب عند 500+ قطعة.',
-  pt: 'Esmalte duro cloisonné, esmalte macio, fundição 3D em zinco e impressão offset para 158 especificações de pins, medalhas e moedas. Isenção de molde 500+ un.',
-  ru: 'Твёрдая и мягкая эмаль, 3D-литьё из цинка и офсетная печать на 158 видах значков, медалей и монет. Отмена штампа от 500 шт. и 12-ч макет.',
-  it: 'Smalto duro cloisonné, smalto morbido, pressofusione 3D in zinco e stampa offset su 158 stili di spille, medaglie e monete. Esenzione stampo 500+ pz.',
-  nl: 'Hard emaille, zacht emaille, 3D zinkspuitgieten en CMYK-offsetdruk voor 158 pins, medailles en munten. Matrijsvrijstelling vanaf 500/1.000 stuks.',
+  en: 'Hard enamel, soft enamel, 3D zinc die-casting & offset printing on 158 pin, medal & coin specs. 2D/3D tooling, 3-yr mold vault & 12h free proof.',
+  es: 'Esmalte duro cloisonné, esmalte blando, fundición 3D en zinc e impresión offset CMYK en 158 pines, medallas y monedas. Moldes 2D/3D y prueba 12h.',
+  de: 'Hart-Emaille, Weich-Emaille, 3D-Zinkdruckguss & Offsetdruck für 158 Pin-, Medaillen- & Coin-Specs. 2D/3D-Formen, 3-Jahres-Depot & 12h-Entwurf.',
+  fr: 'Émail dur cloisonné, émail doux, fonderie 3D zinc et impression offset sur 158 styles de pins, médailles et jetons. Moules 2D/3D gardés 3 ans.',
+  ja: 'ハードエナメル（七宝）、ソフトエナメル、3D亜鉛合金ダイカスト、オフセット印刷を158種のバッジ・メダル・コインで工場直販。3年間金型保管・12h校正。',
+  ko: '하드 에나멜(칠보), 소프트 에나멜, 3D 아연합금 다이캐스팅, 오프셋 인쇄 158종 핀·메달·코인 맞춤 제작. 2D/3D 금형 3년 보관 & 12h 시안.',
+  ar: 'طلاء المينا الصلب والناعم، الصب ثلاثي الأبعاد بالزنك، وطباعة أوفست عبر 158 مواصفة دبابيس وميداليات وعملات مع حفظ القوالب 3 سنوات.',
+  pt: 'Esmalte duro cloisonné, esmalte macio, fundição 3D em zinco e impressão offset para 158 especificações de pins, medalhas e moedas. Moldes 2D/3D.',
+  ru: 'Твёрдая и мягкая эмаль, 3D-литьё из цинка и офсетная печать на 158 видах значков, медалей и монет. 2D/3D-штампы, хранение 3 года и макет 12 ч.',
+  it: 'Smalto duro cloisonné, smalto morbido, pressofusione 3D in zinco e stampa offset su 158 stili di spille, medaglie e monete. Stampi 2D/3D e bozza 12h.',
+  nl: 'Hard emaille, zacht emaille, 3D zinkspuitgieten en CMYK-offsetdruk voor 158 pins, medailles en munten. 2D/3D-matrijs, 3 jaar opslag & 12u proef.',
   pl: 'Twarda emalia, miękka emalia, odlewanie 3D ze stopu cynku i druk offsetowy dla 158 wzorów pinów, medali i monet. Darmowa wizualizacja w 12 godz.',
-  id: 'Enamel keras, enamel lunak, die-casting seng 3D & cetak offset untuk 158 spesifikasi pin, medali, dan koin. Pembebasan biaya cetakan mulai 500 pcs.',
-  sv: 'Hård emalj, mjuk emalj, 3D-zinkgjutning & offsettryck på 158 pin-, medalj- & coin-specar. Avgiftsbefrielse från 500 st, 3 års lagring & 12h korrektur.',
-  no: 'Hard emalje, myk emalje, 3D-sinkstøping og offsettrykk på 158 pins, medaljer og mynter. Verktøyfritak fra 500/1000 stk. og 3 års fri lagring.',
-  da: 'Hård emalje, blød emalje, 3D-zinkstøbning og offsettryk på 158 pins, medaljer og mønter. Værktøjsfritagelse ved 500/1.000 stk. og 3 års gratis lagring.',
-  fi: 'Kova emali, pehmeä emali, 3D-sinkkivalu ja offset-painatus 158 pinssi-, mitali- & kolikkotyyliin. Ilmainen muotti 500–1 000 kpl erissä.',
-  cs: 'Tvrdý smalt, měkký smalt, 3D tlakové lití zinku a ofsetový tisk pro 158 stylů pinů, medailí a mincí. Odpuštění formy od 500 ks a uložení zdarma.'
+  id: 'Enamel keras, enamel lunak, die-casting seng 3D & cetak offset untuk 158 spesifikasi pin, medali, dan koin. Cetakan 2D/3D & desain gratis 12 jam.',
+  sv: 'Hård emalj, mjuk emalj, 3D-zinkgjutning & offsettryck på 158 pin-, medalj- & coin-specar. 2D/3D-verktyg, 3 års lagring & 12h gratis korrektur.',
+  no: 'Hard emalje, myk emalje, 3D-sinkstøping og offsettrykk på 158 pins, medaljer og mynter. 2D/3D-verktøy, 3 års lagring og gratis 12t skisse.',
+  da: 'Hård emalje, blød emalje, 3D-zinkstøbning og offsettryk på 158 pins, medaljer og mønter. 2D/3D-forme, 3 års gratis lagring og 12t udkast.',
+  fi: 'Kova emali, pehmeä emali, 3D-sinkkivalu ja offset-painatus 158 pinssi-, mitali- & kolikkotyyliin. 2D/3D-muotit, 3 v säilytys ja 12h vedos.',
+  cs: 'Tvrdý smalt, měkký smalt, 3D tlakové lití zinku a ofsetový tisk pro 158 stylů pinů, medailí a mincí. 2D/3D formy, 3 roky uložení & 12h náhled.'
 };
 const pageDescription = BRANDING_META_DESC_MAP[currentLang] || BRANDING_META_DESC_MAP.en;
 ---
@@ -142,19 +142,19 @@ const pageDescription = BRANDING_META_DESC_MAP[currentLang] || BRANDING_META_DES
         <div class="hero-glass-grid">
           <div class="glass-kpi-card">
             <span class="glass-kpi-label">Hard &amp; Soft Enamel</span>
-            <strong class="glass-kpi-val">$0.22–$1.45/{t('unit.pc')}</strong>
+            <strong class="glass-kpi-val">$0.51–$1.95/{t('unit.pc')}</strong>
           </div>
           <div class="glass-kpi-card">
             <span class="glass-kpi-label">3D Zinc Medals &amp; Coins</span>
-            <strong class="glass-kpi-val">$0.78–$3.85/{t('unit.pc')}</strong>
+            <strong class="glass-kpi-val">$1.35–$5.60/{t('unit.pc')}</strong>
           </div>
           <div class="glass-kpi-card">
-            <span class="glass-kpi-label">2D Die Waiver</span>
-            <strong class="glass-kpi-val">Waived @ 500+ {t('unit.pcs')}</strong>
+            <span class="glass-kpi-label">2D Stamping Die</span>
+            <strong class="glass-kpi-val">$80–$100 · 3-Yr Vault</strong>
           </div>
           <div class="glass-kpi-card">
-            <span class="glass-kpi-label">3D Mold Waiver</span>
-            <strong class="glass-kpi-val">Waived @ 1,000+ {t('unit.pcs')}</strong>
+            <span class="glass-kpi-label">3D Zinc Mold</span>
+            <strong class="glass-kpi-val">$150–$200 · 3-Yr Vault</strong>
           </div>
         </div>
 
@@ -177,19 +177,19 @@ const pageDescription = BRANDING_META_DESC_MAP[currentLang] || BRANDING_META_DES
           <a
             href={getLocalizedPath('/contact', currentLang)}
             data-rfq-sku="Custom Hard Enamel Pins, Stained-Glass Medals & 3D Zinc Keychains"
-            data-rfq-mode="Free 12h Vector Production Proof + Tooling Waiver Check"
+            data-rfq-mode="Free 12h Vector Production Proof + Direct Tooling Quote"
             data-rfq-qty="100"
             class="badge badge-gold"
             style="text-decoration: none;"
           >
-            📦 Free 12h Vector Proof &amp; Mold Waiver Check →
+            📦 Free 12h Vector Proof &amp; Direct Tooling →
           </a>
           <a
             href={getLocalizedPath('/corporate-gifts', currentLang)}
             class="badge badge-dark"
             style="text-decoration: none;"
           >
-            🎁 Corporate Awards &amp; Gifts ($0.28+) →
+            🎁 Corporate Awards &amp; Gifts ($0.35+) →
           </a>
           <a
             href={getLocalizedPath('/insights/hard-enamel-vs-soft-enamel-pins-wholesale-cost-durability-guide', currentLang)}
@@ -216,8 +216,8 @@ const pageDescription = BRANDING_META_DESC_MAP[currentLang] || BRANDING_META_DES
           />
         </div>
         <div class="hero-showcase-meta">
-          <span>2D Die ($55–$85, Waived @ 500+)</span>
-          <span>3D Mold ($95–$150, Waived @ 1,000+)</span>
+          <span>2D Die ($80–$100 · 3-Yr Vault)</span>
+          <span>3D Mold ($150–$200 · 3-Yr Vault)</span>
         </div>
       </div>
     </div>
@@ -260,11 +260,11 @@ const pageDescription = BRANDING_META_DESC_MAP[currentLang] || BRANDING_META_DES
         <div class="brand-tier-card">
           <div class="brand-tier-badge badge-slate">TIER 1 · {t('pdp.blankMoq')}</div>
           <h3>{t('pdp.opt1Title')}</h3>
-          <div class="brand-tier-price">$0.22–$0.68 <span>/ {t('unit.pc')} · Pins 300 / Badges 50 {t('unit.pcs')}</span></div>
+          <div class="brand-tier-price">$0.51–$1.55 <span>/ {t('unit.pc')} · Pins 300 / Badges 50 {t('unit.pcs')}</span></div>
           <p class="brand-tier-desc">{t('pdp.opt1Desc')}</p>
           <ul class="brand-tier-list">
             <li>✓ Raised Metal Borders + Tactile Recessed Enamel</li>
-            <li>✓ 2D Stamping Die ($55–$85) Waived @ 500+ {t('unit.pcs')}</li>
+            <li>✓ One-Time 2D Stamping Die ($80–$100) · 3-Yr Vault</li>
             <li>✓ Optional Clear Epoxy Protective Dome &amp; Backstamp</li>
           </ul>
           <a href={getLocalizedPath('/contact', currentLang)} data-rfq-mode="Die-Struck Soft Enamel" data-rfq-qty="500" class="btn btn-outline brand-tier-btn">
@@ -275,12 +275,12 @@ const pageDescription = BRANDING_META_DESC_MAP[currentLang] || BRANDING_META_DES
         <div class="brand-tier-card brand-tier-featured">
           <div class="brand-tier-badge badge-emerald">★ TIER 2 · JEWELRY HARD ENAMEL</div>
           <h3>{t('pdp.opt2Title')}</h3>
-          <div class="brand-tier-price">$0.42–$1.25 <span>/ {t('unit.pc')} · Pins 300 / Coins 50 {t('unit.pcs')}</span></div>
+          <div class="brand-tier-price">$0.78–$1.95 <span>/ {t('unit.pc')} · Pins 300 / Coins 50 {t('unit.pcs')}</span></div>
           <p class="brand-tier-desc">{t('pdp.opt2Desc')}</p>
           <ul class="brand-tier-list">
             <li>✓ Diamond-Stone Ground Glass-Smooth Flush Surface</li>
             <li>✓ Real Gold, Rose Gold, Nickel &amp; Black Nickel Plating</li>
-            <li>✓ 2D Stamping Die Waived @ 500+ {t('unit.pcs')} · 3-Yr Archive</li>
+            <li>✓ One-Time 2D Stamping Die ($90–$100) · $0 Reorders</li>
           </ul>
           <a href={getLocalizedPath('/contact', currentLang)} data-rfq-mode="Imitation Cloisonne Hard Enamel" data-rfq-qty="500" class="btn btn-primary brand-tier-btn">
             {t('nav.requestQuote')} →
@@ -290,11 +290,11 @@ const pageDescription = BRANDING_META_DESC_MAP[currentLang] || BRANDING_META_DES
         <div class="brand-tier-card">
           <div class="brand-tier-badge badge-amber">★ TIER 3 · 3D ZINC DIE-CAST &amp; DUAL PLATING</div>
           <h3>{t('pdp.opt3Title')}</h3>
-          <div class="brand-tier-price">$0.78–$3.85 <span>/ {t('unit.pc')} · Medals 300 / Coins 50 {t('unit.pcs')}</span></div>
+          <div class="brand-tier-price">$1.40–$5.60 <span>/ {t('unit.pc')} · Medals 300 / Coins 50 {t('unit.pcs')}</span></div>
           <p class="brand-tier-desc">{t('pdp.opt3Desc')}</p>
           <ul class="brand-tier-list">
             <li>✓ Zamak #3 High-Pressure 3D Sculpted Contour Relief</li>
-            <li>✓ 3D Mold ($95–$150) Waived @ 1,000+ {t('unit.pcs')}</li>
+            <li>✓ One-Time 3D Mold ($150–$200) · Free 3-Yr Vault</li>
             <li>✓ Antique Gold/Silver/Bronze + Inner Cut-Outs &amp; Spinners</li>
           </ul>
           <a href={getLocalizedPath('/contact', currentLang)} data-rfq-mode="3D Sculpted Zinc Die-Casting" data-rfq-qty="1000" class="btn btn-outline brand-tier-btn">

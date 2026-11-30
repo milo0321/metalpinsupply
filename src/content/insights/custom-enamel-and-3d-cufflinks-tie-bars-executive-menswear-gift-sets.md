@@ -2,7 +2,7 @@
 title: "Custom Brass Cufflinks, Tie Bars & Money Clips: Toggle Hardware, Rhodium Plating & Gift Box Sets"
 slug: "custom-enamel-and-3d-cufflinks-tie-bars-executive-menswear-gift-sets"
 publishDate: "2026-10-20"
-updatedDate: "2026-11-25"
+updatedDate: "2026-11-30"
 author: "MedalPinSupply Engineering Team"
 category: "Executive, Golf & Souvenirs"
 summary: "Design luxury corporate and alumni menswear sets featuring cloisonne hard enamel cufflinks, alligator/slide tie bars, money clips, and velvet boxes."
@@ -18,7 +18,7 @@ relatedSkus: ["MPS-105","MPS-106","MPS-107","MPS-108","MPS-109","MPS-110","MPS-1
 
 <p><strong>Direct Answer:</strong> Corporate and university menswear sets pair cloisonne hard enamel cufflinks on swivel bullet-back toggles with 55mm alligator or slide tie bars, engraved money clips, and two-piece velvet gift boxes.</p>
 
-<p>Wholesale buyers access factory-direct pricing from <strong>$1.75 to $3.60/pc</strong> on custom options like <a href="/products/custom-hard-enamel-cufflinks">Custom Hard Enamel Brass Cufflinks (Pair)</a>. Every custom production run includes complimentary 12-hour vector proofs.</p>
+<p>Wholesale buyers access factory-direct pricing from <strong>$2.40 to $4.95/pc</strong> on custom options like <a href="/products/custom-hard-enamel-cufflinks">Custom Hard Enamel Brass Cufflinks (Pair)</a>. Every custom production run includes complimentary 12-hour vector proofs.</p>
 
 <p>At our Zhongshan Xiaolan metalworking foundry, production begins with 1:1 Pantone die-line layouts before steel cutting starts. Pre-production samples ship in 7–10 Days so procurement teams confirm weight and finish luster early.</p>
 
@@ -55,55 +55,55 @@ relatedSkus: ["MPS-105","MPS-106","MPS-107","MPS-108","MPS-109","MPS-110","MPS-1
         <td><a href="/products/custom-hard-enamel-cufflinks"><strong>Custom Hard Enamel Brass Cufflinks (Pair)</strong></a></td>
         <td>Solid Brass + Swivel Toggle<br/><small>Flush Polished Cloisonne Hard Enamel + Bullet Back</small></td>
         <td>18×18×2.0mm · 18g/pair</td>
-        <td>50 pcs<br/><small>$65 Die (Waived @ 500+ pcs)</small></td>
-        <td>$3.60 / $2.35 / <strong>$1.75</strong></td>
+        <td>50 pcs<br/><small>$100 One-Time 2D Stamping Die</small></td>
+        <td>$4.95 / $3.25 / <strong>$2.40</strong></td>
       </tr>
       <tr>
         <td><a href="/products/3d-die-cast-logo-cufflinks"><strong>Custom 3D Die-Cast Sculpted Logo Cufflinks (Pair)</strong></a></td>
         <td>Zinc Alloy / Brass<br/><small>3D Relief Custom Shape Cufflinks + Swivel Toggle</small></td>
         <td>20×16×3.0mm · 20g/pair</td>
-        <td>50 pcs<br/><small>$95 3D Cufflink Mold</small></td>
-        <td>$3.85 / $2.55 / <strong>$1.88</strong></td>
+        <td>50 pcs<br/><small>$150 One-Time 3D Mold</small></td>
+        <td>$5.30 / $3.50 / <strong>$2.60</strong></td>
       </tr>
       <tr>
         <td><a href="/products/laser-engraved-silver-cufflinks"><strong>Custom Laser-Engraved Minimalist Silver Cufflinks</strong></a></td>
         <td>304 Stainless / Solid Brass<br/><small>Precision 50W Fiber Laser Crest on Mirror/Brushed Face</small></td>
         <td>18×18×2.2mm · 19g/pair</td>
-        <td>50 pcs<br/><small>$55 Crest Tooling (Waived @ 500+ pcs)</small></td>
-        <td>$3.20 / $2.05 / <strong>$1.48</strong></td>
+        <td>50 pcs<br/><small>$90 One-Time 2D Stamping Die</small></td>
+        <td>$4.40 / $2.85 / <strong>$2.05</strong></td>
       </tr>
       <tr>
         <td><a href="/products/printed-epoxy-corporate-cufflinks"><strong>Custom Printed Epoxy-Dome Corporate Cufflinks</strong></a></td>
         <td>Brass Base + Optical Dome<br/><small>CMYK Full-Color Crest Printed Under Clear Glass Dome</small></td>
         <td>Ø18×2.5mm · 16g/pair</td>
-        <td>50 pcs<br/><small>$55 Setting & Dome Plate (Waived @ 500+)</small></td>
-        <td>$2.95 / $1.88 / <strong>$1.35</strong></td>
+        <td>50 pcs<br/><small>$90 One-Time 2D Stamping Die</small></td>
+        <td>$4.05 / $2.60 / <strong>$1.85</strong></td>
       </tr>
       <tr>
         <td><a href="/products/cufflink-tie-bar-gift-sets"><strong>Custom Cufflink & Tie Bar Executive Gift Box Sets</strong></a></td>
         <td>Solid Brass + Velvet Gift Box<br/><small>Matched Cufflink Pair + 55mm Tie Bar in Velvet Box</small></td>
         <td>18mm Cufflinks + 55mm Bar · 115g/set</td>
-        <td>50 pcs<br/><small>$65 Die (Velvet Box Included)</small></td>
-        <td>$6.80 / $4.75 / <strong>$3.65</strong></td>
+        <td>50 pcs<br/><small>$90 One-Time 2D Stamping Die</small></td>
+        <td>$10.05 / $7.05 / <strong>$5.40</strong></td>
       </tr>
       <tr>
         <td><a href="/products/alligator-clip-brass-tie-bars"><strong>Custom Alligator-Clip Brass Tie Bars with Emblem</strong></a></td>
         <td>Solid Brass + Spring Clip<br/><small>55mm/60mm Brass Clip + Soldered Hard Enamel Crest</small></td>
         <td>55×6.0×2.0mm · 14g</td>
-        <td>50 pcs<br/><small>$55 Emblem Die (Waived @ 500+ pcs)</small></td>
-        <td>$2.10 / $1.32 / <strong>$0.92</strong></td>
+        <td>50 pcs<br/><small>$90 One-Time 2D Stamping Die</small></td>
+        <td>$2.90 / $1.80 / <strong>$1.25</strong></td>
       </tr>
     </tbody>
   </table>
 </div>
 
 <div class="exec-callout-box">
-  <strong>Key Procurement Takeaway (Custom Cufflinks, Tie Bars & Executive Gift Sets):</strong> Consolidating colorway variants onto a single steel die—or ordering <strong>500+</strong> 2D brass or <strong>1,000+</strong> 3D zinc units—waives the custom mold fee down to <strong>$0.00/pc</strong>. Fast-setup craft formats like <a href="/products/slide-on-engraved-tie-clips">Custom Slide-On Minimalist Engraved Tie Clips</a> shorten lead times immediately.
+  <strong>Key Procurement Takeaway:</strong> One-time custom factory tooling costs <strong>$80–$100</strong> for 2D stamping dies and <strong>$150–$200</strong> for 3D sculpted molds—stored free for 3 years so identical repeat reorders pay <strong>$0.00</strong> tooling.
 </div>
 
-<p><strong>How can purchasing teams unlock zero mold cost right away?</strong></p>
+<p><strong>How do one-time custom factory dies reduce repeat reorder costs?</strong></p>
 
-<p>Pairing color-swapped editions on one master die—or crossing 500+ pcs on 2D brass—automatically reduces mold setup to $0.00. Styles like <a href="/products/slide-on-engraved-tie-clips">Custom Slide-On Minimalist Engraved Tie Clips</a> and <a href="/products/custom-brass-logo-money-clips">Custom Brass & Stainless Steel Logo Money Clips</a> also retain free 3-year die storage.</p>
+<p>Paying once for a shared master steel die ($80–$100 2D or $150–$200 3D) allows split plating editions across the same mold and guarantees $0.00 repeat setup fees for 3 years. Styles like <a href="/products/slide-on-engraved-tie-clips">Custom Slide-On Minimalist Engraved Tie Clips</a> and <a href="/products/custom-brass-logo-money-clips">Custom Brass & Stainless Steel Logo Money Clips</a> also retain free 3-year die storage.</p>
 
 <h2 id="metallurgy-plating-workflow-31">3. Custom Cufflinks, Tie Bars & Executive Gift Sets — Substrate Metallurgy, Electroplating &amp; Workflow</h2>
 
@@ -144,7 +144,7 @@ relatedSkus: ["MPS-105","MPS-106","MPS-107","MPS-108","MPS-109","MPS-110","MPS-1
         <th>Procurement Stage &amp; Craft Focus</th>
         <th>Standard Schedule / Spec</th>
         <th>Compliance &amp; Hardware Check</th>
-        <th>Cost / Waiver Impact</th>
+        <th>Tooling &amp; Delivery Impact</th>
       </tr>
     </thead>
     <tbody>
@@ -158,7 +158,7 @@ relatedSkus: ["MPS-105","MPS-106","MPS-107","MPS-108","MPS-109","MPS-110","MPS-1
         <td><strong>2. Custom Tooling / Mold</strong></td>
         <td>2–3 Days CNC Die Engraving</td>
         <td>Free 3-Year Vault Storage for Reorders</td>
-        <td>Waived @ 500+ (2D) or 1,000+ (3D) · Est. $65 Die (Waived @ 500+ pcs)</td>
+        <td>2–3 Days CNC Die Engraving · $100 One-Time 2D Stamping Die · 3-Yr Vault ($0 Reorders)</td>
       </tr>
       <tr>
         <td><strong>3. Physical Pre-Prod Sample</strong></td>
@@ -176,7 +176,7 @@ relatedSkus: ["MPS-105","MPS-106","MPS-107","MPS-108","MPS-109","MPS-110","MPS-1
         <td><strong>5. Related Custom Styles</strong></td>
         <td><a href="/products/velvet-presentation-boxes">Custom Velvet Presentation Boxes (Medals, Coins & Cufflinks)</a>, <a href="/products/acrylic-coin-capsules-stands">Clear Acrylic Challenge Coin Capsules & Display Stands</a></td>
         <td>Custom Die-Cut Tray for Coin/Medal/Cufflinks / Crystal Clear Transparent</td>
-        <td>From $0.88 – $0.45/pc</td>
+        <td>From $0.24 – $2.80/pc</td>
       </tr>
     </tbody>
   </table>
@@ -213,6 +213,6 @@ relatedSkus: ["MPS-105","MPS-106","MPS-107","MPS-108","MPS-109","MPS-110","MPS-1
 
 <div class="sourcing-cta-box">
   <h3>Request Your Free 12-Hour Artwork Proof &amp; Factory Quote (Custom Cufflinks, Tie Bars & Executive Gift Sets)</h3>
-  <p>Send your artwork and target quantity to our Zhongshan desk. Compare <a href="/products/custom-hard-enamel-cufflinks">Custom Hard Enamel Brass Cufflinks (Pair)</a>, <a href="/products/3d-die-cast-logo-cufflinks">Custom 3D Die-Cast Sculpted Logo Cufflinks (Pair)</a>, and <a href="/products/laser-engraved-silver-cufflinks">Custom Laser-Engraved Minimalist Silver Cufflinks</a> with mold waivers and DDP estimates.</p>
+  <p>Send your artwork and target quantity to our Zhongshan desk. Compare <a href="/products/custom-hard-enamel-cufflinks">Custom Hard Enamel Brass Cufflinks (Pair)</a>, <a href="/products/3d-die-cast-logo-cufflinks">Custom 3D Die-Cast Sculpted Logo Cufflinks (Pair)</a>, and <a href="/products/laser-engraved-silver-cufflinks">Custom Laser-Engraved Minimalist Silver Cufflinks</a> with itemized one-time die pricing and DDP estimates.</p>
   <a href="/contact" data-rfq-sku="Custom Hard Enamel Brass Cufflinks (Pair), Custom 3D Die-Cast Sculpted Logo Cufflinks (Pair)" data-rfq-qty="500" class="btn btn-primary">Request Wholesale Quote &amp; Proof →</a>
 </div>

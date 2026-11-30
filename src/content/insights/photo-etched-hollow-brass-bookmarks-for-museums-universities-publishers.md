@@ -2,7 +2,7 @@
 title: "Photo-Etched Hollow Brass Bookmarks for Museums, Publishers & Universities: Filigree & Packaging"
 slug: "photo-etched-hollow-brass-bookmarks-for-museums-universities-publishers"
 publishDate: "2026-10-20"
-updatedDate: "2026-11-25"
+updatedDate: "2026-11-30"
 author: "MedalPinSupply Engineering Team"
 category: "Executive, Golf & Souvenirs"
 summary: "Engineer delicate 0.4mm photo-etched solid brass filigree bookmarks with pantone tassels, enamel accents, and 350gsm retail cards at 100 pcs MOQ."
@@ -18,7 +18,7 @@ relatedSkus: ["MPS-129","MPS-130","MPS-131","MPS-004","MPS-139","MPS-149","MPS-1
 
 <p><strong>Direct Answer:</strong> Acid photo-etched 0.4mm solid C26000 brass museum bookmarks preserve ultra-fine hollow filigree bridges (>= 0.35mm width) free of stamping burrs, paired with Pantone silk tassels on 350gsm retail cards.</p>
 
-<p>Wholesale buyers access factory-direct pricing from <strong>$0.62 to $1.65/pc</strong> on custom options like <a href="/products/photo-etched-brass-bookmarks">Custom Photo-Etched Gold Brass Hollow Bookmarks</a>. Every custom production run includes complimentary 12-hour vector proofs.</p>
+<p>Wholesale buyers access factory-direct pricing from <strong>$0.84 to $2.25/pc</strong> on custom options like <a href="/products/photo-etched-brass-bookmarks">Custom Photo-Etched Gold Brass Hollow Bookmarks</a>. Every custom production run includes complimentary 12-hour vector proofs.</p>
 
 <p>At our Zhongshan Xiaolan metalworking foundry, production begins with 1:1 Pantone die-line layouts before steel cutting starts. Pre-production samples ship in 7–10 Days so procurement teams confirm weight and finish luster early.</p>
 
@@ -55,55 +55,55 @@ relatedSkus: ["MPS-129","MPS-130","MPS-131","MPS-004","MPS-139","MPS-149","MPS-1
         <td><a href="/products/photo-etched-brass-bookmarks"><strong>Custom Photo-Etched Gold Brass Hollow Bookmarks</strong></a></td>
         <td>0.4mm Solid C26000 Brass<br/><small>Intricate Chemical Cut-Out Filigree + Silk Tassel</small></td>
         <td>115×35×0.4mm · 12g</td>
-        <td>100 pcs<br/><small>$55 Photo-Etch Film (Waived @ 500+)</small></td>
-        <td>$1.65 / $0.95 / <strong>$0.62</strong></td>
+        <td>100 pcs<br/><small>$90 One-Time 2D Stamping Die</small></td>
+        <td>$2.25 / $1.30 / <strong>$0.84</strong></td>
       </tr>
       <tr>
         <td><a href="/products/enamel-museum-metal-bookmarks"><strong>Custom Soft Enamel Museum & Bookstore Metal Bookmarks</strong></a></td>
         <td>0.8mm Etched Brass / Stainless<br/><small>Etched Filigree + Vibrant Soft Enamel + Card Sleeve</small></td>
         <td>120×38×0.8mm · 16g</td>
-        <td>100 pcs<br/><small>$60 Etch Film (Waived @ 500+)</small></td>
-        <td>$1.85 / $1.12 / <strong>$0.75</strong></td>
+        <td>100 pcs<br/><small>$90 One-Time 2D Stamping Die</small></td>
+        <td>$2.50 / $1.50 / <strong>$1.00</strong></td>
       </tr>
       <tr>
         <td><a href="/products/paperclip-enamel-charm-bookmarks"><strong>Custom Metal Paperclip Bookmarks with Enamel Charm</strong></a></td>
         <td>Brass Clip + Enamel Pin Charm<br/><small>Spring Brass Page Clip + Dangling Enamel Crest Charm</small></td>
         <td>65×22×1.5mm · 14g</td>
-        <td>300 pcs<br/><small>$55 Charm Die (Waived @ 500+ pcs)</small></td>
-        <td>$1.45 / $0.85 / <strong>$0.56</strong></td>
+        <td>300 pcs<br/><small>$90 One-Time 2D Stamping Die</small></td>
+        <td>$1.95 / $1.15 / <strong>$0.76</strong></td>
       </tr>
       <tr>
         <td><a href="/products/photo-etched-brass-enamel-pins"><strong>Custom Photo-Etched Brass Enamel Pins</strong></a></td>
         <td>0.8mm Solid C26000 Brass<br/><small>Acid Photo-Etching + Soft Enamel + Epoxy Option</small></td>
         <td>30×22×0.8mm · 6g</td>
-        <td>300 pcs<br/><small>$55 Film/Etch (Waived @ 500+)</small></td>
-        <td>$1.05 / $0.58 / <strong>$0.38</strong></td>
+        <td>300 pcs<br/><small>$90 One-Time 2D Stamping Die</small></td>
+        <td>$1.40 / $0.78 / <strong>$0.51</strong></td>
       </tr>
       <tr>
         <td><a href="/products/custom-metal-bag-charms"><strong>Custom Luxury Metal Bag Charms & Purse Pendants</strong></a></td>
         <td>Polished Brass / Zinc Alloy<br/><small>Hard Enamel Double-Sided Pendant + Heavy Clasp</small></td>
         <td>45×35×3.0mm · 35g</td>
-        <td>100 pcs<br/><small>$85 Charm Mold</small></td>
-        <td>$1.95 / $1.18 / <strong>$0.82</strong></td>
+        <td>100 pcs<br/><small>$150 One-Time 3D Mold</small></td>
+        <td>$2.65 / $1.60 / <strong>$1.10</strong></td>
       </tr>
       <tr>
         <td><a href="/products/custom-pin-backing-cards"><strong>Custom Printed Retail Backing Cards for Enamel Pins</strong></a></td>
         <td>350gsm–400gsm Art Cardstock<br/><small>CMYK Offset Card Print + Euro-Slot Polybag + Pre-Mount</small></td>
         <td>85×55mm / 100×70mm · 6g</td>
-        <td>300 pcs<br/><small>$35 Die-Cut & Proof Plate (Waived @ 500+)</small></td>
-        <td>$0.35 / $0.18 / <strong>$0.11</strong></td>
+        <td>300 pcs<br/><small>$80 One-Time 2D Setup Die</small></td>
+        <td>$0.55 / $0.28 / <strong>$0.17</strong></td>
       </tr>
     </tbody>
   </table>
 </div>
 
 <div class="exec-callout-box">
-  <strong>Key Procurement Takeaway (Photo-Etched Brass Bookmarks for Museums):</strong> Consolidating colorway variants onto a single steel die—or ordering <strong>500+</strong> 2D brass or <strong>1,000+</strong> 3D zinc units—waives the custom mold fee down to <strong>$0.00/pc</strong>. Fast-setup craft formats like <a href="/products/souvenir-collector-metal-spoons">Custom Souvenir Collector Metal Tea Spoons</a> shorten lead times immediately.
+  <strong>Key Procurement Takeaway:</strong> One-time custom factory tooling costs <strong>$80–$100</strong> for 2D stamping dies and <strong>$150–$200</strong> for 3D sculpted molds—stored free for 3 years so identical repeat reorders pay <strong>$0.00</strong> tooling.
 </div>
 
-<p><strong>How can purchasing teams unlock zero mold cost right away?</strong></p>
+<p><strong>How do one-time custom factory dies reduce repeat reorder costs?</strong></p>
 
-<p>Pairing color-swapped editions on one master die—or crossing 500+ pcs on 2D brass—automatically reduces mold setup to $0.00. Styles like <a href="/products/souvenir-collector-metal-spoons">Custom Souvenir Collector Metal Tea Spoons</a> and <a href="/products/stained-glass-translucent-enamel-pins">Custom Translucent Stained-Glass Enamel Pins</a> also retain free 3-year die storage.</p>
+<p>Paying once for a shared master steel die ($80–$100 2D or $150–$200 3D) allows split plating editions across the same mold and guarantees $0.00 repeat setup fees for 3 years. Styles like <a href="/products/souvenir-collector-metal-spoons">Custom Souvenir Collector Metal Tea Spoons</a> and <a href="/products/stained-glass-translucent-enamel-pins">Custom Translucent Stained-Glass Enamel Pins</a> also retain free 3-year die storage.</p>
 
 <h2 id="metallurgy-plating-workflow-34">3. Photo-Etched Brass Bookmarks for Museums — Substrate Metallurgy, Electroplating &amp; Workflow</h2>
 
@@ -144,7 +144,7 @@ relatedSkus: ["MPS-129","MPS-130","MPS-131","MPS-004","MPS-139","MPS-149","MPS-1
         <th>Procurement Stage &amp; Craft Focus</th>
         <th>Standard Schedule / Spec</th>
         <th>Compliance &amp; Hardware Check</th>
-        <th>Cost / Waiver Impact</th>
+        <th>Tooling &amp; Delivery Impact</th>
       </tr>
     </thead>
     <tbody>
@@ -158,7 +158,7 @@ relatedSkus: ["MPS-129","MPS-130","MPS-131","MPS-004","MPS-139","MPS-149","MPS-1
         <td><strong>2. Custom Tooling / Mold</strong></td>
         <td>2–3 Days CNC Die Engraving</td>
         <td>Free 3-Year Vault Storage for Reorders</td>
-        <td>Waived @ 500+ (2D) or 1,000+ (3D) · Est. $55 Photo-Etch Film (Waived @ 500+)</td>
+        <td>$90 One-Time 2D Stamping Die · 3-Yr Vault ($0 Reorders)</td>
       </tr>
       <tr>
         <td><strong>3. Physical Pre-Prod Sample</strong></td>
@@ -176,7 +176,7 @@ relatedSkus: ["MPS-129","MPS-130","MPS-131","MPS-004","MPS-139","MPS-149","MPS-1
         <td><strong>5. Related Custom Styles</strong></td>
         <td><a href="/products/die-struck-antique-brass-pins">Custom Die-Struck Antique Brass Lapel Pins (No Color)</a>, <a href="/products/offset-printed-photo-lapel-pins">Custom Offset Printed Lapel Pins (Full-Color Photo)</a></td>
         <td>Tie Tack Clutch / Butterfly Clutch / Bright Stainless / Gold Trim Edge</td>
-        <td>From $0.45 – $0.95/pc</td>
+        <td>From $0.46 – $1.60/pc</td>
       </tr>
     </tbody>
   </table>
@@ -213,6 +213,6 @@ relatedSkus: ["MPS-129","MPS-130","MPS-131","MPS-004","MPS-139","MPS-149","MPS-1
 
 <div class="sourcing-cta-box">
   <h3>Request Your Free 12-Hour Artwork Proof &amp; Factory Quote (Photo-Etched Brass Bookmarks for Museums)</h3>
-  <p>Send your artwork and target quantity to our Zhongshan desk. Compare <a href="/products/photo-etched-brass-bookmarks">Custom Photo-Etched Gold Brass Hollow Bookmarks</a>, <a href="/products/enamel-museum-metal-bookmarks">Custom Soft Enamel Museum & Bookstore Metal Bookmarks</a>, and <a href="/products/paperclip-enamel-charm-bookmarks">Custom Metal Paperclip Bookmarks with Enamel Charm</a> with mold waivers and DDP estimates.</p>
+  <p>Send your artwork and target quantity to our Zhongshan desk. Compare <a href="/products/photo-etched-brass-bookmarks">Custom Photo-Etched Gold Brass Hollow Bookmarks</a>, <a href="/products/enamel-museum-metal-bookmarks">Custom Soft Enamel Museum & Bookstore Metal Bookmarks</a>, and <a href="/products/paperclip-enamel-charm-bookmarks">Custom Metal Paperclip Bookmarks with Enamel Charm</a> with itemized one-time die pricing and DDP estimates.</p>
   <a href="/contact" data-rfq-sku="Custom Photo-Etched Gold Brass Hollow Bookmarks, Custom Soft Enamel Museum & Bookstore Metal Bookmarks" data-rfq-qty="500" class="btn btn-primary">Request Wholesale Quote &amp; Proof →</a>
 </div>

@@ -34,12 +34,12 @@ const contactFaqs = [
     answer: 'Every pin, race medal, challenge coin, badge, and keychain is <strong>100% custom-tooled from your own artwork</strong>—we do not sell stock retail items or pre-made templates. Referencing one of our 158 craft specifications (material, stamping/3D casting process, thickness, and attachment hardware) helps us calculate exact MOQ (300 for Pins & Medals, 50–200 for Coins/Keychains) / 500 / 2,000+ EXW and landed DDP shipping quotes on the first reply.'
   },
   {
-    question: 'How do 2D and 3D custom mold & die fee waivers work?',
-    answer: 'Custom 2D stamping dies (<strong>$55–$85</strong>) are waived 100% on single runs of <strong>500+ pins</strong> (or 1,000+ keychains). Custom 3D sculpted molds (<strong>$95–$150</strong>) are waived 100% at <strong>1,000+ medals, coins, or belt buckles</strong>. Paid custom tools are archived free for 3 years for $0 reorders.'
+    question: 'How do direct 2D and 3D custom mold & die fees work on first orders and repeat reorders?',
+    answer: 'Custom 2D stamping dies (<strong>$80–$100</strong>) apply once per design for pins, trolley coins, and cufflinks. Sculpted 3D molds (<strong>$150–$200</strong>) apply once for marathon medals, challenge coins, or belt buckles. Paid custom tools are archived free for 3 years so identical repeat reorders pay $0 tooling.'
   },
   {
     question: 'Can we order reference sample boxes or custom pre-production samples first?',
-    answer: 'Yes. Archived craft finish comparison boxes (for quality inspection only—every bulk order is 100% custom-tooled) ship within 48 hours via DHL/FedEx, while tool-cut pre-production custom prototypes ship in <strong>7 to 10 business days</strong> ($55–$150 tool fee waived once qualifying bulk tiers are placed).'
+    answer: 'Yes. Archived craft finish comparison boxes (for quality inspection only—every bulk order is 100% custom-tooled) ship within 48 hours via DHL/FedEx, while tool-cut pre-production custom prototypes ship in <strong>7 to 10 business days</strong> ($80–$100 2D die or $150–$200 3D mold, archived free 3 years).'
   },
   {
     question: 'What vector artwork formats do you accept for pins, medals, and coins?',
@@ -47,7 +47,7 @@ const contactFaqs = [
   },
   {
     question: 'Can we split Bronze, Silver, and Gold plating finishes across one shared die?',
-    answer: 'Yes. We frequently split 1st/2nd/3rd Place tournament awards or 1/5/10-Year employee milestone colors across one shared master die—counting combined quantity toward your mold waiver threshold.'
+    answer: 'Yes. We frequently split 1st/2nd/3rd Place tournament awards or 1/5/10-Year employee milestone colors across one shared master die—paying only a single one-time tooling fee while archiving the die free for 3 years.'
   },
   {
     question: 'What international shipping options (DDP Air, Ocean, EXW, FOB) do you arrange?',
@@ -55,7 +55,7 @@ const contactFaqs = [
   },
   {
     question: 'What retail packaging options can be included in one consolidated order?',
-    answer: 'Individual OPP polybagging is included free. We also supply custom double-sided <strong>400gsm CMYK backing cards (+$0.12–$0.22/pc)</strong>, <strong>optical acrylic coin capsules (+$0.15–$0.35/pc)</strong>, and <strong>foil-stamped velvet boxes (+$0.85–$1.85/pc)</strong>.'
+    answer: 'Individual OPP polybagging is included free. We also supply custom double-sided <strong>400gsm CMYK backing cards (+$0.17–$0.55/pc)</strong>, <strong>optical acrylic coin capsules (+$0.24–$0.68/pc)</strong>, and <strong>foil-stamped velvet boxes (+$1.35–$2.80/pc)</strong>.'
   },
   {
     question: 'What payment methods and production deposit terms do you support?',
@@ -86,24 +86,24 @@ const contactPageSchema = {
 };
 
 const CONTACT_META_DESC_MAP: Record<string, string> = {
-  en: 'Request a 12h wholesale quote & free 1:1 vector proof across 158 pin, medal, coin & keychain specs ($0.11–$4.20 EXW, MOQ 50–300 pcs, 500+ die waiver).',
-  de: '12h-Großhandelsangebot & kostenloser 1:1-Korrekturabzug für 158 Pin-, Medaillen-, Coin- & Schlüsselanhänger-Specs ($0.11–$4.20 EXW, MOQ 50–300 Stk.).',
-  fr: 'Devis grossiste sous 12h et BAT 1:1 gratuit sur 158 spécifications de pins, médailles, pièces et porte-clés ($0.11–$4.20 EXW, MOQ 50–300 pcs).',
-  nl: 'Ontvang binnen 12u offerte & gratis 1:1 proef voor 158 pin-, medaille-, munt- & sleutelhangerspecs ($0.11–$4.20 EXW, MOQ 50–300 st.).',
-  es: 'Cotización mayorista en 12h y prueba digital 1:1 gratis para 158 estilos de pines, medallas, monedas y llaveros ($0.11–$4.20 EXW, MOQ 50–300 uds.).',
-  it: 'Richiedi preventivo ingrosso in 12h e bozza 1:1 gratis su 158 stili di spille, medaglie, monete e portachiavi ($0.11–$4.20 EXW, MOQ 50–300 pz.).',
-  pt: 'Peça orçamento em 12h e prova 1:1 grátis para 158 especificações de pins, medalhas, moedas e chaveiros ($0.11–$4.20 EXW, MOQ 50–300 un.).',
-  sv: 'Begär fabrikspris inom 12 timmar & gratis 1:1-korrektur för 158 pin-, medalj-, coin- & nyckelringsspecar ($0.11–$4.20 EXW, MOQ 50–300 st).',
-  da: 'Få et fabrikstilbud på 12 timer & gratis 1:1-korrektur på 158 pins-, medalje-, mønt- & nøgleringsspecs ($0.11–$4.20 EXW, MOQ 50–300 stk.).',
-  no: 'Be om fabrikktilbud innen 12 timer & gratis 1:1-korrektur for 158 pins-, medalje-, mynt- & nøkkelringspesifikasjoner ($0.11–$4.20 EXW, MOQ 50–300 stk.).',
-  fi: 'Pyydä tehdastarjous 12h:ssa ja ilmainen 1:1-vedos 158 pinssi-, mitali-, kolikko- & avaimenperätyylille ($0.11–$4.20 EXW, MOQ 50–300 kpl).',
-  pl: 'Uzyskaj wycenę hurtową w 12h i darmowy projekt 1:1 dla 158 stylów pinów, medali, monet i breloków ($0.11–$4.20 EXW, MOQ 50–300 szt.).',
-  cs: 'Vyžádejte si velkoobchodní nabídku do 12h a 1:1 náhled zdarma pro 158 stylů odznaků, medailí, mincí a klíčenek ($0.11–$4.20 EXW, MOQ 50–300 ks).',
-  ru: 'Оптовый расчёт за 12 ч и бесплатный макет 1:1 для 158 форматов значков, медалей, монет и брелоков ($0.11–$4.20 EXW, от 50–300 шт.).',
-  ja: 'カスタムピン・メダル・コイン・キーホルダー全158仕様（工場価格$0.11〜$4.20・MOQ 50〜300個）の12時間以内お見積り＆無料1:1校正データ作成。',
-  ko: '맞춤 핀·메달·코인·키링 158종 전 품목($0.11–$4.20 EXW, MOQ 50~300개, 금형비 면제) 12시간 내 도매 견적 및 무료 1:1 도안 시안 요청.',
-  id: 'Minta penawaran grosir 12 jam & desain 1:1 gratis untuk 158 spesifikasi pin, medali, koin & gantungan kunci ($0.11–$4.20 EXW, MOQ 50–300 pcs).',
-  ar: 'اطلب عرض أسعار خلال 12 ساعة وبروفة مجانية لـ 158 مواصفة من الدبابيس والميداليات والعملات ($0.11–$4.20 EXW، الحد الأدنى 50–300 قطعة).'
+  en: 'Request a 12h wholesale quote & free 1:1 vector proof across 158 pin, medal, coin & keychain specs ($0.17–$6.30 EXW, MOQ 50–300 pcs, 2D/3D tooling).',
+  de: '12h-Großhandelsangebot & kostenloser 1:1-Korrekturabzug für 158 Pin-, Medaillen-, Coin- & Schlüsselanhänger-Specs ($0.17–$6.30 EXW, MOQ 50–300 Stk.).',
+  fr: 'Devis grossiste sous 12h et BAT 1:1 gratuit sur 158 spécifications de pins, médailles, pièces et porte-clés ($0.17–$6.30 EXW, MOQ 50–300 pcs).',
+  nl: 'Ontvang binnen 12u offerte & gratis 1:1 proef voor 158 pin-, medaille-, munt- & sleutelhangerspecs ($0.17–$6.30 EXW, MOQ 50–300 st.).',
+  es: 'Cotización mayorista en 12h y prueba digital 1:1 gratis para 158 estilos de pines, medallas, monedas y llaveros ($0.17–$6.30 EXW, MOQ 50–300 uds.).',
+  it: 'Richiedi preventivo ingrosso in 12h e bozza 1:1 gratis su 158 stili di spille, medaglie, monete e portachiavi ($0.17–$6.30 EXW, MOQ 50–300 pz.).',
+  pt: 'Peça orçamento em 12h e prova 1:1 grátis para 158 especificações de pins, medalhas, moedas e chaveiros ($0.17–$6.30 EXW, MOQ 50–300 un.).',
+  sv: 'Begär fabrikspris inom 12 timmar & gratis 1:1-korrektur för 158 pin-, medalj-, coin- & nyckelringsspecar ($0.17–$6.30 EXW, MOQ 50–300 st).',
+  da: 'Få et fabrikstilbud på 12 timer & gratis 1:1-korrektur på 158 pins-, medalje-, mønt- & nøgleringsspecs ($0.17–$6.30 EXW, MOQ 50–300 stk.).',
+  no: 'Be om fabrikktilbud innen 12 timer & gratis 1:1-korrektur for 158 pins-, medalje-, mynt- & nøkkelringspesifikasjoner ($0.17–$6.30 EXW, MOQ 50–300 stk.).',
+  fi: 'Pyydä tehdastarjous 12h:ssa ja ilmainen 1:1-vedos 158 pinssi-, mitali-, kolikko- & avaimenperätyylille ($0.17–$6.30 EXW, MOQ 50–300 kpl).',
+  pl: 'Uzyskaj wycenę hurtową w 12h i darmowy projekt 1:1 dla 158 stylów pinów, medali, monet i breloków ($0.17–$6.30 EXW, MOQ 50–300 szt.).',
+  cs: 'Vyžádejte si velkoobchodní nabídku do 12h a 1:1 náhled zdarma pro 158 stylů odznaků, medailí, mincí a klíčenek ($0.17–$6.30 EXW, MOQ 50–300 ks).',
+  ru: 'Оптовый расчёт за 12 ч и бесплатный макет 1:1 для 158 форматов значков, медалей, монет и брелоков ($0.17–$6.30 EXW, от 50–300 шт.).',
+  ja: 'カスタムピン・メダル・コイン・キーホルダー全158仕様（工場価格$0.17〜$6.30・MOQ 50〜300個）の12時間以内お見積り＆無料1:1校正データ作成。',
+  ko: '맞춤 핀·메달·코인·키링 158종 전 품목($0.17–$6.30 EXW, MOQ 50~300개, 2D/3D 금형) 12시간 내 도매 견적 및 무료 1:1 도안 시안 요청.',
+  id: 'Minta penawaran grosir 12 jam & desain 1:1 gratis untuk 158 spesifikasi pin, medali, koin & gantungan kunci ($0.17–$6.30 EXW, MOQ 50–300 pcs).',
+  ar: 'اطلب عرض أسعار خلال 12 ساعة وبروفة مجانية لـ 158 مواصفة من الدبابيس والميداليات والعملات ($0.17–$6.30 EXW، الحد الأدنى 50–300 قطعة).'
 };
 ---
 
@@ -246,7 +246,7 @@ const CONTACT_META_DESC_MAP: Record<string, string> = {
                   class="express-preset-trigger prod-pill rfq-preset-btn"
                   data-qty="500 - 1,999 pcs"
                   data-mode="Soft / Hard Enamel Custom Craft"
-                  data-note="Please send the complete Custom Craft Wholesale Price Guide (PDF/Excel) with 300/500/2,000+ tier pricing (Pins & Medals MOQ 300; Coins & Badges 50–100) and mold waiver rules."
+                  data-note="Please send the complete Custom Craft Wholesale Price Guide (PDF/Excel) with 300/500/2,000+ tier pricing (Pins & Medals MOQ 300; Coins & Badges 50–100) and direct 2D/3D tooling rates."
                 >
                   📊 Prefill Price Guide Request
                 </button>
@@ -401,7 +401,7 @@ const CONTACT_META_DESC_MAP: Record<string, string> = {
                 </label>
                 <div class="quick-product-pills" role="group" aria-label="Quick inquiry templates" style="margin-bottom: 0.5rem;">
                   <button type="button" class="prod-pill rfq-preset-btn" data-qty="300 - 499 pcs" data-mode="Standard Production & Electroplating" data-note="Please quote 300 pcs custom Pins or Race Medals (MOQ 300) with DDP shipping and 12h vector proof.">300 {t('unit.pcs')} · Pins &amp; Medals MOQ</button>
-                  <button type="button" class="prod-pill rfq-preset-btn" data-qty="500 - 1,999 pcs" data-mode="Soft / Hard Enamel Custom Craft" data-note="We want to quote 500 pcs of custom Hard/Soft Enamel Pins with waived 2D stamping die ($0 mold fee) and free 12h vector proof.">500 {t('unit.pcs')} · Waived 2D Pin Die</button>
+                  <button type="button" class="prod-pill rfq-preset-btn" data-qty="500 - 1,999 pcs" data-mode="Soft / Hard Enamel Custom Craft" data-note="We want to quote 500 pcs of custom Hard/Soft Enamel Pins with a one-time 2D stamping die ($80–$100, 3-yr storage) and free 12h vector proof.">500 {t('unit.pcs')} · Custom Pin + 2D Die</button>
                   <button type="button" class="prod-pill rfq-preset-btn" data-qty="500 - 1,999 pcs" data-mode="3D Sculpted Zinc Die-Casting" data-note="We want to quote 500–1,000+ pcs of custom 3D Zinc Medals or Challenge Coins with custom plating and ribbons.">500–1,000+ · 3D Medal / Coin</button>
                   <button type="button" class="prod-pill rfq-preset-btn" data-qty="300 - 499 pcs" data-mode="Custom Card, Capsule & Velvet Box" data-note="We need custom retail 400gsm backing cards, acrylic coin capsules, or foil-stamped velvet gift boxes alongside our metal order.">+ Velvet Box / Card</button>
                 </div>

@@ -194,8 +194,8 @@ const SPEC_KEY_MAP: Record<string, Record<SupportedLanguage, string>> = {
     "pl": "Zasady Dotyczące Matryc",
     "cs": "Pravidla pro Raznice",
     "ru": "Политика по штампам",
-    "ja": "金型費用・免除条件",
-    "ko": "금형비 및 면제 기준",
+    "ja": "金型費用・保管ポリシー",
+    "ko": "금형비 및 보관 정책",
     "id": "Kebijakan Biaya Matras",
     "ar": "سياسة القوالب الهندسية"
   },
@@ -2694,7 +2694,7 @@ const INSIGHT_DEFAULT_TITLES: Record<string, string> = {
   "custom-golf-divot-repair-tools-and-magnetic-hat-clip-ball-markers-guide": "Custom Golf Divot Repair Tools & Magnetic Ball Markers: Charity Tournament & Pro-Shop Playbook",
   "custom-marathon-and-5k-10k-finisher-medals-race-director-sourcing-guide": "Custom Marathon & 5K/10K Finisher Medals: Sizing, Thickness, Weight & Lead Time Planning for Race Directors",
   "custom-military-and-law-enforcement-challenge-coins-sizing-edge-guide": "Military & Law Enforcement Challenge Coins: Standard Diameters (1.75\"–2\"), Thickness & 6 Edge Cuts",
-  "custom-mold-tooling-fees-explained-how-to-get-zero-mold-fee-wholesale": "Custom Mold & Tooling Fees Explained: 2D vs. 3D Die Costs, 500+ Bulk Waivers & 3-Year Storage",
+  "custom-mold-tooling-fees-explained-how-to-get-zero-mold-fee-wholesale": "Custom Mold & Tooling Fees Explained: 2D ($80–$100) vs 3D ($150–$200) & 3-Year Storage",
   "custom-retail-backing-cards-velvet-boxes-and-acrylic-display-packaging": "Retail Pin Backing Cards, Velvet Gift Boxes & Acrylic Coin Capsules: Boosting Margin 35%+ at Checkout",
   "cut-out-hollow-design-and-inner-cut-mold-fees-for-medals-and-coins": "Cut-Out Hollow Design Engineering for Race Medals, Challenge Coins & Keychains: Wall Thickness Rules",
   "dual-plated-two-tone-gold-silver-challenge-coins-masking-process": "Dual-Plated Two-Tone Challenge Coins & Badges: How Selective Electroplating Masking Creates Contrast",
@@ -2908,9 +2908,9 @@ const EDITORIAL_TEMPLATES: Record<string, any> = {
     h3Logo: "2. Werkzeugkosten, Entwurf & Verpackung",
     logoBullets: [
   "<strong>12h Gratis-Vektorentwurf:</strong> Vorabansicht mit Ihren Pantone-Farben & Abmessungen kostenlos vor Werkzeugbau.",
-  "<strong>Werkzeugkosten-Erstattung:</strong> 2D-Pin-Prägestempel ($55–$85) ab 500 Stk. kostenfrei, 3D-Druckgussformen ($95–$150) ab 1.000 Stk. kostenfrei.",
+  "<strong>Direkte Werkzeugkosten:</strong> Einmalige 2D-Prägestempel ($80–$100) bzw. 3D-Druckgussformen ($150–$200) direkt ab Werk.",
   "<strong>3 Jahre Gratis-Formlagerung:</strong> Nachbestellungen desselben Motivs innerhalb von 3 Jahren ohne erneute Formkosten.",
-  "<strong>Einzelhandelsverpackung:</strong> Einzel-Polybag kostenlos, 400g Trägerkarten (+$0,12), Acrylkapseln (+$0,32) oder Samtbox (+$0,85)."
+  "<strong>Einzelhandelsverpackung:</strong> Einzel-Polybag kostenlos, 400g Trägerkarten (+$0,17), Acrylkapseln (+$0,24) oder Samtbox (+$1,35)."
 ],
     h3Table: (_s) => `3. Produktions- & Staffelübersicht`,
     thOption: "Ausführung / Option",
@@ -2927,9 +2927,9 @@ const EDITORIAL_TEMPLATES: Record<string, any> = {
     h3Logo: "2. Outillage, BAT Numérique & Conditionnement",
     logoBullets: [
   "<strong>BAT Vectoriel Gratuit en 12h :</strong> Validation des couleurs Pantone et dimensions sans engagement.",
-  "<strong>Exonération de Moule :</strong> Matrices 2D (55–85 $) offertes dès 500 pcs ; moules 3D (95–150 $) offerts dès 1 000 pcs.",
+  "<strong>Outillage Direct Usine :</strong> Matrices 2D (80–100 $) ou moules 3D sculptés (150–200 $) facturés une fois à la création.",
   "<strong>Conservation Gratuite 3 Ans :</strong> Réassorts sans aucun frais d’outillage pendant 36 mois.",
-  "<strong>Options Packaging :</strong> Sachet individuel gratuit, cartes 400g (+0,12 $), capsules (+0,32 $) ou écrins velours (+0,85 $)."
+  "<strong>Options Packaging :</strong> Sachet individuel gratuit, cartes 400g (+0,17 $), capsules (+0,24 $) ou écrins velours (+1,35 $)."
 ],
     h3Table: (_s) => `3. Matrice Tarifaire & Options`,
     thOption: "Mode de Production",
@@ -2946,9 +2946,9 @@ const EDITORIAL_TEMPLATES: Record<string, any> = {
     h3Logo: "2. Matrijskosten, Proef & Verpakking",
     logoBullets: [
   "<strong>Gratis 12u Proefdruk:</strong> Vrijblijvende vectorproef met uw Pantone-kleuren binnen 12 uur.",
-  "<strong>Vrijstelling Matrijskosten:</strong> 2D stempels ($55–$85) vervallen vanaf 500 st.; 3D matrijzen ($95–$150) vanaf 1.000 st.",
+  "<strong>Directe Matrijskosten:</strong> Eenmalige 2D stempels ($80–$100) en 3D matrijzen ($150–$200) direct vanaf onze fabriek.",
   "<strong>3 Jaar Matrijsopslag:</strong> Nabestellingen binnen 3 jaar zonder nieuwe opstartkosten.",
-  "<strong>Verpakkingsopties:</strong> Gratis polybag, 400g backcards (+$0,12), muntcapsules (+$0,32) of fluwelen doosje (+$0,85)."
+  "<strong>Verpakkingsopties:</strong> Gratis polybag, 400g backcards (+$0,17), muntcapsules (+$0,24) of fluwelen doosje (+$1,35)."
 ],
     h3Table: (_s) => `3. Staffeltabel & Opties`,
     thOption: "Productie-optie",
@@ -2965,9 +2965,9 @@ const EDITORIAL_TEMPLATES: Record<string, any> = {
     h3Logo: "2. Política de Troqueles, Pruebas y Empaque",
     logoBullets: [
   "<strong>Prueba Vectorial Gratis en 12h:</strong> Confirmación de colores Pantone y medidas antes de abrir molde.",
-  "<strong>Exención de Molde:</strong> Troqueles 2D ($55–$85) gratis desde 500 uds; moldes 3D ($95–$150) gratis desde 1,000 uds.",
+  "<strong>Tarifa Directa de Molde:</strong> Troqueles 2D ($80–$100) y moldes 3D esculpidos ($150–$200) en un pago único directo de fábrica.",
   "<strong>Custodia Gratuita 3 Años:</strong> Repeticiones exactas sin volver a pagar matricería.",
-  "<strong>Empaque Opcional:</strong> Bolsa individual gratis, tarjetas 400g (+$0.12), cápsulas (+$0.32) o estuches (+$0.85)."
+  "<strong>Empaque Opcional:</strong> Bolsa individual gratis, tarjetas 400g (+$0.17), cápsulas (+$0.24) o estuches (+$1.35)."
 ],
     h3Table: (_s) => `3. Tabla de Precios y Opciones`,
     thOption: "Opción / Volumen",
@@ -2984,9 +2984,9 @@ const EDITORIAL_TEMPLATES: Record<string, any> = {
     h3Logo: "2. Stampi, Bozza Gratuita e Packaging",
     logoBullets: [
   "<strong>Bozza Vettoriale Gratis in 12h:</strong> Verifica grafica Pantone gratuita prima della coniatura.",
-  "<strong>Esenzione Stampo:</strong> Conii 2D ($55–$85) gratuiti da 500 pz; stampi 3D ($95–$150) gratuiti da 1.000 pz.",
+  "<strong>Costi Stampo Diretti:</strong> Conii 2D ($80–$100) e stampi 3D ($150–$200) applicati una sola volta in fabbrica.",
   "<strong>Archivio Stampo 3 Anni:</strong> Ristampe senza nuovi costi di attrezzatura per 36 mesi.",
-  "<strong>Packaging Retail:</strong> Bustina inclusa gratis, cartoncini 400g (+$0,12), capsule (+$0,32) o box velluto (+$0,85)."
+  "<strong>Packaging Retail:</strong> Bustina inclusa gratis, cartoncini 400g (+$0,17), capsule (+$0,24) o box velluto (+$1,35)."
 ],
     h3Table: (_s) => `3. Matrice Prezzi e Varianti`,
     thOption: "Configurazione",
@@ -3003,9 +3003,9 @@ const EDITORIAL_TEMPLATES: Record<string, any> = {
     h3Logo: "2. Política de Moldes, Prova Digital e Embalagem",
     logoBullets: [
   "<strong>Prova Digital Grátis em 12h:</strong> Aprovação Pantone completa antes da abertura do molde.",
-  "<strong>Isenção de Molde:</strong> Cunhos 2D ($55–$85) isentos em 500+ un; moldes 3D ($95–$150) isentos em 1.000+ un.",
+  "<strong>Tarifa Direta de Molde:</strong> Cunhos 2D ($80–$100) e moldes 3D ($150–$200) cobrados uma única vez pela fábrica.",
   "<strong>Guarda Gratuita 3 Anos:</strong> Reproduções futuras sem custo de matriz por 36 meses.",
-  "<strong>Embalagens:</strong> Saquinho individual grátis, cartões 400g (+$0,12), cápsulas (+$0,32) ou estojos (+$0,85)."
+  "<strong>Embalagens:</strong> Saquinho individual grátis, cartões 400g (+$0,17), cápsulas (+$0,24) ou estojos (+$1,35)."
 ],
     h3Table: (_s) => `3. Tabela de Escala e Custos`,
     thOption: "Modalidade",
@@ -3019,12 +3019,12 @@ const EDITORIAL_TEMPLATES: Record<string, any> = {
     p1: (_s, t, m, sz, w) => `広東省中山市小欖鎮の直営工場でオーダー生産する「${t}」は、${m}素材・寸法 ${sz}・重量 ${w} の精密仕様です。`,
     h3Mech: "1. 基材・製造工法・付属留め具仕様",
     pMech: (att, proc, col) => `製法：${proc}。留め具/付属品：${att}。対応メッキ：${col}。米国CPSIA(鉛90ppm未満)・EU REACH準拠。`,
-    h3Logo: "2. 金型免除ルール・無料校正・パッケージオプション",
+    h3Logo: "2. 工場直請求の金型費・無料校正・パッケージ",
     logoBullets: [
   "<strong>12時間無料デザイン校正：</strong> Pantone指定・サイズ図面を無料作成して事前確認いただけます。",
-  "<strong>金型代免除制度：</strong> 2Dピン型($55〜$85)は500個以上、3Dメダル/コイン型($95〜$150)は1,000個以上で自動無料化。",
+  "<strong>金型製作費（初回のみ）：</strong> 2Dプレス型($80〜$100)・3D彫刻金型($150〜$200)を工場直接料金で製作いたします。",
   "<strong>金型3年間無料保管：</strong> 同一デザインの追加リピート発注時は型代$0で再生産可能です。",
-  "<strong>OEMパッケージ：</strong> 個別PP袋($0)、400gオリジナル台紙(+$0.12)、コインカプセル(+$0.32)、ベルベット箱(+$0.85)。"
+  "<strong>OEMパッケージ：</strong> 個別PP袋($0)、400gオリジナル台紙(+$0.17)、コインカプセル(+$0.24)、ベルベット箱(+$1.35)。"
 ],
     h3Table: (_s) => `3. 数量別単価＆カスタムオプション`,
     thOption: "仕様・発注帯",
@@ -3038,12 +3038,12 @@ const EDITORIAL_TEMPLATES: Record<string, any> = {
     p1: (_s, t, m, sz, w) => `중국 중산 샤오란 직영 공장에서 맞춤 제작하는 ${t} 사양은 ${m} 소재, ${sz} 규격, 순중량 ${w}으로 생산됩니다.`,
     h3Mech: "1. 소재, 공법 및 부자재 사양",
     pMech: (att, proc, col) => `제조 공법: ${proc}. 기본 부자재: ${att}. 지원 도금: ${col}. 미국 CPSIA 및 EU REACH 무납 기준 충족.`,
-    h3Logo: "2. 금형비 면제 기준, 무료 시안 및 패키징",
+    h3Logo: "2. 공장 직접 금형비, 무료 시안 및 패키징",
     logoBullets: [
   "<strong>12시간 무료 벡터 시안:</strong> 제작 전 팬톤 컬러와 규격 도면을 무료로 검토하실 수 있습니다.",
-  "<strong>금형비 자동 면제:</strong> 2D 핀 금형($55–$85) 500개 이상, 3D 메달/코인 금형($95–$150) 1,000개 이상 발주 시 무료 면제.",
+  "<strong>공장 직접 금형비:</strong> 2D 프레스 금형($80–$100) 및 3D 입체 금형($150–$200)은 신규 디자인 제작 시 1회 부과됩니다.",
   "<strong>금형 3년 무료 보관:</strong> 동일 디자인 재주문 시 추가 금형 비용 없이 3년간 보관해 드립니다.",
-  "<strong>패키징 옵션:</strong> 기본 폴리백($0), 400g 백킹 카드(+$0.12), 아크릴 캡슐(+$0.32), 벨벳 케이스(+$0.85)."
+  "<strong>패키징 옵션:</strong> 기본 폴리백($0), 400g 백킹 카드(+$0.17), 아크릴 캡슐(+$0.24), 벨벳 케이스(+$1.35)."
 ],
     h3Table: (_s) => `3. 수량별 단가 및 마감 옵션`,
     thOption: "생산 및 수량 구간",
@@ -3060,9 +3060,9 @@ const EDITORIAL_TEMPLATES: Record<string, any> = {
     h3Logo: "2. سياسة القوالب والتصميم المجاني والتغليف",
     logoBullets: [
   "<strong>تصميم مجاني خلال 12 ساعة:</strong> بروفة فيكتور كاملة بألوان بانتون قبل حفر القالب.",
-  "<strong>إعفاء رسوم القالب:</strong> قوالب 2D (55–85$) مجانية عند 500+ قطعة، وقوالب 3D (95–150$) مجانية عند 1,000+ قطعة.",
+  "<strong>رسوم القالب المباشرة:</strong> تبلغ قوالب 2D ($80–$100) وقوالب 3D ($150–$200) دفعة واحدة مباشرة من المصنع.",
   "<strong>حفظ القالب مجاناً 3 سنوات:</strong> إعادة الطلب بدون أي رسوم قالب جديدة.",
-  "<strong>خيارات التغليف:</strong> تغليف فردي مجاني، بطاقات عرض 400 جم (+0.12$)، كبسولات (+0.32$) أو علب مخملية (+0.85$)."
+  "<strong>خيارات التغليف:</strong> تغليف فردي مجاني، بطاقات عرض 400 جم (+0.17$)، كبسولات (+0.24$) أو علب مخملية (+1.35$)."
 ],
     h3Table: (_s) => `3. جدول الكميات والأسعار`,
     thOption: "الخيار / الكمية",
@@ -3076,12 +3076,12 @@ const EDITORIAL_TEMPLATES: Record<string, any> = {
     p1: (_s, t, m, sz, w) => `Manufactured in Zhongshan Xiaolan, ${t} features ${m} construction sized at ${sz} (${w} net weight).`,
     h3Mech: "1. Alloy Substrate, Craft & Hardware",
     pMech: (att, proc, col) => `Production craft: ${proc}. Attachment hardware: ${att}. Electroplating options: ${col}. Meets US CPSIA & EU REACH.`,
-    h3Logo: "2. Die Fee Waivers, 12h Proofs & Packaging",
+    h3Logo: "2. Direct Factory Tooling, 12h Proofs & Packaging",
     logoBullets: [
   "<strong>12-Hour Free Vector Proof:</strong> Pantone color layout and die-line proof included before production.",
-  "<strong>Tooling Fee Waiver:</strong> $55–$85 2D pin dies waived at 500+ pcs; $95–$150 3D molds waived at 1,000+ pcs.",
+  "<strong>Direct Factory Tooling:</strong> One-time 2D dies cost $80–$100 USD; sculpted 3D molds cost $150–$200 USD.",
   "<strong>3-Year Free Mold Storage:</strong> All custom dies archived 3 years for zero-fee reorders.",
-  "<strong>Packaging Upgrades:</strong> Free polybag, 400gsm pin cards (+$0.12), capsules (+$0.32), or velvet boxes (+$0.85)."
+  "<strong>Packaging Upgrades:</strong> Free polybag, 400gsm pin cards (+$0.17), capsules (+$0.24), or velvet boxes (+$1.35)."
 ],
     h3Table: (_s) => `3. Tiered Production Schedule`,
     thOption: "Order Tier / Packaging",
@@ -3190,7 +3190,7 @@ function buildLocalizedEditorialHtml(
           <tbody>
             <tr><td><strong>${tier1Range} ${t('unit.pcs')}</strong></td><td>${p.moq ? p.moq.replace(/\bpcs\b/i, t('unit.pcs')) : `${prodMoq} ${t('unit.pcs')}`}</td><td>${toolingStr}</td><td><strong>$${p.tier100} / ${t('unit.pc')}</strong></td><td>${p.leadTime || '7–12d'}</td></tr>
             <tr><td><strong>500–1,999 ${t('unit.pcs')}</strong></td><td>500 ${t('unit.pcs')}</td><td>${t('geo.metricToolingVal')}</td><td><strong>$${p.tier500} / ${t('unit.pc')}</strong></td><td>${p.leadTime || '7–12d'}</td></tr>
-            <tr><td><strong>2,000+ ${t('unit.pcs')}</strong></td><td>2,000 ${t('unit.pcs')}</td><td>$0.00 (Waived)</td><td><strong>$${p.tier2000} / ${t('unit.pc')}</strong></td><td>${p.leadTime || '10–15d'}</td></tr>
+            <tr><td><strong>2,000+ ${t('unit.pcs')}</strong></td><td>2,000 ${t('unit.pcs')}</td><td>${t('geo.metricToolingVal')}</td><td><strong>$${p.tier2000} / ${t('unit.pc')}</strong></td><td>${p.leadTime || '10–15d'}</td></tr>
           </tbody>
         </table>
       </div>

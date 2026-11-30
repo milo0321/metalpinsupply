@@ -16,13 +16,13 @@ const corporateProducts = corporateSkus
   .filter(Boolean) as typeof allProducts;
 
 const PAGE_TITLES: Record<string, string> = {
-  en: 'Corporate Award Pins, Coins & Cufflinks ($0.24+)',
+  en: 'Corporate Award Pins, Coins & Cufflinks ($0.35+)',
   de: 'Firmen-Anstecknadeln, Münzen & Manschettenknöpfe',
   fr: 'Pins d’Entreprise, Pièces & Boutons de Manchette',
   nl: 'Zakelijke Reversspelden, Munten & Manchetknopen',
-  es: 'Pines Corporativos, Monedas y Gemelos ($0.24+)',
+  es: 'Pines Corporativos, Monedas y Gemelos ($0.35+)',
   it: 'Spille Aziendali, Monete e Gemelli con Logo',
-  pt: 'Pins Corporativos, Moedas e Abotoaduras ($0.24+)',
+  pt: 'Pins Corporativos, Moedas e Abotoaduras ($0.35+)',
   sv: 'Företagspins, Jubileumsmynt & Manschettknappar',
   da: 'Firmapins, Jubilæumsmønter & Manchetknapper',
   no: 'Firmabrosjer, Jubileumsmynter & Mansjettknapper',
@@ -37,24 +37,24 @@ const PAGE_TITLES: Record<string, string> = {
 };
 
 const PAGE_DESCS: Record<string, string> = {
-  en: 'Factory-direct custom years-of-service pins (MOQ 300), anniversary coins & cufflink gift sets ($0.24–$3.65, MOQ 50+ coins/cufflinks, 500+ die waiver).',
-  de: 'Direkt ab Werk: Dienstjubiläums-Pins (MOQ 300), Firmenmünzen & Manschettenknopf-Sets ($0.24–$3.65, ab 50/300 Stk., Werkzeugbefreiung ab 500 Stk.).',
-  fr: 'Pins d’ancienneté (MOQ 300), pièces d’anniversaire & coffrets boutons de manchette ($0.24–$3.65, MOQ 50–300 pcs, moules offerts dès 500/1000, BAT 12h).',
-  nl: 'Direct uit fabriek: jubileumpins (MOQ 300), bedrijfsmunten & manchetknopen ($0.24–$3.65, MOQ 50–300 st., matrijsvrijstelling bij 500+ stuks).',
-  es: 'Pines de antigüedad (MOQ 300), monedas conmemorativas y juegos de gemelos directos de fábrica ($0.24–$3.65, MOQ 50–300 uds., prueba 12h).',
-  it: 'Spille aziendali (MOQ 300), monete anniversario e set gemelli ($0.24–$3.65, MOQ 50–300 pz., esenzione stampo da 500 pz., bozza digitale gratis in 12h).',
-  pt: 'Pins de tempo de casa (MOQ 300), moedas comemorativas e abotoaduras ($0.24–$3.65, MOQ 50–300 un., isenção de molde a partir de 500 un., arte 12h).',
-  sv: 'Företagspins (MOQ 300), minnesmynt & manschettknappset från fabrik ($0.24–$3.65, MOQ 50–300 st, avgiftsbefrielse vid 500+ st, 12h korrektur).',
-  da: 'Firmajubilæumspins (MOQ 300), erindringsmønter & manchetknappesæt ($0.24–$3.65, MOQ 50–300 stk., værktøjsfritagelse ved 500+ stk., 12t korrektur).',
-  no: 'Jubileumspins (MOQ 300), minnemynter & mansjettknappesett fra fabrikk ($0.24–$3.65, MOQ 50–300 stk., verktøyfritak fra 500 stk., 12t korrektur).',
-  fi: 'Yrityksen vuosipäiväpinssit (MOQ 300), juhlakolikot & kalvosinnappisetit ($0.24–$3.65, MOQ 50–300 kpl, maksuton 12h digivedos).',
-  pl: 'Firmowe piny stażowe (MOQ 300), monety jubileuszowe i zestawy spinek ($0.24–$3.65, MOQ 50–300 szt., zwolnienie z matrycy przy 500+ szt.).',
-  cs: 'Firemní výroční odznaky (MOQ 300), pamětní mince a sady manžetových knoflíčků ($0.24–$3.65, MOQ 50–300 ks, odpuštění formy od 500 ks).',
-  ru: 'Корпоративные значки (MOQ 300), памятные монеты и наборы запонок ($0.24–$3.65, от 50–300 шт., отмена штампа от 500 шт., макет за 12 ч).',
-  ja: '永年勤続ピン（MOQ 300個）・創立記念コイン＆特製カフリンクスセット（MOQ 50個〜・$0.24〜$3.65・500個〜金型代免除・12時間校正）。',
-  ko: '근속 기념 핀(MOQ 300개)·창립 기념 주화·커프링크스 선물 세트 ($0.24–$3.65, 50~300개 MOQ, 500개 이상 금형비 면제, 12시간 무료 시안).',
-  id: 'Pin penghargaan masa kerja (MOQ 300), koin perayaan & set manset kotak beludru ($0.24–$3.65, MOQ 50–300 pcs, bebas biaya cetakan 500+ pcs).',
-  ar: 'دبابيس سنوات الخدمة (MOQ 300) وعملات الذكرى السنوية وأطقم أزرار الأكمام مباشرة من المصنع ($0.24–$3.65، الحد الأدنى 50–300 قطعة).'
+  en: 'Factory-direct custom years-of-service pins (MOQ 300), anniversary coins & cufflink gift sets ($0.35–$5.40+, MOQ 50+ coins/cufflinks, 2D/3D tooling).',
+  de: 'Direkt ab Werk: Dienstjubiläums-Pins (MOQ 300), Firmenmünzen & Manschettenknopf-Sets ($0.35–$5.40+, ab 50/300 Stk., 2D/3D-Formen & 12h-Entwurf).',
+  fr: 'Pins d’ancienneté (MOQ 300), pièces d’anniversaire & coffrets boutons de manchette ($0.35–$5.40+, MOQ 50–300 pcs, moules 2D/3D gardés 3 ans, BAT 12h).',
+  nl: 'Direct uit fabriek: jubileumpins (MOQ 300), bedrijfsmunten & manchetknopen ($0.35–$5.40+, MOQ 50–300 st., 2D/3D-matrijs & 3 jaar opslag).',
+  es: 'Pines de antigüedad (MOQ 300), monedas conmemorativas y juegos de gemelos directos de fábrica ($0.35–$5.40+, MOQ 50–300 uds., prueba 12h).',
+  it: 'Spille aziendali (MOQ 300), monete anniversario e set gemelli ($0.35–$5.40+, MOQ 50–300 pz., stampi 2D/3D di fabbrica, bozza digitale gratis in 12h).',
+  pt: 'Pins de tempo de casa (MOQ 300), moedas comemorativas e abotoaduras ($0.35–$5.40+, MOQ 50–300 un., moldes 2D/3D de fábrica, arte 12h).',
+  sv: 'Företagspins (MOQ 300), minnesmynt & manschettknappset från fabrik ($0.35–$5.40+, MOQ 50–300 st, 2D/3D-verktyg, 12h korrektur).',
+  da: 'Firmajubilæumspins (MOQ 300), erindringsmønter & manchetknappesæt ($0.35–$5.40+, MOQ 50–300 stk., 2D/3D-værktøj, 12t korrektur).',
+  no: 'Jubileumspins (MOQ 300), minnemynter & mansjettknappesett fra fabrikk ($0.35–$5.40+, MOQ 50–300 stk., 2D/3D-verktøy, 12t korrektur).',
+  fi: 'Yrityksen vuosipäiväpinssit (MOQ 300), juhlakolikot & kalvosinnappisetit ($0.35–$5.40+, MOQ 50–300 kpl, maksuton 12h digivedos).',
+  pl: 'Firmowe piny stażowe (MOQ 300), monety jubileuszowe i zestawy spinek ($0.35–$5.40+, MOQ 50–300 szt., matryce 2D/3D i projekt 12h).',
+  cs: 'Firemní výroční odznaky (MOQ 300), pamětní mince a sady manžetových knoflíčků ($0.35–$5.40+, MOQ 50–300 ks, 2D/3D formy z výroby).',
+  ru: 'Корпоративные значки (MOQ 300), памятные монеты и наборы запонок ($0.35–$5.40+, от 50–300 шт., 2D/3D-штампы, макет за 12 ч).',
+  ja: '永年勤続ピン（MOQ 300個）・創立記念コイン＆特製カフリンクスセット（MOQ 50個〜・$0.35〜$5.40+・2D/3D金型製作・12時間校正）。',
+  ko: '근속 기념 핀(MOQ 300개)·창립 기념 주화·커프링크스 선물 세트 ($0.35–$5.40+, 50~300개 MOQ, 2D/3D 금형, 12시간 무료 시안).',
+  id: 'Pin penghargaan masa kerja (MOQ 300), koin perayaan & set manset kotak beludru ($0.35–$5.40+, MOQ 50–300 pcs, cetakan 2D/3D pabrik).',
+  ar: 'دبابيس سنوات الخدمة (MOQ 300) وعملات الذكرى السنوية وأطقم أزرار الأكمام مباشرة من المصنع ($0.35–$5.40+، الحد الأدنى 50–300 قطعة).'
 };
 
 const corporateFaqs = [
@@ -64,15 +64,15 @@ const corporateFaqs = [
   },
   {
     question: 'What is the Minimum Order Quantity (MOQ) for corporate award pins and executive gift sets?',
-    answer: 'Custom years-of-service award pins start at 300 pcs MOQ per design (supporting Gold/Silver/Bronze finish splits on one die), while executive cufflink sets, tie bars, and commemorative milestone coins start at 50 pieces per design. Custom 2D dies ($45–$85) waive automatically at 500+ pcs, and steel molds store free for 3 years.'
+    answer: 'Custom years-of-service award pins start at 300 pcs MOQ per design (supporting Gold/Silver/Bronze finish splits on one die), while executive cufflink sets, tie bars, and commemorative milestone coins start at 50 pieces per design. Direct factory 2D dies cost $80–$100 ($150–$200 for 3D coin molds), stored free for 3 years for $0 repeat reorders.'
   },
   {
     question: 'How much do custom corporate award pins, milestone coins, and cufflink box sets cost?',
-    answer: 'Conferences & mass onboarding button badges/soft enamel pins run $0.14–$0.75/pc; Years-of-Service Hard Enamel cloisonne lapel pins run $0.42–$1.25/pc; 40mm Mint Brass Anniversary Coins run $1.35–$3.10/pc; and Suede/Leatherette Executive Cufflink & Tie Bar Gift Sets run $2.25–$3.65/set at volume.'
+    answer: 'Conferences & mass onboarding button badges/soft enamel pins run $0.19–$1.55/pc; Years-of-Service Hard Enamel cloisonne lapel pins run $0.78–$1.95/pc; 40mm Mint Brass Anniversary Coins run $1.70–$5.60/pc; and Velvet/Leatherette Executive Cufflink & Tie Bar Gift Sets run $5.40–$10.05/set.'
   },
   {
     question: 'Can we plate 1-year, 5-year, 10-year, and 25-year milestone pins in Bronze, Silver, and Gold using the same mold?',
-    answer: 'Yes! You pay only once for the master stamping die (waived at 500+ combined pcs) and can split plating finishes—such as Antique Bronze (1 Year), Shiny Nickel (5 Years), Real Gold Plating (10 Years), and Synthetic Gemstone Inset Gold (20+ Years)—across the same base badge.'
+    answer: 'Yes! You pay only a single one-time stamping die fee ($90 USD for 2D pins) and can split plating finishes—such as Antique Bronze (1 Year), Shiny Nickel (5 Years), Real Gold Plating (10 Years), and Synthetic Gemstone Inset Gold (20+ Years)—across the same base badge.'
   },
   {
     question: 'Can we engrave individual employee names or milestone dates onto anniversary coins and tie bars?',
@@ -88,7 +88,7 @@ const corporateFaqs = [
   },
   {
     question: 'What corporate gift packaging upgrades are available for boardroom handouts?',
-    answer: 'Pair any pin or coin with custom CMYK 400gsm Backing Cards (+$0.12–$0.22/pc), optical Acrylic Coin Capsules (+$0.15–$0.35/pc), or hinged Flocked Velvet / Leatherette Foil-Stamped Gift Boxes (+$0.85–$1.85/pc).'
+    answer: 'Pair any pin or coin with custom CMYK 400gsm Backing Cards (+$0.17–$0.55/pc), optical Acrylic Coin Capsules (+$0.24–$0.68/pc), or hinged Flocked Velvet / Leatherette Foil-Stamped Gift Boxes (+$1.35–$2.80/pc).'
   },
   {
     question: 'Are your electroplated finishes CPSIA, REACH, and California Prop 65 compliant for corporate programs?',
@@ -115,7 +115,7 @@ const corpServiceSchema = {
   '@type': 'Service',
   name: 'Corporate Years-of-Service Pins, Milestone Coins & Executive Cufflink Gift Sets',
   provider: { '@type': 'Organization', name: 'MedalPinSupply.com', url: 'https://medalpinsupply.com' },
-  description: 'Factory-direct custom hard enamel service pins (MOQ 300), mint brass milestone coins & velvet-boxed cufflink gift sets (MOQ 50). 500+ die waivers & 12h free proof.'
+  description: 'Factory-direct custom hard enamel service pins (MOQ 300), mint brass milestone coins & velvet-boxed cufflink gift sets (MOQ 50). 2D/3D tooling & 12h free proof.'
 };
 ---
 
@@ -150,19 +150,19 @@ const corpServiceSchema = {
         <div class="hero-glass-grid">
           <div class="glass-kpi-card">
             <span class="glass-kpi-label">Promo Pins &amp; Badges</span>
-            <strong class="glass-kpi-val">$0.14 – $0.75</strong>
+            <strong class="glass-kpi-val">$0.19 – $1.55</strong>
           </div>
           <div class="glass-kpi-card">
             <span class="glass-kpi-label">Hard Enamel Pins</span>
-            <strong class="glass-kpi-val">$0.42 – $1.25</strong>
+            <strong class="glass-kpi-val">$0.78 – $1.95</strong>
           </div>
           <div class="glass-kpi-card">
             <span class="glass-kpi-label">Digital Proof</span>
             <strong class="glass-kpi-val">Free in 12h</strong>
           </div>
           <div class="glass-kpi-card">
-            <span class="glass-kpi-label">2D Die Waiver</span>
-            <strong class="glass-kpi-val">@ 500+ {t('unit.pcs')}</strong>
+            <span class="glass-kpi-label">2D / 3D Tooling</span>
+            <strong class="glass-kpi-val">$80–$100 · $150+</strong>
           </div>
         </div>
 
@@ -202,7 +202,7 @@ const corpServiceSchema = {
   <div class="container">
     <GeoDirectAnswer
       title="Direct Answer: Factory-Direct Corporate Award Pins, Milestone Coins & Menswear Gift Sets"
-      answer="MedalPinSupply manufactures custom corporate award pins (MOQ 300 pcs/design), anniversary challenge coins, and velvet-boxed cufflink sets (MOQ 50 pcs/design) directly in Zhongshan Xiaolan: Conference Handout Badges ($0.14–$0.75/pc), Years-of-Service Cloisonne Hard Enamel Pins ($0.42–$1.25/pc, split bronze/silver/gold plating on one shared mold), 40mm Anniversary Coins ($1.35–$3.10/pc), and Leatherette Cufflink & Tie Bar Sets ($2.25–$3.65/set). Every order includes a free 12-hour vector artwork proof and automatic 2D die waivers at 500+ pcs."
+      answer="MedalPinSupply manufactures custom corporate award pins (MOQ 300 pcs/design), anniversary challenge coins, and velvet-boxed cufflink sets (MOQ 50 pcs/design) directly in Zhongshan Xiaolan: Conference Handout Badges ($0.19–$1.55/pc), Years-of-Service Cloisonne Hard Enamel Pins ($0.78–$1.95/pc, split bronze/silver/gold plating on one shared mold), 40mm Anniversary Coins ($1.70–$5.60/pc), and Leatherette Cufflink & Tie Bar Sets ($5.40–$10.05/set). Every order includes a free 12-hour vector proof and direct factory tooling (2D $80–$100; 3D $150–$200) stored free for 3 years."
     />
 
     <form class="inline-quick-sheet-form" data-inline-sku="Corporate Award Pins (MOQ 300), Milestone Coins & Cufflink Sets (MOQ 50+)" novalidate>
@@ -243,20 +243,20 @@ const corpServiceSchema = {
           <tbody>
             <tr>
               <td><strong>Trade Shows, Recruiters &amp; Mass Events</strong></td>
-              <td>$0.14 – $0.75 / pc</td>
-              <td>Tinplate Button Badges ($0.14+), Black-Nickel Pins ($0.49+), Stainless Steel Bottle Openers ($0.76+)</td>
-              <td>Soft Enamel or CMYK Offset + Custom 400gsm Backing Card (+$0.12/pc)</td>
+              <td>$0.19 – $1.55 / pc</td>
+              <td>Tinplate Button Badges ($0.19+), Black-Nickel Pins ($0.66+), Stainless Steel Bottle Openers ($1.05+)</td>
+              <td>Soft Enamel or CMYK Offset + Custom 400gsm Backing Card (+$0.17/pc)</td>
             </tr>
             <tr>
               <td><strong>Years-of-Service Milestones (1 / 5 / 10 / 20 Yr)</strong></td>
-              <td>$0.42 – $1.62 / pc</td>
-              <td>Cloisonne Hard Enamel Pins ($0.58+), 3D Sculpted Zinc Pins, Antique Bronze Commemorative Coins ($1.18+)</td>
-              <td>One Shared Stamping Die + Split Bronze/Silver/Gold Plating + Magnetic Clasp</td>
+              <td>$0.78 – $2.05 / pc</td>
+              <td>Cloisonne Hard Enamel Pins ($0.78+), 3D Sculpted Zinc Pins, Antique Bronze Commemorative Coins ($1.70+)</td>
+              <td>One Shared Stamping Die ($90 2D) + Split Bronze/Silver/Gold Plating + Magnetic Clasp</td>
             </tr>
             <tr>
               <td><strong>Executive VIP, Board &amp; Founders Sets</strong></td>
-              <td>$1.88 – $3.65 / set</td>
-              <td>24K Proof Collector Coins ($2.35+), 3D Logo Cufflinks ($1.88+), Brass Tie Bar + Leatherette Gift Case</td>
+              <td>$2.60 – $10.05 / set</td>
+              <td>24K Proof Collector Coins ($3.65+), 3D Logo Cufflinks ($2.60+), Brass Tie Bar + Velvet Gift Set ($5.40+)</td>
               <td>Sequential Laser Numbering + Optical Coin Capsule + Hinged Velvet Box</td>
             </tr>
           </tbody>

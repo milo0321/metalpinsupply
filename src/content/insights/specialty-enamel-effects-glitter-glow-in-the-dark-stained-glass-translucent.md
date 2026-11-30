@@ -2,7 +2,7 @@
 title: "Specialty Enamel Pigments: Glitter, Glow-in-the-Dark & Translucent Stained-Glass Pin Engineering"
 slug: "specialty-enamel-effects-glitter-glow-in-the-dark-stained-glass-translucent"
 publishDate: "2026-10-20"
-updatedDate: "2026-11-25"
+updatedDate: "2026-11-30"
 author: "MedalPinSupply Engineering Team"
 category: "Materials & Manufacturing"
 summary: "How to design high-margin specialty enamel pins and night-run medals using metallic glitter, phosphorescent glow powder, and translucent resin."
@@ -18,7 +18,7 @@ relatedSkus: ["MPS-010","MPS-011","MPS-015","MPS-155","MPS-158","MPS-031","MPS-0
 
 <p><strong>Direct Answer:</strong> Specialty collector pins and night-run medals (300 pcs MOQ) plus tourist fridge magnets (100 pcs MOQ) combine translucent stained-glass resin windows, metallic micro-glitter, and strontium aluminate night-glow pigments.</p>
 
-<p>Wholesale buyers access factory-direct pricing from <strong>$0.52 to $1.35/pc</strong> on custom options like <a href="/products/custom-glitter-enamel-pins">Custom Glitter Enamel Lapel Pins</a>. Every custom production run includes complimentary 12-hour vector proofs.</p>
+<p>Wholesale buyers access factory-direct pricing from <strong>$0.70 to $1.80/pc</strong> on custom options like <a href="/products/custom-glitter-enamel-pins">Custom Glitter Enamel Lapel Pins</a>. Every custom production run includes complimentary 12-hour vector proofs.</p>
 
 <p>At our Zhongshan Xiaolan metalworking foundry, production begins with 1:1 Pantone die-line layouts before steel cutting starts. Pre-production samples ship in 7–10 Days so procurement teams confirm weight and finish luster early.</p>
 
@@ -26,7 +26,7 @@ relatedSkus: ["MPS-010","MPS-011","MPS-015","MPS-155","MPS-158","MPS-031","MPS-0
 
 <p><strong>Here is what separates reliable custom tooling from cheap shortcuts:</strong></p>
 
-<p>Pin, medal, and coin unit economics depend on relief depth, die waiver volume breaks, and rear clasp or attachment geometry.</p>
+<p>Pin, medal, and coin unit economics depend on relief depth, 2D ($80–$100) vs 3D ($150–$200) factory tooling amortization, and rear clasp or attachment geometry.</p>
 
 <p>Below, we benchmark factory specifications across <a href="/products/glow-in-the-dark-enamel-pins">Custom Glow-in-the-Dark Enamel Pins</a>, <a href="/products/stained-glass-translucent-enamel-pins">Custom Translucent Stained-Glass Enamel Pins</a>, and <a href="/products/stained-glass-cutout-metal-fridge-magnets">Custom Stained-Glass Translucent Cut-Out Fridge Magnets</a>.</p>
 
@@ -55,55 +55,55 @@ relatedSkus: ["MPS-010","MPS-011","MPS-015","MPS-155","MPS-158","MPS-031","MPS-0
         <td><a href="/products/custom-glitter-enamel-pins"><strong>Custom Glitter Enamel Lapel Pins</strong></a></td>
         <td>Die-Struck Iron / Zinc Alloy<br/><small>Recessed Soft Enamel Infused with Metallic Glitter</small></td>
         <td>35×35×1.6mm · 13g</td>
-        <td>300 pcs<br/><small>$65 Die (Waived @ 500+ pcs)</small></td>
-        <td>$1.35 / $0.78 / <strong>$0.52</strong></td>
+        <td>300 pcs<br/><small>$90 One-Time 2D Stamping Die</small></td>
+        <td>$1.80 / $1.05 / <strong>$0.70</strong></td>
       </tr>
       <tr>
         <td><a href="/products/glow-in-the-dark-enamel-pins"><strong>Custom Glow-in-the-Dark Enamel Pins</strong></a></td>
         <td>Die-Struck Iron / Zinc Alloy<br/><small>Phosphorescent Luminous Enamel Pigment Fill</small></td>
         <td>35×32×1.6mm · 12g</td>
-        <td>300 pcs<br/><small>$65 Die (Waived @ 500+ pcs)</small></td>
-        <td>$1.40 / $0.82 / <strong>$0.55</strong></td>
+        <td>300 pcs<br/><small>$90 One-Time 2D Stamping Die</small></td>
+        <td>$1.90 / $1.10 / <strong>$0.74</strong></td>
       </tr>
       <tr>
         <td><a href="/products/stained-glass-translucent-enamel-pins"><strong>Custom Translucent Stained-Glass Enamel Pins</strong></a></td>
         <td>Cut-Out Brass / Zinc Alloy<br/><small>Open-Back Window Cut-Out + Translucent Resin</small></td>
         <td>38×32×2.0mm · 14g</td>
-        <td>300 pcs<br/><small>$85 Cut-Out Die (Waived @ 500+)</small></td>
-        <td>$1.65 / $0.98 / <strong>$0.68</strong></td>
+        <td>300 pcs<br/><small>$100 One-Time 2D Stamping Die</small></td>
+        <td>$2.25 / $1.30 / <strong>$0.92</strong></td>
       </tr>
       <tr>
         <td><a href="/products/stained-glass-cutout-metal-fridge-magnets"><strong>Custom Stained-Glass Translucent Cut-Out Fridge Magnets</strong></a></td>
         <td>Cut-Out Zinc Alloy + Resin<br/><small>Pierced Open-Window Cut-Outs + Translucent Stained-Glass Enamel</small></td>
         <td>65×50×3.0mm · 48g</td>
-        <td>100 pcs<br/><small>$115 Cut-Out Mold (Waived @ 1,000+)</small></td>
-        <td>$2.35 / $1.48 / <strong>$1.02</strong></td>
+        <td>100 pcs<br/><small>$165 One-Time 3D Mold</small></td>
+        <td>$3.25 / $2.05 / <strong>$1.40</strong></td>
       </tr>
       <tr>
         <td><a href="/products/glow-glitter-specialty-metal-fridge-magnets"><strong>Custom Glow-in-the-Dark & Glitter Metal Fridge Magnets</strong></a></td>
         <td>Die-Cast Zinc Alloy + Luminous Fill<br/><small>Phosphorescent Afterglow & Metallic Glitter Enamel Fill</small></td>
         <td>60×48×2.8mm · 44g</td>
-        <td>100 pcs<br/><small>$95 Custom Mold (Waived @ 1,000+ pcs)</small></td>
-        <td>$1.90 / $1.15 / <strong>$0.78</strong></td>
+        <td>100 pcs<br/><small>$150 One-Time 3D Mold</small></td>
+        <td>$2.60 / $1.60 / <strong>$1.10</strong></td>
       </tr>
       <tr>
         <td><a href="/products/stained-glass-enamel-medals"><strong>Custom Translucent Stained-Glass Enamel Medals</strong></a></td>
         <td>Cut-Out Zinc Alloy + Resin<br/><small>Open-Back Translucent Stained-Glass Enamel Fill</small></td>
         <td>Ø76×3.8mm (3.0") · 98g</td>
-        <td>300 pcs<br/><small>$120 Cut-Out Mold (Waived @ 1k)</small></td>
-        <td>$3.10 / $2.05 / <strong>$1.48</strong></td>
+        <td>300 pcs<br/><small>$165 One-Time 3D Mold</small></td>
+        <td>$4.35 / $2.85 / <strong>$2.05</strong></td>
       </tr>
     </tbody>
   </table>
 </div>
 
 <div class="exec-callout-box">
-  <strong>Key Procurement Takeaway (Glitter, Glow & Stained-Glass Enamel Pin):</strong> Consolidating colorway variants onto a single steel die—or ordering <strong>500+</strong> 2D brass or <strong>1,000+</strong> 3D zinc units—waives the custom mold fee down to <strong>$0.00/pc</strong>. Fast-setup craft formats like <a href="/products/glow-in-the-dark-night-run-medals">Custom Glow-in-the-Dark Night Run Medals</a> shorten lead times immediately.
+  <strong>Key Procurement Takeaway:</strong> One-time custom factory tooling costs <strong>$80–$100</strong> for 2D stamping dies and <strong>$150–$200</strong> for 3D sculpted molds—stored free for 3 years so identical repeat reorders pay <strong>$0.00</strong> tooling.
 </div>
 
-<p><strong>How can purchasing teams unlock zero mold cost right away?</strong></p>
+<p><strong>How do one-time custom factory dies reduce repeat reorder costs?</strong></p>
 
-<p>Pairing color-swapped editions on one master die—or crossing 500+ pcs on 2D brass—automatically reduces mold setup to $0.00. Styles like <a href="/products/glow-in-the-dark-night-run-medals">Custom Glow-in-the-Dark Night Run Medals</a> and <a href="/products/translucent-glow-challenge-coins">Custom Glow-in-the-Dark & Translucent Enamel Coins</a> also retain free 3-year die storage.</p>
+<p>Paying once for a shared master steel die ($80–$100 2D or $150–$200 3D) allows split plating editions across the same mold and guarantees $0.00 repeat setup fees for 3 years. Styles like <a href="/products/glow-in-the-dark-night-run-medals">Custom Glow-in-the-Dark Night Run Medals</a> and <a href="/products/translucent-glow-challenge-coins">Custom Glow-in-the-Dark & Translucent Enamel Coins</a> also retain free 3-year die storage.</p>
 
 <h2 id="metallurgy-plating-workflow-8">3. Glitter, Glow & Stained-Glass Enamel Pin — Substrate Metallurgy, Electroplating &amp; Workflow</h2>
 
@@ -144,7 +144,7 @@ relatedSkus: ["MPS-010","MPS-011","MPS-015","MPS-155","MPS-158","MPS-031","MPS-0
         <th>Procurement Stage &amp; Craft Focus</th>
         <th>Standard Schedule / Spec</th>
         <th>Compliance &amp; Hardware Check</th>
-        <th>Cost / Waiver Impact</th>
+        <th>Tooling &amp; Delivery Impact</th>
       </tr>
     </thead>
     <tbody>
@@ -158,7 +158,7 @@ relatedSkus: ["MPS-010","MPS-011","MPS-015","MPS-155","MPS-158","MPS-031","MPS-0
         <td><strong>2. Custom Tooling / Mold</strong></td>
         <td>2–3 Days CNC Die Engraving</td>
         <td>Free 3-Year Vault Storage for Reorders</td>
-        <td>Waived @ 500+ (2D) or 1,000+ (3D) · Est. $65 Die (Waived @ 500+ pcs)</td>
+        <td>$90 One-Time 2D Stamping Die · 3-Yr Vault ($0 Reorders)</td>
       </tr>
       <tr>
         <td><strong>3. Physical Pre-Prod Sample</strong></td>
@@ -176,7 +176,7 @@ relatedSkus: ["MPS-010","MPS-011","MPS-015","MPS-155","MPS-158","MPS-031","MPS-0
         <td><strong>5. Related Custom Styles</strong></td>
         <td><a href="/products/3d-pewter-lapel-pins">Custom 3D Spin-Cast Pewter Lapel Pins</a>, <a href="/products/magnetic-fridge-bottle-openers">Custom Magnetic Fridge-Back Metal Bottle Openers</a></td>
         <td>Dual Clutch Pins / Safety Catch / Antique Silver / Copper / Matte Black</td>
-        <td>From $0.72 – $2.65/pc</td>
+        <td>From $1.65 – $3.00/pc</td>
       </tr>
     </tbody>
   </table>
@@ -213,6 +213,6 @@ relatedSkus: ["MPS-010","MPS-011","MPS-015","MPS-155","MPS-158","MPS-031","MPS-0
 
 <div class="sourcing-cta-box">
   <h3>Request Your Free 12-Hour Artwork Proof &amp; Factory Quote (Glitter, Glow & Stained-Glass Enamel Pin)</h3>
-  <p>Send your artwork and target quantity to our Zhongshan desk. Compare <a href="/products/custom-glitter-enamel-pins">Custom Glitter Enamel Lapel Pins</a>, <a href="/products/glow-in-the-dark-enamel-pins">Custom Glow-in-the-Dark Enamel Pins</a>, and <a href="/products/stained-glass-translucent-enamel-pins">Custom Translucent Stained-Glass Enamel Pins</a> with mold waivers and DDP estimates.</p>
+  <p>Send your artwork and target quantity to our Zhongshan desk. Compare <a href="/products/custom-glitter-enamel-pins">Custom Glitter Enamel Lapel Pins</a>, <a href="/products/glow-in-the-dark-enamel-pins">Custom Glow-in-the-Dark Enamel Pins</a>, and <a href="/products/stained-glass-translucent-enamel-pins">Custom Translucent Stained-Glass Enamel Pins</a> with itemized one-time die pricing and DDP estimates.</p>
   <a href="/contact" data-rfq-sku="Custom Glitter Enamel Lapel Pins, Custom Glow-in-the-Dark Enamel Pins" data-rfq-qty="500" class="btn btn-primary">Request Wholesale Quote &amp; Proof →</a>
 </div>

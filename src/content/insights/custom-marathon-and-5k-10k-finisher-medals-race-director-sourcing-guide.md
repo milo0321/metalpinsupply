@@ -2,7 +2,7 @@
 title: "Custom Marathon & 5K/10K Finisher Medals: Sizing, Thickness, Weight & Lead Time Planning for Race Directors"
 slug: "custom-marathon-and-5k-10k-finisher-medals-race-director-sourcing-guide"
 publishDate: "2026-10-20"
-updatedDate: "2026-11-28"
+updatedDate: "2026-11-30"
 author: "MedalPinSupply Engineering Team"
 category: "Medals & Sports Events"
 summary: "Complete race director sourcing blueprint for custom 2.5 to 4.5-inch marathon finisher medals, weight specs (54g–178g), and race-day scheduling."
@@ -16,9 +16,9 @@ relatedSkus: ["MPS-025","MPS-026","MPS-028","MPS-033","MPS-034","MPS-037","MPS-0
 
 <h2 id="engineering-overview-11">1. Engineering Overview: Marathon & 5K Finisher Medals Sourcing</h2>
 
-<p><strong>Direct Answer:</strong> Race directors engineer tiered events using 2.5-inch 5K medals (54g) through 4.5-inch triathlon finishers (178g), sharing unified Gold, Silver, and Bronze 3D molds to cross the 1,000-pc mold fee waiver threshold.</p>
+<p><strong>Direct Answer:</strong> Race directors engineer tiered events using 2.5-inch 5K medals (54g) through 4.5-inch triathlon finishers (178g), sharing unified Gold, Silver, and Bronze 3D molds to spread one master 3D mold fee ($150–$200) across the entire event run.</p>
 
-<p>Wholesale buyers access factory-direct pricing from <strong>$1.35 to $2.85/pc</strong> on custom options like <a href="/products/custom-3d-marathon-finisher-medals">Custom 3D Die-Cast Marathon Finisher Medals</a>. Every custom production run includes complimentary 12-hour vector proofs.</p>
+<p>Wholesale buyers access factory-direct pricing from <strong>$1.90 to $4.00/pc</strong> on custom options like <a href="/products/custom-3d-marathon-finisher-medals">Custom 3D Die-Cast Marathon Finisher Medals</a>. Every custom production run includes complimentary 12-hour vector proofs.</p>
 
 <p>At our Zhongshan Xiaolan metalworking foundry, production begins with 1:1 Pantone die-line layouts before steel cutting starts. Pre-production samples ship in 7–10 Days so procurement teams confirm weight and finish luster early.</p>
 
@@ -55,55 +55,55 @@ relatedSkus: ["MPS-025","MPS-026","MPS-028","MPS-033","MPS-034","MPS-037","MPS-0
         <td><a href="/products/custom-3d-marathon-finisher-medals"><strong>Custom 3D Die-Cast Marathon Finisher Medals</strong></a></td>
         <td>Heavy Zamak #3 Zinc Alloy<br/><small>Deep 3D Sculpted CNC Relief + Soft Enamel</small></td>
         <td>Ø85×4.0mm (3.35") · 125g</td>
-        <td>300 pcs<br/><small>$120 3D Mold (Waived @ 1,000+)</small></td>
-        <td>$2.85 / $1.85 / <strong>$1.35</strong></td>
+        <td>300 pcs<br/><small>$150 One-Time 3D Mold</small></td>
+        <td>$4.00 / $2.60 / <strong>$1.90</strong></td>
       </tr>
       <tr>
         <td><a href="/products/custom-5k-10k-running-medals"><strong>Custom Soft Enamel 5K & 10K Running Medals</strong></a></td>
         <td>Zamak #3 Zinc Alloy<br/><small>2D Multi-Level Die-Casting + Pantone Soft Enamel</small></td>
         <td>Ø70×3.2mm (2.75") · 82g</td>
-        <td>300 pcs<br/><small>$95 Mold (Waived @ 1,000+ pcs)</small></td>
-        <td>$2.25 / $1.45 / <strong>$1.05</strong></td>
+        <td>300 pcs<br/><small>$150 One-Time 3D Mold</small></td>
+        <td>$3.15 / $2.05 / <strong>$1.45</strong></td>
       </tr>
       <tr>
         <td><a href="/products/cut-out-hollow-sports-medals"><strong>Custom Cut-Out Hollow Zinc Alloy Sports Medals</strong></a></td>
         <td>Die-Cast Zamak #3 Zinc Alloy<br/><small>Multi-Window Hollow Cut-Outs + 3D Relief</small></td>
         <td>Ø76×3.8mm (3.0") · 96g</td>
-        <td>300 pcs<br/><small>$120 Cut-Out Mold (Waived @ 1k)</small></td>
-        <td>$2.65 / $1.72 / <strong>$1.25</strong></td>
+        <td>300 pcs<br/><small>$165 One-Time 3D Mold</small></td>
+        <td>$3.70 / $2.40 / <strong>$1.75</strong></td>
       </tr>
       <tr>
         <td><a href="/products/custom-triathlon-cycling-medals"><strong>Custom Triathlon & Cycling Heavyweight Medals</strong></a></td>
         <td>Extra-Heavy Zinc Alloy<br/><small>Oversized 3.5"–4.5" 5mm Deep 3D Relief + Cut-Out</small></td>
         <td>Ø100×5.0mm (4.0") · 178g</td>
-        <td>300 pcs<br/><small>$145 Heavy Mold (Waived @ 1,000+)</small></td>
-        <td>$3.50 / $2.35 / <strong>$1.75</strong></td>
+        <td>300 pcs<br/><small>$200 One-Time Heavy 3D Mold</small></td>
+        <td>$5.60 / $3.75 / <strong>$2.80</strong></td>
       </tr>
       <tr>
         <td><a href="/products/gold-silver-bronze-award-medals"><strong>Custom Gold Silver Bronze Antique Award Medals</strong></a></td>
         <td>Die-Cast Zinc Alloy<br/><small>Shared Mold 1st/2nd/3rd Place Plating Split</small></td>
         <td>Ø65×3.0mm (2.5") · 68g</td>
-        <td>300 pcs<br/><small>$95 Shared Mold (3 Finishes Included)</small></td>
-        <td>$2.15 / $1.38 / <strong>$0.98</strong></td>
+        <td>300 pcs<br/><small>$150 One-Time 3D Mold</small></td>
+        <td>$3.00 / $1.95 / <strong>$1.35</strong></td>
       </tr>
       <tr>
         <td><a href="/products/youth-sports-tournament-medals"><strong>Custom Youth Soccer, Baseball & Basketball Medals</strong></a></td>
         <td>Die-Cast Zinc Alloy<br/><small>High-Volume 2"–2.5" Tournament Soft Enamel</small></td>
         <td>Ø55×2.8mm (2.2") · 54g</td>
-        <td>300 pcs<br/><small>$85 Mold (Waived @ 500+ pcs)</small></td>
-        <td>$1.85 / $1.15 / <strong>$0.82</strong></td>
+        <td>300 pcs<br/><small>$150 One-Time 3D Mold</small></td>
+        <td>$2.60 / $1.60 / <strong>$1.15</strong></td>
       </tr>
     </tbody>
   </table>
 </div>
 
 <div class="exec-callout-box">
-  <strong>Key Procurement Takeaway (Marathon & 5K Finisher Medals Sourcing):</strong> Consolidating colorway variants onto a single steel die—or ordering <strong>500+</strong> 2D brass or <strong>1,000+</strong> 3D zinc units—waives the custom mold fee down to <strong>$0.00/pc</strong>. Fast-setup craft formats like <a href="/products/virtual-race-mail-ready-medals">Custom Virtual Race Mail-Ready Medals</a> shorten lead times immediately.
+  <strong>Key Procurement Takeaway:</strong> One-time custom factory tooling costs <strong>$80–$100</strong> for 2D stamping dies and <strong>$150–$200</strong> for 3D sculpted molds—stored free for 3 years so identical repeat reorders pay <strong>$0.00</strong> tooling.
 </div>
 
-<p><strong>How can purchasing teams unlock zero mold cost right away?</strong></p>
+<p><strong>How do one-time custom factory dies reduce repeat reorder costs?</strong></p>
 
-<p>Pairing color-swapped editions on one master die—or crossing 500+ pcs on 2D brass—automatically reduces mold setup to $0.00. Styles like <a href="/products/virtual-race-mail-ready-medals">Custom Virtual Race Mail-Ready Medals</a> and <a href="/products/custom-sublimated-medal-ribbons">Custom Full-Color Dye-Sublimated Medal Ribbons</a> also retain free 3-year die storage.</p>
+<p>Paying once for a shared master steel die ($80–$100 2D or $150–$200 3D) allows split plating editions across the same mold and guarantees $0.00 repeat setup fees for 3 years. Styles like <a href="/products/virtual-race-mail-ready-medals">Custom Virtual Race Mail-Ready Medals</a> and <a href="/products/custom-sublimated-medal-ribbons">Custom Full-Color Dye-Sublimated Medal Ribbons</a> also retain free 3-year die storage.</p>
 
 <h2 id="metallurgy-plating-workflow-11">3. Marathon & 5K Finisher Medals Sourcing — Substrate Metallurgy, Electroplating &amp; Workflow</h2>
 
@@ -146,7 +146,7 @@ relatedSkus: ["MPS-025","MPS-026","MPS-028","MPS-033","MPS-034","MPS-037","MPS-0
         <th>Procurement Stage &amp; Craft Focus</th>
         <th>Standard Schedule / Spec</th>
         <th>Compliance &amp; Hardware Check</th>
-        <th>Cost / Waiver Impact</th>
+        <th>Tooling &amp; Delivery Impact</th>
       </tr>
     </thead>
     <tbody>
@@ -160,7 +160,7 @@ relatedSkus: ["MPS-025","MPS-026","MPS-028","MPS-033","MPS-034","MPS-037","MPS-0
         <td><strong>2. Custom Tooling / Mold</strong></td>
         <td>2–3 Days CNC Die Engraving</td>
         <td>Free 3-Year Vault Storage for Reorders</td>
-        <td>Waived @ 500+ (2D) or 1,000+ (3D) · Est. $120 3D Mold (Waived @ 1,000+)</td>
+        <td>2–3 Days CNC Die Engraving · $150 One-Time 3D Mold · 3-Yr Vault ($0 Reorders)</td>
       </tr>
       <tr>
         <td><strong>3. Physical Pre-Prod Sample</strong></td>
@@ -178,7 +178,7 @@ relatedSkus: ["MPS-025","MPS-026","MPS-028","MPS-033","MPS-034","MPS-037","MPS-0
         <td><strong>5. Related Custom Styles</strong></td>
         <td><a href="/products/3d-soft-pvc-keychains">Custom 3D Soft PVC Rubber Keychains</a>, <a href="/products/soft-pvc-morale-patches-pins">Custom Soft PVC Lapel Pins & Tactical Morale Patches</a></td>
         <td>28mm Nickel Split Ring + Ball Chain / Matte Tactical Tan/OD/Black or Bright</td>
-        <td>From $0.36 – $1.25/pc</td>
+        <td>From $0.59 – $1.50/pc</td>
       </tr>
     </tbody>
   </table>
@@ -215,6 +215,6 @@ relatedSkus: ["MPS-025","MPS-026","MPS-028","MPS-033","MPS-034","MPS-037","MPS-0
 
 <div class="sourcing-cta-box">
   <h3>Request Your Free 12-Hour Artwork Proof &amp; Factory Quote (Marathon & 5K Finisher Medals Sourcing)</h3>
-  <p>Send your artwork and target quantity to our Zhongshan desk. Compare <a href="/products/custom-3d-marathon-finisher-medals">Custom 3D Die-Cast Marathon Finisher Medals</a>, <a href="/products/custom-5k-10k-running-medals">Custom Soft Enamel 5K & 10K Running Medals</a>, and <a href="/products/cut-out-hollow-sports-medals">Custom Cut-Out Hollow Zinc Alloy Sports Medals</a> with mold waivers and DDP estimates.</p>
+  <p>Send your artwork and target quantity to our Zhongshan desk. Compare <a href="/products/custom-3d-marathon-finisher-medals">Custom 3D Die-Cast Marathon Finisher Medals</a>, <a href="/products/custom-5k-10k-running-medals">Custom Soft Enamel 5K & 10K Running Medals</a>, and <a href="/products/cut-out-hollow-sports-medals">Custom Cut-Out Hollow Zinc Alloy Sports Medals</a> with itemized one-time die pricing and DDP estimates.</p>
   <a href="/contact" data-rfq-sku="Custom 3D Die-Cast Marathon Finisher Medals, Custom Soft Enamel 5K & 10K Running Medals" data-rfq-qty="500" class="btn btn-primary">Request Wholesale Quote &amp; Proof →</a>
 </div>

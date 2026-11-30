@@ -21,8 +21,8 @@ const supplyChainFaqs = [
     answer: 'By operating directly within Zhongshan Xiaolan’s specialized metal craft cluster, you skip layers of domestic and overseas promotional resellers—getting transparent MOQ (100–300) / 500 / 2,000+ pc EXW factory tiers, stricter Pantone enamel delta-E matching, and 7–10 day physical custom sampling.'
   },
   {
-    question: 'How do 2D and 3D custom mold fee waivers reduce upfront tooling cost?',
-    answer: 'Custom 2D stamping dies ($45–$85 pins, coins, keychains) waive 100% automatically at 500+ pcs per design, and intricate 3D sculpted zinc molds ($95–$150 medals, challenge coins, buckles) waive 100% at 1,000+ pcs. Paid custom dies are archived free for 3 years for zero-fee reorders.'
+    question: 'How do direct 2D and 3D custom mold and die fees work?',
+    answer: 'Custom 2D stamping dies cost $80–$100 USD per design for pins, trolley coins, and cufflinks, while sculpted 3D zinc molds cost $150–$200 USD for marathon medals, challenge coins, and heavy belt buckles. All paid steel dies are archived free for 3 years for $0 identical repeat reorders.'
   },
   {
     question: 'What is the Minimum Order Quantity (MOQ) for custom metal crafts?',
@@ -38,7 +38,7 @@ const supplyChainFaqs = [
   },
   {
     question: 'How long are custom 2D steel stamping dies and 3D zinc molds stored for repeat reorders?',
-    answer: 'Whether you paid for a custom die or qualified for a 500+/1,000+ pc fee waiver, your master steel die is cataloged and stored free of charge for 3 years—meaning all repeat seasonal runs or marathon annual editions pay $0.00 tooling cost.'
+    answer: 'Every paid custom master steel die is cataloged and stored free of charge inside our Zhongshan tool vault for 3 years—meaning all identical repeat seasonal runs or marathon annual editions pay $0.00 tooling cost.'
   },
   {
     question: 'Are MedalPinSupply.com, Ruixing Gifts, EcoPack Sourcing, CarrySourcing, FidgetSupply, and TowelSourcing part of the same alliance?',
@@ -83,24 +83,24 @@ const aboutPageSchema = {
 };
 
 const ABOUT_META_DESC_MAP: Record<string, string> = {
-  en: 'Direct Zhongshan Xiaolan metal craft factory: 158 pin, medal, coin & keychain specs ($0.11–$4.20 EXW, MOQ 50–300 pcs), 3D CNC dies & 12 plating lines.',
-  de: 'Direktfabrik in Zhongshan Xiaolan: 158 Pin-, Medaillen-, Coin- & Schlüsselanhänger-Specs ($0.11–$4.20 ab Werk, MOQ 50–300 Stk.) & 12 Galvaniken.',
-  fr: 'Usine directe à Zhongshan Xiaolan : 158 styles de pins, médailles, pièces et porte-clés ($0.11–$4.20 EXW, MOQ 50–300 pcs), gravure 3D et 12 bains.',
-  nl: 'Eigen fabriek in Zhongshan Xiaolan: 158 pin-, medaille-, munt- & sleutelhangerspecs ($0.11–$4.20 EXW, MOQ 50–300 st.), 3D-matrijzen & 12 finishes.',
-  es: 'Fábrica directa en Zhongshan Xiaolan: 158 estilos de pines, medallas, monedas y llaveros ($0.11–$4.20 EXW, MOQ 50–300 uds.) y 12 baños metálicos.',
-  it: 'Fabbrica diretta a Zhongshan Xiaolan: 158 stili di spille, medaglie, monete e portachiavi ($0.11–$4.20 EXW, MOQ 50–300 pz.) e 12 bagni galvanici.',
-  pt: 'Fábrica direta em Zhongshan Xiaolan: 158 estilos de pins, medalhas, moedas e chaveiros ($0.11–$4.20 EXW, MOQ 50–300 un.) e 12 acabamentos.',
-  sv: 'Direktfabrik i Zhongshan Xiaolan: 158 pin-, medalj-, coin- & nyckelringsspecar ($0.11–$4.20 EXW, MOQ 50–300 st), 3D-gjutning & 12 ytbehandlingar.',
-  da: 'Direkte fabrik i Zhongshan Xiaolan: 158 pins-, medalje-, mønt- & nøgleringsspecs ($0.11–$4.20 EXW, MOQ 50–300 stk.), 3D-støbning & 12 overflader.',
-  no: 'Direktefabrikk i Zhongshan Xiaolan: 158 pins-, medalje-, mynt- & nøkkelringspesifikasjoner ($0.11–$4.20 EXW, MOQ 50–300 stk.) & 12 belegg.',
-  fi: 'Tehtaalta suoraan Zhongshan Xiaolanista: 158 pinssi-, mitali-, kolikko- & avaimenperätyyliä ($0.11–$4.20 EXW, MOQ 50–300 kpl) & 12 pinnoitetta.',
-  pl: 'Bezpośrednia fabryka w Zhongshan Xiaolan: 158 wzorów pinów, medali, monet i breloków ($0.11–$4.20 EXW, MOQ 50–300 szt.) oraz 12 powłok.',
-  cs: 'Přímá továrna v Zhongshan Xiaolanu: 158 stylů odznaků, medailí, mincí a klíčenek ($0.11–$4.20 EXW, MOQ 50–300 ks), 3D lití a 12 úprav.',
-  ru: 'Прямой завод в Чжуншань Сяолань: 158 форматов значков, медалей, монет и брелоков ($0.11–$4.20 EXW, MOQ 50–300 шт.), 3D-штампы и 12 покрытий.',
-  ja: '広東省中山市小欖鎮の自社金属工芸工場：バッジ・メダル・コイン等158仕様（工場価格$0.11〜$4.20・MOQ 50〜300個）、3D金型彫刻＆12種の電気メッキ設備。',
-  ko: '광둥성 중산 샤오란 직영 금속 공예 공장: 핀·메달·코인·키링 158종 사양($0.11–$4.20 EXW, MOQ 50~300개), 3D 금형 조각 및 12종 전기 도금 설비.',
-  id: 'Pabrik kerajinan logam langsung Zhongshan Xiaolan: 158 spesifikasi pin, medali, koin & gantungan kunci ($0.11–$4.20 EXW, MOQ 50–300 pcs).',
-  ar: 'مصنع مباشر في تشونغشان شياولان: 158 مواصفة دبابيس وميداليات وعملات ($0.11–$4.20، MOQ 50–300 قطعة)، قوالب ثلاثية الأبعاد و12 تشطيب طلاء كهربائي.'
+  en: 'Direct Zhongshan Xiaolan metal craft factory: 158 pin, medal, coin & keychain specs ($0.17–$6.30 EXW, MOQ 50–300 pcs), 3D CNC dies & 12 plating lines.',
+  de: 'Direktfabrik in Zhongshan Xiaolan: 158 Pin-, Medaillen-, Coin- & Schlüsselanhänger-Specs ($0.17–$6.30 ab Werk, MOQ 50–300 Stk.) & 12 Galvaniken.',
+  fr: 'Usine directe à Zhongshan Xiaolan : 158 styles de pins, médailles, pièces et porte-clés ($0.17–$6.30 EXW, MOQ 50–300 pcs), gravure 3D et 12 bains.',
+  nl: 'Eigen fabriek in Zhongshan Xiaolan: 158 pin-, medaille-, munt- & sleutelhangerspecs ($0.17–$6.30 EXW, MOQ 50–300 st.), 3D-matrijzen & 12 finishes.',
+  es: 'Fábrica directa en Zhongshan Xiaolan: 158 estilos de pines, medallas, monedas y llaveros ($0.17–$6.30 EXW, MOQ 50–300 uds.) y 12 baños metálicos.',
+  it: 'Fabbrica diretta a Zhongshan Xiaolan: 158 stili di spille, medaglie, monete e portachiavi ($0.17–$6.30 EXW, MOQ 50–300 pz.) e 12 bagni galvanici.',
+  pt: 'Fábrica direta em Zhongshan Xiaolan: 158 estilos de pins, medalhas, moedas e chaveiros ($0.17–$6.30 EXW, MOQ 50–300 un.) e 12 acabamentos.',
+  sv: 'Direktfabrik i Zhongshan Xiaolan: 158 pin-, medalj-, coin- & nyckelringsspecar ($0.17–$6.30 EXW, MOQ 50–300 st), 3D-gjutning & 12 ytbehandlingar.',
+  da: 'Direkte fabrik i Zhongshan Xiaolan: 158 pins-, medalje-, mønt- & nøgleringsspecs ($0.17–$6.30 EXW, MOQ 50–300 stk.), 3D-støbning & 12 overflader.',
+  no: 'Direktefabrikk i Zhongshan Xiaolan: 158 pins-, medalje-, mynt- & nøkkelringspesifikasjoner ($0.17–$6.30 EXW, MOQ 50–300 stk.) & 12 belegg.',
+  fi: 'Tehtaalta suoraan Zhongshan Xiaolanista: 158 pinssi-, mitali-, kolikko- & avaimenperätyyliä ($0.17–$6.30 EXW, MOQ 50–300 kpl) & 12 pinnoitetta.',
+  pl: 'Bezpośrednia fabryka w Zhongshan Xiaolan: 158 wzorów pinów, medali, monet i breloków ($0.17–$6.30 EXW, MOQ 50–300 szt.) oraz 12 powłok.',
+  cs: 'Přímá továrna v Zhongshan Xiaolanu: 158 stylů odznaků, medailí, mincí a klíčenek ($0.17–$6.30 EXW, MOQ 50–300 ks), 3D lití a 12 úprav.',
+  ru: 'Прямой завод в Чжуншань Сяолань: 158 форматов значков, медалей, монет и брелоков ($0.17–$6.30 EXW, MOQ 50–300 шт.), 3D-штампы и 12 покрытий.',
+  ja: '広東省中山市小欖鎮の自社金属工芸工場：バッジ・メダル・コイン等158仕様（工場価格$0.17〜$6.30・MOQ 50〜300個）、3D金型彫刻＆12種の電気メッキ設備。',
+  ko: '광둥성 중산 샤오란 직영 금속 공예 공장: 핀·메달·코인·키링 158종 사양($0.17–$6.30 EXW, MOQ 50~300개), 3D 금형 조각 및 12종 전기 도금 설비.',
+  id: 'Pabrik kerajinan logam langsung Zhongshan Xiaolan: 158 spesifikasi pin, medali, koin & gantungan kunci ($0.17–$6.30 EXW, MOQ 50–300 pcs).',
+  ar: 'مصنع مباشر في تشونغشان شياولان: 158 مواصفة دبابيس وميداليات وعملات ($0.17–$6.30، MOQ 50–300 قطعة)، قوالب ثلاثية الأبعاد و12 تشطيب طلاء كهربائي.'
 };
 ---
 
@@ -136,7 +136,7 @@ const ABOUT_META_DESC_MAP: Record<string, string> = {
           </div>
           <div class="glass-kpi-card">
             <span class="glass-kpi-label">{t('home.hero.kpi2Sub')}</span>
-            <strong class="glass-kpi-val">500+ Waived</strong>
+            <strong class="glass-kpi-val">2D $80–$100 · 3D $150+</strong>
           </div>
           <div class="glass-kpi-card">
             <span class="glass-kpi-label">{t('col.stat3Label')}</span>

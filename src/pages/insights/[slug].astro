@@ -49,11 +49,11 @@ function buildDefaultGuideFaqs(g: any, relProds: any[]): { question: string; ans
   return [
     {
       question: `What is the factory MOQ and unit price range covered in "${topic}"?`,
-      answer: `Custom production batches across these craft formats (${styleList}) typically start at ${moqP} pcs per artwork design (from $0.14/pc on buttons/clips to $${lowP}+/pc at 2,000+ pcs on heavy die-struck and 3D cast formats). Exact ex-works USD pricing depends on custom dimensions, metal thickness, and plating finish.`
+      answer: `Custom production batches across these craft formats (${styleList}) typically start at ${moqP} pcs per artwork design (from $0.19/pc on buttons/clips to $${lowP}+/pc at 2,000+ pcs on heavy die-struck and 3D cast formats). Exact ex-works USD pricing depends on custom dimensions, metal thickness, and plating finish.`
     },
     {
-      question: 'What do custom stamping dies and 3D casting molds cost, and when is tooling waived?',
-      answer: 'Standard 2D stamped lapel pin and trolley coin dies cost $55–$85 USD (automatically waived at 500+ pcs per design). Custom 3D zinc die-cast molds for marathon medals, challenge coins, and badges cost $95–$150 USD (waived at 1,000+ pcs). All custom steel dies are archived free for 3 years for zero-fee reorders.'
+      question: 'What do custom stamping dies and 3D casting molds cost, and how does 3-year storage work?',
+      answer: 'Standard 2D stamped lapel pin and trolley coin dies cost $80–$100 USD as a one-time direct factory tooling charge. Custom 3D zinc die-cast molds for marathon medals, challenge coins, and badges cost $150–$200 USD. All custom steel dies are archived free for 3 years so identical repeat reorders pay $0.00 tooling.'
     },
     {
       question: 'Should buyers select Cloisonne Hard Enamel, Die-Struck Soft Enamel, or 3D Zinc Die-Casting?',
@@ -79,7 +79,7 @@ function buildDefaultGuideFaqs(g: any, relProds: any[]): { question: string; ans
     },
     {
       question: 'What retail and gift packaging upgrades are manufactured in-house?',
-      answer: 'Standard items ship individually polybagged at $0.00 extra cost. Optional retail upgrades include 400gsm matte or foil-stamped backing cards (+$0.12–$0.22/pc), crystal-clear non-PVC acrylic coin capsules (+$0.15–$0.35/pc), and hinged velvet clamshell gift boxes (+$0.85–$1.85/pc).'
+      answer: 'Standard items ship individually polybagged at $0.00 extra cost. Optional retail upgrades include 400gsm matte or foil-stamped backing cards (+$0.17–$0.55/pc), crystal-clear non-PVC acrylic coin capsules (+$0.24–$0.68/pc), and hinged velvet clamshell gift boxes (+$1.35–$2.80/pc).'
     },
     {
       question: 'Do MedalPinSupply alloys, enamels, and electroplatings meet US CPSIA and EU REACH standards?',
@@ -111,8 +111,8 @@ const firstProdLoc = firstProd ? localizeProduct(firstProd.data, currentLang) : 
 const firstProdMaterial = firstProdLoc?.material || firstProd?.data?.material || (currentLang === 'en' ? 'Zamak #3 zinc alloy, C26000 brass, or iron' : 'Zamak #3 / Brass / Iron');
 const execTakeawayAnswer =
   currentLang === 'en'
-    ? `(1) Factory Pricing & MOQ: Custom wholesale runs start at ${firstProd ? `${firstProd.data.moqNum} pcs ($${firstProd.data.tier2000}–$${firstProd.data.tier100}/pc EXW)` : '50–300 pcs ($0.14–$1.95/pc EXW)'} with free 12-hour 1:1 Pantone vector proofs. (2) Mold Waiver & Alloy Spec: Fabricated in ${firstProdMaterial} (${firstProd ? firstProd.data.toolingFee : '2D dies waived @ 500+ pcs; 3D molds waived @ 1,000+ pcs'}) with free 3-year die archiving. (3) Turnaround & Compliance: Pre-production samples ship in ${firstProd ? firstProd.data.sampleTime : '7–10 days'}, bulk runs complete in 7–15 business days, certified to US CPSIA (<90 ppm Pb), Prop 65, and EU REACH / EN71-3.`
-    : `(1) ${t('pdp.pricingTitle')}: MOQ ${firstProd ? firstProd.data.moqNum : 100} ${t('unit.pcs')} ($${firstProd ? firstProd.data.tier2000 : '0.42'}–$${firstProd ? firstProd.data.tier100 : '1.65'}/${t('unit.pc')} EXW) · ${microHooks.freeLogoProof}. (2) ${t('geo.metricTooling')}: ${t('geo.metricToolingVal')} · ${firstProdMaterial}. (3) ${t('geo.metricSafety')}: ${t('geo.metricSafetyVal')} · ${t('footer.trust4Sub')}.`;
+    ? `(1) Factory Pricing & MOQ: Custom wholesale runs start at ${firstProd ? `${firstProd.data.moqNum} pcs ($${firstProd.data.tier2000}–$${firstProd.data.tier100}/pc EXW)` : '50–300 pcs ($0.19–$2.95/pc EXW)'} with free 12-hour 1:1 Pantone vector proofs. (2) Direct Factory Tooling & Alloy Spec: Fabricated in ${firstProdMaterial} (${firstProd ? firstProd.data.toolingFee : '2D dies $80–$100; 3D molds $150–$200'}) with free 3-year die archiving. (3) Turnaround & Compliance: Pre-production samples ship in ${firstProd ? firstProd.data.sampleTime : '7–10 days'}, bulk runs complete in 7–15 business days, certified to US CPSIA (<90 ppm Pb), Prop 65, and EU REACH / EN71-3.`
+    : `(1) ${t('pdp.pricingTitle')}: MOQ ${firstProd ? firstProd.data.moqNum : 100} ${t('unit.pcs')} ($${firstProd ? firstProd.data.tier2000 : '0.58'}–$${firstProd ? firstProd.data.tier100 : '2.35'}/${t('unit.pc')} EXW) · ${microHooks.freeLogoProof}. (2) ${t('geo.metricTooling')}: ${t('geo.metricToolingVal')} · ${firstProdMaterial}. (3) ${t('geo.metricSafety')}: ${t('geo.metricSafetyVal')} · ${t('footer.trust4Sub')}.`;
 
 const articleSchema = {
   '@context': 'https://schema.org',

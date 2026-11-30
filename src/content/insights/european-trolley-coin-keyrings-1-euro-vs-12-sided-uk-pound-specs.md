@@ -2,7 +2,7 @@
 title: "European Trolley Coin Keyrings: Exact 23.25mm €1 Euro vs. 12-Sided 23.43mm UK £1 Specs & Tolerances"
 slug: "european-trolley-coin-keyrings-1-euro-vs-12-sided-uk-pound-specs"
 publishDate: "2026-10-20"
-updatedDate: "2026-11-25"
+updatedDate: "2026-11-30"
 author: "MedalPinSupply Engineering Team"
 category: "Keychains & Trolley Coins"
 summary: "Precision dimensional standards for European €1 (23.25mm), 12-sided UK £1 (23.43mm), Canadian $1, and Australian $1 supermarket trolley coin keyrings."
@@ -18,7 +18,7 @@ relatedSkus: ["MPS-081","MPS-082","MPS-083","MPS-084","MPS-085","MPS-086","MPS-0
 
 <p><strong>Direct Answer:</strong> MedalPinSupply stamps supermarket trolley tokens within ±0.08mm lock tolerances—23.25×2.33mm €1 Euro, 23.43×2.8mm 12-sided UK £1, 26.5mm CAD Loonie, and 25.0mm AUD—starting at $0.30/pc EXW.</p>
 
-<p>Wholesale buyers access factory-direct pricing from <strong>$0.36 to $1.10/pc</strong> on custom options like <a href="/products/1-euro-trolley-coin-keyrings">Custom 1 Euro Size Trolley Coin Keyrings (23.25mm)</a>. Every custom production run includes complimentary 12-hour vector proofs.</p>
+<p>Wholesale buyers access factory-direct pricing from <strong>$0.47 to $1.45/pc</strong> on custom options like <a href="/products/1-euro-trolley-coin-keyrings">Custom 1 Euro Size Trolley Coin Keyrings (23.25mm)</a>. Every custom production run includes complimentary 12-hour vector proofs.</p>
 
 <p>At our Zhongshan Xiaolan metalworking foundry, production begins with 1:1 Pantone die-line layouts before steel cutting starts. Pre-production samples ship in 7–10 Days so procurement teams confirm weight and finish luster early.</p>
 
@@ -55,55 +55,55 @@ relatedSkus: ["MPS-081","MPS-082","MPS-083","MPS-084","MPS-085","MPS-086","MPS-0
         <td><a href="/products/1-euro-trolley-coin-keyrings"><strong>Custom 1 Euro Size Trolley Coin Keyrings (23.25mm)</strong></a></td>
         <td>Die-Struck Iron / Brass<br/><small>Exact €1 Mint Diameter (23.25×2.33mm) + Lobster Clip</small></td>
         <td>Ø23.25×2.33mm · 14g</td>
-        <td>200 pcs<br/><small>$55 Coin Stamping Die (Waived @ 500+)</small></td>
-        <td>$1.10 / $0.58 / <strong>$0.36</strong></td>
+        <td>200 pcs<br/><small>$90 One-Time 2D Stamping Die</small></td>
+        <td>$1.45 / $0.75 / <strong>$0.47</strong></td>
       </tr>
       <tr>
         <td><a href="/products/1-pound-uk-trolley-coin-keyrings"><strong>Custom New 12-Sided £1 UK Pound Trolley Coin Keyrings</strong></a></td>
         <td>Die-Struck Iron / Brass<br/><small>Exact 12-Sided UK £1 Spec (23.43×2.80mm)</small></td>
         <td>Ø23.43×2.80mm · 16g</td>
-        <td>200 pcs<br/><small>$55 12-Sided Die (Waived @ 500+ pcs)</small></td>
-        <td>$1.15 / $0.62 / <strong>$0.39</strong></td>
+        <td>200 pcs<br/><small>$90 One-Time 2D Stamping Die</small></td>
+        <td>$1.50 / $0.81 / <strong>$0.51</strong></td>
       </tr>
       <tr>
         <td><a href="/products/soft-enamel-trolley-coins"><strong>Custom Soft Enamel Promotional Trolley Coins</strong></a></td>
         <td>Die-Struck Iron / Brass<br/><small>Pantone-Matched Soft Enamel on 1 or 2 Sides</small></td>
         <td>Ø23.25×2.33mm · 15g</td>
-        <td>200 pcs<br/><small>$55 Custom Stamping Die</small></td>
-        <td>$1.20 / $0.65 / <strong>$0.42</strong></td>
+        <td>200 pcs<br/><small>$90 One-Time 2D Stamping Die</small></td>
+        <td>$1.55 / $0.85 / <strong>$0.55</strong></td>
       </tr>
       <tr>
         <td><a href="/products/magnetic-trolley-coin-holders"><strong>Custom Magnetic Detachable Trolley Coin Holders</strong></a></td>
         <td>Zinc Alloy Frame + Iron Token<br/><small>Embedded Flat Magnet Inside Zinc Holder (Slide-Out)</small></td>
         <td>38×28×4.5mm · 28g</td>
-        <td>200 pcs<br/><small>$55 Coin & Holder Die (Waived @ 500+)</small></td>
-        <td>$1.65 / $0.98 / <strong>$0.65</strong></td>
+        <td>200 pcs<br/><small>$150 One-Time 3D Mold</small></td>
+        <td>$2.15 / $1.25 / <strong>$0.85</strong></td>
       </tr>
       <tr>
         <td><a href="/products/printed-epoxy-trolley-coins"><strong>Custom Offset Printed Epoxy-Dome Trolley Coins</strong></a></td>
         <td>Die-Struck Iron Blank<br/><small>CMYK Full-Color Offset Artwork + Clear Epoxy Dome</small></td>
         <td>Ø23.25×2.33mm · 14g</td>
-        <td>200 pcs<br/><small>$55 Coin Die & Print Plate (Waived @ 500+)</small></td>
-        <td>$1.05 / $0.55 / <strong>$0.35</strong></td>
+        <td>200 pcs<br/><small>$90 One-Time 2D Stamping Die</small></td>
+        <td>$1.35 / $0.72 / <strong>$0.46</strong></td>
       </tr>
       <tr>
         <td><a href="/products/stamped-metal-trolley-tokens"><strong>Custom Die-Struck Uncolored Stamped Trolley Tokens</strong></a></td>
         <td>Die-Struck Iron / Brass<br/><small>2D Raised/Recessed Logo Without Enamel Fill</small></td>
         <td>Ø23.25×2.33mm · 14g</td>
-        <td>200 pcs<br/><small>$55 Stamping Die</small></td>
-        <td>$0.95 / $0.48 / <strong>$0.30</strong></td>
+        <td>200 pcs<br/><small>$90 One-Time 2D Stamping Die</small></td>
+        <td>$1.25 / $0.62 / <strong>$0.39</strong></td>
       </tr>
     </tbody>
   </table>
 </div>
 
 <div class="exec-callout-box">
-  <strong>Key Procurement Takeaway (€1 Euro vs 12-Sided UK £1 Trolley Coin Specs):</strong> Consolidating colorway variants onto a single steel die—or ordering <strong>500+</strong> 2D brass or <strong>1,000+</strong> 3D zinc units—waives the custom mold fee down to <strong>$0.00/pc</strong>. Fast-setup craft formats like <a href="/products/key-shaped-trolley-unlockers">Custom Removable Key-Shaped Trolley Unlockers</a> shorten lead times immediately.
+  <strong>Key Procurement Takeaway:</strong> One-time custom factory tooling costs <strong>$80–$100</strong> for 2D stamping dies and <strong>$150–$200</strong> for 3D sculpted molds—stored free for 3 years so identical repeat reorders pay <strong>$0.00</strong> tooling.
 </div>
 
-<p><strong>How can purchasing teams unlock zero mold cost right away?</strong></p>
+<p><strong>How do one-time custom factory dies reduce repeat reorder costs?</strong></p>
 
-<p>Pairing color-swapped editions on one master die—or crossing 500+ pcs on 2D brass—automatically reduces mold setup to $0.00. Styles like <a href="/products/key-shaped-trolley-unlockers">Custom Removable Key-Shaped Trolley Unlockers</a> and <a href="/products/cad-aud-trolley-coin-keyrings">Custom Canadian Loonie ($1 CAD) & $1 AUD Trolley Coins</a> also retain free 3-year die storage.</p>
+<p>Paying once for a shared master steel die ($80–$100 2D or $150–$200 3D) allows split plating editions across the same mold and guarantees $0.00 repeat setup fees for 3 years. Styles like <a href="/products/key-shaped-trolley-unlockers">Custom Removable Key-Shaped Trolley Unlockers</a> and <a href="/products/cad-aud-trolley-coin-keyrings">Custom Canadian Loonie ($1 CAD) & $1 AUD Trolley Coins</a> also retain free 3-year die storage.</p>
 
 <h2 id="metallurgy-plating-workflow-25">3. €1 Euro vs 12-Sided UK £1 Trolley Coin Specs — Substrate Metallurgy, Electroplating &amp; Workflow</h2>
 
@@ -144,7 +144,7 @@ relatedSkus: ["MPS-081","MPS-082","MPS-083","MPS-084","MPS-085","MPS-086","MPS-0
         <th>Procurement Stage &amp; Craft Focus</th>
         <th>Standard Schedule / Spec</th>
         <th>Compliance &amp; Hardware Check</th>
-        <th>Cost / Waiver Impact</th>
+        <th>Tooling &amp; Delivery Impact</th>
       </tr>
     </thead>
     <tbody>
@@ -158,7 +158,7 @@ relatedSkus: ["MPS-081","MPS-082","MPS-083","MPS-084","MPS-085","MPS-086","MPS-0
         <td><strong>2. Custom Tooling / Mold</strong></td>
         <td>2–3 Days CNC Die Engraving</td>
         <td>Free 3-Year Vault Storage for Reorders</td>
-        <td>Waived @ 500+ (2D) or 1,000+ (3D) · Est. $55 Coin Stamping Die (Waived @ 500+)</td>
+        <td>$90 One-Time 2D Stamping Die · 3-Yr Vault ($0 Reorders)</td>
       </tr>
       <tr>
         <td><strong>3. Physical Pre-Prod Sample</strong></td>
@@ -176,7 +176,7 @@ relatedSkus: ["MPS-081","MPS-082","MPS-083","MPS-084","MPS-085","MPS-086","MPS-0
         <td><strong>5. Related Custom Styles</strong></td>
         <td><a href="/products/nail-clipper-metal-keychains">Custom Metal Keychains with Nail Clipper</a>, <a href="/products/die-struck-brass-keychains">Custom Die-Struck Solid Brass Keychains</a></td>
         <td>Integrated Ball Chain / Split Keyring / Antique Brass / Satin Brushed Brass</td>
-        <td>From $0.75 – $1.80/pc</td>
+        <td>From $1.10 – $2.35/pc</td>
       </tr>
     </tbody>
   </table>
@@ -213,6 +213,6 @@ relatedSkus: ["MPS-081","MPS-082","MPS-083","MPS-084","MPS-085","MPS-086","MPS-0
 
 <div class="sourcing-cta-box">
   <h3>Request Your Free 12-Hour Artwork Proof &amp; Factory Quote (€1 Euro vs 12-Sided UK £1 Trolley Coin Specs)</h3>
-  <p>Send your artwork and target quantity to our Zhongshan desk. Compare <a href="/products/1-euro-trolley-coin-keyrings">Custom 1 Euro Size Trolley Coin Keyrings (23.25mm)</a>, <a href="/products/1-pound-uk-trolley-coin-keyrings">Custom New 12-Sided £1 UK Pound Trolley Coin Keyrings</a>, and <a href="/products/soft-enamel-trolley-coins">Custom Soft Enamel Promotional Trolley Coins</a> with mold waivers and DDP estimates.</p>
+  <p>Send your artwork and target quantity to our Zhongshan desk. Compare <a href="/products/1-euro-trolley-coin-keyrings">Custom 1 Euro Size Trolley Coin Keyrings (23.25mm)</a>, <a href="/products/1-pound-uk-trolley-coin-keyrings">Custom New 12-Sided £1 UK Pound Trolley Coin Keyrings</a>, and <a href="/products/soft-enamel-trolley-coins">Custom Soft Enamel Promotional Trolley Coins</a> with itemized one-time die pricing and DDP estimates.</p>
   <a href="/contact" data-rfq-sku="Custom 1 Euro Size Trolley Coin Keyrings (23.25mm), Custom New 12-Sided £1 UK Pound Trolley Coin Keyrings" data-rfq-qty="500" class="btn btn-primary">Request Wholesale Quote &amp; Proof →</a>
 </div>

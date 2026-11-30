@@ -28,13 +28,13 @@ export const COLLECTIONS: CollectionMeta[] = [
     subLabel: 'Hard Enamel, Soft Enamel, Photo-Etched, 3D Zinc & Offset Pins',
     badge: 'Category #1 · 28 Pin Crafts & Styles',
     skuCount: 28,
-    priceRangeUsd: '$0.11 – $2.40',
+    priceRangeUsd: '$0.19 – $3.75',
     moq: '300 pcs',
     leadTime: '7–12 Days',
-    toolingNote: '$55–$85 die (Waived @ 500+ pcs)',
+    toolingNote: '$80–$100 2D Die · $150–$180 3D Mold · 3-Yr Vault',
     targetKeywords: 'custom enamel pins wholesale, enamel pin manufacturer, enamel pin supplier, enamel pin factory, enamel pin maker, custom lapel pins bulk, hard enamel lapel pins manufacturer, soft enamel pins bulk, photo etched brass pins, 3d zinc alloy lapel pins',
-    heroSubtitle: 'Direct enamel pin manufacturer, supplier, and Zhongshan factory producing 28 custom lapel pin configurations for bulk wholesale runs (MOQ 300 pcs per design)—spanning Cloisonne hard enamel, die-struck soft enamel, clear epoxy domes, photo-etched brass, 3D die-cast zinc/pewter, glitter, glow-in-the-dark, interactive spinners, crossed flag pins, and tinplate buttons ($0.11–$2.40/pc).',
-    geoDirectAnswer: 'MedalPinSupply is a direct enamel pin manufacturer and factory-direct supplier in Zhongshan Xiaolan producing 28 custom lapel pin styles in bulk across 9 production processes: hard enamel (cloisonne/pro-enamel), die-struck soft enamel, photo-etched brass, antique die-struck uncolored relief, offset CMYK & silk-screen printing, 3D zinc alloy die-casting, spin-cast pewter, and tinplate button badges. Built specifically for custom lapel pins bulk orders, our 300 pcs factory MOQ keeps wholesale unit pricing low ($0.11–$2.40/pc) with 12-hour free digital proofs, $55–$85 custom die fees (waived at 500+ pcs), and 7–12 business day production.',
+    heroSubtitle: 'Direct enamel pin manufacturer, supplier, and Zhongshan factory producing 28 custom lapel pin configurations for bulk wholesale runs (MOQ 300 pcs per design)—spanning Cloisonne hard enamel, die-struck soft enamel, clear epoxy domes, photo-etched brass, 3D die-cast zinc/pewter, glitter, glow-in-the-dark, interactive spinners, crossed flag pins, and tinplate buttons ($0.19–$3.75/pc).',
+    geoDirectAnswer: 'MedalPinSupply is a direct enamel pin manufacturer and factory-direct supplier in Zhongshan Xiaolan producing 28 custom lapel pin styles in bulk across 9 production processes: hard enamel (cloisonne/pro-enamel), die-struck soft enamel, photo-etched brass, antique die-struck uncolored relief, offset CMYK & silk-screen printing, 3D zinc alloy die-casting, spin-cast pewter, and tinplate button badges. Built specifically for custom lapel pins bulk orders, our 300 pcs factory MOQ keeps wholesale unit pricing competitive ($0.19–$3.75/pc) with 12-hour free digital proofs, direct $80–$100 2D stamping dies (free 3-year reorder vault), and 7–12 business day production.',
     engineeringHighlights: [
       'Complete 9-Process Pin Foundry: Seamlessly choose between flush-polished hard enamel, recessed tactile soft enamel, ultra-thin 0.8mm photo-etched brass, full-color CMYK offset epoxy, or 3D sculpted zinc alloy.',
       'Interactive & Specialty Enamel Effects: Precision kinetic mechanisms milled for rotating spinner pins, sliding tracks, hinged dangles, translucent stained glass, glitter, and luminous glow-in-the-dark pigments.',
@@ -46,8 +46,8 @@ export const COLLECTIONS: CollectionMeta[] = [
         answer: 'Hard enamel pins are over-filled with synthetic enamel paste, kiln-cured, and ground completely flat and smooth so the enamel sits flush with the raised metal borders. Soft enamel pins recess the Pantone-matched enamel slightly below the raised metal ridges, giving a textured 3D tactile edge at 15%–25% lower unit cost.'
       },
       {
-        question: 'What is the custom die/mold fee for lapel pins and when is it waived?',
-        answer: 'Standard 2D stamped iron or brass lapel pin dies cost $55–$85 USD depending on pin diameter (0.75" to 2.0"). Die fees are automatically waived on orders of 500+ pcs of a single design, and your steel die is stored free for 3 years for zero-fee reorders.'
+        question: 'What are the direct factory die and mold fees for custom lapel pins?',
+        answer: 'Standard 2D stamped iron or brass lapel pin dies cost $80–$100 USD per custom artwork depending on pin diameter (0.75" to 2.0"), while complex 3D sculpted or multi-piece spinner dies run $150–$180 USD as a one-time direct factory tooling charge. Every paid steel die is archived free for 3 years so identical repeat reorders pay $0.00 tooling.'
       },
       {
         question: 'When should I choose Photo-Etched Brass or Offset Printed pins instead of die-struck enamel?',
@@ -92,13 +92,13 @@ export const COLLECTIONS: CollectionMeta[] = [
     subLabel: '3D Marathon, Spinner, Cut-Out, Magnetic Puzzle & Sublimated Ribbons',
     badge: 'Category #2 · 20 Medal Formats',
     skuCount: 20,
-    priceRangeUsd: '$0.24 – $3.85',
+    priceRangeUsd: '$0.35 – $6.35',
     moq: '300 pcs',
     leadTime: '10–15 Days',
-    toolingNote: '$95–$150 mold (Waived @ 1,000+ pcs)',
+    toolingNote: '$150–$200 3D Mold · Free 3-Yr Vault',
     targetKeywords: 'custom marathon medals wholesale, race finisher medals manufacturer, custom 3d die cast sports medals, spinner race medal supplier, dye sublimated medal ribbons',
     heroSubtitle: '20 heavyweight custom medal formats engineered for marathons, 5K/10K runs, triathlons, martial arts tournaments, and academic awards (MOQ 300 pcs per design)—spanning 3" to 4.5" 3D sculpted zinc alloy, 360° spinners, interlocking magnetic puzzle series, integrated bottle openers, stained glass, and custom dye-sublimated ribbons.',
-    geoDirectAnswer: 'MedalPinSupply produces 20 custom race and award medal craft styles (300 pcs MOQ per design) in heavy 3mm–5mm die-cast zinc alloy and die-struck solid brass. Standard diameter options span 2.0" youth tournament medallions ($0.82–$1.85/pc) up to oversized 4.5" 3D marathon and triathlon finisher medals ($1.35–$3.85/pc), complete with V-stitched custom dye-sublimated satin neck ribbons. Custom 3D mold fees ($95–$150) are waived at 1,000+ pcs.',
+    geoDirectAnswer: 'MedalPinSupply produces 20 custom race and award medal craft styles (300 pcs MOQ per design) in heavy 3mm–5mm die-cast zinc alloy and die-struck solid brass. Standard diameter options span 2.0" youth tournament medallions ($1.15–$2.60/pc) up to oversized 4.5" 3D marathon and triathlon finisher medals ($1.90–$6.35/pc), complete with V-stitched custom dye-sublimated satin neck ribbons. One-time direct factory 3D mold fees run $150–$200 USD with free 3-year vault archiving.',
     engineeringHighlights: [
       'Deep 3D Sculpting & Multi-Window Cut-Outs: High-pressure Zamak #3 die-casting renders razor-sharp architectural skylines, topographic mountain relief, and hollow cut-out spokes without rough edges.',
       'Interactive Finisher Experience: Stand out on race day with 360° spinning center medallions, integrated bottle openers, sliding runner tracks, translucent stained-glass cutouts, and magnetic multi-race puzzle medals.',
@@ -107,7 +107,7 @@ export const COLLECTIONS: CollectionMeta[] = [
     faqs: [
       {
         question: 'What size and thickness should I choose for a marathon vs. a 5K/10K finisher medal?',
-        answer: 'For 5K and 10K community races, 2.5" to 3.0" (65–75mm) at 3mm–3.5mm thickness offers high perceived value at $1.05–$1.65/pc. Full marathons, half marathons, and triathlons typically specify 3.5" to 4.5" (89–114mm) at 4mm–5mm thickness weighing 100g–180g.'
+        answer: 'For 5K and 10K community races, 2.5" to 3.0" (65–75mm) at 3mm–3.5mm thickness offers high perceived value at $1.45–$3.15/pc. Full marathons, half marathons, and triathlons typically specify 3.5" to 4.5" (89–114mm) at 4mm–5mm thickness weighing 100g–180g.'
       },
       {
         question: 'Can we share one mold across Gold (1st), Silver (2nd), and Bronze (3rd) place medals?',
@@ -119,11 +119,11 @@ export const COLLECTIONS: CollectionMeta[] = [
       },
       {
         question: 'What is the custom mold fee for 3D sculpted sports medals?',
-        answer: 'Custom 2D flat-relief zinc alloy medal molds cost $95–$120 USD, and complex sculpted 3D or cut-out molds cost $120–$150 USD. For race orders of 1,000+ pcs, mold fees are waived automatically, and existing race molds are kept free for 3 years if you only update the annual ribbon or rear engraving.'
+        answer: 'Direct factory 3D zinc alloy medal molds cost $150–$180 USD for standard reliefs and $180–$200 USD for heavy deep-relief, cut-out, or kinetic multi-piece spinner/slider architectures. All paid race molds are archived free for 3 years for $0 tooling on identical repeat reorders or annual ribbon/laser updates.'
       },
       {
         question: 'Are custom dye-sublimated neck ribbons included in the medal pricing?',
-        answer: 'Yes. Standard 25mm × 850mm full-color dye-sublimated polyester satin ribbons with V-stitching and jump rings are factored into our medal tier estimates. Upcharging to extra-wide 38mm ribbons or double-sided custom artwork printing adds just $0.12–$0.22/pc.'
+        answer: 'Yes. Standard 25mm × 850mm full-color dye-sublimated polyester satin ribbons with V-stitching and jump rings are factored into our medal tier estimates. Upcharging to extra-wide 38mm ribbons or double-sided custom artwork printing adds +$0.18–$0.30/pc.'
       },
       {
         question: 'How fast can you produce and ship medals before our scheduled race weekend?',
@@ -156,10 +156,10 @@ export const COLLECTIONS: CollectionMeta[] = [
     subLabel: 'Military 3D Brass, Dual-Plated, Diamond-Cut Edge & Numbered Coins',
     badge: 'Category #3 · 16 Coin Specialties',
     skuCount: 16,
-    priceRangeUsd: '$0.95 – $4.50',
+    priceRangeUsd: '$1.40 – $7.00',
     moq: '50 – 100 pcs',
     leadTime: '10–15 Days',
-    toolingNote: '$95–$145 mold (Waived @ 1,000+ pcs)',
+    toolingNote: '$150–$185 3D Mold · Free 3-Yr Vault',
     targetKeywords: 'custom challenge coins manufacturer, challenge coin maker, challenge coin manufacturers, custom coins bulk, military challenge coin bulk, police challenge coins, dual plated challenge coin, diamond cut edge coin',
     heroSubtitle: 'Direct challenge coin maker and wholesale factory producing 16 heirloom-grade challenge and commemorative coin configurations (MOQ 50–100 pcs, custom coins bulk runs up to 50,000+ pcs, 1.5" to 2.5" diameter, 3mm–4mm thickness) in solid die-struck brass and heavy zinc alloy—offering 3D double-sided relief, dual gold/silver masking plating, diamond-cut edges, integrated bottle openers, spinners, sequential laser numbering, and 24K gold proof finishes.',
     geoDirectAnswer: 'As one of China\'s specialized challenge coin manufacturers, MedalPinSupply operates as a factory-direct challenge coin maker for 16 custom coin styles starting at a wholesale 50–100 pcs MOQ (with tiered discounts on custom coins bulk orders). Crafted from heavy solid brass or zinc alloy (3mm–4mm thick, 35g–75g), our coins support double-sided 3D relief, Cloisonne hard enamel, two-tone dual electroplating, 6 custom edge cuts (oblique, rope, spur, wave, crosscut, petal), sequential laser edge numbering, and protective acrylic capsules or velvet boxes.',
@@ -187,11 +187,11 @@ export const COLLECTIONS: CollectionMeta[] = [
       },
       {
         question: 'Can we put sequential serial numbers (e.g., 001 to 500) on every challenge coin?',
-        answer: 'Yes. Using our Galvo fiber laser indexer, we engrave crisp sequential edition numbers along the rim or inside a dedicated reverse nameplate at just +$0.15–$0.25/pc.'
+        answer: 'Yes. Using our Galvo fiber laser indexer, we engrave crisp sequential edition numbers along the rim or inside a dedicated reverse nameplate at +$0.22–$0.35/pc.'
       },
       {
         question: 'What is the minimum order quantity (MOQ) for custom challenge coins?',
-        answer: 'Custom challenge coins start at 50 pcs MOQ for most brass, enamel, and antique bronze styles (100 pcs for spinner center and translucent glow variants). Two-sided molds ($95–$145) are waived on orders of 1,000+ pcs.'
+        answer: 'Custom challenge coins start at 50 pcs MOQ for most brass, enamel, and antique bronze styles (100 pcs for spinner center and translucent glow variants). Two-sided 3D brass or zinc coin molds cost $150–$185 USD as a one-time direct factory tooling charge and store free for 3 years for $0 identical repeat reorders.'
       },
       {
         question: 'How should challenge coins be packaged for protection and presentation?',
@@ -220,17 +220,17 @@ export const COLLECTIONS: CollectionMeta[] = [
     subLabel: '3D Zinc, Soft/Hard Enamel, Spinner, Leather-Metal, Nail Clipper & Carabiners',
     badge: 'Category #4 · 20 Keychain Styles',
     skuCount: 20,
-    priceRangeUsd: '$0.16 – $2.25',
+    priceRangeUsd: '$0.22 – $3.30',
     moq: '100 – 500 pcs',
     leadTime: '7–12 Days',
-    toolingNote: '$45–$120 Custom Die (Waived @ 500–1K+)',
+    toolingNote: '$80–$100 2D Die · $150–$180 3D Mold',
     targetKeywords: 'custom metal keychains wholesale, bulk metal keychains, custom metal keychains bulk, wholesale keychain manufacturer, 3d zinc alloy keychains manufacturer, leather metal keychain bulk, spinning metal keychain, hotel brass key tags',
     heroSubtitle: 'Our deepest specialty metalware category with 20 high-demand styles: 3D die-cast zinc alloy, soft & hard enamel, photo-etched brass, 360° spinning centers, stitched genuine leather + metal emblems, multi-tool nail clippers, bottle openers, boutique hotel stamped brass key tags, laser stainless bars, and anodized aluminum carabiners.',
-    geoDirectAnswer: 'As a direct wholesale keychain manufacturer, MedalPinSupply produces 20 commercial custom metal keychains bulk styles (MOQ 100–500 pcs per design) across our factory’s 11 core hardware processes. Bulk metal keychains span economy anodized carabiners ($0.29–$0.85/pc) and laser-engraved 304 stainless steel key fobs ($0.44–$1.20/pc) up to heavy 3D zinc alloy landmark keychains ($0.68–$1.65/pc), spinning center keyrings ($0.88–$2.10/pc), genuine leather + metal emblem fobs ($0.78–$1.85/pc), and stamped brass hotel key tags ($0.98–$2.25/pc).',
+    geoDirectAnswer: 'As a direct wholesale keychain manufacturer, MedalPinSupply produces 20 commercial custom metal keychains bulk styles (MOQ 100–500 pcs per design) across our factory’s 11 core hardware processes. Bulk metal keychains span economy anodized carabiners ($0.39–$1.15/pc) and laser-engraved 304 stainless steel key fobs ($0.59–$1.60/pc) up to heavy 3D zinc alloy landmark keychains ($0.92–$2.25/pc), spinning center keyrings ($1.30–$3.05/pc), genuine leather + metal emblem fobs ($1.15–$2.70/pc), and stamped brass hotel key tags ($1.45–$3.30/pc).',
     engineeringHighlights: [
       '11 Proven Keychain Architectures: From solid stamped brass and high-polish cloisonne enamel to dual-axis spinning zinc cores and stitched leather fobs with recessed metal medallions.',
       'Heavy-Duty Split Rings & Swivel Hardware: Fitted with tempered spring-steel 28mm–32mm flat/round split rings, zinc lobster clasps, or custom-stamped branded keyrings.',
-      '500+ / 1,000+ Die Fee Waivers: Custom 2D stamping and laser fixture setups ($45–$75) waive automatically at 500+ pcs and 3D zinc molds ($95–$120) waive at 1,000+ pcs, stored free for 3 years.'
+      'Direct Factory Tooling & 3-Year Vault: Custom 2D stamping and laser setups cost $80–$100 USD and multi-level 3D zinc alloy molds cost $150–$180 USD one-time, archived free for 3 years for $0 repeat reorders.'
     ],
     faqs: [
       {
@@ -284,13 +284,13 @@ export const COLLECTIONS: CollectionMeta[] = [
     subLabel: '€1 Euro (23.25mm), 12-Sided UK £1, Magnetic Holders & Pull-Out Keys',
     badge: 'Category #5 · 10 Euro/UK Token Formats',
     skuCount: 10,
-    priceRangeUsd: '$0.30 – $1.75',
+    priceRangeUsd: '$0.39 – $2.30',
     moq: '200 pcs',
     leadTime: '7–12 Days',
-    toolingNote: '$55–$75 Coin Die (Waived @ 500–1K+)',
+    toolingNote: '$90 2D Die · $150 3D Frame Mold',
     targetKeywords: 'trolley coin keyrings wholesale, custom 1 euro trolley token, 12 sided uk pound trolley coin, einkaufswagenchips werbeartikel, magnetic trolley coin holder',
     heroSubtitle: 'High-volume promotional favorites across Germany, the UK, Benelux, Scandinavia, Canada, and Australia. Precision-stamped to exact coin diameters: 23.25mm (€1 Euro), 23.43mm (new 12-sided UK £1 Pound), 26.5mm ($1 CAD Loonie), and 25mm ($1 AUD) with lobster clasps, magnetic snap frames, pull-out key tools, and leather loops.',
-    geoDirectAnswer: 'MedalPinSupply manufactures 10 dedicated supermarket trolley coin and token trolley token styles engineered to exact international shopping cart lock tolerances: 23.25mm × 2.33mm for €1 Euro carts, 23.43mm × 2.8mm 12-sided for new UK £1 carts, 26.5mm for Canadian Loonie carts, and 25.0mm for Australian $1 carts. Custom coin stamping dies ($55) waive automatically at 500+ pcs, starting at $0.30–$1.75/pc at 200 pcs MOQ.',
+    geoDirectAnswer: 'MedalPinSupply manufactures 10 dedicated supermarket trolley coin and token trolley token styles engineered to exact international shopping cart lock tolerances: 23.25mm × 2.33mm for €1 Euro carts, 23.43mm × 2.8mm 12-sided for new UK £1 carts, 26.5mm for Canadian Loonie carts, and 25.0mm for Australian $1 carts. One-time direct factory 2D coin stamping dies cost $90 USD ($150 USD for 3D magnetic/holder frames), archived free for 3 years, with unit pricing from $0.39–$2.30/pc EXW.',
     engineeringHighlights: [
       'Exact Mint-Spec Mechanical Tolerances: Held within ±0.08mm on diameter and edge thickness so every token unlocks European, British, Canadian, and Australian supermarket cart locks smoothly without jamming.',
       '4 Ergonomic Holder Mechanisms: Choose from lightweight lobster-clasp rings, quick-snap magnetic zinc alloy holders, front-pull stainless key unlockers, bottle-opener holders, or stitched leather straps.',
@@ -311,11 +311,11 @@ export const COLLECTIONS: CollectionMeta[] = [
       },
       {
         question: 'What are the tooling costs for custom stamped vs. epoxy printed trolley coins?',
-        answer: 'Custom 2D coin stamping dies and epoxy print plates ($55 USD) or 3D magnetic holder frames ($75) are waived 100% automatically at 500+ pcs (1,000+ pcs for magnetic holders) and stored free for 3 years for $0 reorders.'
+        answer: 'Custom 2D coin stamping dies and epoxy print fixtures cost $90 USD one-time, while 3D magnetic holder and multi-tool frames run $150 USD one-time. All paid custom tooling is archived free for 3 years for $0 setup on identical reorders.'
       },
       {
         question: 'Which trolley coin style offers the lowest unit price for mass retail or municipal promotions?',
-        answer: 'Uncolored die-struck stamped iron/brass tokens and full-color offset printed epoxy dome coins scale down to $0.30–$0.35/pc at 2,000+ pcs—ideal for supermarket openings, trade shows, and political campaigns.'
+        answer: 'Uncolored die-struck stamped iron/brass tokens and full-color offset printed epoxy dome coins scale down to $0.39–$0.46/pc at 2,000+ pcs—ideal for supermarket openings, trade shows, and political campaigns.'
       },
       {
         question: 'Can we customize both sides of a trolley coin?',
@@ -348,13 +348,13 @@ export const COLLECTIONS: CollectionMeta[] = [
     subLabel: '3D Curved Shield Badges, Sheriff Stars, Dog Tags, Name Plates & Rings',
     badge: 'Category #6 · 14 Uniform & Institutional Styles',
     skuCount: 14,
-    priceRangeUsd: '$0.42 – $7.50',
+    priceRangeUsd: '$0.59 – $11.25',
     moq: '50 – 100 pcs',
     leadTime: '10–15 Days',
-    toolingNote: '$75–$145 die (Free storage 3 yrs)',
+    toolingNote: '$80–$100 2D Die · $150–$200 3D Mold',
     targetKeywords: 'custom police badges manufacturer, security guard chest badges, sheriff star badge bulk, fire department maltese cross badge, embossed military dog tags, magnetic metal name plates',
     heroSubtitle: '14 high-margin institutional insignia lines engineered for law enforcement agencies, private security firms, fire departments, hospitality staff, and sports champions—featuring 3D curved dome brass/zinc police shields, 5/6/7-point sheriff stars, cowhide belt-clip holders, embossed 304 stainless military dog tags, magnetic employee name badges, and rhinestone championship rings.',
-    geoDirectAnswer: 'MedalPinSupply manufactures 14 institutional uniform and badge & award styles ranging from $0.42 embossed stainless steel military dog tags and $0.92 magnetic employee name plates up to $2.35–$7.50 curved 3D brass police shield badges, sheriff stars, firefighter Maltese crosses, leather belt holsters, and sports championship rings. MOQs start at 50 pcs with sequential badge numbering and verified institutional authorization.',
+    geoDirectAnswer: 'MedalPinSupply manufactures 14 institutional uniform and badge & award styles ranging from $0.59 embossed stainless steel military dog tags and $1.30 magnetic employee name plates up to $3.70–$11.25 curved 3D brass police shield badges, sheriff stars, firefighter Maltese crosses, leather belt holsters, and sports championship rings. MOQs start at 50 pcs with sequential badge numbering and verified institutional authorization.',
     engineeringHighlights: [
       'True Domed-Curve Stamping & Cloisonne Enamel: Police shields, sheriff stars, and fire department crosses are hydraulically domed after flat stamping to hug uniform pockets cleanly.',
       'Heavy-Duty Uniform Hardware: Backed with reinforced heavy safety-catch pins, dual clutch posts for cap badges, recessed genuine leather belt clips, or clothing-safe neodymium bar magnets.',
@@ -371,7 +371,7 @@ export const COLLECTIONS: CollectionMeta[] = [
       },
       {
         question: 'Can each security or police chest badge carry an individual serial number?',
-        answer: 'Yes. We provide recessed bottom banners or rear panels on our badge molds for crisp rotary-engraved or fiber-laser officer badge numbers at +$0.25/pc.'
+        answer: 'Yes. We provide recessed bottom banners or rear panels on our badge molds for crisp rotary-engraved or fiber-laser officer badge numbers at +$0.35/pc.'
       },
       {
         question: 'What sizes are standard for full-size chest badges vs. miniature hat and collar badges?',
@@ -412,13 +412,13 @@ export const COLLECTIONS: CollectionMeta[] = [
     subLabel: 'Brass Cufflinks, Tie Clips, Money Clips & 3D Western/Club Belt Buckles',
     badge: 'Category #7 · 14 Menswear & Buckle Styles',
     skuCount: 14,
-    priceRangeUsd: '$0.68 – $6.80',
+    priceRangeUsd: '$0.94 – $10.05',
     moq: '50 pcs / pairs',
     leadTime: '10–14 Days',
-    toolingNote: '$55–$130 Custom Die (Waived @ 500–1K+)',
+    toolingNote: '$90–$100 2D Die · $150–$200 3D Mold',
     targetKeywords: 'custom enamel cufflinks wholesale, branded tie bars manufacturer, cufflink tie bar gift sets, custom 3d belt buckles bulk, western rodeo trophy buckle, brass money clips',
     heroSubtitle: '14 high-margin menswear and heavy buckle lines designed for corporate executive gifting, alumni associations, financial firms, western rodeos, and motorcycle clubs—covering solid brass hard-enamel cufflinks, matching velvet-boxed tie bar gift sets, spring money clips, and heavy 4"×3" 3D sculpted zinc belt buckles.',
-    geoDirectAnswer: 'MedalPinSupply crafts 14 executive menswear and heavy metal menswear & buckle styles starting at just 50 pairs or 50 pcs MOQ. Lineups span solid brass cloisonne cufflinks ($1.75–$3.60/pair), alligator/slide tie bars ($0.85–$2.10/pc), boxed cufflink & tie clip gift sets ($3.65–$6.80/set), tension money clips ($1.10–$2.45/pc), and oversized 3D rodeo, military, or biker belt buckles ($2.45–$5.80/pc).',
+    geoDirectAnswer: 'MedalPinSupply crafts 14 executive menswear and heavy metal menswear & buckle styles starting at just 50 pairs or 50 pcs MOQ. Lineups span solid brass cloisonne cufflinks ($2.40–$4.95/pair), alligator/slide tie bars ($1.15–$2.90/pc), boxed cufflink & tie clip gift sets ($5.40–$10.05/set), tension money clips ($1.50–$3.40/pc), and oversized 3D rodeo, military, or biker belt buckles ($3.60–$8.45/pc).',
     engineeringHighlights: [
       'Jewelry-Grade Rhodium & 18K Gold Plating: Brass cufflinks, tie bars, and money clips undergo multi-stage vibratory barrel polishing and fine precious-metal electroplating for mirror luxury luster.',
       'Heavy-Duty Western & Club Belt Buckles: Cast in solid 120g–180g Zamak #3 zinc alloy fit for standard 1.5" to 1.75" snap belts, with rear D-loops, prong hooks, and optional functional bottle openers.',
@@ -450,8 +450,8 @@ export const COLLECTIONS: CollectionMeta[] = [
         answer: 'Bottle-opener belt buckles cast a thickened 5.5mm high-density Zamak #3 rim cutout around the bottle-cap pry lip so the buckle resists bending even after years of heavy event use.'
       },
       {
-        question: 'Are Laser-Engraved Silver Cufflinks and Slide Tie Clips eligible for bulk tooling waivers?',
-        answer: 'Yes! Custom crest and laser tooling setups ($55 USD) on brass/stainless cufflinks and 55mm tie clips are waived 100% automatically at 500+ pcs and stored free for 3 years for zero-fee corporate reorders.'
+        question: 'What tooling fees apply to Laser-Engraved Silver Cufflinks and Slide Tie Clips?',
+        answer: 'Custom 2D crest dies and laser engraving fixtures on brass or stainless cufflinks and 55mm tie clips cost $90–$100 USD as a one-time direct factory tooling fee (while heavy 3D belt buckle molds run $150–$200 USD), stored free for 3 years for $0 identical repeat reorders.'
       },
       {
         question: 'How do your Brass & Stainless Steel Money Clips retain tension over time?',
@@ -476,22 +476,22 @@ export const COLLECTIONS: CollectionMeta[] = [
     subLabel: 'Magnetic Divot Forks, Switchblade Tools, Hat Clips & Poker Chip Markers',
     badge: 'Category #8 · 10 Golf Tournament Styles',
     skuCount: 10,
-    priceRangeUsd: '$0.48 – $4.85',
+    priceRangeUsd: '$0.66 – $7.50',
     moq: '100 pcs / sets',
     leadTime: '10–14 Days',
-    toolingNote: '$55–$95 Custom Die (Waived @ 500+ pcs)',
+    toolingNote: '$90 2D Die · $150 3D Mold · 3-Yr Vault',
     targetKeywords: 'custom golf divot tools wholesale, divot tools bulk, wholesale golf ball markers, magnetic golf ball markers bulk, custom golf hat clip, switchblade divot tool logo, poker chip golf ball marker, golf tournament gift sets',
     heroSubtitle: '10 high-margin golf tournament and pro-shop favorites—covering magnetic 2-prong zinc divot repair tools, push-button spring switchblade forks, spring-steel visor hat clips, heavy die-struck antique brass ball markers, 40mm weighted poker chip markers, bottle-opener divot combos, leather-strapped metal bag tags, and windowed tin tournament gift sets.',
-    geoDirectAnswer: 'MedalPinSupply produces 10 specialized golf accessory styles at 100 pcs MOQ for pro shops, charity outings, and corporate sponsors ordering divot tools bulk and wholesale golf ball markers. Product lines include magnetic zinc divot tools ($1.08–$2.35/pc), folding switchblade repair tools ($1.85–$3.65/pc), visor hat-clip ball marker sets ($0.68–$1.65/pc), die-struck antique brass ball markers ($0.58–$1.45/pc), 40mm metal poker chip markers ($0.95–$2.15/pc), and turnkey windowed tin tournament gift sets ($2.55–$4.85/set).',
+    geoDirectAnswer: 'MedalPinSupply produces 10 specialized golf accessory styles at 100 pcs MOQ for pro shops, charity outings, and corporate sponsors ordering divot tools bulk and wholesale golf ball markers. Product lines include magnetic zinc divot tools ($1.50–$3.25/pc), folding switchblade repair tools ($2.80–$5.50/pc), visor hat-clip ball marker sets ($0.94–$2.30/pc), die-struck antique brass ball markers ($0.80–$2.00/pc), 40mm metal poker chip markers ($1.30–$2.95/pc), and turnkey windowed tin tournament gift sets ($3.95–$7.50/set).',
     engineeringHighlights: [
-      'Modular 25mm Magnetic Marker Tooling ($55 Die, Waived @ 500+): Customize your 25mm removable magnetic ball marker mounted onto ergonomic divot tools and hat-clip bodies—or cast a 100% bespoke fork silhouette.',
+      'Modular 25mm Magnetic Marker Tooling ($90 2D Die · $150 3D Fork): Customize your 25mm removable magnetic ball marker mounted onto ergonomic divot tools and hat-clip bodies—or cast a 100% bespoke fork silhouette.',
       'High-Hold Recessed Neodymium Magnets: Every divot tool and visor hat clip features an embedded nickel-plated neodymium disc magnet that locks the steel/iron ball marker securely even during vigorous swings.',
       'Tournament Gift Tin Packaging: Combine 1 magnetic divot tool + 1 hat clip + 2 custom ball markers inside a foam-fitted windowed metal tin ready for player welcome bags.'
     ],
     faqs: [
       {
         question: 'How do custom die fees work on golf divot tools and magnetic ball markers?',
-        answer: 'Custom 25mm magnetic ball marker dies ($55) and fork/clip tooling ($55–$95) are waived 100% automatically at 500+ pcs per design and stored free for 3 years for zero-fee tournament reorders.'
+        answer: 'Custom 25mm magnetic ball marker dies cost $90 USD one-time and full 3D custom fork silhouettes run $150 USD directly from the factory. Every paid mold is archived free for 3 years so annual charity outings pay $0.00 tooling on repeat orders.'
       },
       {
         question: 'Why must golf ball markers be stamped from iron rather than brass when used with magnetic divot tools?',
@@ -515,7 +515,7 @@ export const COLLECTIONS: CollectionMeta[] = [
       },
       {
         question: 'Can we use full-color photographic or gradient sponsor logos on ball markers?',
-        answer: 'Yes. Full-color CMYK printing sealed under a clear optical epoxy dome reproduces intricate sponsor gradients and multi-color tournament crests cleanly on 25mm–30mm ball markers (plate setup waived at 500+ pcs).'
+        answer: 'Yes. Full-color CMYK printing sealed under a clear optical epoxy dome reproduces intricate sponsor gradients and multi-color tournament crests cleanly on 25mm–30mm ball markers ($90 one-time plate/die setup).'
       },
       {
         question: 'How are Alignment Stencil Divot Tools used on the green?',
@@ -540,13 +540,13 @@ export const COLLECTIONS: CollectionMeta[] = [
     subLabel: 'Photo-Etched Brass Bookmarks, Brewery Openers, Bag Charms & Spoons',
     badge: 'Category #9 · 10 Cultural & Promo Styles',
     skuCount: 10,
-    priceRangeUsd: '$0.32 – $2.45',
+    priceRangeUsd: '$0.43 – $3.30',
     moq: '100 – 200 pcs',
     leadTime: '7–14 Days',
-    toolingNote: '$45–$115 Custom Mold (Waived @ 500–1K+)',
+    toolingNote: '$80–$90 2D Die · $150 3D Mold',
     targetKeywords: 'photo etched brass bookmarks wholesale, custom museum metal bookmarks, brewery zinc bottle openers bulk, custom metal zipper pulls, foldable bag hangers',
     heroSubtitle: '10 high-margin cultural museum, craft brewery, apparel hardware, and tourist attraction products—spanning 0.4mm intricate photo-etched hollow gold brass bookmarks with silk tassels, heavy 3D zinc alloy brewery bottle openers, credit-card stainless openers, bartender speed blades, collector souvenir spoons, custom logo zipper pulls, luxury bag charms, and foldable purse table hangers.',
-    geoDirectAnswer: 'MedalPinSupply manufactures 10 cultural, hospitality, and retail souvenir craft styles covering 0.4mm–0.5mm photo-etched hollow brass bookmarks ($0.56–$1.85/pc), heavy 4mm zinc alloy and 304 stainless brewery bottle openers ($0.39–$2.45/pc), souvenir spoons ($0.68–$1.65/pc), custom metal zipper pulls & bag charms ($0.32–$1.95/pc), and foldable handbag hooks ($0.95–$2.25/pc)—plus a dedicated 10-style Custom Metal Fridge Magnets line.',
+    geoDirectAnswer: 'MedalPinSupply manufactures 10 cultural, hospitality, and retail souvenir craft styles covering 0.4mm–0.5mm photo-etched hollow brass bookmarks ($0.84–$2.25/pc), heavy 4mm zinc alloy and 304 stainless brewery bottle openers ($0.53–$3.30/pc), souvenir spoons ($0.92–$2.25/pc), custom metal zipper pulls & bag charms ($0.43–$2.65/pc), and foldable handbag hooks ($1.30–$3.05/pc)—plus a dedicated 10-style Custom Metal Fridge Magnets line.',
     engineeringHighlights: [
       'Architectural Filigree Photo-Etching: Chemical acid-etching carves razor-sharp filigree cutouts, botanical leaves, and stained-glass museum motifs through 0.4mm solid brass without sharp stamping burrs.',
       'Heavy-Duty Brewery & Hospitality Tooling: 4mm thick Zamak #3 bottle openers and 1.5mm brushed 304 stainless speed-rail or credit-card openers handle thousands of cap pops without bending.',
@@ -582,8 +582,8 @@ export const COLLECTIONS: CollectionMeta[] = [
         answer: 'Engineered with articulated zinc alloy hinge links and a high-friction non-slip rubber base pad, foldable purse table hangers safely suspend handbags and laptop totes weighing up to 5 kg (11 lbs) from café and restaurant tables.'
       },
       {
-        question: 'Are Credit-Card Stainless Bottle Openers available with zero mold fees?',
-        answer: 'Yes. Our 85.5 × 54 × 1.5mm matte black, brushed steel, and gold stainless credit-card opener blanks are customized via permanent fiber laser engraving at 200 pcs MOQ ($45 setup waived @ 500+ pcs).'
+        question: 'What setup fees apply to Credit-Card Stainless Bottle Openers and photo-etched items?',
+        answer: 'Our 85.5 × 54 × 1.5mm matte black, brushed steel, and gold stainless credit-card opener blanks require an $80 USD one-time laser fixture/etch setup ($90 USD for custom photo-etched brass dies; $150 USD for 3D cast openers), stored free for 3 years for $0 identical repeat reorders.'
       },
       {
         question: 'Can photo-etched brass bookmarks include colored enamel accents?',
@@ -604,13 +604,13 @@ export const COLLECTIONS: CollectionMeta[] = [
     subLabel: 'Embroidered, Bullion Wire & Woven Patches, 3D Soft PVC & Gift Boxes',
     badge: 'Category #10 · 10 Complementary & Packaging Styles',
     skuCount: 10,
-    priceRangeUsd: '$0.11 – $4.50',
+    priceRangeUsd: '$0.17 – $7.00',
     moq: '50 – 300 pcs',
     leadTime: '7–14 Days',
-    toolingNote: '$35–$75 Setup & Mold (Waived @ 300–1K+)',
+    toolingNote: '$80–$90 2D/DST Setup · $150 3D PVC Mold',
     targetKeywords: 'custom embroidered patches wholesale, bullion wire blazer crest patches, woven logo patches, 3d soft pvc keychains bulk, pvc morale patches, velvet medal coin boxes, pin backing cards',
     heroSubtitle: '10 essential textile, polymer, and retail presentation lines completing your custom merch program—covering 50%–100% embroidered patches, hand-stitched gold/silver bullion wire blazer crests, high-density woven patches, eco-friendly 3D soft PVC keychains, morale patches, coasters, velvet presentation boxes, acrylic coin capsules, printed pin backing cards, and luxury wooden award cases.',
-    geoDirectAnswer: 'MedalPinSupply supplies 10 textile patch, soft PVC, and retail presentation patch & packaging styles. Uniform buyers can bundle embroidered patches ($0.48–$1.35/pc), bullion blazer crests ($2.35–$4.50/pc), woven patches ($0.42–$1.20/pc), and waterproof 3D soft PVC keychains/morale patches ($0.36–$1.55/pc) alongside metal orders—plus upgrade retail perception by 35%+ using custom printed pin backing cards ($0.11–$0.35), acrylic coin capsules ($0.16–$0.45), velvet presentation boxes ($0.88–$1.85), and deluxe award cases ($2.25–$4.20).',
+    geoDirectAnswer: 'MedalPinSupply supplies 10 textile patch, soft PVC, and retail presentation patch & packaging styles. Uniform buyers can bundle embroidered patches ($0.65–$1.80/pc), bullion blazer crests ($3.65–$7.00/pc), woven patches ($0.57–$1.60/pc), and waterproof 3D soft PVC keychains/morale patches ($0.49–$2.10/pc) alongside metal orders—plus upgrade retail perception by 35%+ using custom printed pin backing cards ($0.17–$0.55), acrylic coin capsules ($0.24–$0.68), velvet presentation boxes ($1.35–$2.80), and deluxe award cases ($3.55–$6.65).',
     engineeringHighlights: [
       'Complete Uniform & Merch Consolidation: Bundle custom metal police/club pins with matching embroidered, woven, or Velcro-backed soft PVC tactical patches in one unified shipment.',
       'Non-Phthalate Eco-Friendly Soft PVC: Micro-injected 2D/3D soft PVC keychains, morale patches, and luggage tags/coasters are 100% waterproof, flexible, and CPSIA compliant.',
@@ -631,7 +631,7 @@ export const COLLECTIONS: CollectionMeta[] = [
       },
       {
         question: 'What is the advantage of 3D Soft PVC Keychains & Morale Patches over metal?',
-        answer: 'Soft PVC is flexible, ultra-lightweight, waterproof, never scratches car paint or motorcycle tanks, and supports vivid multi-layer 3D sculpted characters at low unit cost ($0.36–$0.68/pc).'
+        answer: 'Soft PVC is flexible, ultra-lightweight, waterproof, never scratches car paint or motorcycle tanks, and supports vivid multi-layer 3D sculpted characters at competitive unit cost ($0.49–$1.50/pc).'
       },
       {
         question: 'Can we order custom Velvet Presentation Boxes sized specifically for our medals, coins, or cufflinks?',
@@ -647,7 +647,7 @@ export const COLLECTIONS: CollectionMeta[] = [
       },
       {
         question: 'Do you charge mold setup fees for Embroidered or Woven Patches?',
-        answer: 'Digitized DST embroidery tapes and jacquard loom setups cost $35 (waived 100% at 300–500+ pcs), while PVC injection molds run $55–$75 (waived at 1,000–2,000+ pcs) and store free for 3 years.'
+        answer: 'Direct factory DST embroidery digitization, jacquard loom cards, and foil packaging plates cost $80–$90 USD one-time, while multi-layer 3D soft PVC injection molds cost $150 USD per design and store free for 3 years for $0 identical repeat reorders.'
       },
       {
         question: 'What are Leatherette & Wooden Deluxe Award Cases used for?',
@@ -668,13 +668,13 @@ export const COLLECTIONS: CollectionMeta[] = [
     subLabel: 'Hard & Soft Enamel, 3D Zinc, Kinetic Spinner, Stained Glass & Magnetic Openers',
     badge: 'Category #11 · 10 Custom Magnetic Craft Styles',
     skuCount: 10,
-    priceRangeUsd: '$0.48 – $3.10',
+    priceRangeUsd: '$0.66 – $4.60',
     moq: '100 – 200 pcs',
     leadTime: '7–16 Days',
-    toolingNote: '$55–$145 Custom Mold (Waived @ 500–1K+)',
+    toolingNote: '$90–$100 2D Die · $150–$200 3D Mold',
     targetKeywords: 'custom metal fridge magnets wholesale, 3d die cast tourist souvenir magnets, hard enamel metal magnets, interactive spinner slider fridge magnets, neodymium magnetic bottle openers, museum shop metal magnets',
     heroSubtitle: '10 custom-tooled magnetic craft lines built for museum gift shops, national parks, craft breweries, and corporate campaigns—spanning kiln-cured hard enamel cloisonne, textured soft enamel, crystal epoxy litho print, 3D landmark zinc reliefs, rotating spinner & slider kinetic magnets, translucent stained-glass cut-outs, multi-layer riveted panoramas, antique bronze museum crests, glow-in-dark specialty fills, and recessed neodymium magnetic bottle openers.',
-    geoDirectAnswer: 'MedalPinSupply custom-manufactures 10 metal fridge magnet architectures ($0.48–$3.10/pc EXW, 100–200 pcs MOQ) strictly to client artwork: smooth hard enamel cloisonne ($0.82–$1.95), tactile soft enamel ($0.58–$1.45), full-color offset epoxy-dome ($0.48–$1.25), interactive kinetic spinner/slider magnets ($1.28–$2.85), translucent stained-glass cut-outs ($1.02–$2.35), 3-layer riveted architectural panoramas ($1.42–$3.10), antique relief medallions ($0.92–$2.15), glow/glitter specialty fills ($0.78–$1.90), 3D landmark zinc reliefs ($0.72–$1.75), and magnetic bottle openers ($1.18–$2.65).',
+    geoDirectAnswer: 'MedalPinSupply custom-manufactures 10 metal fridge magnet architectures ($0.66–$4.60/pc EXW, 100–200 pcs MOQ) strictly to client artwork: smooth hard enamel cloisonne ($1.15–$2.70), tactile soft enamel ($0.80–$2.00), full-color offset epoxy-dome ($0.66–$1.75), interactive kinetic spinner/slider magnets ($1.90–$4.20), translucent stained-glass cut-outs ($1.40–$3.25), 3-layer riveted architectural panoramas ($2.10–$4.60), antique relief medallions ($1.25–$2.95), glow/glitter specialty fills ($1.10–$2.60), 3D landmark zinc reliefs ($0.99–$2.40), and magnetic bottle openers ($1.65–$3.65).',
     engineeringHighlights: [
       'Recessed Flush-Mount Magnet Hardware: Every heavy cast magnet hides its N35–N52 neodymium discs, sintered ferrite rings, or die-cut soft rubber backing inside a CNC-milled rear pocket with flush epoxy resin locking so magnets never detach or scratch stainless steel appliances.',
       'True Kinetic & Architectural Souvenir Engineering: Stand out in gift shops with smooth central rivet spinners, curved slider tracks, stained-glass translucent enamel windows, and stacked multi-plate city skyline panoramas.',
@@ -711,7 +711,7 @@ export const COLLECTIONS: CollectionMeta[] = [
       },
       {
         question: 'What custom mold and setup fees apply to custom metal fridge magnets?',
-        answer: '2D hard/soft enamel dies start at $55–$75 (waived 100% at 500+ pcs per shape), while multi-level 3D sculpted or kinetic multi-plate molds range $95–$145 (waived 100% at 1,000+ pcs) and are stored free in our Zhongshan mold vault for 3 years.'
+        answer: 'Direct factory 2D hard/soft enamel stamping dies cost $90–$100 USD per shape, while multi-level 3D sculpted ($150–$185 USD) or triple-layer kinetic/spinner molds ($200 USD) are billed one-time and stored free in our Zhongshan mold vault for 3 years.'
       },
       {
         question: 'Can we share one outer magnet die across multiple city names or regional store designs?',

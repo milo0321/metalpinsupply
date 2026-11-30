@@ -37,7 +37,7 @@ const insightCategories = Array.from(catMap.values());
 const guidesHubFaqs = [
   {
     question: 'What topics are covered in the MedalPinSupply Manufacturing & Sourcing Insights?',
-    answer: 'Our 43 technical and wholesale sourcing insights cover: (1) Hard Enamel Cloisonne vs. Soft Enamel Pins, (2) 2D Die-Struck vs. 3D Zinc Die-Cast Medallions, (3) Tooling & Mold Fee Waiver Thresholds ($55–$150 waived at 500–1,000+ pcs), (4) Real Gold, Antique Brass, Black Nickel & Dual Electroplating, (5) Marathon Finisher Medal Ribbons, and (6) CPSIA, EN71-3 & REACH Compliance.'
+    answer: 'Our 45 technical and wholesale sourcing insights cover: (1) Hard Enamel Cloisonne vs. Soft Enamel Pins, (2) 2D Die-Struck vs. 3D Zinc Die-Cast Medallions, (3) Direct Factory Tooling Rates (2D $80–$100, 3D $150–$200 & 3-Yr Vault), (4) Real Gold, Antique Brass, Black Nickel & Dual Electroplating, (5) Marathon Finisher Medal Ribbons, and (6) CPSIA, EN71-3 & REACH Compliance.'
   },
   {
     question: 'How do I choose between Hard Enamel (Imitation Cloisonne) and Soft Enamel lapel pins?',
@@ -48,8 +48,8 @@ const guidesHubFaqs = [
     answer: 'Choose Zamak #3 Zinc Alloy Die-Casting for 3D multi-level relief medals, heavy challenge coins, belt buckles, and intricate cut-out silhouettes. Choose Die-Struck Brass/Copper for flat jewelry-grade Hard Enamel pins and military insignia, or Die-Struck Iron for high-volume budget promotional soft enamel pins.'
   },
   {
-    question: 'How do mold and die fee waivers work on custom pins, medals, and challenge coins?',
-    answer: 'Standard 2D stamping dies or die-casting molds ($45–$85) are waived 100% at 500+ pcs per design for pins, trolley coins, and cufflinks (or 1,000+ pcs for 3D keychains). Intricate 3D sculpted molds ($95–$150) are waived 100% at 1,000+ pcs, and all paid dies store free for 3 years.'
+    question: 'How do 2D and 3D custom mold and die fees work on pins, medals, and challenge coins?',
+    answer: 'Standard 2D stamping dies or die-casting plates cost $80–$100 USD per design for pins, trolley coins, and cufflinks. Intricate 3D sculpted molds for medals, coins, and badges cost $150–$200 USD as a one-time direct factory setup charge, and every paid die stores free for 3 years for $0 identical reorders.'
   },
   {
     question: 'What attachments and backings work best for different garment weights and uses?',
@@ -110,30 +110,30 @@ const insightsCollectionSchema = {
 };
 
 const INSIGHTS_META_DESC_MAP: Record<string, string> = {
-  en: '43 wholesale metal craft sourcing guides ($0.14+): hard vs soft enamel pins, 3D zinc medals, challenge coins, tooling waivers, plating & CPSIA safety.',
-  es: '43 guías técnicas mayoristas: pines de esmalte duro vs blando, medallas 3D de zinc, monedas militares, exención de moldes, baños metálicos y CPSIA.',
-  de: '43 Fachleitfäden für Einkäufer: Hart- vs. Weichemaille-Pins, 3D-Zinkmedaillen, Challenge Coins, Werkzeugbefreiung, Galvanik & EN71-3/CPSIA-Normen.',
-  fr: '43 guides techniques grossistes : pins émail dur vs doux, médailles 3D zinc, pièces commémoratives, moules offerts, galvanoplastie et normes CPSIA.',
-  ja: 'ハード・ソフトエナメルピン、3D亜鉛合金メダル、チャレンジコイン、金型代免除条件、メッキ仕上、CPSIA/EN71-3安全基準を解説する43本の工場技術ガイド。',
-  ko: '하드 대 소프트 에나멜 핀, 3D 아연합금 메달, 챌린지 코인, 금형비 면제 기준, 도금 공정 및 CPSIA 안전 규격을 다루는 43편의 제조 가이드.',
-  ar: '43 دليلاً هندسياً بالجملة: دبابيس المينا الصلبة والناعمة، ميداليات الزنك ثلاثية الأبعاد، العملات التذكارية، إعفاء القوالب، الطلاء ومعايير CPSIA.',
-  pt: '43 guias técnicos grossistas: pins esmalte duro vs macio, medalhas 3D em zinco, moedas comemorativas, isenção de molde, banhos e normas CPSIA/EN71.',
-  ru: '43 инженерных руководств: значки твёрдая и мягкая эмаль, 3D-медали из цинка, памятные монеты, отмена цены штампа, гальваника и CPSIA/EN71-3.',
-  it: '43 guide tecniche ingrosso: spilla smalto duro vs morbido, medaglie 3D zinco, challenge coin, esenzione stampo, galvanica e sicurezza CPSIA/EN71.',
-  nl: '43 inkoopgidsen voor fabrikanten: hard vs zacht emaille pins, 3D zinken medailles, challenge coins, matrijsvrijstelling, plating en CPSIA/REACH.',
-  pl: '43 poradników produkcyjnych: piny twarda vs miękka emalia, medale 3D ze stopu cynku, monety pamiątkowe, zwolnienie z kosztu matrycy oraz CPSIA/EN71.',
-  id: '43 panduan manufaktur grosir: pin enamel keras vs lunak, medali 3D seng, koin tantangan, pembebasan biaya cetakan, elektroplating & keamanan CPSIA.',
-  sv: '43 tillverkningsguider: hård vs mjuk emaljpin, 3D-zinkmedaljer, challenge coins, slopad verktygskostnad, plätering samt CPSIA/EN71-3 efterlevnad.',
-  no: '43 innkjøpsguider: hard vs myk emalje-pins, 3D-sinkmedaljer, challenge coins, fritak for verktøyavgift, plettering og CPSIA/EN71-3 sikkerhet.',
-  da: '43 indkøbsguides: hård vs blød emalje-pins, 3D-zinkmedaljer, challenge coins, fritagelse for værktøjsgebyr, galvanisering og CPSIA/EN71-3 sikkerhed.',
-  fi: '43 valmistusopasta: kova vs pehmeä emalipinssi, 3D-sinkkimitalit, haastekolikot, muottimaksun vapautus, pintakäsittely ja CPSIA/EN71-3-turvallisuus.',
-  cs: '43 výrobních průvodců: tvrdý vs měkký smalt, 3D zinkové medaile, pamětní mince, odpuštění ceny formy, galvanizace a normy CPSIA/EN71-3.'
+  en: '45 wholesale metal craft sourcing guides ($0.17+): hard vs soft enamel pins, 3D zinc medals, challenge coins, 2D/3D tooling, plating & CPSIA safety.',
+  es: '45 guías técnicas mayoristas: pines de esmalte duro vs blando, medallas 3D de zinc, monedas militares, moldes de fábrica, baños metálicos y CPSIA.',
+  de: '45 Fachleitfäden für Einkäufer: Hart- vs. Weichemaille-Pins, 3D-Zinkmedaillen, Challenge Coins, Werkzeugherstellung, Galvanik & EN71-3/CPSIA-Normen.',
+  fr: '45 guides techniques grossistes : pins émail dur vs doux, médailles 3D zinc, pièces commémoratives, outillage 2D/3D, galvanoplastie et normes CPSIA.',
+  ja: 'ハード・ソフトエナメルピン、3D亜鉛合金メダル、チャレンジコイン、2D/3D金型製作費、メッキ仕上、CPSIA/EN71-3安全基準を解説する45本の工場技術ガイド。',
+  ko: '하드 대 소프트 에나멜 핀, 3D 아연합금 메달, 챌린지 코인, 2D/3D 금형 비용, 도금 공정 및 CPSIA 안전 규격을 다루는 45편의 제조 가이드.',
+  ar: '45 دليلاً هندسياً بالجملة: دبابيس المينا الصلبة والناعمة، ميداليات الزنك ثلاثية الأبعاد، العملات التذكارية، تكلفة القوالب، الطلاء ومعايير CPSIA.',
+  pt: '45 guias técnicos grossistas: pins esmalte duro vs macio, medalhas 3D em zinco, moedas comemorativas, custos de molde 2D/3D, banhos e normas CPSIA/EN71.',
+  ru: '45 инженерных руководств: значки твёрдая и мягкая эмаль, 3D-медали из цинка, памятные монеты, стоимость 2D/3D-штампов, гальваника и CPSIA/EN71-3.',
+  it: '45 guide tecniche ingrosso: spilla smalto duro vs morbido, medaglie 3D zinco, challenge coin, stampi 2D/3D di fabbrica, galvanica e sicurezza CPSIA/EN71.',
+  nl: '45 inkoopgidsen voor fabrikanten: hard vs zacht emaille pins, 3D zinken medailles, challenge coins, 2D/3D-matrijskosten, plating en CPSIA/REACH.',
+  pl: '45 poradników produkcyjnych: piny twarda vs miękka emalia, medale 3D ze stopu cynku, monety pamiątkowe, koszty matryc 2D/3D oraz CPSIA/EN71.',
+  id: '45 panduan manufaktur grosir: pin enamel keras vs lunak, medali 3D seng, koin tantangan, biaya cetakan 2D/3D pabrik, elektroplating & keamanan CPSIA.',
+  sv: '45 tillverkningsguider: hård vs mjuk emaljpin, 3D-zinkmedaljer, challenge coins, 2D/3D-verktygskostnader, plätering samt CPSIA/EN71-3 efterlevnad.',
+  no: '45 innkjøpsguider: hard vs myk emalje-pins, 3D-sinkmedaljer, challenge coins, 2D/3D verktøykostnader, plettering og CPSIA/EN71-3 sikkerhet.',
+  da: '45 indkøbsguides: hård vs blød emalje-pins, 3D-zinkmedaljer, challenge coins, 2D/3D værktøjspriser, galvanisering og CPSIA/EN71-3 sikkerhed.',
+  fi: '45 valmistusopasta: kova vs pehmeä emalipinssi, 3D-sinkkimitalit, haastekolikot, 2D/3D-muottikulut, pintakäsittely ja CPSIA/EN71-3-turvallisuus.',
+  cs: '45 výrobních průvodců: tvrdý vs měkký smalt, 3D zinkové medaile, pamětní mince, náklady na 2D/3D formy, galvanizace a normy CPSIA/EN71-3.'
 };
 const pageDescription = INSIGHTS_META_DESC_MAP[currentLang] || INSIGHTS_META_DESC_MAP.en;
 ---
 
 <Layout
-  title={currentLang === 'en' ? '43 Pin, Medal & Coin Engineering Guides | MedalPinSupply' : `${t('guides.heroTitle')} | MedalPinSupply`}
+  title={currentLang === 'en' ? '45 Pin, Medal & Coin Engineering Guides | MedalPinSupply' : `${t('guides.heroTitle')} | MedalPinSupply`}
   description={pageDescription}
   activePage="insights"
   jsonLd={[insightsCollectionSchema, faqSchema]}

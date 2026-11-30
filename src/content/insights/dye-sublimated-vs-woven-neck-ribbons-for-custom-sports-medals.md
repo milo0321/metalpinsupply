@@ -2,7 +2,7 @@
 title: "Custom Medal Neck Ribbons: Full-Color Dye-Sublimated Satin vs. Woven Jacquard & V-Stitch Hardware"
 slug: "dye-sublimated-vs-woven-neck-ribbons-for-custom-sports-medals"
 publishDate: "2026-10-20"
-updatedDate: "2026-11-25"
+updatedDate: "2026-11-30"
 author: "MedalPinSupply Engineering Team"
 category: "Medals & Sports Events"
 summary: "Compare 25mm and 38mm full-color dye-sublimated polyester satin ribbons vs woven jacquard medal lanyards, V-stitching, jump rings, and safety breakaways."
@@ -18,7 +18,7 @@ relatedSkus: ["MPS-044","MPS-025","MPS-026","MPS-035","MPS-038","MPS-036","MPS-0
 
 <p><strong>Direct Answer:</strong> Full-color 25mm and 38mm dye-sublimated satin neck ribbons reproduce unlimited sponsor graphics with zero color charges, while jacquard woven lanyards add heavyweight stitched drape and V-bar hardware.</p>
 
-<p>Wholesale buyers access factory-direct pricing from <strong>$0.24 to $0.65/pc</strong> on custom options like <a href="/products/custom-sublimated-medal-ribbons">Custom Full-Color Dye-Sublimated Medal Ribbons</a>. Every custom production run includes complimentary 12-hour vector proofs.</p>
+<p>Wholesale buyers access factory-direct pricing from <strong>$0.35 to $0.94/pc</strong> on custom options like <a href="/products/custom-sublimated-medal-ribbons">Custom Full-Color Dye-Sublimated Medal Ribbons</a>. Every custom production run includes complimentary 12-hour vector proofs.</p>
 
 <p>At our Zhongshan Xiaolan metalworking foundry, production begins with 1:1 Pantone die-line layouts before steel cutting starts. Pre-production samples ship in 7–10 Days so procurement teams confirm weight and finish luster early.</p>
 
@@ -55,55 +55,55 @@ relatedSkus: ["MPS-044","MPS-025","MPS-026","MPS-035","MPS-038","MPS-036","MPS-0
         <td><a href="/products/custom-sublimated-medal-ribbons"><strong>Custom Full-Color Dye-Sublimated Medal Ribbons</strong></a></td>
         <td>100% High-Density Polyester Satin<br/><small>Double-Sided Edge-to-Edge CMYK Sublimation</small></td>
         <td>25mm / 38mm × 850mm · 18g</td>
-        <td>300 pcs<br/><small>$35 Sublimation Setup (Waived @ 500+)</small></td>
-        <td>$0.65 / $0.38 / <strong>$0.24</strong></td>
+        <td>300 pcs<br/><small>$80 One-Time 2D Setup Die</small></td>
+        <td>$0.94 / $0.55 / <strong>$0.35</strong></td>
       </tr>
       <tr>
         <td><a href="/products/custom-3d-marathon-finisher-medals"><strong>Custom 3D Die-Cast Marathon Finisher Medals</strong></a></td>
         <td>Heavy Zamak #3 Zinc Alloy<br/><small>Deep 3D Sculpted CNC Relief + Soft Enamel</small></td>
         <td>Ø85×4.0mm (3.35") · 125g</td>
-        <td>300 pcs<br/><small>$120 3D Mold (Waived @ 1,000+)</small></td>
-        <td>$2.85 / $1.85 / <strong>$1.35</strong></td>
+        <td>300 pcs<br/><small>$150 One-Time 3D Mold</small></td>
+        <td>$4.00 / $2.60 / <strong>$1.90</strong></td>
       </tr>
       <tr>
         <td><a href="/products/custom-5k-10k-running-medals"><strong>Custom Soft Enamel 5K & 10K Running Medals</strong></a></td>
         <td>Zamak #3 Zinc Alloy<br/><small>2D Multi-Level Die-Casting + Pantone Soft Enamel</small></td>
         <td>Ø70×3.2mm (2.75") · 82g</td>
-        <td>300 pcs<br/><small>$95 Mold (Waived @ 1,000+ pcs)</small></td>
-        <td>$2.25 / $1.45 / <strong>$1.05</strong></td>
+        <td>300 pcs<br/><small>$150 One-Time 3D Mold</small></td>
+        <td>$3.15 / $2.05 / <strong>$1.45</strong></td>
       </tr>
       <tr>
         <td><a href="/products/die-struck-brass-academic-medals"><strong>Custom Die-Struck Brass Academic & Graduation Medals</strong></a></td>
         <td>Solid C26000 Brass<br/><small>Hydraulic High-Tonnage 2D/3D Coin Stamping</small></td>
         <td>Ø57×3.2mm (2.25") · 78g</td>
-        <td>300 pcs<br/><small>$110 Brass Die (Waived @ 1,000+)</small></td>
-        <td>$2.90 / $1.95 / <strong>$1.42</strong></td>
+        <td>300 pcs<br/><small>$150 One-Time 3D Mold</small></td>
+        <td>$5.00 / $3.35 / <strong>$2.45</strong></td>
       </tr>
       <tr>
         <td><a href="/products/military-drape-ribbon-medals"><strong>Custom Military & Veteran Drape Ribbon Medals</strong></a></td>
         <td>Die-Struck Solid Brass<br/><small>Two-Sided Coin Strike + Top Pin-Bar Drape Ribbon</small></td>
         <td>Ø45×3.2mm (1.75") · 52g</td>
-        <td>300 pcs<br/><small>$115 Brass Die (Waived @ 1,000+)</small></td>
-        <td>$3.25 / $2.15 / <strong>$1.55</strong></td>
+        <td>300 pcs<br/><small>$150 One-Time 3D Mold</small></td>
+        <td>$4.55 / $3.00 / <strong>$2.15</strong></td>
       </tr>
       <tr>
         <td><a href="/products/custom-martial-arts-bjj-medals"><strong>Custom Martial Arts, Karate & Jiu-Jitsu Medals</strong></a></td>
         <td>4mm Heavy Zinc Alloy<br/><small>Deep Sculpted 3D Crest + Heavy Textured Border</small></td>
         <td>Ø76×4.0mm (3.0") · 118g</td>
-        <td>300 pcs<br/><small>$110 3D Mold (Waived @ 1,000+)</small></td>
-        <td>$2.55 / $1.65 / <strong>$1.18</strong></td>
+        <td>300 pcs<br/><small>$150 One-Time 3D Mold</small></td>
+        <td>$3.55 / $2.30 / <strong>$1.65</strong></td>
       </tr>
     </tbody>
   </table>
 </div>
 
 <div class="exec-callout-box">
-  <strong>Key Procurement Takeaway (Dye-Sublimated vs Woven Medal Neck Ribbons):</strong> Consolidating colorway variants onto a single steel die—or ordering <strong>500+</strong> 2D brass or <strong>1,000+</strong> 3D zinc units—waives the custom mold fee down to <strong>$0.00/pc</strong>. Fast-setup craft formats like <a href="/products/youth-sports-tournament-medals">Custom Youth Soccer, Baseball & Basketball Medals</a> shorten lead times immediately.
+  <strong>Key Procurement Takeaway:</strong> One-time custom factory tooling costs <strong>$80–$100</strong> for 2D stamping dies and <strong>$150–$200</strong> for 3D sculpted molds—stored free for 3 years so identical repeat reorders pay <strong>$0.00</strong> tooling.
 </div>
 
-<p><strong>How can purchasing teams unlock zero mold cost right away?</strong></p>
+<p><strong>How do one-time custom factory dies reduce repeat reorder costs?</strong></p>
 
-<p>Pairing color-swapped editions on one master die—or crossing 500+ pcs on 2D brass—automatically reduces mold setup to $0.00. Styles like <a href="/products/youth-sports-tournament-medals">Custom Youth Soccer, Baseball & Basketball Medals</a> and <a href="/products/deluxe-award-display-cases">Custom Leatherette & Wooden Deluxe Award Cases</a> also retain free 3-year die storage.</p>
+<p>Paying once for a shared master steel die ($80–$100 2D or $150–$200 3D) allows split plating editions across the same mold and guarantees $0.00 repeat setup fees for 3 years. Styles like <a href="/products/youth-sports-tournament-medals">Custom Youth Soccer, Baseball & Basketball Medals</a> and <a href="/products/deluxe-award-display-cases">Custom Leatherette & Wooden Deluxe Award Cases</a> also retain free 3-year die storage.</p>
 
 <h2 id="metallurgy-plating-workflow-13">3. Dye-Sublimated vs Woven Medal Neck Ribbons — Substrate Metallurgy, Electroplating &amp; Workflow</h2>
 
@@ -144,7 +144,7 @@ relatedSkus: ["MPS-044","MPS-025","MPS-026","MPS-035","MPS-038","MPS-036","MPS-0
         <th>Procurement Stage &amp; Craft Focus</th>
         <th>Standard Schedule / Spec</th>
         <th>Compliance &amp; Hardware Check</th>
-        <th>Cost / Waiver Impact</th>
+        <th>Tooling &amp; Delivery Impact</th>
       </tr>
     </thead>
     <tbody>
@@ -158,7 +158,7 @@ relatedSkus: ["MPS-044","MPS-025","MPS-026","MPS-035","MPS-038","MPS-036","MPS-0
         <td><strong>2. Custom Tooling / Mold</strong></td>
         <td>2–3 Days CNC Die Engraving</td>
         <td>Free 3-Year Vault Storage for Reorders</td>
-        <td>Waived @ 500+ (2D) or 1,000+ (3D) · Est. $35 Sublimation Setup (Waived @ 500+)</td>
+        <td>$80 One-Time 2D Setup Die · 3-Yr Vault ($0 Reorders)</td>
       </tr>
       <tr>
         <td><strong>3. Physical Pre-Prod Sample</strong></td>
@@ -176,7 +176,7 @@ relatedSkus: ["MPS-044","MPS-025","MPS-026","MPS-035","MPS-038","MPS-036","MPS-0
         <td><strong>5. Related Custom Styles</strong></td>
         <td><a href="/products/custom-embroidered-patches">Custom Embroidered Uniform & Club Patches</a>, <a href="/products/bullion-wire-crest-patches">Custom Gold/Silver Bullion Wire Military & Blazer Patches</a></td>
         <td>Iron-On / Velcro / Sew-On / 3M Peel-Stick / Gold/Silver Bullion Wire on Navy/Black</td>
-        <td>From $0.48 – $4.50/pc</td>
+        <td>From $3.65 – $1.80/pc</td>
       </tr>
     </tbody>
   </table>
@@ -213,6 +213,6 @@ relatedSkus: ["MPS-044","MPS-025","MPS-026","MPS-035","MPS-038","MPS-036","MPS-0
 
 <div class="sourcing-cta-box">
   <h3>Request Your Free 12-Hour Artwork Proof &amp; Factory Quote (Dye-Sublimated vs Woven Medal Neck Ribbons)</h3>
-  <p>Send your artwork and target quantity to our Zhongshan desk. Compare <a href="/products/custom-sublimated-medal-ribbons">Custom Full-Color Dye-Sublimated Medal Ribbons</a>, <a href="/products/custom-3d-marathon-finisher-medals">Custom 3D Die-Cast Marathon Finisher Medals</a>, and <a href="/products/custom-5k-10k-running-medals">Custom Soft Enamel 5K & 10K Running Medals</a> with mold waivers and DDP estimates.</p>
+  <p>Send your artwork and target quantity to our Zhongshan desk. Compare <a href="/products/custom-sublimated-medal-ribbons">Custom Full-Color Dye-Sublimated Medal Ribbons</a>, <a href="/products/custom-3d-marathon-finisher-medals">Custom 3D Die-Cast Marathon Finisher Medals</a>, and <a href="/products/custom-5k-10k-running-medals">Custom Soft Enamel 5K & 10K Running Medals</a> with itemized one-time die pricing and DDP estimates.</p>
   <a href="/contact" data-rfq-sku="Custom Full-Color Dye-Sublimated Medal Ribbons, Custom 3D Die-Cast Marathon Finisher Medals" data-rfq-qty="500" class="btn btn-primary">Request Wholesale Quote &amp; Proof →</a>
 </div>

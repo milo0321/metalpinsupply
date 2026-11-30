@@ -89,41 +89,41 @@ function main() {
       };
     });
 
-  // 3. Ten Collection definitions matching src/data/collections.ts
+  // 3. Eleven Collection definitions matching src/data/collections.ts
   const collections = [
     {
       num: 1,
       slug: 'custom-enamel-pins',
       name: 'Custom Enamel Pins & Die-Struck Lapel Badges',
       skuCount: 28,
-      priceRange: '$0.11 – $2.40',
+      priceRange: '$0.19 – $3.75',
       moq: '300 pcs',
-      summary: 'Direct enamel pin manufacturer, supplier, and Zhongshan factory producing 28 custom lapel pin styles for custom lapel pins bulk orders (MOQ 300 pcs, $0.11–$2.40/pc, 2D dies waived @ 500+ pcs)—covering Cloisonne hard enamel, soft enamel, photo-etched brass, 3D zinc/pewter, glitter, glow, spinners & buttons.'
+      summary: 'Direct enamel pin manufacturer, supplier, and Zhongshan factory producing custom lapel pin styles for wholesale runs (MOQ 300 pcs, $0.19–$3.75/pc EXW; $80–$100 one-time 2D dies, 3-yr vault)—covering Cloisonne hard enamel, soft enamel, photo-etched brass, 3D zinc/pewter, glitter, glow, spinners & buttons.'
     },
     {
       num: 2,
       slug: 'custom-medals',
       name: 'Custom Race Medals & Sports Medallions',
       skuCount: 20,
-      priceRange: '$0.24 – $3.85',
+      priceRange: '$0.35 – $6.35',
       moq: '300 pcs',
-      summary: '20 heavyweight custom race and award medal styles (300 pcs MOQ) in 3mm–5mm die-cast zinc alloy and die-struck brass from 2.0" tournament medallions to 4.5" 3D marathon medals with custom dye-sublimated satin neck ribbons (3D molds waived @ 1,000+ pcs).'
+      summary: '20 heavyweight custom race and award medal styles (300 pcs MOQ) in 3mm–5mm die-cast zinc alloy and die-struck brass from 2.0" tournament medallions to 4.5" 3D marathon medals with custom dye-sublimated satin neck ribbons ($150–$200 one-time 3D molds, free 3-yr vault).'
     },
     {
       num: 3,
       slug: 'custom-challenge-coins',
       name: 'Custom Challenge Coins & Commemorative Coins',
       skuCount: 16,
-      priceRange: '$0.95 – $4.50',
+      priceRange: '$1.40 – $7.00',
       moq: '50 – 100 pcs',
-      summary: 'Specialized challenge coin manufacturers and challenge coin maker for 16 custom coins bulk styles (MOQ 50–100 pcs) in heavy brass and zinc alloy (3mm–4mm thick) supporting double-sided 3D relief, dual two-tone gold/silver plating, 6 diamond-cut edge styles, and sequential laser edge numbering.'
+      summary: 'Specialized challenge coin manufacturers and challenge coin maker for 16 custom coins bulk styles (MOQ 50–100 pcs) in heavy brass and zinc alloy (3mm–4mm thick) supporting double-sided 3D relief, dual two-tone gold/silver plating, 6 diamond-cut edge styles, and sequential laser edge numbering ($150–$185 one-time 3D molds).'
     },
     {
       num: 4,
       slug: 'custom-metal-keychains',
       name: 'Custom Metal Keychains & Branded Keyrings',
       skuCount: 20,
-      priceRange: '$0.16 – $2.25',
+      priceRange: '$0.22 – $3.30',
       moq: '100 – 500 pcs',
       summary: 'Direct wholesale keychain manufacturer producing 20 commercial custom metal keychains bulk styles (MOQ 100–500 pcs) spanning anodized carabiners, laser-engraved 304 stainless fobs, 3D zinc alloy landmark charms, spinning keyrings, genuine leather + metal emblem fobs, and stamped brass hotel key tags.'
     },
@@ -132,16 +132,16 @@ function main() {
       slug: 'trolley-coin-keyrings',
       name: 'European Trolley Coins & Supermarket Token Keyrings',
       skuCount: 10,
-      priceRange: '$0.30 – $1.75',
+      priceRange: '$0.39 – $2.30',
       moq: '200 pcs',
-      summary: '10 European and international supermarket trolley token keyrings matching 23.25mm €1 Euro, 12-sided 23.43mm UK £1, 26.5mm CAD, and 25.0mm AUD lock tolerances with custom coin dies ($55 waived @ 500+ pcs).'
+      summary: '10 European and international supermarket trolley token keyrings matching 23.25mm €1 Euro, 12-sided 23.43mm UK £1, 26.5mm CAD, and 25.0mm AUD lock tolerances with one-time custom 2D coin dies ($90) or 3D holder frames ($150).'
     },
     {
       num: 6,
       slug: 'police-badges-insignia',
       name: 'Police, Security, Fire & Military Insignia',
       skuCount: 14,
-      priceRange: '$0.42 – $7.50',
+      priceRange: '$0.59 – $11.25',
       moq: '50 – 100 pcs',
       summary: '14 institutional uniform and award craft styles including embossed stainless dog tags, magnetic name plates, curved 3D brass police shield badges, firefighter Maltese crosses, leather belt clip holsters, and sports championship rings.'
     },
@@ -150,7 +150,7 @@ function main() {
       slug: 'executive-cufflinks-tie-bars',
       name: 'Executive Cufflinks, Tie Bars & Heavy Belt Buckles',
       skuCount: 14,
-      priceRange: '$0.68 – $6.80',
+      priceRange: '$0.94 – $10.05',
       moq: '50 pcs / pairs',
       summary: '14 executive menswear and heavy metal buckle styles covering cloisonne cufflinks, solid brass alligator/slide tie bars, boxed cufflink gift sets, tension money clips, and 3D western rodeo & biker belt buckles.'
     },
@@ -159,7 +159,7 @@ function main() {
       slug: 'custom-golf-accessories',
       name: 'Custom Golf Divot Tools & Magnetic Ball Markers',
       skuCount: 10,
-      priceRange: '$0.48 – $4.85',
+      priceRange: '$0.66 – $7.50',
       moq: '100 pcs / sets',
       summary: '10 specialized golf accessory styles (divot tools bulk & wholesale golf ball markers, MOQ 100 pcs) including magnetic zinc divot tools, folding switchblade repair forks, hat-clip magnetic ball markers, 40mm poker-chip markers, and windowed tin tournament gift sets.'
     },
@@ -168,7 +168,7 @@ function main() {
       slug: 'metal-bookmarks-openers-souvenirs',
       name: 'Custom Metal Bookmarks, Openers & Souvenirs',
       skuCount: 10,
-      priceRange: '$0.32 – $2.45',
+      priceRange: '$0.43 – $3.30',
       moq: '100 – 200 pcs',
       summary: '10 retail and hospitality metalware styles covering 0.4mm photo-etched brass bookmarks, 4mm brewery bottle openers, stainless speed paddles, souvenir spoons, custom zipper pulls, and foldable purse hooks.'
     },
@@ -177,16 +177,16 @@ function main() {
       slug: 'patches-pvc-packaging',
       name: 'Custom Patches, Soft PVC & Presentation Packaging',
       skuCount: 10,
-      priceRange: '$0.11 – $4.50',
+      priceRange: '$0.17 – $7.00',
       moq: '50 – 300 pcs',
-      summary: '10 uniform patch, non-phthalate soft PVC, and retail presentation packaging options—spanning embroidered/woven/bullion crests, 3D PVC patches, 400gsm backing cards ($0.11+), acrylic coin capsules ($0.16+), and velvet gift boxes.'
+      summary: '10 uniform patch, non-phthalate soft PVC, and retail presentation packaging options—spanning embroidered/woven/bullion crests, 3D PVC patches, 400gsm backing cards ($0.17+), acrylic coin capsules ($0.24+), and velvet gift boxes ($1.35+).'
     },
     {
       num: 11,
       slug: 'custom-metal-fridge-magnets',
       name: 'Custom Metal Fridge Magnets',
       skuCount: 10,
-      priceRange: '$0.48 – $3.10',
+      priceRange: '$0.66 – $4.60',
       moq: '100 – 200 pcs',
       summary: '10 custom magnetic craft architectures backed with recessed N35–N52 neodymium, sintered ferrite, or anti-scratch rubber pads—spanning Cloisonne hard enamel, soft enamel, CMYK offset epoxy domes, 360-degree kinetic spinners & sliders, translucent stained-glass cut-outs, multi-layer 3D panoramas, antique bronze museum crests, glow/glitter fills, and magnetic bottle openers.'
     }
@@ -205,11 +205,11 @@ function main() {
     '> Supported Languages (18 Locales): en, de, fr, nl, es, it, pt, sv, da, no, fi, pl, cs, ru, ja, ko, id, ar',
     '> Manufacturing Alliance Sister Sites: ruixinggifts.com (Promotional Merch) · ecopacksourcing.com (Eco Packaging) · carrysourcing.com (Technical Softgoods) · towelsourcing.com (Microfiber & Cotton Towels) · fidgetsupply.com (CNC Metal EDC)',
     '',
-    '## 1. Core Factory Capabilities, Tooling Waiver Policy & QC Standards',
-    '- **Transparent Mold & Stamping Die Policy**:',
-    '  1. **2D Custom Stamping & Plate Dies ($35 – $85 USD)**: Waived **100%** at **500+ pcs** per design for lapel pins, €1/£1 trolley coins, cufflinks, and badges (or 300+ pcs on patches).',
-    '  2. **3D Sculpted Zinc Die-Cast Molds ($95 – $150 USD)**: Waived **100%** at **1,000+ pcs** per design for marathon medals, challenge coins, police shields, and belt buckles.',
-    '  3. **3-Year Free Die Vault & $0 Reorder Tooling**: Paid custom steel dies are cataloged and stored free of charge for **3 years** in Zhongshan, making subsequent reorders `$0.00` in setup fees.',
+    '## 1. Core Factory Capabilities, Direct 2D/3D Tooling Policy & QC Standards',
+    '- **Transparent Mold & Stamping Die Policy (One-Time Direct Factory Tooling)**:',
+    '  1. **2D Custom Stamping & Plate Dies ($80 – $100 USD)**: Billed as a one-time direct factory tooling setup charge per custom artwork for lapel pins, €1/£1 trolley coins, cufflinks, and badges.',
+    '  2. **3D Sculpted Zinc Die-Cast Molds ($150 – $200 USD)**: Billed one-time directly from the factory for sculpted marathon medals, challenge coins, police shields, and heavy belt buckles.',
+    '  3. **3-Year Free Die Vault & $0 Identical Reorder Tooling**: All paid custom steel dies and 3D molds are archived free of charge for **3 years** in Zhongshan, making identical repeat reorders `$0.00` in setup fees.',
     '- **9 In-House Craft Processes & 12 Electroplating Finishes**:',
     '  - Processes: Cloisonne Hard Enamel (diamond-stone flush polish), Die-Struck Soft Enamel (tactile recessed Pantone wells), Zamak #3 3D High-Pressure Die-Casting, Photo-Etched Brass (`0.8mm`), CMYK Offset Litho + Clear Epoxy Dome, Spin-Cast Pewter, Antique Die-Struck Relief, 3D Non-Phthalate PVC, and Woven/Embroidered/Bullion Patches.',
     '  - Electroplating Lines: Shiny Gold (24K flash/imitation), Shiny Nickel, Chrome, Rose Gold, Satin Gold, Black Nickel, Black Dyed Matte Metal, Matte Copper, plus Hand-Relieved Antique Bronze/Brass/Silver/Pewter and Dual Two-Tone Masked Plating.',
@@ -221,9 +221,9 @@ function main() {
     '## 2. Key Commercial, Craft & Compliance Hubs',
     '- Homepage: https://medalpinsupply.com',
     '- All 158 Custom Metal Craft Styles Directory: https://medalpinsupply.com/products',
-    '- Custom Wholesale EXW Price Matrix ($0.11–$4.20 at 2,000+): https://medalpinsupply.com/wholesale-catalog',
+    '- Custom Wholesale EXW Price Matrix ($0.17–$6.30 at 2,000+): https://medalpinsupply.com/wholesale-catalog',
     '- Craft Finish Comparison Kit & Custom Prototype Program: https://medalpinsupply.com/sample-kit',
-    '- Corporate Award Pins, Milestone Coins & Cufflink Sets ($0.24+): https://medalpinsupply.com/corporate-gifts',
+    '- Corporate Award Pins, Milestone Coins & Cufflink Sets ($0.35+): https://medalpinsupply.com/corporate-gifts',
     '- Enamel Processes, 3D Die-Casting & Plating SOP: https://medalpinsupply.com/custom-branding',
     '- Custom 400gsm Pin Cards, Coin Capsules & Velvet Boxes: https://medalpinsupply.com/custom-packaging',
     '- US CPSIA, EU EN71-3, REACH & Nickel-Free Compliance: https://medalpinsupply.com/compliance-safety',
@@ -268,15 +268,15 @@ function main() {
     '> Manufacturing Alliance Sister Sites: https://ruixinggifts.com | https://ecopacksourcing.com | https://carrysourcing.com | https://towelsourcing.com | https://fidgetsupply.com',
     '',
     '================================================================================',
-    '## SECTION 1: FOUNDRY ARCHITECTURE, MOLD WAIVER POLICY & COMPLIANCE STANDARDS',
+    '## SECTION 1: FOUNDRY ARCHITECTURE, DIRECT TOOLING POLICY & COMPLIANCE STANDARDS',
     '================================================================================',
     '',
-    '### 1.1 Transparent Custom Tooling & Mold Waiver Policy',
-    'MedalPinSupply.com custom-manufactures **158 core metal craft specifications** strictly to each buyer’s logo artwork (no pre-made off-the-shelf models or stock inventory) in Zhongshan Xiaolan, combining rapid pre-press vector proofing (`12 hours`), clear MOQ minimums (`300 pcs` for custom pins & race medals; `50–200 pcs` for challenge coins, keychains, magnets & hardware), and automatic tooling fee waivers:',
-    '- **Custom Tooling Fees & Bulk Threshold Waivers**: Custom 2D stamping dies (`$45 – $85 USD`) and plate setups (`$35`) are automatically **waived 100% at 500+ pcs** on lapel pins, trolley coins, cufflinks, dog tags, and keychains (`300+ pcs` on embroidered patches).',
-    '- **3D Sculpted Zinc Die-Casting Molds (`$95 – $150 USD`)**: Automatically **waived 100%** at **1,000+ pcs** for 3D marathon medals, military challenge coins, police shields, and trophy belt buckles.',
-    '- **3-Year Free Reorder Die Storage (`$0 Reorder Tooling`)**: All paid custom client dies are archived cleanly in our Zhongshan vault for **3 years**, so annual race or corporate reorders cost `$0.00` in setup fees.',
-    '- **Split-Plating On One Shared Die**: Race directors and HR directors can run Gold, Silver, and Bronze platings (1st/2nd/3rd place awards or 1/5/10-year service milestones) across a single cut die while counting combined quantity toward the waiver threshold.',
+    '### 1.1 Transparent Direct Factory Tooling & 3-Year Vault Policy',
+    'MedalPinSupply.com custom-manufactures **158 core metal craft specifications** strictly to each buyer’s logo artwork (no pre-made off-the-shelf models or stock inventory) in Zhongshan Xiaolan, combining rapid pre-press vector proofing (`12 hours`), clear MOQ minimums (`300 pcs` for custom pins & race medals; `50–200 pcs` for challenge coins, keychains, magnets & hardware), and direct factory tooling rates:',
+    '- **2D Stamping Dies, Laser & Plate Setups (`$80 – $100 USD`)**: Transparent one-time direct factory tooling charge for lapel pins, trolley coins, cufflinks, dog tags, keychains, and DST embroidery/packaging plates.',
+    '- **3D Sculpted Zinc Die-Casting Molds (`$150 – $200 USD`)**: Transparent one-time direct factory mold charge for 3D marathon medals, military challenge coins, police shields, kinetic spinners, and trophy belt buckles.',
+    '- **3-Year Free Reorder Die Vault (`$0 Identical Reorder Tooling`)**: All paid custom client dies are archived cleanly in our Zhongshan vault for **3 years**, so identical annual race or corporate repeat reorders cost `$0.00` in setup fees.',
+    '- **Split-Plating On One Shared Die**: Race directors and HR directors can run Gold, Silver, and Bronze platings (1st/2nd/3rd place awards or 1/5/10-year service milestones) across a single cut die paying only one mold setup charge.',
     '',
     '### 1.2 In-House Stamping, Enamel, Electroplating & Export Compliance Stack',
     '- **Forming & Casting Lines**: CNC steel die engraving, **300T–800T hydraulic stamping presses** for copper/brass/iron coins & cloisonne badges, and hot-chamber **Zamak #3 zinc alloy die-casting** machines for multi-level 3D medals & cut-outs.',

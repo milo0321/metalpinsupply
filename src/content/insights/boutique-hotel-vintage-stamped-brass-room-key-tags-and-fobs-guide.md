@@ -2,7 +2,7 @@
 title: "Boutique Hotel Vintage Stamped Brass Room Key Tags: Patina Aging, Room Numbering & Ring Hardware"
 slug: "boutique-hotel-vintage-stamped-brass-room-key-tags-and-fobs-guide"
 publishDate: "2026-10-20"
-updatedDate: "2026-11-25"
+updatedDate: "2026-11-30"
 author: "MedalPinSupply Engineering Team"
 category: "Keychains & Trolley Coins"
 summary: "Specify 2.0mm solid C26000 brass diamond and oval hotel room key fobs with antique brass patina, deep laser room numbers, and solid brass split rings."
@@ -18,7 +18,7 @@ relatedSkus: ["MPS-078","MPS-068","MPS-070","MPS-077","MPS-074","MPS-080","MPS-1
 
 <p><strong>Direct Answer:</strong> Boutique hotels specify 2.0mm solid C26000 brass diamond and oval room fobs with hand-relieved antique bronze patina, deep laser-numbered suites, and heavy matching solid brass split rings.</p>
 
-<p>Wholesale buyers access factory-direct pricing from <strong>$0.98 to $2.25/pc</strong> on custom options like <a href="/products/hotel-brass-room-key-tags">Custom Boutique Hotel & Resort Brass Room Key Tags</a>. Every custom production run includes complimentary 12-hour vector proofs.</p>
+<p>Wholesale buyers access factory-direct pricing from <strong>$1.45 to $3.30/pc</strong> on custom options like <a href="/products/hotel-brass-room-key-tags">Custom Boutique Hotel & Resort Brass Room Key Tags</a>. Every custom production run includes complimentary 12-hour vector proofs.</p>
 
 <p>At our Zhongshan Xiaolan metalworking foundry, production begins with 1:1 Pantone die-line layouts before steel cutting starts. Pre-production samples ship in 7–10 Days so procurement teams confirm weight and finish luster early.</p>
 
@@ -55,55 +55,55 @@ relatedSkus: ["MPS-078","MPS-068","MPS-070","MPS-077","MPS-074","MPS-080","MPS-1
         <td><a href="/products/hotel-brass-room-key-tags"><strong>Custom Boutique Hotel & Resort Brass Room Key Tags</strong></a></td>
         <td>2.0mm Solid C26000 Brass<br/><small>Diamond/Oval Vintage Stamped Brass + Room Numbers</small></td>
         <td>90×45×2.0mm · 38g</td>
-        <td>100 pcs<br/><small>$65 Custom Brass Die (Waived @ 500+)</small></td>
-        <td>$2.25 / $1.42 / <strong>$0.98</strong></td>
+        <td>100 pcs<br/><small>$100 One-Time 2D Stamping Die</small></td>
+        <td>$3.30 / $2.05 / <strong>$1.45</strong></td>
       </tr>
       <tr>
         <td><a href="/products/die-struck-brass-keychains"><strong>Custom Die-Struck Solid Brass Keychains</strong></a></td>
         <td>2.5mm Solid C26000 Brass<br/><small>Heavy Stamped Solid Brass + Deep Engraved Texture</small></td>
         <td>50×28×2.5mm · 34g</td>
-        <td>100 pcs<br/><small>$75 Brass Die (Waived @ 500+ pcs)</small></td>
-        <td>$1.80 / $1.12 / <strong>$0.76</strong></td>
+        <td>100 pcs<br/><small>$100 One-Time 2D Stamping Die</small></td>
+        <td>$2.65 / $1.65 / <strong>$1.10</strong></td>
       </tr>
       <tr>
         <td><a href="/products/antique-vintage-metal-keychains"><strong>Custom Antique Vintage Brass & Pewter Keychains</strong></a></td>
         <td>Zinc Alloy / Brass<br/><small>Aged Hand-Brushed Patina Relief + Recessed Detail</small></td>
         <td>48×30×3.2mm · 36g</td>
-        <td>100 pcs<br/><small>$85 Mold (Waived @ 1,000+ pcs)</small></td>
-        <td>$1.60 / $0.95 / <strong>$0.65</strong></td>
+        <td>100 pcs<br/><small>$150 One-Time 3D Mold</small></td>
+        <td>$2.15 / $1.30 / <strong>$0.88</strong></td>
       </tr>
       <tr>
         <td><a href="/products/custom-flat-split-keyrings"><strong>Custom Flat Split Keyrings & Custom-Stamped Rings</strong></a></td>
         <td>1.8mm Spring Steel / Brass<br/><small>Flat Profile Rim Stamped or Laser-Etched with URL</small></td>
         <td>Ø28mm / Ø32mm × 2.5mm · 12g</td>
-        <td>500 pcs<br/><small>$55 Custom Rim Stamp (Waived @ 1,000+)</small></td>
-        <td>$0.45 / $0.24 / <strong>$0.16</strong></td>
+        <td>500 pcs<br/><small>$90 One-Time 2D Stamping Die</small></td>
+        <td>$0.61 / $0.32 / <strong>$0.22</strong></td>
       </tr>
       <tr>
         <td><a href="/products/laser-engraved-stainless-keychains"><strong>Custom Laser-Engraved Stainless Steel Keychains</strong></a></td>
         <td>2.0mm 304 Stainless Steel<br/><small>Permanent 50W Fiber Laser Logo + Brushed Finish</small></td>
         <td>50×28×2.0mm · 28g</td>
-        <td>100 pcs<br/><small>$45 Laser Fixture (Waived @ 500+ pcs)</small></td>
-        <td>$1.20 / $0.68 / <strong>$0.44</strong></td>
+        <td>100 pcs<br/><small>$80 One-Time 2D Setup Die</small></td>
+        <td>$1.60 / $0.92 / <strong>$0.59</strong></td>
       </tr>
       <tr>
         <td><a href="/products/matte-black-minimalist-keychains"><strong>Custom Matte Black-Plated Minimalist Keychains</strong></a></td>
         <td>Zinc Alloy / Stainless Steel<br/><small>Matte Black Electrophoretic Coat + Precision Laser</small></td>
         <td>52×22×3.2mm · 34g</td>
-        <td>100 pcs<br/><small>$75 Custom Matte Die (Waived @ 500+)</small></td>
-        <td>$1.65 / $0.98 / <strong>$0.66</strong></td>
+        <td>100 pcs<br/><small>$90 One-Time 2D Stamping Die</small></td>
+        <td>$2.25 / $1.30 / <strong>$0.89</strong></td>
       </tr>
     </tbody>
   </table>
 </div>
 
 <div class="exec-callout-box">
-  <strong>Key Procurement Takeaway (Vintage Brass Hotel Room Key Tags):</strong> Consolidating colorway variants onto a single steel die—or ordering <strong>500+</strong> 2D brass or <strong>1,000+</strong> 3D zinc units—waives the custom mold fee down to <strong>$0.00/pc</strong>. Fast-setup craft formats like <a href="/products/magnetic-metal-name-plates">Custom Magnetic Brushed Metal Employee Name Plates</a> shorten lead times immediately.
+  <strong>Key Procurement Takeaway:</strong> One-time custom factory tooling costs <strong>$80–$100</strong> for 2D stamping dies and <strong>$150–$200</strong> for 3D sculpted molds—stored free for 3 years so identical repeat reorders pay <strong>$0.00</strong> tooling.
 </div>
 
-<p><strong>How can purchasing teams unlock zero mold cost right away?</strong></p>
+<p><strong>How do one-time custom factory dies reduce repeat reorder costs?</strong></p>
 
-<p>Pairing color-swapped editions on one master die—or crossing 500+ pcs on 2D brass—automatically reduces mold setup to $0.00. Styles like <a href="/products/magnetic-metal-name-plates">Custom Magnetic Brushed Metal Employee Name Plates</a> and <a href="/products/credit-card-bottle-openers">Custom Stainless Steel Credit-Card Bottle Openers</a> also retain free 3-year die storage.</p>
+<p>Paying once for a shared master steel die ($80–$100 2D or $150–$200 3D) allows split plating editions across the same mold and guarantees $0.00 repeat setup fees for 3 years. Styles like <a href="/products/magnetic-metal-name-plates">Custom Magnetic Brushed Metal Employee Name Plates</a> and <a href="/products/credit-card-bottle-openers">Custom Stainless Steel Credit-Card Bottle Openers</a> also retain free 3-year die storage.</p>
 
 <h2 id="metallurgy-plating-workflow-29">3. Vintage Brass Hotel Room Key Tags — Substrate Metallurgy, Electroplating &amp; Workflow</h2>
 
@@ -144,7 +144,7 @@ relatedSkus: ["MPS-078","MPS-068","MPS-070","MPS-077","MPS-074","MPS-080","MPS-1
         <th>Procurement Stage &amp; Craft Focus</th>
         <th>Standard Schedule / Spec</th>
         <th>Compliance &amp; Hardware Check</th>
-        <th>Cost / Waiver Impact</th>
+        <th>Tooling &amp; Delivery Impact</th>
       </tr>
     </thead>
     <tbody>
@@ -158,7 +158,7 @@ relatedSkus: ["MPS-078","MPS-068","MPS-070","MPS-077","MPS-074","MPS-080","MPS-1
         <td><strong>2. Custom Tooling / Mold</strong></td>
         <td>2–3 Days CNC Die Engraving</td>
         <td>Free 3-Year Vault Storage for Reorders</td>
-        <td>Waived @ 500+ (2D) or 1,000+ (3D) · Est. $65 Custom Brass Die (Waived @ 500+)</td>
+        <td>2–3 Days CNC Die Engraving · $100 One-Time 2D Stamping Die · 3-Yr Vault ($0 Reorders)</td>
       </tr>
       <tr>
         <td><strong>3. Physical Pre-Prod Sample</strong></td>
@@ -176,7 +176,7 @@ relatedSkus: ["MPS-078","MPS-068","MPS-070","MPS-077","MPS-074","MPS-080","MPS-1
         <td><strong>5. Related Custom Styles</strong></td>
         <td><a href="/products/photo-etched-brass-bookmarks">Custom Photo-Etched Gold Brass Hollow Bookmarks</a>, <a href="/products/enamel-museum-metal-bookmarks">Custom Soft Enamel Museum & Bookstore Metal Bookmarks</a></td>
         <td>Pantone Silk Tassel + Backing Card Opt. / Shiny Gold / Nickel / Black Nickel</td>
-        <td>From $0.62 – $1.85/pc</td>
+        <td>From $1.00 – $2.25/pc</td>
       </tr>
     </tbody>
   </table>
@@ -213,6 +213,6 @@ relatedSkus: ["MPS-078","MPS-068","MPS-070","MPS-077","MPS-074","MPS-080","MPS-1
 
 <div class="sourcing-cta-box">
   <h3>Request Your Free 12-Hour Artwork Proof &amp; Factory Quote (Vintage Brass Hotel Room Key Tags)</h3>
-  <p>Send your artwork and target quantity to our Zhongshan desk. Compare <a href="/products/hotel-brass-room-key-tags">Custom Boutique Hotel & Resort Brass Room Key Tags</a>, <a href="/products/die-struck-brass-keychains">Custom Die-Struck Solid Brass Keychains</a>, and <a href="/products/antique-vintage-metal-keychains">Custom Antique Vintage Brass & Pewter Keychains</a> with mold waivers and DDP estimates.</p>
+  <p>Send your artwork and target quantity to our Zhongshan desk. Compare <a href="/products/hotel-brass-room-key-tags">Custom Boutique Hotel & Resort Brass Room Key Tags</a>, <a href="/products/die-struck-brass-keychains">Custom Die-Struck Solid Brass Keychains</a>, and <a href="/products/antique-vintage-metal-keychains">Custom Antique Vintage Brass & Pewter Keychains</a> with itemized one-time die pricing and DDP estimates.</p>
   <a href="/contact" data-rfq-sku="Custom Boutique Hotel & Resort Brass Room Key Tags, Custom Die-Struck Solid Brass Keychains" data-rfq-qty="500" class="btn btn-primary">Request Wholesale Quote &amp; Proof →</a>
 </div>

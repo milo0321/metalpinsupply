@@ -2,7 +2,7 @@
 title: "True 3D Relief Sculpting vs. 2D Multi-Level Die-Casting: Mold Engraving & Shading Engineering"
 slug: "3d-relief-sculpting-vs-2d-multi-level-die-casting-mold-engineering"
 publishDate: "2026-10-20"
-updatedDate: "2026-11-25"
+updatedDate: "2026-11-30"
 author: "MedalPinSupply Engineering Team"
 category: "Materials & Manufacturing"
 summary: "Understand how CNC 3D Z-axis sculpting differs from stepped 2D metal layers on custom marathon medals, challenge coins, and western belt buckles."
@@ -18,7 +18,7 @@ relatedSkus: ["MPS-008","MPS-009","MPS-025","MPS-033","MPS-045","MPS-061","MPS-1
 
 <p><strong>Direct Answer:</strong> CNC 3D Z-axis sculpting carves continuous 0.8mm–2.5mm multi-plane contours for faces, skylines, and mascots, while stepped 2D multi-level molds sharpen tiered corporate crests and text at 15%–20% lower mold cost.</p>
 
-<p>Wholesale buyers access factory-direct pricing from <strong>$0.62 to $1.55/pc</strong> on custom options like <a href="/products/3d-zinc-alloy-die-cast-pins">Custom 3D Zinc Alloy Die-Cast Lapel Pins</a>. Every custom production run includes complimentary 12-hour vector proofs.</p>
+<p>Wholesale buyers access factory-direct pricing from <strong>$0.84 to $2.10/pc</strong> on custom options like <a href="/products/3d-zinc-alloy-die-cast-pins">Custom 3D Zinc Alloy Die-Cast Lapel Pins</a>. Every custom production run includes complimentary 12-hour vector proofs.</p>
 
 <p>At our Zhongshan Xiaolan metalworking foundry, production begins with 1:1 Pantone die-line layouts before steel cutting starts. Pre-production samples ship in 7–10 Days so procurement teams confirm weight and finish luster early.</p>
 
@@ -26,7 +26,7 @@ relatedSkus: ["MPS-008","MPS-009","MPS-025","MPS-033","MPS-045","MPS-061","MPS-1
 
 <p><strong>Here is what separates reliable custom tooling from cheap shortcuts:</strong></p>
 
-<p>Pin, medal, and coin unit economics depend on relief depth, die waiver volume breaks, and rear clasp or attachment geometry.</p>
+<p>Pin, medal, and coin unit economics depend on relief depth, 2D ($80–$100) vs 3D ($150–$200) factory tooling amortization, and rear clasp or attachment geometry.</p>
 
 <p>Below, we benchmark factory specifications across <a href="/products/3d-pewter-lapel-pins">Custom 3D Spin-Cast Pewter Lapel Pins</a>, <a href="/products/custom-3d-marathon-finisher-medals">Custom 3D Die-Cast Marathon Finisher Medals</a>, and <a href="/products/custom-triathlon-cycling-medals">Custom Triathlon & Cycling Heavyweight Medals</a>.</p>
 
@@ -55,55 +55,55 @@ relatedSkus: ["MPS-008","MPS-009","MPS-025","MPS-033","MPS-045","MPS-061","MPS-1
         <td><a href="/products/3d-zinc-alloy-die-cast-pins"><strong>Custom 3D Zinc Alloy Die-Cast Lapel Pins</strong></a></td>
         <td>Zamak #3 Zinc Alloy<br/><small>3D Multi-Level CNC Mold Die-Casting + Cut-Outs</small></td>
         <td>35×30×2.8mm · 16g</td>
-        <td>300 pcs<br/><small>$95 3D Mold (Waived @ 1,000+)</small></td>
-        <td>$1.55 / $0.92 / <strong>$0.62</strong></td>
+        <td>300 pcs<br/><small>$150 One-Time 3D Mold</small></td>
+        <td>$2.10 / $1.25 / <strong>$0.84</strong></td>
       </tr>
       <tr>
         <td><a href="/products/3d-pewter-lapel-pins"><strong>Custom 3D Spin-Cast Pewter Lapel Pins</strong></a></td>
         <td>Lead-Free Fine Pewter Alloy<br/><small>Centrifugal Silicone Spin-Casting + Deep Relief</small></td>
         <td>32×28×3.0mm · 19g</td>
-        <td>300 pcs<br/><small>$95 Master Mold (Waived @ 1k)</small></td>
-        <td>$1.75 / $1.05 / <strong>$0.72</strong></td>
+        <td>300 pcs<br/><small>$150 One-Time 3D Mold</small></td>
+        <td>$3.00 / $1.80 / <strong>$1.20</strong></td>
       </tr>
       <tr>
         <td><a href="/products/custom-3d-marathon-finisher-medals"><strong>Custom 3D Die-Cast Marathon Finisher Medals</strong></a></td>
         <td>Heavy Zamak #3 Zinc Alloy<br/><small>Deep 3D Sculpted CNC Relief + Soft Enamel</small></td>
         <td>Ø85×4.0mm (3.35") · 125g</td>
-        <td>300 pcs<br/><small>$120 3D Mold (Waived @ 1,000+)</small></td>
-        <td>$2.85 / $1.85 / <strong>$1.35</strong></td>
+        <td>300 pcs<br/><small>$150 One-Time 3D Mold</small></td>
+        <td>$4.00 / $2.60 / <strong>$1.90</strong></td>
       </tr>
       <tr>
         <td><a href="/products/custom-triathlon-cycling-medals"><strong>Custom Triathlon & Cycling Heavyweight Medals</strong></a></td>
         <td>Extra-Heavy Zinc Alloy<br/><small>Oversized 3.5"–4.5" 5mm Deep 3D Relief + Cut-Out</small></td>
         <td>Ø100×5.0mm (4.0") · 178g</td>
-        <td>300 pcs<br/><small>$145 Heavy Mold (Waived @ 1,000+)</small></td>
-        <td>$3.50 / $2.35 / <strong>$1.75</strong></td>
+        <td>300 pcs<br/><small>$200 One-Time Heavy 3D Mold</small></td>
+        <td>$5.60 / $3.75 / <strong>$2.80</strong></td>
       </tr>
       <tr>
         <td><a href="/products/military-3d-brass-challenge-coins"><strong>Custom Military 3D Die-Struck Brass Challenge Coins</strong></a></td>
         <td>Solid C26000 Brass<br/><small>High-Pressure Double-Sided 3D Brass Stamping</small></td>
         <td>Ø44.5×3.2mm (1.75") · 42g</td>
-        <td>50 pcs<br/><small>$120 Double-Sided Die (Waived @ 1k)</small></td>
-        <td>$3.10 / $1.95 / <strong>$1.45</strong></td>
+        <td>50 pcs<br/><small>$165 One-Time 3D Mold</small></td>
+        <td>$4.50 / $2.85 / <strong>$2.10</strong></td>
       </tr>
       <tr>
         <td><a href="/products/3d-zinc-alloy-keychains"><strong>Custom 3D Zinc Alloy Die-Cast Keychains</strong></a></td>
         <td>Zamak #3 Zinc Alloy<br/><small>3D Sculpted Multi-Level Die-Casting + Cut-Out</small></td>
         <td>48×35×4.0mm · 38g</td>
-        <td>100 pcs<br/><small>$95 3D Mold (Waived @ 1,000+)</small></td>
-        <td>$1.65 / $0.98 / <strong>$0.68</strong></td>
+        <td>100 pcs<br/><small>$150 One-Time 3D Mold</small></td>
+        <td>$2.25 / $1.30 / <strong>$0.92</strong></td>
       </tr>
     </tbody>
   </table>
 </div>
 
 <div class="exec-callout-box">
-  <strong>Key Procurement Takeaway (3D Relief Sculpting vs 2D Multi-Level Molds):</strong> Consolidating colorway variants onto a single steel die—or ordering <strong>500+</strong> 2D brass or <strong>1,000+</strong> 3D zinc units—waives the custom mold fee down to <strong>$0.00/pc</strong>. Fast-setup craft formats like <a href="/products/western-rodeo-trophy-belt-buckles">Custom 3D Western & Rodeo Trophy Belt Buckles</a> shorten lead times immediately.
+  <strong>Key Procurement Takeaway:</strong> One-time custom factory tooling costs <strong>$80–$100</strong> for 2D stamping dies and <strong>$150–$200</strong> for 3D sculpted molds—stored free for 3 years so identical repeat reorders pay <strong>$0.00</strong> tooling.
 </div>
 
-<p><strong>How can purchasing teams unlock zero mold cost right away?</strong></p>
+<p><strong>How do one-time custom factory dies reduce repeat reorder costs?</strong></p>
 
-<p>Pairing color-swapped editions on one master die—or crossing 500+ pcs on 2D brass—automatically reduces mold setup to $0.00. Styles like <a href="/products/western-rodeo-trophy-belt-buckles">Custom 3D Western & Rodeo Trophy Belt Buckles</a> and <a href="/products/3d-metal-souvenir-fridge-magnets">Custom 3D Metal Souvenir Fridge Magnets</a> also retain free 3-year die storage.</p>
+<p>Paying once for a shared master steel die ($80–$100 2D or $150–$200 3D) allows split plating editions across the same mold and guarantees $0.00 repeat setup fees for 3 years. Styles like <a href="/products/western-rodeo-trophy-belt-buckles">Custom 3D Western & Rodeo Trophy Belt Buckles</a> and <a href="/products/3d-metal-souvenir-fridge-magnets">Custom 3D Metal Souvenir Fridge Magnets</a> also retain free 3-year die storage.</p>
 
 <h2 id="metallurgy-plating-workflow-6">3. 3D Relief Sculpting vs 2D Multi-Level Molds — Substrate Metallurgy, Electroplating &amp; Workflow</h2>
 
@@ -144,7 +144,7 @@ relatedSkus: ["MPS-008","MPS-009","MPS-025","MPS-033","MPS-045","MPS-061","MPS-1
         <th>Procurement Stage &amp; Craft Focus</th>
         <th>Standard Schedule / Spec</th>
         <th>Compliance &amp; Hardware Check</th>
-        <th>Cost / Waiver Impact</th>
+        <th>Tooling &amp; Delivery Impact</th>
       </tr>
     </thead>
     <tbody>
@@ -158,7 +158,7 @@ relatedSkus: ["MPS-008","MPS-009","MPS-025","MPS-033","MPS-045","MPS-061","MPS-1
         <td><strong>2. Custom Tooling / Mold</strong></td>
         <td>2–3 Days CNC Die Engraving</td>
         <td>Free 3-Year Vault Storage for Reorders</td>
-        <td>Waived @ 500+ (2D) or 1,000+ (3D) · Est. $95 3D Mold (Waived @ 1,000+)</td>
+        <td>2–3 Days CNC Die Engraving · $150 One-Time 3D Mold · 3-Yr Vault ($0 Reorders)</td>
       </tr>
       <tr>
         <td><strong>3. Physical Pre-Prod Sample</strong></td>
@@ -176,7 +176,7 @@ relatedSkus: ["MPS-008","MPS-009","MPS-025","MPS-033","MPS-045","MPS-061","MPS-1
         <td><strong>5. Related Custom Styles</strong></td>
         <td><a href="/products/police-hard-enamel-challenge-coins">Custom Hard Enamel Law Enforcement Challenge Coins</a>, <a href="/products/firefighter-ems-challenge-coins">Custom Soft Enamel Firefighter & EMS Challenge Coins</a></td>
         <td>PVC Sleeve / Acrylic Coin Capsule Opt. / Antique Silver / Antique Gold / Brass</td>
-        <td>From $1.55 – $2.65/pc</td>
+        <td>From $1.75 – $4.70/pc</td>
       </tr>
     </tbody>
   </table>
@@ -213,6 +213,6 @@ relatedSkus: ["MPS-008","MPS-009","MPS-025","MPS-033","MPS-045","MPS-061","MPS-1
 
 <div class="sourcing-cta-box">
   <h3>Request Your Free 12-Hour Artwork Proof &amp; Factory Quote (3D Relief Sculpting vs 2D Multi-Level Molds)</h3>
-  <p>Send your artwork and target quantity to our Zhongshan desk. Compare <a href="/products/3d-zinc-alloy-die-cast-pins">Custom 3D Zinc Alloy Die-Cast Lapel Pins</a>, <a href="/products/3d-pewter-lapel-pins">Custom 3D Spin-Cast Pewter Lapel Pins</a>, and <a href="/products/custom-3d-marathon-finisher-medals">Custom 3D Die-Cast Marathon Finisher Medals</a> with mold waivers and DDP estimates.</p>
+  <p>Send your artwork and target quantity to our Zhongshan desk. Compare <a href="/products/3d-zinc-alloy-die-cast-pins">Custom 3D Zinc Alloy Die-Cast Lapel Pins</a>, <a href="/products/3d-pewter-lapel-pins">Custom 3D Spin-Cast Pewter Lapel Pins</a>, and <a href="/products/custom-3d-marathon-finisher-medals">Custom 3D Die-Cast Marathon Finisher Medals</a> with itemized one-time die pricing and DDP estimates.</p>
   <a href="/contact" data-rfq-sku="Custom 3D Zinc Alloy Die-Cast Lapel Pins, Custom 3D Spin-Cast Pewter Lapel Pins" data-rfq-qty="500" class="btn btn-primary">Request Wholesale Quote &amp; Proof →</a>
 </div>

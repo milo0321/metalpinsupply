@@ -2,7 +2,7 @@
 title: "Museum & Tourism Collectible Metal Fridge Magnets: Spinners, Sliding Tracks, Stained Glass & 3D Layers"
 slug: "museum-tourism-souvenir-metal-fridge-magnets-kinetic-stained-glass-multi-layer"
 publishDate: "2026-11-24"
-updatedDate: "2026-11-25"
+updatedDate: "2026-11-30"
 author: "MedalPinSupply Engineering Team"
 category: "Executive, Golf & Souvenirs"
 summary: "Design high-margin museum and city souvenir fridge magnets with 360° spinners, sliding tracks, stained-glass cut-outs, and multi-layer 3D zinc relief."
@@ -18,7 +18,7 @@ relatedSkus: ["MPS-154","MPS-155","MPS-156","MPS-136","MPS-157","MPS-158","MPS-1
 
 <p><strong>Direct Answer:</strong> Museum gift shops and national park retailers lift retail margins to 3x–5x by commissioning kinetic 360° spinner and slider tracks, translucent stained-glass cut-outs, and riveted multi-layer 3D skyline magnets from $1.02–$3.10/pc factory direct.</p>
 
-<p>Wholesale buyers access factory-direct pricing from <strong>$1.28 to $2.85/pc</strong> on custom options like <a href="/products/interactive-spinner-slider-fridge-magnets">Custom Interactive Spinner & Slider Kinetic Fridge Magnets</a>. Every custom production run includes complimentary 12-hour vector proofs.</p>
+<p>Wholesale buyers access factory-direct pricing from <strong>$1.90 to $4.20/pc</strong> on custom options like <a href="/products/interactive-spinner-slider-fridge-magnets">Custom Interactive Spinner & Slider Kinetic Fridge Magnets</a>. Every custom production run includes complimentary 12-hour vector proofs.</p>
 
 <p>At our Zhongshan Xiaolan metalworking foundry, production begins with 1:1 Pantone die-line layouts before steel cutting starts. Pre-production samples ship in 7–10 Days so procurement teams confirm weight and finish luster early.</p>
 
@@ -26,7 +26,7 @@ relatedSkus: ["MPS-154","MPS-155","MPS-156","MPS-136","MPS-157","MPS-158","MPS-1
 
 <p><strong>Here is what separates reliable custom tooling from cheap shortcuts:</strong></p>
 
-<p>Fridge magnet unit cost depends on 3D relief depth, mold waiver thresholds, and rear magnet pull hold on brushed stainless doors.</p>
+<p>Fridge magnet unit cost depends on 3D relief depth, 2D ($80–$100) vs 3D ($150–$200) mold amortization, and rear magnet pull hold on brushed stainless doors.</p>
 
 <p>Below, we benchmark factory specifications across <a href="/products/stained-glass-cutout-metal-fridge-magnets">Custom Stained-Glass Translucent Cut-Out Fridge Magnets</a>, <a href="/products/multi-layer-3d-stacked-fridge-magnets">Custom Multi-Layer 3D Stacked Architectural Fridge Magnets</a>, and <a href="/products/3d-metal-souvenir-fridge-magnets">Custom 3D Metal Souvenir Fridge Magnets</a>.</p>
 
@@ -55,55 +55,55 @@ relatedSkus: ["MPS-154","MPS-155","MPS-156","MPS-136","MPS-157","MPS-158","MPS-1
         <td><a href="/products/interactive-spinner-slider-fridge-magnets"><strong>Custom Interactive Spinner & Slider Kinetic Fridge Magnets</strong></a></td>
         <td>2-Layer Zamak #3 Zinc + N45<br/><small>360° Riveted Spinner Wheel or Curved Linear Slider Track</small></td>
         <td>68×52×4.8mm · 66g</td>
-        <td>100 pcs<br/><small>$140 Dual-Layer Mold (Waived @ 1,000+)</small></td>
-        <td>$2.85 / $1.82 / <strong>$1.28</strong></td>
+        <td>100 pcs<br/><small>$185 One-Time 3D Mold</small></td>
+        <td>$4.20 / $2.70 / <strong>$1.90</strong></td>
       </tr>
       <tr>
         <td><a href="/products/stained-glass-cutout-metal-fridge-magnets"><strong>Custom Stained-Glass Translucent Cut-Out Fridge Magnets</strong></a></td>
         <td>Cut-Out Zinc Alloy + Resin<br/><small>Pierced Open-Window Cut-Outs + Translucent Stained-Glass Enamel</small></td>
         <td>65×50×3.0mm · 48g</td>
-        <td>100 pcs<br/><small>$115 Cut-Out Mold (Waived @ 1,000+)</small></td>
-        <td>$2.35 / $1.48 / <strong>$1.02</strong></td>
+        <td>100 pcs<br/><small>$165 One-Time 3D Mold</small></td>
+        <td>$3.25 / $2.05 / <strong>$1.40</strong></td>
       </tr>
       <tr>
         <td><a href="/products/multi-layer-3d-stacked-fridge-magnets"><strong>Custom Multi-Layer 3D Stacked Architectural Fridge Magnets</strong></a></td>
         <td>2-to-3 Layer Riveted Zamak #3 Zinc<br/><small>Multi-Tier Stacked Metal Relief Assembly + Soft Enamel</small></td>
         <td>75×55×5.5mm · 78g</td>
-        <td>100 pcs<br/><small>$145 Multi-Part Mold (Waived @ 1,000+)</small></td>
-        <td>$3.10 / $1.98 / <strong>$1.42</strong></td>
+        <td>100 pcs<br/><small>$200 One-Time Heavy 3D Mold</small></td>
+        <td>$4.60 / $2.95 / <strong>$2.10</strong></td>
       </tr>
       <tr>
         <td><a href="/products/3d-metal-souvenir-fridge-magnets"><strong>Custom 3D Metal Souvenir Fridge Magnets</strong></a></td>
         <td>Zamak #3 Zinc Alloy + Magnet<br/><small>3D City/Museum Landmark Relief + Soft Enamel</small></td>
         <td>70×50×3.5mm · 58g</td>
-        <td>200 pcs<br/><small>$105 Landmark 3D Mold</small></td>
-        <td>$1.75 / $1.05 / <strong>$0.72</strong></td>
+        <td>200 pcs<br/><small>$150 One-Time 3D Mold</small></td>
+        <td>$2.40 / $1.45 / <strong>$0.99</strong></td>
       </tr>
       <tr>
         <td><a href="/products/antique-brass-relief-museum-fridge-magnets"><strong>Custom Antique Brass & Bronze Relief Museum Fridge Magnets</strong></a></td>
         <td>Solid C26000 Brass / Heavy Zinc<br/><small>Deep Uncolored 3D Heritage Relief + Hand-Brushed Patina</small></td>
         <td>62×48×3.5mm · 64g</td>
-        <td>100 pcs<br/><small>$105 3D Relief Mold (Waived @ 1,000+)</small></td>
-        <td>$2.15 / $1.32 / <strong>$0.92</strong></td>
+        <td>100 pcs<br/><small>$150 One-Time 3D Mold</small></td>
+        <td>$2.95 / $1.80 / <strong>$1.25</strong></td>
       </tr>
       <tr>
         <td><a href="/products/glow-glitter-specialty-metal-fridge-magnets"><strong>Custom Glow-in-the-Dark & Glitter Metal Fridge Magnets</strong></a></td>
         <td>Die-Cast Zinc Alloy + Luminous Fill<br/><small>Phosphorescent Afterglow & Metallic Glitter Enamel Fill</small></td>
         <td>60×48×2.8mm · 44g</td>
-        <td>100 pcs<br/><small>$95 Custom Mold (Waived @ 1,000+ pcs)</small></td>
-        <td>$1.90 / $1.15 / <strong>$0.78</strong></td>
+        <td>100 pcs<br/><small>$150 One-Time 3D Mold</small></td>
+        <td>$2.60 / $1.60 / <strong>$1.10</strong></td>
       </tr>
     </tbody>
   </table>
 </div>
 
 <div class="exec-callout-box">
-  <strong>Key Procurement Takeaway (Museum & Tourism Kinetic & 3D Metal Fridge Magnets):</strong> Consolidating colorway variants onto a single steel die—or ordering <strong>500+</strong> 2D brass or <strong>1,000+</strong> 3D zinc units—waives the custom mold fee down to <strong>$0.00/pc</strong>. Fast-setup craft formats like <a href="/products/photo-etched-brass-bookmarks">Custom Photo-Etched Gold Brass Hollow Bookmarks</a> shorten lead times immediately.
+  <strong>Key Procurement Takeaway:</strong> One-time custom factory tooling costs <strong>$80–$100</strong> for 2D stamping dies and <strong>$150–$200</strong> for 3D sculpted molds—stored free for 3 years so identical repeat reorders pay <strong>$0.00</strong> tooling.
 </div>
 
-<p><strong>How can purchasing teams unlock zero mold cost right away?</strong></p>
+<p><strong>How do one-time custom factory dies reduce repeat reorder costs?</strong></p>
 
-<p>Pairing color-swapped editions on one master die—or crossing 500+ pcs on 2D brass—automatically reduces mold setup to $0.00. Styles like <a href="/products/photo-etched-brass-bookmarks">Custom Photo-Etched Gold Brass Hollow Bookmarks</a> and <a href="/products/souvenir-collector-metal-spoons">Custom Souvenir Collector Metal Tea Spoons</a> also retain free 3-year die storage.</p>
+<p>Paying once for a shared master steel die ($80–$100 2D or $150–$200 3D) allows split plating editions across the same mold and guarantees $0.00 repeat setup fees for 3 years. Styles like <a href="/products/photo-etched-brass-bookmarks">Custom Photo-Etched Gold Brass Hollow Bookmarks</a> and <a href="/products/souvenir-collector-metal-spoons">Custom Souvenir Collector Metal Tea Spoons</a> also retain free 3-year die storage.</p>
 
 <h2 id="metallurgy-plating-workflow-42">3. Museum & Tourism Kinetic & 3D Metal Fridge Magnets — Substrate Metallurgy, Electroplating &amp; Workflow</h2>
 
@@ -144,7 +144,7 @@ relatedSkus: ["MPS-154","MPS-155","MPS-156","MPS-136","MPS-157","MPS-158","MPS-1
         <th>Procurement Stage &amp; Craft Focus</th>
         <th>Standard Schedule / Spec</th>
         <th>Compliance &amp; Hardware Check</th>
-        <th>Cost / Waiver Impact</th>
+        <th>Tooling &amp; Delivery Impact</th>
       </tr>
     </thead>
     <tbody>
@@ -158,7 +158,7 @@ relatedSkus: ["MPS-154","MPS-155","MPS-156","MPS-136","MPS-157","MPS-158","MPS-1
         <td><strong>2. Custom Tooling / Mold</strong></td>
         <td>2–3 Days CNC Die Engraving</td>
         <td>Free 3-Year Vault Storage for Reorders</td>
-        <td>Waived @ 500+ (2D) or 1,000+ (3D) · Est. $140 Dual-Layer Mold (Waived @ 1,000+)</td>
+        <td>2–3 Days CNC Die Engraving · $185 One-Time 3D Mold · 3-Yr Vault ($0 Reorders)</td>
       </tr>
       <tr>
         <td><strong>3. Physical Pre-Prod Sample</strong></td>
@@ -176,7 +176,7 @@ relatedSkus: ["MPS-154","MPS-155","MPS-156","MPS-136","MPS-157","MPS-158","MPS-1
         <td><strong>5. Related Custom Styles</strong></td>
         <td><a href="/products/bartender-speed-bottle-openers">Custom Bartender Speed Rail Metal Bottle Openers</a>, <a href="/products/custom-metal-zipper-pulls">Custom Metal Zipper Pulls & Apparel Brand Tags</a></td>
         <td>2× Recessed N45 Neodymium / Full 1.5mm Rubber Sheet / EVA Pad</td>
-        <td>From $0.76 – $0.95/pc</td>
+        <td>From $0.43 – $2.50/pc</td>
       </tr>
     </tbody>
   </table>
@@ -213,6 +213,6 @@ relatedSkus: ["MPS-154","MPS-155","MPS-156","MPS-136","MPS-157","MPS-158","MPS-1
 
 <div class="sourcing-cta-box">
   <h3>Request Your Free 12-Hour Artwork Proof &amp; Factory Quote (Museum & Tourism Kinetic & 3D Metal Fridge Magnets)</h3>
-  <p>Send your artwork and target quantity to our Zhongshan desk. Compare <a href="/products/interactive-spinner-slider-fridge-magnets">Custom Interactive Spinner & Slider Kinetic Fridge Magnets</a>, <a href="/products/stained-glass-cutout-metal-fridge-magnets">Custom Stained-Glass Translucent Cut-Out Fridge Magnets</a>, and <a href="/products/multi-layer-3d-stacked-fridge-magnets">Custom Multi-Layer 3D Stacked Architectural Fridge Magnets</a> with mold waivers and DDP estimates.</p>
+  <p>Send your artwork and target quantity to our Zhongshan desk. Compare <a href="/products/interactive-spinner-slider-fridge-magnets">Custom Interactive Spinner & Slider Kinetic Fridge Magnets</a>, <a href="/products/stained-glass-cutout-metal-fridge-magnets">Custom Stained-Glass Translucent Cut-Out Fridge Magnets</a>, and <a href="/products/multi-layer-3d-stacked-fridge-magnets">Custom Multi-Layer 3D Stacked Architectural Fridge Magnets</a> with itemized one-time die pricing and DDP estimates.</p>
   <a href="/contact" data-rfq-sku="Custom Interactive Spinner & Slider Kinetic Fridge Magnets, Custom Stained-Glass Translucent Cut-Out Fridge Magnets" data-rfq-qty="500" class="btn btn-primary">Request Wholesale Quote &amp; Proof →</a>
 </div>

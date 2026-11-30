@@ -2,7 +2,7 @@
 title: "Photo-Etched Brass vs. Offset CMYK & Silk-Screen Printed Pins: Resolving Fine Lines & Gradients"
 slug: "photo-etched-brass-vs-offset-printed-silk-screen-lapel-pins"
 publishDate: "2026-10-20"
-updatedDate: "2026-11-25"
+updatedDate: "2026-11-30"
 author: "MedalPinSupply Engineering Team"
 category: "Materials & Manufacturing"
 summary: "Choose between 0.8mm photo-etched brass, CMYK offset litho epoxy domes, and spot silk-screen printing for intricate gradients and thin line art."
@@ -18,7 +18,7 @@ relatedSkus: ["MPS-004","MPS-006","MPS-007","MPS-023","MPS-064","MPS-069","MPS-0
 
 <p><strong>Direct Answer:</strong> Acid photo-etched 0.8mm brass ($0.38–$1.05/pc) resolves intricate thin-line filigree without stamping burrs, whereas CMYK offset litho printing under clear epoxy domes reproduces photographic portraits and continuous gradients starting at 300 pcs MOQ.</p>
 
-<p>Wholesale buyers access factory-direct pricing from <strong>$0.38 to $1.05/pc</strong> on custom options like <a href="/products/photo-etched-brass-enamel-pins">Custom Photo-Etched Brass Enamel Pins</a>. Every custom production run includes complimentary 12-hour vector proofs.</p>
+<p>Wholesale buyers access factory-direct pricing from <strong>$0.51 to $1.40/pc</strong> on custom options like <a href="/products/photo-etched-brass-enamel-pins">Custom Photo-Etched Brass Enamel Pins</a>. Every custom production run includes complimentary 12-hour vector proofs.</p>
 
 <p>At our Zhongshan Xiaolan metalworking foundry, production begins with 1:1 Pantone die-line layouts before steel cutting starts. Pre-production samples ship in 7–10 Days so procurement teams confirm weight and finish luster early.</p>
 
@@ -26,7 +26,7 @@ relatedSkus: ["MPS-004","MPS-006","MPS-007","MPS-023","MPS-064","MPS-069","MPS-0
 
 <p><strong>Here is what separates reliable custom tooling from cheap shortcuts:</strong></p>
 
-<p>Pin, medal, and coin unit economics depend on relief depth, die waiver volume breaks, and rear clasp or attachment geometry.</p>
+<p>Pin, medal, and coin unit economics depend on relief depth, 2D ($80–$100) vs 3D ($150–$200) factory tooling amortization, and rear clasp or attachment geometry.</p>
 
 <p>Below, we benchmark factory specifications across <a href="/products/offset-printed-photo-lapel-pins">Custom Offset Printed Lapel Pins (Full-Color Photo)</a>, <a href="/products/silk-screen-printed-metal-pins">Custom Silk-Screen Printed Metal Lapel Pins</a>, and <a href="/products/custom-tinplate-button-badges">Custom Tinplate Button Badges (Pinback)</a>.</p>
 
@@ -55,55 +55,55 @@ relatedSkus: ["MPS-004","MPS-006","MPS-007","MPS-023","MPS-064","MPS-069","MPS-0
         <td><a href="/products/photo-etched-brass-enamel-pins"><strong>Custom Photo-Etched Brass Enamel Pins</strong></a></td>
         <td>0.8mm Solid C26000 Brass<br/><small>Acid Photo-Etching + Soft Enamel + Epoxy Option</small></td>
         <td>30×22×0.8mm · 6g</td>
-        <td>300 pcs<br/><small>$55 Film/Etch (Waived @ 500+)</small></td>
-        <td>$1.05 / $0.58 / <strong>$0.38</strong></td>
+        <td>300 pcs<br/><small>$90 One-Time 2D Stamping Die</small></td>
+        <td>$1.40 / $0.78 / <strong>$0.51</strong></td>
       </tr>
       <tr>
         <td><a href="/products/offset-printed-photo-lapel-pins"><strong>Custom Offset Printed Lapel Pins (Full-Color Photo)</strong></a></td>
         <td>0.8mm Stainless Steel / Brass<br/><small>4-Color CMYK Litho Offset Printing + Epoxy Dome</small></td>
         <td>30×25×1.5mm · 7g</td>
-        <td>300 pcs<br/><small>$45 Custom Die (Waived @ 500+ pcs)</small></td>
-        <td>$0.95 / $0.52 / <strong>$0.34</strong></td>
+        <td>300 pcs<br/><small>$80 One-Time 2D Setup Die</small></td>
+        <td>$1.30 / $0.70 / <strong>$0.46</strong></td>
       </tr>
       <tr>
         <td><a href="/products/silk-screen-printed-metal-pins"><strong>Custom Silk-Screen Printed Metal Lapel Pins</strong></a></td>
         <td>Stamped Brass / Stainless Steel<br/><small>Spot Pantone Silk-Screen Printing + Clear Lacquer</small></td>
         <td>28×20×1.2mm · 7g</td>
-        <td>300 pcs<br/><small>$55 Setup (Waived @ 500+ pcs)</small></td>
-        <td>$1.10 / $0.62 / <strong>$0.40</strong></td>
+        <td>300 pcs<br/><small>$90 One-Time 2D Stamping Die</small></td>
+        <td>$1.50 / $0.84 / <strong>$0.54</strong></td>
       </tr>
       <tr>
         <td><a href="/products/custom-tinplate-button-badges"><strong>Custom Tinplate Button Badges (Pinback)</strong></a></td>
         <td>0.25mm Coated Tinplate Steel<br/><small>CMYK Digital/Offset Print + Glossy or Matte Mylar</small></td>
         <td>Ø32mm / Ø44mm / Ø58mm · 9g</td>
-        <td>300 pcs<br/><small>$35 Print Plate Setup (Waived @ 500+)</small></td>
-        <td>$0.45 / $0.22 / <strong>$0.14</strong></td>
+        <td>300 pcs<br/><small>$80 One-Time 2D Setup Die</small></td>
+        <td>$0.61 / $0.30 / <strong>$0.19</strong></td>
       </tr>
       <tr>
         <td><a href="/products/photo-etched-enamel-keychains"><strong>Custom Photo-Etched Brass Enamel Keychains</strong></a></td>
         <td>1.5mm Brass / Iron<br/><small>Fine-Line Acid Photo-Etching + Enamel + Clear Epoxy</small></td>
         <td>45×25×1.8mm · 20g</td>
-        <td>100 pcs<br/><small>$60 Film/Etch (Waived @ 500+)</small></td>
-        <td>$1.35 / $0.78 / <strong>$0.52</strong></td>
+        <td>100 pcs<br/><small>$90 One-Time 2D Stamping Die</small></td>
+        <td>$1.80 / $1.05 / <strong>$0.70</strong></td>
       </tr>
       <tr>
         <td><a href="/products/offset-printed-epoxy-keychains"><strong>Custom Offset Printed Epoxy-Dome Keychains</strong></a></td>
         <td>Stamped Zinc / Brass Base<br/><small>CMYK Full-Color Offset Print + Clear Epoxy Dome</small></td>
         <td>45×28×2.2mm · 24g</td>
-        <td>100 pcs<br/><small>$60 Blanking Die (Waived @ 500+ pcs)</small></td>
-        <td>$1.25 / $0.72 / <strong>$0.48</strong></td>
+        <td>100 pcs<br/><small>$90 One-Time 2D Stamping Die</small></td>
+        <td>$1.70 / $0.97 / <strong>$0.65</strong></td>
       </tr>
     </tbody>
   </table>
 </div>
 
 <div class="exec-callout-box">
-  <strong>Key Procurement Takeaway (Photo-Etched Brass vs Offset Printed Pins):</strong> Consolidating colorway variants onto a single steel die—or ordering <strong>500+</strong> 2D brass or <strong>1,000+</strong> 3D zinc units—waives the custom mold fee down to <strong>$0.00/pc</strong>. Fast-setup craft formats like <a href="/products/printed-epoxy-trolley-coins">Custom Offset Printed Epoxy-Dome Trolley Coins</a> shorten lead times immediately.
+  <strong>Key Procurement Takeaway:</strong> One-time custom factory tooling costs <strong>$80–$100</strong> for 2D stamping dies and <strong>$150–$200</strong> for 3D sculpted molds—stored free for 3 years so identical repeat reorders pay <strong>$0.00</strong> tooling.
 </div>
 
-<p><strong>How can purchasing teams unlock zero mold cost right away?</strong></p>
+<p><strong>How do one-time custom factory dies reduce repeat reorder costs?</strong></p>
 
-<p>Pairing color-swapped editions on one master die—or crossing 500+ pcs on 2D brass—automatically reduces mold setup to $0.00. Styles like <a href="/products/printed-epoxy-trolley-coins">Custom Offset Printed Epoxy-Dome Trolley Coins</a> and <a href="/products/photo-etched-brass-bookmarks">Custom Photo-Etched Gold Brass Hollow Bookmarks</a> also retain free 3-year die storage.</p>
+<p>Paying once for a shared master steel die ($80–$100 2D or $150–$200 3D) allows split plating editions across the same mold and guarantees $0.00 repeat setup fees for 3 years. Styles like <a href="/products/printed-epoxy-trolley-coins">Custom Offset Printed Epoxy-Dome Trolley Coins</a> and <a href="/products/photo-etched-brass-bookmarks">Custom Photo-Etched Gold Brass Hollow Bookmarks</a> also retain free 3-year die storage.</p>
 
 <h2 id="metallurgy-plating-workflow-3">3. Photo-Etched Brass vs Offset Printed Pins — Substrate Metallurgy, Electroplating &amp; Workflow</h2>
 
@@ -144,7 +144,7 @@ relatedSkus: ["MPS-004","MPS-006","MPS-007","MPS-023","MPS-064","MPS-069","MPS-0
         <th>Procurement Stage &amp; Craft Focus</th>
         <th>Standard Schedule / Spec</th>
         <th>Compliance &amp; Hardware Check</th>
-        <th>Cost / Waiver Impact</th>
+        <th>Tooling &amp; Delivery Impact</th>
       </tr>
     </thead>
     <tbody>
@@ -158,7 +158,7 @@ relatedSkus: ["MPS-004","MPS-006","MPS-007","MPS-023","MPS-064","MPS-069","MPS-0
         <td><strong>2. Custom Tooling / Mold</strong></td>
         <td>2–3 Days CNC Die Engraving</td>
         <td>Free 3-Year Vault Storage for Reorders</td>
-        <td>Waived @ 500+ (2D) or 1,000+ (3D) · Est. $55 Film/Etch (Waived @ 500+)</td>
+        <td>$90 One-Time 2D Stamping Die · 3-Yr Vault ($0 Reorders)</td>
       </tr>
       <tr>
         <td><strong>3. Physical Pre-Prod Sample</strong></td>
@@ -176,7 +176,7 @@ relatedSkus: ["MPS-004","MPS-006","MPS-007","MPS-023","MPS-064","MPS-069","MPS-0
         <td><strong>5. Related Custom Styles</strong></td>
         <td><a href="/products/paperclip-enamel-charm-bookmarks">Custom Metal Paperclip Bookmarks with Enamel Charm</a>, <a href="/products/brewery-zinc-bottle-openers">Custom Heavy-Duty Zinc Alloy Brewery Bottle Openers</a></td>
         <td>Backing Card + Clear Cello Pouch / Antique Bronze / Pewter / Gunmetal</td>
-        <td>From $0.56 – $2.45/pc</td>
+        <td>From $1.45 – $1.95/pc</td>
       </tr>
     </tbody>
   </table>
@@ -207,12 +207,12 @@ relatedSkus: ["MPS-004","MPS-006","MPS-007","MPS-023","MPS-064","MPS-069","MPS-0
 
 <ul class="editorial-guide-links">
   <li><a href="/insights/electroplating-finishes-guide-antique-brass-real-gold-black-nickel-pvd"><span class="guide-link-text">12 Electroplating & PVD Finishes for Custom Pins, Medals & Coins: Tarnish Resistance & Cost Matrix</span><span class="guide-link-arrow" aria-hidden="true">→</span></a></li>
-  <li><a href="/insights/custom-mold-tooling-fees-explained-how-to-get-zero-mold-fee-wholesale"><span class="guide-link-text">Custom Mold & Tooling Fees Explained: 2D vs. 3D Die Costs, 500+ Bulk Waivers & 3-Year Storage</span><span class="guide-link-arrow" aria-hidden="true">→</span></a></li>
+  <li><a href="/insights/custom-mold-tooling-fees-explained-how-to-get-zero-mold-fee-wholesale"><span class="guide-link-text">Custom Mold &amp; Tooling Fees Explained: 2D ($80–$100) vs 3D ($150–$200) &amp; 3-Year Vault</span><span class="guide-link-arrow" aria-hidden="true">→</span></a></li>
   <li><a href="/insights/custom-military-and-law-enforcement-challenge-coins-sizing-edge-guide"><span class="guide-link-text">Military & Law Enforcement Challenge Coins: Standard Diameters (1.75"–2"), Thickness & 6 Edge Cuts</span><span class="guide-link-arrow" aria-hidden="true">→</span></a></li>
 </ul>
 
 <div class="sourcing-cta-box">
   <h3>Request Your Free 12-Hour Artwork Proof &amp; Factory Quote (Photo-Etched Brass vs Offset Printed Pins)</h3>
-  <p>Send your artwork and target quantity to our Zhongshan desk. Compare <a href="/products/photo-etched-brass-enamel-pins">Custom Photo-Etched Brass Enamel Pins</a>, <a href="/products/offset-printed-photo-lapel-pins">Custom Offset Printed Lapel Pins (Full-Color Photo)</a>, and <a href="/products/silk-screen-printed-metal-pins">Custom Silk-Screen Printed Metal Lapel Pins</a> with mold waivers and DDP estimates.</p>
+  <p>Send your artwork and target quantity to our Zhongshan desk. Compare <a href="/products/photo-etched-brass-enamel-pins">Custom Photo-Etched Brass Enamel Pins</a>, <a href="/products/offset-printed-photo-lapel-pins">Custom Offset Printed Lapel Pins (Full-Color Photo)</a>, and <a href="/products/silk-screen-printed-metal-pins">Custom Silk-Screen Printed Metal Lapel Pins</a> with itemized one-time die pricing and DDP estimates.</p>
   <a href="/contact" data-rfq-sku="Custom Photo-Etched Brass Enamel Pins, Custom Offset Printed Lapel Pins (Full-Color Photo)" data-rfq-qty="500" class="btn btn-primary">Request Wholesale Quote &amp; Proof →</a>
 </div>

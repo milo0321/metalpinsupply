@@ -16,15 +16,15 @@ const packagingFaqs = [
   },
   {
     question: 'What is the Minimum Order Quantity (MOQ) for custom CMYK printed paper backing cards?',
-    answer: 'Custom double-sided 350gsm–400gsm matte or gloss backing cards (+$0.12–$0.22/pc) start at just 100 pieces per artwork, with complimentary butterfly-clutch mounting and optional gold hot-foil logo stamping.'
+    answer: 'Custom double-sided 350gsm–400gsm matte or gloss backing cards (+$0.17–$0.55/pc) start at just 100 pieces per artwork, with complimentary butterfly-clutch mounting and optional gold hot-foil logo stamping.'
   },
   {
     question: 'Do you supply rigid optical acrylic capsules for challenge coins and trolley tokens?',
-    answer: 'Yes. Our virgin optical polystyrene coin capsules (+$0.15–$0.35/pc) cover 38mm–60mm collector diameters ($35 sizing-ring setup waived at 500+ pcs) paired with high-density black EVA foam sizing rings to protect 24K gold finishes from fingerprints and tarnishing.'
+    answer: 'Yes. Our virgin optical polystyrene coin capsules (+$0.24–$0.68/pc) cover 38mm–60mm collector diameters ($80 sizing-ring tooling archived free for 3 years) paired with high-density black EVA foam sizing rings to protect 24K gold finishes from fingerprints and tarnishing.'
   },
   {
     question: 'What presentation box options are available for corporate awards, cufflinks, and VIP medallions?',
-    answer: 'We manufacture hinged flocked Velvet Clamshell Boxes, stitched PU Leatherette & Wooden Deluxe Cases (+$0.85–$1.85/pc, MOQ 100), and CNC die-cut EVA foam cradles with custom lid hot-foil stamping or printed paper sleeves.'
+    answer: 'We manufacture hinged flocked Velvet Clamshell Boxes (+$1.35–$2.80/pc, MOQ 100), stitched PU Leatherette & Wooden Deluxe Cases (+$3.55–$6.65/pc), and CNC die-cut EVA foam cradles with custom lid hot-foil stamping or printed paper sleeves.'
   },
   {
     question: 'Can you apply Amazon FBA FNSKU barcode stickers, retail barcode labels, and CPSIA warnings?',
@@ -36,7 +36,7 @@ const packagingFaqs = [
   },
   {
     question: 'What is the cost and MOQ difference between Backing Cards, Acrylic Capsules, and Velvet Boxes?',
-    answer: 'Individual OPP polybagging is included free from 50 pcs. Custom 400gsm Pin Backing Cards add +$0.12–$0.22/pc (MOQ 300), Optical Coin Capsules with custom EVA rings add +$0.15–$0.35/pc (MOQ 100), and hinged Velvet / Leatherette Foil-Stamped Gift Boxes add +$0.85–$1.85/pc (MOQ 100).'
+    answer: 'Individual OPP polybagging is included free from 50 pcs. Custom 400gsm Pin Backing Cards add +$0.17–$0.55/pc (MOQ 300), Optical Coin Capsules with custom EVA rings add +$0.24–$0.68/pc (MOQ 100), Velvet Foil-Stamped Gift Boxes add +$1.35–$2.80/pc (MOQ 100), and Deluxe Award Cases add +$3.55–$6.65/pc.'
   },
   {
     question: 'Can you kit multiple metal items together into one executive welcome gift box?',
@@ -79,38 +79,38 @@ const packagingServiceSchema = {
     name: 'Wholesale Metal Craft Retail Packaging Tiers',
     itemListElement: [
       { '@type': 'Offer', name: 'Individual Sealed OPP Polybag Protection (Included, MOQ 50 pcs)', price: '0.00', priceCurrency: 'USD' },
-      { '@type': 'Offer', name: 'Custom 400gsm CMYK Pin Backing Card + Mounting (MOQ 300 pcs)', price: '0.12', priceCurrency: 'USD' },
-      { '@type': 'Offer', name: 'Optical Acrylic Coin Capsule + Black EVA Ring (MOQ 100 pcs)', price: '0.15', priceCurrency: 'USD' },
-      { '@type': 'Offer', name: 'Hinged Velvet / Leatherette Foil-Stamped Box (MOQ 100 pcs)', price: '0.85', priceCurrency: 'USD' }
+      { '@type': 'Offer', name: 'Custom 400gsm CMYK Pin Backing Card + Mounting (MOQ 300 pcs)', price: '0.17', priceCurrency: 'USD' },
+      { '@type': 'Offer', name: 'Optical Acrylic Coin Capsule + Black EVA Ring (MOQ 100 pcs)', price: '0.24', priceCurrency: 'USD' },
+      { '@type': 'Offer', name: 'Hinged Velvet / Leatherette Foil-Stamped Box (MOQ 100 pcs)', price: '1.35', priceCurrency: 'USD' }
     ]
   }
 };
 
 const PACKAGING_META_DESC_MAP: Record<string, string> = {
-  en: 'Custom metal craft packaging: free polybags, 400gsm CMYK backing cards (+$0.12+, MOQ 300), optical coin capsules (+$0.15+) & velvet foil boxes (+$0.85+).',
-  es: 'Empaque para pines y medallas: bolsas OPP gratis, tarjetas de cartón 400g (+$0.12+, MOQ 300), cápsulas acrílicas (+$0.15+) y estuches de terciopelo.',
-  de: 'Verkaufsverpackung für Pins & Coins: OPP-Beutel inkl., 400g Trägerkarten (+$0.12+, MOQ 300), Acryl-Münzkapseln (+$0.15+) & Samt-Präsentboxen (+$0.85+).',
-  fr: 'Packaging pins & médailles : sachets inclus, cartons imprimés 400g (+$0.12+, MOQ 300), capsules acryliques (+$0.15+) et écrins velours dorure (+$0.85+).',
-  ja: 'ピン・メダル・コイン梱包：個別OPP袋無料、400g台紙印刷（+$0.12〜・MOQ 300）、透明アクリルカプセル（+$0.15〜）、箔押しベルベット化粧箱（+$0.85〜）。',
-  ko: '핀·메달·코인 맞춤 패키징: 개별 OPP 포장 무료, 400g 백킹 카드(+$0.12+, MOQ 300), 아크릴 캡슐(+$0.15+), 금박 벨벳 선물 케이스(+$0.85+).',
-  ar: 'تغليف الدبابيس والعملات: أكياس فردية مجانية، بطاقات عرض 400 جم (+0.12$+، MOQ 300)، كبسولات أكريليك (+0.15$+) وعلب مخملية فاخرة (+0.85$+).',
-  pt: 'Embalagem para pins e moedas: saquinhos grátis, cartões 400g CMYK (+$0.12+, MOQ 300), cápsulas acrílicas (+$0.15+) e estojos de veludo (+$0.85+).',
-  ru: 'Упаковка значков и монет: OPP-пакеты бесплатно, картонная подложка 400г (+$0.12+, MOQ 300), капсулы для монет (+$0.15+) и бархатные футляры (+$0.85+).',
-  it: 'Packaging spille e monete: buste gratis, cartoncini 400g (+$0.12+, MOQ 300), capsule acriliche (+$0.15+) e cofanetti in velluto con stampa a caldo.',
-  nl: 'Verpakking voor pins & munten: gratis OPP-zakjes, 400g backing cards (+$0.12+, MOQ 300), acryl muntcapsules (+$0.15+) en fluwelen doosjes (+$0.85+).',
-  pl: 'Opakowania do pinów i monet: woreczki OPP gratis, kartoniki 400g (+$0.12+, MOQ 100), kapsuły akrylowe (+$0.15+) i pudełka welurowe (+$0.85+).',
-  id: 'Kemasan pin & koin: kantong OPP gratis, kartu backing 400gsm (+$0,12+, MOQ 100), kapsul akrilik (+$0,15+) & kotak beludru cetak foil (+$0,85+).',
-  sv: 'Förpackning för pins & mynt: gratis OPP-påsar, 400g tryckta bakkort (+$0.12+, MOQ 100), akrylkapslar (+$0.15+) och sammetsaskar med folietryck.',
-  no: 'Emballasje for pins & mynter: gratis OPP-poser, 400g bakkort (+$0.12+, MOQ 100), akrylkapsler (+$0.15+) og fløyelsesker med folietrykk (+$0.85+).',
-  da: 'Emballage til pins & mønter: gratis OPP-poser, 400g trykte bagkort (+$0.12+, MOQ 100), akrylkapsler (+$0.15+) og fløjlsæsker med folietryk.',
-  fi: 'Pinssi- & kolikkopakkaukset: ilmaiset OPP-pussit, 400g taustakortit (+$0.12+, MOQ 100), akryylikapselit (+$0.15+) ja samettirasiat (+$0.85+).',
-  cs: 'Balení odznaků a mincí: OPP sáčky zdarma, podkladové karty 400g (+$0.12+, MOQ 100), akrylové kapsle (+$0.15+) a sametové krabičky (+$0.85+).'
+  en: 'Custom metal craft packaging: free polybags, 400gsm CMYK backing cards (+$0.17+, MOQ 300), optical coin capsules (+$0.24+) & velvet foil boxes (+$1.35+).',
+  es: 'Empaque para pines y medallas: bolsas OPP gratis, tarjetas de cartón 400g (+$0.17+, MOQ 300), cápsulas acrílicas (+$0.24+) y estuches de terciopelo.',
+  de: 'Verkaufsverpackung für Pins & Coins: OPP-Beutel inkl., 400g Trägerkarten (+$0.17+, MOQ 300), Acryl-Münzkapseln (+$0.24+) & Samt-Präsentboxen (+$1.35+).',
+  fr: 'Packaging pins & médailles : sachets inclus, cartons imprimés 400g (+$0.17+, MOQ 300), capsules acryliques (+$0.24+) et écrins velours dorure (+$1.35+).',
+  ja: 'ピン・メダル・コイン梱包：個別OPP袋無料、400g台紙印刷（+$0.17〜・MOQ 300）、透明アクリルカプセル（+$0.24〜）、箔押しベルベット化粧箱（+$1.35〜）。',
+  ko: '핀·메달·코인 맞춤 패키징: 개별 OPP 포장 무료, 400g 백킹 카드(+$0.17+, MOQ 300), 아크릴 캡슐(+$0.24+), 금박 벨벳 선물 케이스(+$1.35+).',
+  ar: 'تغليف الدبابيس والعملات: أكياس فردية مجانية، بطاقات عرض 400 جم (+0.17$+، MOQ 300)، كبسولات أكريليك (+0.24$+) وعلب مخملية فاخرة (+1.35$+).',
+  pt: 'Embalagem para pins e moedas: saquinhos grátis, cartões 400g CMYK (+$0.17+, MOQ 300), cápsulas acrílicas (+$0.24+) e estojos de veludo (+$1.35+).',
+  ru: 'Упаковка значков и монет: OPP-пакеты бесплатно, картонная подложка 400г (+$0.17+, MOQ 300), капсулы для монет (+$0.24+) и бархатные футляры (+$1.35+).',
+  it: 'Packaging spille e monete: buste gratis, cartoncini 400g (+$0.17+, MOQ 300), capsule acriliche (+$0.24+) e cofanetti in velluto con stampa a caldo.',
+  nl: 'Verpakking voor pins & munten: gratis OPP-zakjes, 400g backing cards (+$0.17+, MOQ 300), acryl muntcapsules (+$0.24+) en fluwelen doosjes (+$1.35+).',
+  pl: 'Opakowania do pinów i monet: woreczki OPP gratis, kartoniki 400g (+$0.17+, MOQ 100), kapsuły akrylowe (+$0.24+) i pudełka welurowe (+$1.35+).',
+  id: 'Kemasan pin & koin: kantong OPP gratis, kartu backing 400gsm (+$0,17+, MOQ 100), kapsul akrilik (+$0,24+) & kotak beludru cetak foil (+$1,35+).',
+  sv: 'Förpackning för pins & mynt: gratis OPP-påsar, 400g tryckta bakkort (+$0.17+, MOQ 100), akrylkapslar (+$0.24+) och sammetsaskar med folietryck.',
+  no: 'Emballasje for pins & mynter: gratis OPP-poser, 400g bakkort (+$0.17+, MOQ 100), akrylkapsler (+$0.24+) og fløyelsesker med folietrykk (+$1.35+).',
+  da: 'Emballage til pins & mønter: gratis OPP-poser, 400g trykte bagkort (+$0.17+, MOQ 100), akrylkapsler (+$0.24+) og fløjlsæsker med folietryck.',
+  fi: 'Pinssi- & kolikkopakkaukset: ilmaiset OPP-pussit, 400g taustakortit (+$0.17+, MOQ 100), akryylikapselit (+$0.24+) ja samettirasiat (+$1.35+).',
+  cs: 'Balení odznaků a mincí: OPP sáčky zdarma, podkladové karty 400g (+$0.17+, MOQ 100), akrylové kapsle (+$0.24+) a sametové krabičky (+$1.35+).'
 };
 const pageDescription = PACKAGING_META_DESC_MAP[currentLang] || PACKAGING_META_DESC_MAP.en;
 ---
 
 <Layout
-  title={currentLang === 'en' ? 'Custom Pin Backing Cards, Velvet Boxes + Capsules ($0.12+)' : `${t('pkg.heroTitle')} | MedalPinSupply`}
+  title={currentLang === 'en' ? 'Custom Pin Backing Cards, Velvet Boxes + Capsules ($0.17+)' : `${t('pkg.heroTitle')} | MedalPinSupply`}
   description={pageDescription}
   activePage="custom-packaging"
   jsonLd={[packagingServiceSchema, faqSchema]}
@@ -141,15 +141,15 @@ const pageDescription = PACKAGING_META_DESC_MAP[currentLang] || PACKAGING_META_D
           </div>
           <div class="glass-kpi-card">
             <span class="glass-kpi-label">400gsm Backing Card</span>
-            <strong class="glass-kpi-val">+$0.12+ / {t('unit.pc')}</strong>
+            <strong class="glass-kpi-val">+$0.17+ / {t('unit.pc')}</strong>
           </div>
           <div class="glass-kpi-card">
             <span class="glass-kpi-label">Acrylic Coin Capsule</span>
-            <strong class="glass-kpi-val">+$0.15+ / {t('unit.pc')}</strong>
+            <strong class="glass-kpi-val">+$0.24+ / {t('unit.pc')}</strong>
           </div>
           <div class="glass-kpi-card">
             <span class="glass-kpi-label">Velvet Award Box</span>
-            <strong class="glass-kpi-val">+$0.85+ / {t('unit.pc')}</strong>
+            <strong class="glass-kpi-val">+$1.35+ / {t('unit.pc')}</strong>
           </div>
         </div>
 
@@ -233,7 +233,7 @@ const pageDescription = PACKAGING_META_DESC_MAP[currentLang] || PACKAGING_META_D
             loading="lazy"
           />
           <figcaption>
-            <strong>Step 1 — 400gsm Retail Backing Cards &amp; Polybagging (+$0.12+/pc, MOQ 100):</strong> Double-sided CMYK print with optional metallic foil logos, mounted and heat-sealed in Euro-slot retail bags.
+            <strong>Step 1 — 400gsm Retail Backing Cards &amp; Polybagging (+$0.17+/pc, MOQ 100):</strong> Double-sided CMYK print with optional metallic foil logos, mounted and heat-sealed in Euro-slot retail bags.
           </figcaption>
         </figure>
         <figure class="packing-proof-card">
@@ -245,7 +245,7 @@ const pageDescription = PACKAGING_META_DESC_MAP[currentLang] || PACKAGING_META_D
             loading="lazy"
           />
           <figcaption>
-            <strong>Step 2 — Optical Coin Capsules &amp; Velvet Clamshell Cases (+$0.15–$1.85/pc):</strong> Scratch-proof virgin acrylic coin capsules with precision EVA rings and custom-foam hinged velvet boxes for medals, coins, and cufflinks.
+            <strong>Step 2 — Optical Coin Capsules &amp; Velvet Clamshell Cases (+$0.24–$2.80/pc):</strong> Scratch-proof virgin acrylic coin capsules with precision EVA rings and custom-foam hinged velvet boxes for medals, coins, and cufflinks.
           </figcaption>
         </figure>
       </div>

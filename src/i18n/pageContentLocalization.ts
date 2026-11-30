@@ -38,7 +38,7 @@ export function getLocalizedPageFaqs(
     },
     {
       question: `7. ${t('pkg.heroTitle')}?`,
-      answer: `${t('pkg.card1Title')} (+$0.12–$0.22/${pc}, MOQ 300 ${pcs}) · ${t('pkg.card2Title')} (+$0.15–$0.35/${pc}) · ${t('pkg.card3Title')} (+$0.85–$1.85/${pc}, MOQ 100 ${pcs}).`
+      answer: `${t('pkg.card1Title')} (+$0.17–$0.55/${pc}, MOQ 300 ${pcs}) · ${t('pkg.card2Title')} (+$0.24–$0.68/${pc}) · ${t('pkg.card3Title')} (+$1.35–$2.80/${pc}, MOQ 100 ${pcs}).`
     },
     {
       question: `8. ${t('home.section4.title')} & ${t('home.section5.title')}?`,
@@ -99,10 +99,10 @@ export function getBrandingTableData(lang: SupportedLanguage) {
         ],
         [
           'Custom Die / Mold Tooling Fee',
-          '$55 – $85 (Waived at 500+ pcs)',
-          '$55 – $85 (Waived at 500+ pcs)',
-          '$95 – $150 (Waived at 1,000+ pcs)',
-          '$45 – $65 (Minimal film/etch setup)'
+          '$90 – $100 One-Time 2D Die (3-Yr Vault)',
+          '$80 – $100 One-Time 2D Die (3-Yr Vault)',
+          '$150 – $200 One-Time 3D Mold (3-Yr Vault)',
+          '$80 – $90 One-Time Plate / Laser Setup'
         ],
         [
           'Digital Proof & Bulk Lead Time',
@@ -132,8 +132,8 @@ export function getBrandingTableData(lang: SupportedLanguage) {
     rows: [
       [t('col.thMaterial'), `${t('catalog.matStainless')}`, `${t('catalog.matStainless')} / ${t('catalog.matAluminum')}`, `${t('catalog.matZinc')}`, `${t('catalog.matStainless')} / ${t('catalog.matAluminum')}`],
       [t('pdp.blankMoq'), `300 ${pcs} (Pins) · 50 ${pcs}`, `300 ${pcs} (Pins) · 50–100 ${pcs}`, `300 ${pcs} (Medals) · 50–100 ${pcs}`, `300 ${pcs} (Pins) · 100 ${pcs}`],
-      [t('col.thLogo'), `$55–$85 (Free ≥ 500 ${pcs})`, `$55–$85 (Free ≥ 500 ${pcs})`, `$95–$150 (Free ≥ 1,000 ${pcs})`, `$45–$65`],
-      [t('pdp.trialBatch'), `$0.42–$1.85 / ${pc}`, `$0.22–$1.25 / ${pc}`, `$0.65–$3.85 / ${pc}`, `$0.18–$0.95 / ${pc}`],
+      [t('col.thLogo'), `$90–$100 (3-Yr Vault)`, `$80–$100 (3-Yr Vault)`, `$150–$200 (3-Yr Vault)`, `$80–$90`],
+      [t('pdp.trialBatch'), `$0.66–$2.70 / ${pc}`, `$0.47–$1.95 / ${pc}`, `$0.99–$6.35 / ${pc}`, `$0.39–$1.65 / ${pc}`],
       [t('col.stat4Label'), '12h Proof · 9–12d', '12h Proof · 7–10d', '12h Proof · 10–15d', '12h Proof · 7–10d']
     ]
   };
@@ -145,19 +145,19 @@ export function getPackagingBullets(lang: SupportedLanguage) {
   const pcs = t('unit.pcs');
   if (lang === 'en') {
     return {
-      price1: '+$0.12–$0.22 / pc · MOQ 300',
+      price1: '+$0.17–$0.55 / pc · MOQ 300',
       bullets1: [
         '✓ Heavy 400gsm Matte or Gloss Paper Card',
         '✓ Double-Sided CMYK Print + Optional Gold Foil',
         '✓ Pin Mounted & Sealed in Euro-Slot OPP Bag'
       ],
-      price2: '+$0.15–$0.35 / pc · 38–60mm Fit',
+      price2: '+$0.24–$0.68 / pc · 38–60mm Fit',
       bullets2: [
         '✓ Optical Virgin Polystyrene (Zero PVC Yellowing)',
         '✓ Precision 38mm–60mm Fit + Black Foam Ring',
         '✓ Scratch-Proof Edge Protection for Coins & Trolley Tokens'
       ],
-      price3: '+$0.85–$1.85 / pc · MOQ 100',
+      price3: '+$1.35–$2.80 / pc · MOQ 100',
       bullets3: [
         '✓ Hinged Velvet Clamshell or Leatherette Case',
         '✓ Metallic Hot-Foil Lid Logo Stamping',
@@ -166,11 +166,11 @@ export function getPackagingBullets(lang: SupportedLanguage) {
     };
   }
   return {
-    price1: `+$0.12–$0.22 / ${pc} · MOQ 300 ${pcs}`,
+    price1: `+$0.17–$0.55 / ${pc} · MOQ 300 ${pcs}`,
     bullets1: [`✓ ${t('pkg.card1Title')}`, `✓ ${t('pdp.trust3')}`, `✓ Euro-Slot OPP Bag`],
-    price2: `+$0.15–$0.35 / ${pc} · 38–60mm`,
+    price2: `+$0.24–$0.68 / ${pc} · 38–60mm`,
     bullets2: [`✓ ${t('pkg.card2Title')}`, `✓ 38mm–60mm EVA Ring`, `✓ ${t('pdp.trust1')}`],
-    price3: `+$0.85–$1.85 / ${pc} · MOQ 100 ${pcs}`,
+    price3: `+$1.35–$2.80 / ${pc} · MOQ 100 ${pcs}`,
     bullets3: [`✓ ${t('pkg.card3Title')}`, `✓ ${t('pdp.opt3Desc')}`, `✓ ${t('pdp.trust2')}`]
   };
 }
@@ -232,7 +232,7 @@ export function getAboutTableData(lang: SupportedLanguage) {
       col1: 'Foundry Dimension',
       col2: 'Zhongshan Xiaolan Metal Craft Manufacturing Standard',
       row1Label: 'Custom-To-Order Tooling Policy (150 Craft Specs)',
-      row1Val: '100% custom-tooled from buyer artwork · Custom 2D dies ($45–$85) waived at 500+ pcs; 3D medal/coin molds ($95–$150) waived at 1,000+ pcs; Free 3-year die storage for $0 reorders',
+      row1Val: '100% custom-tooled from buyer artwork · Custom 2D dies cost $80–$100 and 3D medal/coin molds cost $150–$200 one-time · Free 3-year die storage for $0 identical reorders',
       row2Label: 'Equipment & Compliance Stack',
       row2Val: 'CNC steel die carving, 300T–800T stamping presses, hot-chamber Zamak #3 die-casting, kiln enamel curing, 12 plating finishes, CPSIA/EN71-3/REACH'
     };
