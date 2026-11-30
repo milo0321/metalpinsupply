@@ -2,7 +2,7 @@
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import WhatsAppWidget from '../components/WhatsAppWidget.astro';
-import { getLanguageFromURL, getDirection, getHreflangTags, useTranslations } from '../i18n/utils';
+import { getLanguageFromURL, getDirection, getHreflangTags, useTranslations, getMicroHookLabels } from '../i18n/utils';
 import { languages, type SupportedLanguage } from '../i18n/config';
 import '../styles/global.css';
 import '../styles/rtl.css';
@@ -38,6 +38,7 @@ const {
 const currentLang = (lang || getLanguageFromURL(Astro.url.pathname) || 'en') as SupportedLanguage;
 const currentDir = dir || getDirection(currentLang);
 const t = useTranslations(currentLang);
+const microHooks = getMicroHookLabels(currentLang);
 const langConfig = languages[currentLang];
 const gtmId = import.meta.env.PUBLIC_GTM_ID?.trim() || 'GTM-NX7XN5MK';
 const turnstileSiteKey = (
@@ -297,6 +298,51 @@ const allSchemas = [...defaultSchemas, ...extraSchemas];
       <slot />
     </main>
     <Footer currentLang={currentLang} />
+
+    <!-- Session-Capped Engaged-Reader & Exit-Intent Proactive Quote Capture Modal -->
+    {activePage !== 'contact' && !noindex && (
+      <div
+        id="mps-proactive-rfq-modal"
+        class="proactive-rfq-backdrop"
+        hidden
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="proactive-rfq-heading"
+      >
+        <div class="proactive-rfq-card">
+          <button
+            type="button"
+            id="mps-proactive-close"
+            class="proactive-rfq-close"
+            aria-label="×"
+          >
+            ×
+          </button>
+          <p class="proactive-rfq-badge">{microHooks.sample1Pc}</p>
+          <h2 id="proactive-rfq-heading" class="proactive-rfq-title">{microHooks.getFullSheetPdf}</h2>
+          <p class="proactive-rfq-sub">{microHooks.mixMoqBadge}</p>
+          <form
+            class="inline-quick-sheet-form proactive-rfq-form"
+            data-inline-sku={localizedTitle}
+            novalidate
+          >
+            <div class="proactive-rfq-controls">
+              <input
+                type="email"
+                class="inline-qrfq-input proactive-rfq-input"
+                placeholder={microHooks.pdpInputPlaceholder}
+                required
+                aria-label={microHooks.pdpInputPlaceholder}
+              />
+              <button type="submit" class="inline-qrfq-btn proactive-rfq-submit">
+                {microHooks.pdpDirectSendBtn}
+              </button>
+            </div>
+            <span class="inline-qrfq-status" hidden>{microHooks.pdpSentConfirm}</span>
+          </form>
+        </div>
+      </div>
+    )}
 
     <!-- MedalPinSupply Interactive Floating WhatsApp Button & Chat Modal -->
     <WhatsAppWidget currentLang={currentLang} />
@@ -879,6 +925,120 @@ const allSchemas = [...defaultSchemas, ...extraSchemas];
                 statusEl.hidden = false;
               }
             });
+        });
+      })();
+
+      // Session-Capped 24s Engaged-Reader + Desktop Exit-Intent Proactive Modal Controller
+      (function () {
+        var modalEl = document.getElementById('mps-proactive-rfq-modal');
+        if (!modalEl) return;
+        if (/\/(?:contact|404)(?:\/|$)/i.test(window.location.pathname)) return;
+        var ua = navigator.userAgent || '';
+        if (navigator.webdriver === true || /HeadlessChrome|GPTBot|OAI-SearchBot|ChatGPT-User|ClaudeBot|Bytespider|AhrefsBot|SemrushBot|DotBot|MJ12bot|PetalBot|Bingbot|Googlebot/i.test(ua)) return;
+
+        var STORAGE_KEY = 'mps_proactive_rfq_shown';
+        var VISITS_KEY = 'mps_session_page_count';
+        var startTs = Date.now();
+        var maxScrollPct = 0;
+        var visitCount = 1;
+
+        try {
+          if (sessionStorage.getItem(STORAGE_KEY) === '1') return;
+          visitCount = (parseInt(sessionStorage.getItem(VISITS_KEY) || '0', 10) || 0) + 1;
+          sessionStorage.setItem(VISITS_KEY, String(visitCount));
+        } catch (_) {}
+
+        function suppressPrompt() {
+          try { sessionStorage.setItem(STORAGE_KEY, '1'); } catch (_) {}
+          clearInterval(dwellTimer);
+          document.removeEventListener('mouseout', onMouseOut);
+          window.removeEventListener('scroll', onScroll);
+        }
+
+        function openProactiveModal(triggerType) {
+          try {
+            if (sessionStorage.getItem(STORAGE_KEY) === '1') return;
+          } catch (_) {}
+          var waWrapper = document.getElementById('wa-widget-wrapper');
+          if (waWrapper && waWrapper.classList.contains('is-open')) return;
+          if (!modalEl.hidden) return;
+
+          suppressPrompt();
+          modalEl.hidden = false;
+
+          var inp = modalEl.querySelector('.proactive-rfq-input');
+          if (inp) {
+            setTimeout(function () {
+              try { inp.focus({ preventScroll: true }); } catch (_) {}
+            }, 80);
+          }
+
+          try {
+            if (typeof window.gtag === 'function') {
+              window.gtag('event', 'proactive_rfq_prompt', {
+                event_category: 'conversion_intent',
+                trigger_type: triggerType,
+                page_path: window.location.pathname,
+                session_pages: visitCount
+              });
+            }
+          } catch (_) {}
+        }
+
+        function closeProactiveModal() {
+          modalEl.hidden = true;
+        }
+
+        function onScroll() {
+          var doc = document.documentElement;
+          var body = document.body;
+          var total = Math.max(doc.scrollHeight, body.scrollHeight) - window.innerHeight;
+          if (total <= 0) {
+            maxScrollPct = 100;
+            return;
+          }
+          var pct = Math.round(((window.scrollY || doc.scrollTop || 0) / total) * 100);
+          if (pct > maxScrollPct) maxScrollPct = pct;
+        }
+
+        function onMouseOut(e) {
+          if (window.innerWidth < 1024) return;
+          if (Date.now() - startTs < 10000) return;
+          if (!e.relatedTarget && typeof e.clientY === 'number' && e.clientY <= 4) {
+            openProactiveModal('desktop_exit_intent');
+          }
+        }
+
+        var dwellTimer = setInterval(function () {
+          if (document.visibilityState === 'hidden') return;
+          if (Date.now() - startTs >= 24000 && (maxScrollPct >= 35 || visitCount >= 2)) {
+            openProactiveModal('engaged_reader_24s');
+          }
+        }, 2000);
+
+        window.addEventListener('scroll', onScroll, { passive: true });
+        document.addEventListener('mouseout', onMouseOut);
+
+        document.addEventListener('focusin', function (e) {
+          var t = e.target;
+          if (t && t.matches && (t.matches('.inline-qrfq-input') || (t.closest && t.closest('#contact-form, .contact-form')))) {
+            if (!modalEl.contains(t)) suppressPrompt();
+          }
+        });
+        document.addEventListener('click', function (e) {
+          var t = e.target;
+          if (t && t.closest && t.closest('#wa-fab-btn')) {
+            suppressPrompt();
+          }
+        });
+
+        var closeBtn = document.getElementById('mps-proactive-close');
+        if (closeBtn) closeBtn.addEventListener('click', closeProactiveModal);
+        modalEl.addEventListener('click', function (e) {
+          if (e.target === modalEl) closeProactiveModal();
+        });
+        document.addEventListener('keydown', function (e) {
+          if (e.key === 'Escape' && !modalEl.hidden) closeProactiveModal();
         });
       })();
     </script>
