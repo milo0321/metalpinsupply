@@ -624,6 +624,24 @@ const allSchemas = [...defaultSchemas, ...extraSchemas];
           }
         }
 
+        var mailTarget = e.target.closest('a[href^="mailto:"]');
+        if (mailTarget) {
+          var mailHref = (mailTarget.getAttribute('href') || '').replace(/^mailto:/i, '').split('?')[0].trim();
+          trackGaEvent('email_click', {
+            event_category: 'conversion_intent',
+            source_page: window.location.pathname,
+            email_address: mailHref || 'sales@medalpinsupply.com',
+            trigger_type: mailTarget.className || 'mailto_link'
+          });
+          trackGaEvent('generate_lead', {
+            event_category: 'engagement',
+            event_label: 'direct_email_clicked',
+            currency: 'USD',
+            value: 100,
+            source_page: window.location.pathname
+          });
+        }
+
         var rfqTarget = e.target.closest('a[href*="/contact"]');
         if (rfqTarget) {
           var rfqSku = rfqTarget.getAttribute('data-rfq-sku') || '';

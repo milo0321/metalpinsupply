@@ -240,6 +240,9 @@ for (const file of prodFiles) {
   if (!/[.!)]$/.test(md)) {
     fail(`Product ${file} metaDescription is truncated (must end with "." or ")"): "${md}"`);
   }
+  if (/(?:\bdie\d{2}\b|\bmold\d{2}\b|  die\b|  mold\b)/i.test(md)) {
+    fail(`Product ${file} metaDescription has corrupted regex tooling text: "${md}"`);
+  }
   if (rawProd.includes('pre-shipment pre-shipment')) {
     fail(`Product ${file} contains duplicate pre-shipment typo`);
   }
@@ -275,6 +278,9 @@ for (const file of guideFiles) {
   }
   if (!/[.!)]$/.test(md) || /(?:\s&\s?\.|\b(?:and|or|with|for|to|in|of|vs|from)\.$)/i.test(md)) {
     fail(`Guide ${file} metaDescription is truncated (must end with a complete sentence): "${md}"`);
+  }
+  if (/(?:\bdie\d{2}\b|\bmold\d{2}\b|  die\b|  mold\b)/i.test(md)) {
+    fail(`Guide ${file} metaDescription has corrupted regex tooling text: "${md}"`);
   }
   if (seenMetaTitles.has(mt)) {
     fail(`Duplicate metaTitle "${mt}" between Guide:${file} and ${seenMetaTitles.get(mt)}`);
