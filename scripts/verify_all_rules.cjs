@@ -78,6 +78,10 @@ function checkWebpImage(relPath, owner, expectedDims = null) {
 for (const file of prodFiles) {
   const data = JSON.parse(fs.readFileSync(path.join(prodDir, file), 'utf8'));
   const img = data.featuredImage;
+  const expectedImg = `/images/products/${data.slug}.webp`;
+  if (img !== expectedImg) {
+    fail(`Product ${file} featuredImage must be semantic (${expectedImg}), got ${img}`);
+  }
   if (featuredMap.has(img)) {
     fail(`Duplicate featuredImage path ${img} between ${file} and ${featuredMap.get(img)}`);
   }
@@ -90,6 +94,9 @@ for (const file of prodFiles) {
     md5Map.set(info.md5, `${img} (${file})`);
   }
   for (const gImg of data.galleryImages || []) {
+    if (/\/mps-\d+\.webp$/i.test(gImg)) {
+      fail(`ProductGallery:${file} uses non-semantic filename ${gImg}`);
+    }
     if (gImg === img) continue;
     galleryCount++;
     checkWebpImage(gImg, `ProductGallery:${file}`, { w: 800, h: 600 });
@@ -144,9 +151,15 @@ for (const file of guideFiles) {
   }
 }
 
-for (let i = 1; i <= 4; i++) {
-  const sc = `/images/factory/showcase-${i}.webp`;
-  const info = checkWebpImage(sc, `Showcase:${i}`);
+const FACTORY_SHOWCASES = [
+  '/images/factory/cnc-mold-engraving-300t-800t-stamping-line.webp',
+  '/images/factory/pantone-enamel-color-fill-diamond-polishing.webp',
+  '/images/factory/electroplating-card-mounting-export-consolidation.webp',
+  '/images/factory/zhongshan-metal-craft-factory-die-casting-qc-workshop.webp'
+];
+for (let i = 0; i < FACTORY_SHOWCASES.length; i++) {
+  const sc = FACTORY_SHOWCASES[i];
+  const info = checkWebpImage(sc, `Showcase:${i + 1}`);
   if (info) {
     if (md5Map.has(info.md5)) {
       fail(`Showcase image ${sc} shares MD5 with ${md5Map.get(info.md5)}`);
@@ -155,6 +168,21 @@ for (let i = 1; i <= 4; i++) {
   }
 }
 checkWebpImage('/images/hero-medal-pin-showcase.webp', 'HeroShowcase');
+
+// Semantic Image Filename SEO/GEO Check across all public/images/** files
+function walkPublicImages(dir) {
+  for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
+    const full = path.join(dir, entry.name);
+    if (entry.isDirectory()) {
+      walkPublicImages(full);
+    } else if (/\.webp$/i.test(entry.name)) {
+      if (/^(mps-\d+|showcase-\d+|img-\d+|image-\d+|photo-\d+|pic-\d+|\d+)\.webp$/i.test(entry.name)) {
+        fail(`Non-semantic image filename found: ${path.relative(ROOT, full)}`);
+      }
+    }
+  }
+}
+walkPublicImages(path.join(ROOT, 'public/images'));
 
 const buildImagesSrc = fs.readFileSync(path.join(ROOT, 'scripts/build_all_images.cjs'), 'utf8');
 const prodBranchSrc = buildImagesSrc.slice(

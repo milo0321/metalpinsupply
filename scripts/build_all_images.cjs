@@ -4,7 +4,7 @@
  * Builds 100% unique, 100% uncropped, category-accurate, <150KB WebP images for MedalPinSupply.com:
  *  - 1 Hero Showcase (800x600)
  *  - 4 Factory Workshop Showcases (800x600)
- *  - 158 Product Featured Images mps-001.webp..mps-158.webp (800x600)
+ *  - 158 Product Featured Images <slug>.webp (800x600)
  *  - 43 Insight Hero Images (800x600 full-bleed editorial photography, zero text overlays)
  *  - 86 Insight Composite Figures: -fig1.webp (800x310) & -fig2.webp (1170x305)
  */
@@ -320,7 +320,7 @@ async function buildFullScene800x600(inputPath, outPath) {
 
 async function buildProductImage(prod) {
   const r = prod.rowId;
-  const outPath = path.join(OUT_PROD, `mps-${String(r).padStart(3, '0')}.webp`);
+  const outPath = path.join(OUT_PROD, `${prod.slug}.webp`);
 
   // Polygon masks for diagonal-separated studio photos
   // Bookmarks vs Openers separator diagonal: (0.65, 0) -> (0.48, 1.0)
@@ -654,9 +654,16 @@ async function main() {
       const hasMagnetSku = relatedSkus.some((s) => /^MPS-(134|136|15[1-8])$/.test(s));
       if (!newGuideSlugs.has(slug) && !hasMagnetSku) continue;
 
+      const skuToSlug = new Map(
+        fs.readdirSync(PROD_DIR)
+          .filter((f) => f.endsWith('.json'))
+          .map((f) => JSON.parse(fs.readFileSync(path.join(PROD_DIR, f), 'utf8')))
+          .map((p) => [p.sku, p.slug])
+      );
       const skuImgPaths = relatedSkus.map((s) => {
-        const n = s.replace('MPS-', '').padStart(3, '0');
-        return path.join(OUT_PROD, `mps-${n}.webp`);
+        const slug = skuToSlug.get(s);
+        if (!slug) throw new Error(`Missing product slug for SKU ${s}`);
+        return path.join(OUT_PROD, `${slug}.webp`);
       });
 
       if (newGuideSlugs.has(slug)) {
@@ -707,16 +714,17 @@ async function main() {
 
   console.log('1. Building Hero & Factory Workshop Showcases...');
   await buildFullScene800x600(GEN.hero1, path.join(OUT_IMAGES, 'hero-medal-pin-showcase.webp'));
-  await buildFullScene800x600(GEN.fac1, path.join(OUT_FAC, 'showcase-1.webp'));
-  await buildFullScene800x600(GEN.fac2, path.join(OUT_FAC, 'showcase-2.webp'));
-  await buildFullScene800x600(GEN.fac3, path.join(OUT_FAC, 'showcase-3.webp'));
-  await buildFullScene800x600(GEN.fac4, path.join(OUT_FAC, 'showcase-4.webp'));
+  await buildFullScene800x600(GEN.fac1, path.join(OUT_FAC, 'cnc-mold-engraving-300t-800t-stamping-line.webp'));
+  await buildFullScene800x600(GEN.fac2, path.join(OUT_FAC, 'pantone-enamel-color-fill-diamond-polishing.webp'));
+  await buildFullScene800x600(GEN.fac3, path.join(OUT_FAC, 'electroplating-card-mounting-export-consolidation.webp'));
+  await buildFullScene800x600(GEN.fac4, path.join(OUT_FAC, 'zhongshan-metal-craft-factory-die-casting-qc-workshop.webp'));
 
   console.log('2. Building 158 Distinct, Uncropped Product WebP images (800x600)...');
   const prods = fs.readdirSync(PROD_DIR)
     .filter((f) => f.endsWith('.json'))
     .map((f) => JSON.parse(fs.readFileSync(path.join(PROD_DIR, f), 'utf8')))
     .sort((a, b) => a.rowId - b.rowId);
+  const skuToSlug = new Map(prods.map((p) => [p.sku, p.slug]));
 
   for (const prod of prods) {
     await buildProductImage(prod);
@@ -731,8 +739,9 @@ async function main() {
     const relatedSkus = relMatch ? JSON.parse(relMatch) : ['MPS-001', 'MPS-025', 'MPS-045', 'MPS-061', 'MPS-081'];
 
     const skuImgPaths = relatedSkus.map((s) => {
-      const n = s.replace('MPS-', '').padStart(3, '0');
-      return path.join(OUT_PROD, `mps-${n}.webp`);
+      const prodSlug = skuToSlug.get(s);
+      if (!prodSlug) throw new Error(`Missing product slug for SKU ${s}`);
+      return path.join(OUT_PROD, `${prodSlug}.webp`);
     });
 
     await buildGuideHero({ slug }, path.join(OUT_INS, `${slug}-hero.webp`));

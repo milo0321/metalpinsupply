@@ -249,8 +249,7 @@ for (const row of CATALOG) {
     readyMold, enamelCraft, dieCast3d
   ] = row;
 
-  const numPad = String(rowId).padStart(3, '0');
-  const featuredImage = `/images/products/mps-${numPad}.webp`;
+  const featuredImage = `/images/products/${slug}.webp`;
   const primaryCollectionName = COL_NAMES[primaryCollection];
   const moqStr = `${moqNum} pcs`;
   const priceRange = `$${tier2000} – $${tier100}`;

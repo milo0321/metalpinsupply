@@ -1,5 +1,6 @@
 import { onRequestPost as handleContactPost } from '../functions/api/contact.js';
 import { onRequestPost as handleWhatsAppPost, onRequestGet as handleWhatsAppGet } from '../functions/api/whatsapp-track.js';
+import { LEGACY_IMAGE_REDIRECTS } from './data/legacyImageRedirects';
 
 export interface Env {
   ASSETS: { fetch: (req: Request | string) => Promise<Response> };
@@ -234,6 +235,13 @@ export default {
     }
     if (lowerPath === '/account' || lowerPath.startsWith('/account/') || lowerPath === '/password' || lowerPath === '/orders' || lowerPath === '/admin') {
       url.pathname = '/';
+      url.search = '';
+      return Response.redirect(url.toString(), 301);
+    }
+
+    const legacyImageTarget = LEGACY_IMAGE_REDIRECTS[lowerPath];
+    if (legacyImageTarget) {
+      url.pathname = legacyImageTarget;
       url.search = '';
       return Response.redirect(url.toString(), 301);
     }
