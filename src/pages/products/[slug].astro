@@ -132,6 +132,22 @@ const productSchema = {
         '@type': 'QuantitativeValue',
         minValue: p.moqNum || 300,
         unitCode: 'C62'
+      },
+      shippingDetails: {
+        '@type': 'OfferShippingDetails',
+        shippingRate: { '@type': 'MonetaryAmount', value: '0', currency: 'USD' },
+        shippingDestination: { '@type': 'DefinedRegion', addressCountry: ['US', 'GB', 'DE', 'FR', 'CA', 'AU', 'AE'] },
+        deliveryTime: {
+          '@type': 'ShippingDeliveryTime',
+          handlingTime: { '@type': 'QuantitativeValue', minValue: 12, maxValue: 22, unitCode: 'DAY' },
+          transitTime: { '@type': 'QuantitativeValue', minValue: 5, maxValue: 8, unitCode: 'DAY' }
+        }
+      },
+      hasMerchantReturnPolicy: {
+        '@type': 'MerchantReturnPolicy',
+        applicableCountry: ['US', 'GB', 'DE', 'FR', 'CA', 'AU', 'AE'],
+        returnPolicyCategory: 'https://schema.org/MerchantReturnNotPermitted',
+        merchantReturnDays: 0
       }
     }))
   },
@@ -413,6 +429,9 @@ const breadcrumbSchema = {
                 <span class="calc-meta-label">{microHooks.estTotalLabel} · <span id="calc-qty-display">{defaultCalcQty.toLocaleString()}</span> {t('unit.pcs')}</span>
                 <strong class="calc-total-val" id="calc-total-display">${(parseFloat(defaultCalcUnit) * defaultCalcQty).toFixed(2)} USD</strong>
               </div>
+            </div>
+            <div class="calc-tooling-note">
+              + {p.toolingFee.match(/\$\d+/)?.[0] || '$150'} ({p.dieCast3d ? '3D' : '2D'}) · {t('pdp.noMoldFee')}
             </div>
           </div>
         </div>
@@ -1368,6 +1387,14 @@ const breadcrumbSchema = {
     color: #047857;
     line-height: 1.3;
     overflow-wrap: break-word;
+  }
+  .calc-tooling-note {
+    font-size: 0.76rem;
+    font-weight: 600;
+    color: #334155;
+    border-top: 1px dashed #e2e8f0;
+    padding-top: 0.45rem;
+    text-align: right;
   }
   .pdp-direct-lead-box {
     display: flex !important;

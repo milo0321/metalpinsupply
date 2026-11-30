@@ -5,9 +5,9 @@ publishDate: "2026-11-24"
 updatedDate: "2026-11-30"
 author: "MedalPinSupply Engineering Team"
 category: "Materials & Manufacturing"
-summary: "Compare 3D zinc, hard/soft enamel & CMYK epoxy fridge magnets: 2D/3D mold fees ($150–$400), unit cost ($0.66–$2.95) & pull strength."
+summary: "Compare 3D zinc, hard/soft enamel & CMYK epoxy fridge magnets: 2D/3D mold fees ($150–$400), unit cost ($0.85–$3.39) & pull strength."
 metaTitle: "Metal Fridge Magnets: 3D Zinc vs Enamel & Epoxy"
-metaDescription: "Compare 3D zinc, hard/soft enamel & CMYK epoxy fridge magnets: 2D/3D mold fees ($150–$400), unit cost ($0.66–$2.95) & pull strength."
+metaDescription: "Compare 3D zinc, hard/soft enamel & CMYK epoxy fridge magnets: 2D/3D mold fees ($150–$400), unit cost ($0.85–$3.39) & pull strength."
 featuredImage: "/images/insights/custom-metal-fridge-magnets-3d-zinc-vs-hard-soft-enamel-epoxy-guide-hero.webp"
 readTime: "10 min read"
 tags: ["Metal Fridge Magnets","Hard Enamel Magnets","3D Zinc Magnets","CMYK Epoxy"]
@@ -16,7 +16,7 @@ relatedSkus: ["MPS-136","MPS-151","MPS-152","MPS-153","MPS-157","MPS-158","MPS-0
 
 <h2 id="engineering-overview-41">1. Engineering Overview: Metal Fridge Magnets — 3D Zinc vs Enamel & Epoxy</h2>
 
-<p><strong>Direct Answer:</strong> MedalPinSupply manufactures custom 3D Zamak #3 zinc, flush cloisonne hard enamel, recessed soft enamel, and CMYK epoxy fridge magnets from $0.66–$2.95/pc EXW, with one-time direct 2D dies ($150–$180) and 3D molds ($280–$420) stored free for 3 years.</p>
+<p><strong>Direct Answer:</strong> MedalPinSupply manufactures custom 3D Zamak #3 zinc, flush cloisonne hard enamel, recessed soft enamel, and CMYK epoxy fridge magnets from $0.85–$3.39/pc EXW, with one-time direct 2D dies ($150–$180) and 3D molds ($280–$420) stored free for 3 years.</p>
 
 <p>Wholesale buyers access factory-direct pricing from <strong>$1.25 to $1.67/pc</strong> on custom options like <a href="/products/3d-metal-souvenir-fridge-magnets">Custom 3D Metal Souvenir Fridge Magnets</a>. Every custom production run includes complimentary 24-hour vector proofs.</p>
 

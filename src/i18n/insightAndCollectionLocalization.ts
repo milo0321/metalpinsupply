@@ -2053,7 +2053,7 @@ const INSIGHT_META_ALL: Record<string, Record<SupportedLanguage, { title: string
   "hard-enamel-vs-soft-enamel-pins-wholesale-cost-durability-guide": {
     "en": {
       "title": "Hard Enamel vs. Soft Enamel Pins: Process, Tactile Feel, Cost & Scratch Resistance Guide",
-      "summary": "Compare cloisonne hard enamel vs soft enamel lapel pins across kiln curing, flush stone polishing, unit cost ($0.57–$1.95), and durability."
+      "summary": "Compare cloisonne hard enamel vs soft enamel lapel pins across kiln curing, flush stone polishing, unit cost ($0.67–$2.07), and durability."
     },
     "de": {
       "title": "Hartemaille vs. Weichemaille-Pins: Kosten & Haltbarkeit",
@@ -3089,7 +3089,7 @@ const INSIGHT_META_ALL: Record<string, Record<SupportedLanguage, { title: string
   "custom-metal-fridge-magnets-3d-zinc-vs-hard-soft-enamel-epoxy-guide": {
     "en": {
       "title": "Custom Metal Fridge Magnets: 3D Zinc vs. Enamel & Epoxy",
-      "summary": "Compare 3D zinc, hard/soft enamel & CMYK epoxy fridge magnets: 2D/3D mold fees ($150–$400), unit cost ($0.66–$2.95) & pull strength."
+      "summary": "Compare 3D zinc, hard/soft enamel & CMYK epoxy fridge magnets: 2D/3D mold fees ($150–$400), unit cost ($0.85–$3.39) & pull strength."
     },
     "de": {
       "title": "Metall-Kühlschrankmagnete: 3D vs Emaille",
@@ -3157,7 +3157,7 @@ const INSIGHT_META_ALL: Record<string, Record<SupportedLanguage, { title: string
     },
     "ar": {
       "title": "مغناطيس المعدن: زنك 3D مقابل المينا",
-      "summary": "مقارنة مغناطيس الثلاجة المعدني بالزنك ثلاثي الأبعاد والمينا الصلبة والناعمة وإيبوكسي الألوان ($0.66–$2.95) وأسعار القوالب المباشرة."
+      "summary": "مقارنة مغناطيس الثلاجة المعدني بالزنك ثلاثي الأبعاد والمينا الصلبة والناعمة وإيبوكسي الألوان ($0.85–$3.39) وأسعار القوالب المباشرة."
     }
   },
   "museum-tourism-souvenir-metal-fridge-magnets-kinetic-stained-glass-multi-layer": {
@@ -3311,149 +3311,149 @@ const INSIGHT_META_ALL: Record<string, Record<SupportedLanguage, { title: string
   "custom-challenge-coins-cost-pricing-tooling-guide": {
     "en": {
       "title": "Custom Challenge Coins Cost Guide: 2026 Factory Pricing, Mold Fees & Volume Tiers",
-      "summary": "2026 custom challenge coins cost breakdown ($1.40–$7.00/pc): 2D vs 3D factory mold fees ($280–$400), dual plating and capsule packaging pricing."
+      "summary": "2026 custom challenge coins cost breakdown ($1.68–$5.52/pc): 2D vs 3D factory mold fees ($280–$400), dual plating and capsule packaging pricing."
     },
     "de": {
       "title": "Challenge Coins Kosten: Preise 2026",
-      "summary": "Challenge Coins Kosten ab Werk ($1,40–$7,00/St.): 2D- vs. 3D-Prägeformen ($280–$400), Bicolor-Plattierung und Kapselpreise."
+      "summary": "Challenge Coins Kosten ab Werk ($1,68–$5,52/St.): 2D- vs. 3D-Prägeformen ($280–$400), Bicolor-Plattierung und Kapselpreise."
     },
     "fr": {
       "title": "Prix Pièces Challenge : Tarifs 2026",
-      "summary": "Coût des pièces challenge sur mesure ($1,40–$7,00/pc) : moules 2D/3D ($280–$400 conservés 3 ans), placage double ton et capsules."
+      "summary": "Coût des pièces challenge sur mesure ($1,68–$5,52/pc) : moules 2D/3D ($280–$400 conservés 3 ans), placage double ton et capsules."
     },
     "nl": {
       "title": "Challenge Coins Kosten & Prijzen 2026",
-      "summary": "Fabriekskosten challenge coins ($1,40–$7,00/st.): 2D vs. 3D matrijzen ($280–$400), 3 jaar opslag, dual-plating en capsules."
+      "summary": "Fabriekskosten challenge coins ($1,68–$5,52/st.): 2D vs. 3D matrijzen ($280–$400), 3 jaar opslag, dual-plating en capsules."
     },
     "es": {
       "title": "Costo de Monedas Challenge: Precios",
-      "summary": "Desglose de precios de monedas challenge ($1.40–$7.00/ud.): moldes 2D/3D ($280–$400), baño bicolor y cápsulas acrílicas."
+      "summary": "Desglose de precios de monedas challenge ($1.68–$5.52/ud.): moldes 2D/3D ($280–$400), baño bicolor y cápsulas acrílicas."
     },
     "it": {
       "title": "Costo Monete Challenge: Prezzi 2026",
-      "summary": "Costi di produzione monete challenge ($1,40–$7,00/pz): stampi 2D/3D ($280–$400), doppia placcatura e capsule protettive."
+      "summary": "Costi di produzione monete challenge ($1,68–$5,52/pz): stampi 2D/3D ($280–$400), doppia placcatura e capsule protettive."
     },
     "pt": {
       "title": "Custo Moedas Challenge: Preços 2026",
-      "summary": "Preços de fábrica para moedas challenge ($1,40–$7,00/un.): moldes 2D/3D ($280–$400), banho duplo e cápsulas acrílicas."
+      "summary": "Preços de fábrica para moedas challenge ($1,68–$5,52/un.): moldes 2D/3D ($280–$400), banho duplo e cápsulas acrílicas."
     },
     "sv": {
       "title": "Pris Challenge Coins: Kostnadsguide",
-      "summary": "Fabrikspriser för challenge coins ($1,40–$7,00/st): 2D/3D-verktyg ($280–$400), tvåtonsplätering och akrylkapslar."
+      "summary": "Fabrikspriser för challenge coins ($1,68–$5,52/st): 2D/3D-verktyg ($280–$400), tvåtonsplätering och akrylkapslar."
     },
     "da": {
       "title": "Challenge Coins Pris: Omkostninger",
-      "summary": "Fabrikspriser for challenge coins ($1,40–$7,00/stk.): 2D/3D-støbeforme ($280–$400), to-tone belægning og kapsler."
+      "summary": "Fabrikspriser for challenge coins ($1,68–$5,52/stk.): 2D/3D-støbeforme ($280–$400), to-tone belægning og kapsler."
     },
     "no": {
       "title": "Pris på Challenge Coins: Prisguide",
-      "summary": "Fabrikkostnad for challenge coins ($1,40–$7,00/stk.): 2D/3D-verktøy ($280–$400), to-farget plettering og kapsler."
+      "summary": "Fabrikkostnad for challenge coins ($1,68–$5,52/stk.): 2D/3D-verktøy ($280–$400), to-farget plettering og kapsler."
     },
     "fi": {
       "title": "Haastekolikkojen Hintaopas 2026",
-      "summary": "Haastekolikkojen tehdashinnat ($1,40–$7,00/kpl): 2D/3D-muotit ($280–$400), 3 v. säilytys, kaksiväripinnoitus ja akryylikapselit."
+      "summary": "Haastekolikkojen tehdashinnat ($1,68–$5,52/kpl): 2D/3D-muotit ($280–$400), 3 v. säilytys, kaksiväripinnoitus ja akryylikapselit."
     },
     "pl": {
       "title": "Koszt Monet Challenge: Cennik 2026",
-      "summary": "Cennik produkcji monet challenge ($1,40–$7,00/szt.): matryce 2D/3D ($280–$400), podwójne galwanizowanie i kapsuły."
+      "summary": "Cennik produkcji monet challenge ($1,68–$5,52/szt.): matryce 2D/3D ($280–$400), podwójne galwanizowanie i kapsuły."
     },
     "cs": {
       "title": "Cena Challenge Mincí: Ceník 2026",
-      "summary": "Výrobní ceny challenge mincí ($1,40–$7,00/ks): 2D a 3D formy ($280–$400), dvoubarevné pokovení a akrylové kapsle."
+      "summary": "Výrobní ceny challenge mincí ($1,68–$5,52/ks): 2D a 3D formy ($280–$400), dvoubarevné pokovení a akrylové kapsle."
     },
     "ru": {
       "title": "Стоимость монет Challenge: цены 2026",
-      "summary": "Калькуляция стоимости монет challenge ($1,40–$7,00/шт.): формы 2D/3D ($280–$400), двойное покрытие и акриловые капсулы."
+      "summary": "Калькуляция стоимости монет challenge ($1,68–$5,52/шт.): формы 2D/3D ($280–$400), двойное покрытие и акриловые капсулы."
     },
     "ja": {
       "title": "チャレンジコイン製造コスト・金型費ガイド",
-      "summary": "オリジナルチャレンジコイン工場直販価格（$1.40〜$7.00/個）：2D/3D金型費($280–$400)・3年保管・二重メッキとカプセル単価。"
+      "summary": "オリジナルチャレンジコイン工場直販価格（$1.68〜$5.52/個）：2D/3D金型費($280–$400)・3年保管・二重メッキとカプセル単価。"
     },
     "ko": {
       "title": "챌린지 코인 제작 비용·단가표 가이드",
-      "summary": "맞춤형 챌린지 코인 공장 직영 단가($1.40–$7.00/개): 2D·3D 금형 비용($280–$400), 3년 보관 및 투톤 도금·캡슐 가격 안내."
+      "summary": "맞춤형 챌린지 코인 공장 직영 단가($1.68–$5.52/개): 2D·3D 금형 비용($280–$400), 3년 보관 및 투톤 도금·캡슐 가격 안내."
     },
     "id": {
       "title": "Biaya Pembuatan Koin Challenge 2026",
-      "summary": "Rincian biaya pabrik koin challenge ($1,40–$7,00/pcs): tarif cetakan 2D/3D ($280–$400), pelapisan ganda, dan kapsul akrilik."
+      "summary": "Rincian biaya pabrik koin challenge ($1,68–$5,52/pcs): tarif cetakan 2D/3D ($280–$400), pelapisan ganda, dan kapsul akrilik."
     },
     "ar": {
       "title": "تكلفة تصنيع عملات التحدي: أسعار 2026",
-      "summary": "دليل تكلفة عملات التحدي ($1.40–$7.00 للقطعة): رسوم قوالب 2D/3D ($280–$400)، الطلاء المزدوج وكبسولات الحفظ."
+      "summary": "دليل تكلفة عملات التحدي ($1.68–$5.52 للقطعة): رسوم قوالب 2D/3D ($280–$400)، الطلاء المزدوج وكبسولات الحفظ."
     }
   },
   "custom-enamel-pins-manufacturer-wholesale-bulk-pricing-guide": {
     "en": {
       "title": "Custom Enamel Pin Manufacturer Guide: 2026 Bulk Pricing, Direct Tooling & MOQ 300 Tiers",
-      "summary": "Direct enamel pin manufacturer pricing ($0.51–$3.00/pc, MOQ 300): hard vs soft enamel bulk tiers, $120–$180 2D dies & 3-year free reorder storage."
+      "summary": "Direct enamel pin manufacturer pricing ($0.67–$2.07/pc, MOQ 300): hard vs soft enamel bulk tiers, $120–$180 2D dies & 3-year free reorder storage."
     },
     "de": {
       "title": "Emaille-Pins Hersteller: Preise 2026",
-      "summary": "Emaille-Pins Großhandel ab Werk ($0,51–$3,00/St., MOQ 300): Hart- vs. Weichemaille-Staffelpreise, $120–$180 2D-Stempel & DDP."
+      "summary": "Emaille-Pins Großhandel ab Werk ($0,67–$2,07/St., MOQ 300): Hart- vs. Weichemaille-Staffelpreise, $120–$180 2D-Stempel & DDP."
     },
     "fr": {
       "title": "Fabricant Pin's Émail : Tarifs 2026",
-      "summary": "Tarifs usine pin's émail en gros ($0,51–$3,00/pc, MOQ 300) : émail dur vs doux, matrices 2D $120–$180 gardées 3 ans et DDP."
+      "summary": "Tarifs usine pin's émail en gros ($0,67–$2,07/pc, MOQ 300) : émail dur vs doux, matrices 2D $120–$180 gardées 3 ans et DDP."
     },
     "nl": {
       "title": "Emaille Pins Fabrikant: Prijzen 2026",
-      "summary": "Fabrieksprijzen emaille pins in bulk ($0,51–$3,00/st., MOQ 300): hard vs. zacht emaille, 2D stempels $120–$180 en DDP."
+      "summary": "Fabrieksprijzen emaille pins in bulk ($0,67–$2,07/st., MOQ 300): hard vs. zacht emaille, 2D stempels $120–$180 en DDP."
     },
     "es": {
       "title": "Fabricante de Pines: Precios 2026",
-      "summary": "Precios de fábrica para pines al por mayor ($0.51–$3.00/ud., MOQ 300): esmalte duro vs blando, troqueles 2D $120–$180 y DDP."
+      "summary": "Precios de fábrica para pines al por mayor ($0.67–$2.07/ud., MOQ 300): esmalte duro vs blando, troqueles 2D $120–$180 y DDP."
     },
     "it": {
       "title": "Produttore Spille Smaltate: Prezzi",
-      "summary": "Listino fabbrica spille smaltate all'ingrosso ($0,51–$3,00/pz, MOQ 300): smalto duro vs morbido, conii 2D $120–$180 e DDP."
+      "summary": "Listino fabbrica spille smaltate all'ingrosso ($0,67–$2,07/pz, MOQ 300): smalto duro vs morbido, conii 2D $120–$180 e DDP."
     },
     "pt": {
       "title": "Fabricante de Pins: Preços 2026",
-      "summary": "Preços de fábrica para pins em atacado ($0,51–$3,00/un., MOQ 300): esmalte duro vs macio, cunhos 2D $120–$180 e DDP."
+      "summary": "Preços de fábrica para pins em atacado ($0,67–$2,07/un., MOQ 300): esmalte duro vs macio, cunhos 2D $120–$180 e DDP."
     },
     "sv": {
       "title": "Emaljpins Tillverkare: Prisguide",
-      "summary": "Fabrikspriser för emaljpins i bulk ($0,51–$3,00/st, MOQ 300): hård vs mjuk emalj, 2D-verktyg $120–$180 och DDP."
+      "summary": "Fabrikspriser för emaljpins i bulk ($0,67–$2,07/st, MOQ 300): hård vs mjuk emalj, 2D-verktyg $120–$180 och DDP."
     },
     "da": {
       "title": "Emalje Pins Producent: Priser 2026",
-      "summary": "Fabrikspriser for emalje pins engros ($0,51–$3,00/stk., MOQ 300): hård vs blød emalje, 2D-stempel $120–$180 og DDP."
+      "summary": "Fabrikspriser for emalje pins engros ($0,67–$2,07/stk., MOQ 300): hård vs blød emalje, 2D-stempel $120–$180 og DDP."
     },
     "no": {
       "title": "Emaljepins Produsent: Prisguide",
-      "summary": "Fabrikkpriser på emaljepins engros ($0,51–$3,00/stk., MOQ 300): hard vs myk emalje, 2D-verktøy $120–$180 og DDP."
+      "summary": "Fabrikkpriser på emaljepins engros ($0,67–$2,07/stk., MOQ 300): hard vs myk emalje, 2D-verktøy $120–$180 og DDP."
     },
     "fi": {
       "title": "Emalipinssien Valmistaja: Hinnat",
-      "summary": "Emalipinssien tehdashinnat tukkuerissä ($0,51–$3,00/kpl, MOQ 300): kova vs pehmeä emali, 2D-leimasin $120–$180 ja DDP."
+      "summary": "Emalipinssien tehdashinnat tukkuerissä ($0,67–$2,07/kpl, MOQ 300): kova vs pehmeä emali, 2D-leimasin $120–$180 ja DDP."
     },
     "pl": {
       "title": "Producent Pinów: Cennik Hurtowy",
-      "summary": "Cennik producenta pinów emaliowanych ($0,51–$3,00/szt., MOQ 300): twarda vs miękka emalia, matryca 2D $120–$180 i DDP."
+      "summary": "Cennik producenta pinów emaliowanych ($0,67–$2,07/szt., MOQ 300): twarda vs miękka emalia, matryca 2D $120–$180 i DDP."
     },
     "cs": {
       "title": "Výrobce Smaltovaných Odznaků: Ceny",
-      "summary": "Tovární ceny smaltovaných odznaků ($0,51–$3,00/ks, MOQ 300): tvrdý vs měkký smalt, 2D raznice $120–$180 a doručení DDP."
+      "summary": "Tovární ceny smaltovaných odznaků ($0,67–$2,07/ks, MOQ 300): tvrdý vs měkký smalt, 2D raznice $120–$180 a doručení DDP."
     },
     "ru": {
       "title": "Производитель значков: цены 2026",
-      "summary": "Прямые оптовые цены завода на эмалевые значки ($0,51–$3,00/шт., MOQ 300): твёрдая и мягкая эмаль, 2D-штамп $120–$180 и хранение 3 года."
+      "summary": "Прямые оптовые цены завода на эмалевые значки ($0,67–$2,07/шт., MOQ 300): твёрдая и мягкая эмаль, 2D-штамп $120–$180 и хранение 3 года."
     },
     "ja": {
       "title": "オリジナルピンバッジ工場直販価格ガイド",
-      "summary": "特注エナメルピンズ工場直販単価（$0.51〜$3.00/個、MOQ 300個）：七宝・ソフトエナメル量産価格と2D型代($120–$180)・3年保管。"
+      "summary": "特注エナメルピンズ工場直販単価（$0.67〜$2.07/個、MOQ 300個）：七宝・ソフトエナメル量産価格と2D型代($120–$180)・3年保管。"
     },
     "ko": {
       "title": "에나멜 핀 제작 공장 직영 단가표 가이드",
-      "summary": "맞춤 에나멜 핀·뱃지 공장 직영 도매 단가($0.51–$3.00/개, MOQ 300개): 하드/소프트 에나멜 가격 및 2D 금형($120–$180) 안내."
+      "summary": "맞춤 에나멜 핀·뱃지 공장 직영 도매 단가($0.67–$2.07/개, MOQ 300개): 하드/소프트 에나멜 가격 및 2D 금형($120–$180) 안내."
     },
     "id": {
       "title": "Pabrik Pin Enamel: Harga Grosir",
-      "summary": "Harga pabrik langsung pin enamel kustom ($0,51–$3,00/pcs, MOQ 300): enamel keras vs lunak, matras 2D $120–$180 & DDP."
+      "summary": "Harga pabrik langsung pin enamel kustom ($0,67–$2,07/pcs, MOQ 300): enamel keras vs lunak, matras 2D $120–$180 & DDP."
     },
     "ar": {
       "title": "مصنع دبابيس المينا: أسعار الجملة",
-      "summary": "أسعار مصنع دبابيس المينا بالجملة ($0.51–$3.00 للقطعة، الحد الأدنى 300): مقارنة المينا الصلب والناعم وقوالب 2D ($120–$180)."
+      "summary": "أسعار مصنع دبابيس المينا بالجملة ($0.67–$2.07 للقطعة، الحد الأدنى 300): مقارنة المينا الصلب والناعم وقوالب 2D ($120–$180)."
     }
   }
 };

@@ -730,11 +730,13 @@ const isEnabled = cleanDigits.length >= 7;
           try {
             if (sessionStorage.getItem('mps_wa_nudge_dismissed') === '1') return;
           } catch (_) {}
+          var proactiveModal = document.getElementById('mps-proactive-rfq-modal');
+          if (proactiveModal && !proactiveModal.hidden) return;
           if (!wrapper.classList.contains('is-open') && document.visibilityState !== 'hidden') {
             smartNudge.classList.add('is-visible');
             smartNudge.setAttribute('aria-hidden', 'false');
           }
-        }, 20000);
+        }, 45000);
       }
 
       function openModal() {

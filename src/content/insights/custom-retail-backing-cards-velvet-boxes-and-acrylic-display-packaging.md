@@ -190,7 +190,7 @@ relatedSkus: ["MPS-147","MPS-148","MPS-149","MPS-150","MPS-151","MPS-109","MPS-1
 
 <p>Importers face customs holds or retail delisting when recycled scrap zinc spikes above 90 ppm lead, nickel baths trigger skin allergies, or heavy cartons crush in air hubs.</p>
 
-<p>Every shipment uses certified virgin metals, phthalate-free inks, double-wall 15kg master cartons, and verified HS codes (7117/8308) for predictable door-to-door DDP clearance.</p>
+<p>Every shipment uses certified virgin metals, phthalate-free inks, double-wall 15kg master cartons, and verified HS codes (7117/8308) for predictable door-to-door DDP clearance. For retail programs needing FSC-certified rigid paper sleeves, compostable mailers, or bespoke outer display cartons, teams also source from our sister sustainability packaging mill at <a href="https://ecopacksourcing.com" target="_blank" rel="noopener">EcoPackSourcing</a>.</p>
 
 <h3>Mandatory Foundry QC Checkpoints Before Bulk Release</h3>
 

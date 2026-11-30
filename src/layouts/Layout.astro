@@ -959,11 +959,13 @@ const allSchemas = [...defaultSchemas, ...extraSchemas];
           try {
             if (sessionStorage.getItem(STORAGE_KEY) === '1') return;
           } catch (_) {}
-          var waWrapper = document.getElementById('wa-widget-wrapper');
+          var waWrapper = document.getElementById('whatsappWidgetWrapper');
           if (waWrapper && waWrapper.classList.contains('is-open')) return;
           if (!modalEl.hidden) return;
 
           suppressPrompt();
+          var waNudge = document.getElementById('whatsappSmartNudge');
+          if (waNudge) waNudge.classList.remove('is-visible');
           modalEl.hidden = false;
 
           var inp = modalEl.querySelector('.proactive-rfq-input');
@@ -1027,7 +1029,7 @@ const allSchemas = [...defaultSchemas, ...extraSchemas];
         });
         document.addEventListener('click', function (e) {
           var t = e.target;
-          if (t && t.closest && t.closest('#wa-fab-btn')) {
+          if (t && t.closest && t.closest('#whatsappFabBtn, #whatsappNudgeOpenBtn')) {
             suppressPrompt();
           }
         });

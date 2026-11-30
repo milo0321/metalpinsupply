@@ -137,7 +137,7 @@ relatedSkus: ["MPS-025","MPS-026","MPS-028","MPS-033","MPS-034","MPS-037","MPS-0
 
 <p>Commemorative editions paired with <a href="/products/acrylic-coin-capsules-stands">Clear Acrylic Challenge Coin Capsules & Display Stands</a>, <a href="/products/velvet-presentation-boxes">Custom Velvet Presentation Boxes (Medals, Coins & Cufflinks)</a>, or <a href="/products/deluxe-award-display-cases">Custom Leatherette & Wooden Deluxe Award Cases</a> prevent transit scuffing.</p>
 
-<p>Beyond medal chutes and ribbon kitting, marathon and half-marathon race directors often pair heavyweight 3D finisher medals with <a href="https://towelsourcing.com" target="_blank" rel="noopener">TowelSourcing custom microfiber cooling and sports race towels</a> from our sister textile mill to assemble a complete post-finish athlete recovery kit on one synchronized event timeline.</p>
+<p>Beyond medal chutes and ribbon kitting, marathon and half-marathon race directors often pair heavyweight 3D finisher medals with <a href="https://towelsourcing.com" target="_blank" rel="noopener">TowelSourcing custom microfiber cooling and sports race towels</a> or <a href="https://carrysourcing.com" target="_blank" rel="noopener">CarrySourcing custom runner gear drop bags</a> from our sister manufacturing mills to assemble a complete post-finish athlete recovery kit on one synchronized event timeline.</p>
 
 <div class="geo-table-wrap">
   <table class="geo-table">
