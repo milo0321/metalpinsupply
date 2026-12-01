@@ -90,7 +90,7 @@ relatedSkus: ["MPS-066","MPS-073","MPS-080","MPS-065","MPS-090","MPS-113","MPS-1
         <td><a href="/products/custom-brass-logo-money-clips"><strong>Custom Brass & Stainless Steel Logo Money Clips</strong></a></td>
         <td>Spring Brass / 304 Stainless<br/><small>Tension-Spring Bill Clip + Laser Logo or Soldered Crest</small></td>
         <td>52×22×7.0mm · 28g</td>
-        <td>200 pcs<br/><small>$150 One-Time 2D Stamping Die</small></td>
+        <td>300 pcs<br/><small>$150 One-Time 2D Stamping Die</small></td>
         <td>$2.47 / $2.15 / <strong>$1.85</strong></td>
       </tr>
     </tbody>

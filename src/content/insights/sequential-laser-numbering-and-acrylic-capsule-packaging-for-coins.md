@@ -55,28 +55,28 @@ relatedSkus: ["MPS-054","MPS-058","MPS-055","MPS-048","MPS-148","MPS-147","MPS-1
         <td><a href="/products/sequential-numbered-challenge-coins"><strong>Custom Sequential Laser-Numbered Edition Coins</strong></a></td>
         <td>Solid Brass / Zinc Alloy<br/><small>Galvo Fiber Laser Edge or Face Serialization (001/500)</small></td>
         <td>Ø44.5×3.5mm (1.75") · 45g</td>
-        <td>200 pcs<br/><small>$280 One-Time 3D Mold</small></td>
+        <td>300 pcs<br/><small>$280 One-Time 3D Mold</small></td>
         <td>$3.39 / $2.95 / <strong>$2.54</strong></td>
       </tr>
       <tr>
         <td><a href="/products/24k-gold-plated-proof-coins"><strong>Custom 24K Gold-Plated Proof Collector Coins</strong></a></td>
         <td>Solid Mint Brass<br/><small>Real 24K Gold Flash Plating + Frosted Relief + Capsule</small></td>
         <td>Ø40×3.0mm (1.57") · 36g</td>
-        <td>200 pcs<br/><small>$380 One-Time 3D Mold</small></td>
+        <td>300 pcs<br/><small>$380 One-Time 3D Mold</small></td>
         <td>$5.52 / $4.80 / <strong>$4.13</strong></td>
       </tr>
       <tr>
         <td><a href="/products/corporate-anniversary-coins"><strong>Custom Corporate Milestone & Anniversary Coins</strong></a></td>
         <td>Solid Brass / Zinc Alloy<br/><small>Mirror-Proof Dual Finish + Hard Enamel + Velvet Box</small></td>
         <td>Ø44.5×3.5mm (1.75") · 46g</td>
-        <td>200 pcs<br/><small>$350 One-Time 3D Mold</small></td>
+        <td>300 pcs<br/><small>$350 One-Time 3D Mold</small></td>
         <td>$4.20 / $3.65 / <strong>$3.14</strong></td>
       </tr>
       <tr>
         <td><a href="/products/dual-plated-challenge-coins"><strong>Custom Dual-Plated Gold & Silver Challenge Coins</strong></a></td>
         <td>Solid Brass / Zinc Alloy<br/><small>Hand-Masked Two-Tone Dual Electroplating</small></td>
         <td>Ø44.5×3.5mm (1.75") · 46g</td>
-        <td>200 pcs<br/><small>$380 One-Time 3D Mold</small></td>
+        <td>300 pcs<br/><small>$380 One-Time 3D Mold</small></td>
         <td>$4.08 / $3.55 / <strong>$3.05</strong></td>
       </tr>
       <tr>
@@ -90,7 +90,7 @@ relatedSkus: ["MPS-054","MPS-058","MPS-055","MPS-048","MPS-148","MPS-147","MPS-1
         <td><a href="/products/velvet-presentation-boxes"><strong>Custom Velvet Presentation Boxes (Medals, Coins & Cufflinks)</strong></a></td>
         <td>Flocked Velvet + EVA Foam Core<br/><small>Hinged Velvet Gift Box + Die-Cut Tray + Foil Logo</small></td>
         <td>90×90×30mm · 85g</td>
-        <td>200 pcs<br/><small>$120 One-Time 2D Setup Die</small></td>
+        <td>300 pcs<br/><small>$120 One-Time 2D Setup Die</small></td>
         <td>$2.19 / $1.90 / <strong>$1.63</strong></td>
       </tr>
     </tbody>

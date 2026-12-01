@@ -243,6 +243,10 @@ for (const file of prodFiles) {
   if (/(?:\bdie\d{2}\b|\bmold\d{2}\b|  die\b|  mold\b)/i.test(md)) {
     fail(`Product ${file} metaDescription has corrupted regex tooling text: "${md}"`);
   }
+  const moqN = Number(data.moqNum);
+  if (!Number.isFinite(moqN) || moqN < 300 || moqN > 500) {
+    fail(`Product ${file} moqNum is ${data.moqNum} (must be 300–500)`);
+  }
   if (rawProd.includes('pre-shipment pre-shipment')) {
     fail(`Product ${file} contains duplicate pre-shipment typo`);
   }

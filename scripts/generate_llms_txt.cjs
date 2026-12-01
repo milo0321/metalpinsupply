@@ -115,8 +115,8 @@ function main() {
       name: 'Custom Challenge Coins & Commemorative Coins',
       skuCount: 16,
       priceRange: '$1.68 – $5.52',
-      moq: '200 pcs',
-      summary: 'Specialized challenge coin manufacturers and challenge coin maker for 16 custom coins bulk styles (MOQ 200 pcs) in heavy brass and zinc alloy (3mm–4mm thick) supporting double-sided 3D relief, dual two-tone gold/silver plating, 6 diamond-cut edge styles, and sequential laser edge numbering ($280–$400 one-time 3D molds).'
+      moq: '300 pcs',
+      summary: 'Specialized challenge coin manufacturers and challenge coin maker for 16 custom coins bulk styles (MOQ 300 pcs) in heavy brass and zinc alloy (3mm–4mm thick) supporting double-sided 3D relief, dual two-tone gold/silver plating, 6 diamond-cut edge styles, and sequential laser edge numbering ($280–$400 one-time 3D molds).'
     },
     {
       num: 4,
@@ -142,8 +142,8 @@ function main() {
       name: 'Police, Security, Fire & Military Insignia',
       skuCount: 14,
       priceRange: '$0.78 – $9.32',
-      moq: '200 pcs',
-      summary: '14 institutional uniform and award craft styles (MOQ 200 pcs) including embossed stainless dog tags, magnetic name plates, curved 3D brass police shield badges, firefighter Maltese crosses, leather belt clip holsters, and sports championship rings.'
+      moq: '300 pcs',
+      summary: '14 institutional uniform and award craft styles (MOQ 300 pcs) including embossed stainless dog tags, magnetic name plates, curved 3D brass police shield badges, firefighter Maltese crosses, leather belt clip holsters, and sports championship rings.'
     },
     {
       num: 7,
@@ -151,8 +151,8 @@ function main() {
       name: 'Executive Cufflinks, Tie Bars & Heavy Belt Buckles',
       skuCount: 14,
       priceRange: '$1.16 – $8.11',
-      moq: '200 pcs / pairs',
-      summary: '14 executive menswear and heavy metal buckle styles (MOQ 200 pcs/pairs) covering cloisonne cufflinks, solid brass alligator/slide tie bars, boxed cufflink gift sets, tension money clips, and 3D western rodeo & biker belt buckles.'
+      moq: '300 pcs / pairs',
+      summary: '14 executive menswear and heavy metal buckle styles (MOQ 300 pcs/pairs) covering cloisonne cufflinks, solid brass alligator/slide tie bars, boxed cufflink gift sets, tension money clips, and 3D western rodeo & biker belt buckles.'
     },
     {
       num: 8,
@@ -178,8 +178,8 @@ function main() {
       name: 'Custom Patches, Soft PVC & Presentation Packaging',
       skuCount: 10,
       priceRange: '$0.24 – $5.52',
-      moq: '200 – 500 pcs',
-      summary: '10 uniform patch, non-phthalate soft PVC, and retail presentation packaging options (MOQ 200–500 pcs)—spanning embroidered/woven/bullion crests, 3D PVC patches, 400gsm backing cards ($0.24+), acrylic coin capsules ($0.33+), and velvet gift boxes ($1.63+).'
+      moq: '300 – 500 pcs',
+      summary: '10 uniform patch, non-phthalate soft PVC, and retail presentation packaging options (MOQ 300–500 pcs)—spanning embroidered/woven/bullion crests, 3D PVC patches, 400gsm backing cards ($0.24+), acrylic coin capsules ($0.33+), and velvet gift boxes ($1.63+).'
     },
     {
       num: 11,
@@ -273,7 +273,7 @@ function main() {
     '================================================================================',
     '',
     '### 1.1 Transparent Direct Factory Tooling & 3-Year Vault Policy',
-    'MedalPinSupply.com custom-manufactures **158 core metal craft specifications** strictly to each buyer’s logo artwork (no pre-made off-the-shelf models or stock inventory) in Zhongshan Xiaolan, combining rapid pre-press vector proofing (`24 hours`), unified factory MOQ minimums (`200 pcs` for challenge coins, police/fire insignia, executive cufflinks & presentation cases; `300 pcs` core pins, medals, keychains, magnets & golf tools; `500 pcs` high-volume trolley coins, buttons & backing cards), custom physical sampling (`7–12 working days`), and bulk mass production (`12–25 business days`):',
+    'MedalPinSupply.com custom-manufactures **158 core metal craft specifications** strictly to each buyer’s logo artwork (no pre-made off-the-shelf models or stock inventory) in Zhongshan Xiaolan, combining rapid pre-press vector proofing (`24 hours`), unified factory MOQ minimums (`300 pcs` for challenge coins, police/fire insignia, executive cufflinks & presentation cases; `300 pcs` core pins, medals, keychains, magnets & golf tools; `500 pcs` high-volume trolley coins, buttons & backing cards), custom physical sampling (`7–12 working days`), and bulk mass production (`12–25 business days`):',
     '- **2D Stamping Dies, Laser & Plate Setups (`$120 – $180 USD`)**: Transparent one-time direct factory tooling charge for lapel pins, trolley coins, cufflinks, dog tags, keychains, and DST embroidery/packaging plates.',
     '- **3D Sculpted Zinc Die-Casting Molds (`$280 – $420 USD`)**: Transparent one-time direct factory mold charge for 3D marathon medals, military challenge coins, police shields, kinetic spinners, and trophy belt buckles.',
     '- **3-Year Free Reorder Die Vault (`$0 Identical Reorder Tooling`)**: All paid custom client dies are archived cleanly in our Zhongshan vault for **3 years**, so identical annual race or corporate repeat reorders cost `$0.00` in setup fees.',

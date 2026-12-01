@@ -83,14 +83,14 @@ relatedSkus: ["MPS-001","MPS-002","MPS-018","MPS-024","MPS-091","MPS-096","MPS-1
         <td><a href="/products/3d-curved-police-security-badges"><strong>Custom 3D Curved Shield Police & Security Badges</strong></a></td>
         <td>Solid Brass / Heavy Zinc Alloy<br/><small>Hydraulic Curved Dome + Cloisonne Hard Enamel</small></td>
         <td>72×54×3.5mm · 58g</td>
-        <td>200 pcs<br/><small>$400 One-Time 3D Mold</small></td>
+        <td>300 pcs<br/><small>$400 One-Time 3D Mold</small></td>
         <td>$5.52 / $4.80 / <strong>$4.13</strong></td>
       </tr>
       <tr>
         <td><a href="/products/miniature-collar-hat-police-badges"><strong>Custom Miniature Collar & Hat Police Badges</strong></a></td>
         <td>Die-Struck Brass / Zinc<br/><small>1.0"–1.5" Scaled Cap/Collar Replica + Hard Enamel</small></td>
         <td>32×25×2.2mm · 16g</td>
-        <td>200 pcs<br/><small>$150 One-Time 2D Stamping Die</small></td>
+        <td>300 pcs<br/><small>$150 One-Time 2D Stamping Die</small></td>
         <td>$2.36 / $2.05 / <strong>$1.76</strong></td>
       </tr>
     </tbody>

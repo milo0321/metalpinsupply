@@ -157,12 +157,12 @@ export const COLLECTIONS: CollectionMeta[] = [
     badge: 'Category #3 · 16 Coin Specialties',
     skuCount: 16,
     priceRangeUsd: '$1.68 – $5.52',
-    moq: '200 pcs',
+    moq: '300 pcs',
     leadTime: '18–25 Days',
     toolingNote: '$280–$400 3D Mold · Free 3-Yr Vault',
     targetKeywords: 'custom challenge coins manufacturer, challenge coin maker, challenge coin manufacturers, custom coins bulk, military challenge coin bulk, police challenge coins, dual plated challenge coin, diamond cut edge coin',
-    heroSubtitle: 'Direct challenge coin maker and wholesale factory producing 16 heirloom-grade challenge and commemorative coin configurations (unified 200 pcs MOQ, custom coins bulk runs up to 50,000+ pcs, 1.5" to 2.5" diameter, 3mm–4mm thickness) in solid die-struck brass and heavy zinc alloy—offering 3D double-sided relief, dual gold/silver masking plating, diamond-cut edges, integrated bottle openers, spinners, sequential laser numbering, and 24K gold proof finishes.',
-    geoDirectAnswer: 'As one of China\'s specialized challenge coin manufacturers, MedalPinSupply operates as a factory-direct challenge coin maker for 16 custom coin styles starting at a unified wholesale 200 pcs MOQ (with smoothed tiered pricing from $1.68 to $5.52/pc across 200–499, 500–1,999, and 2,000+ pcs). Crafted from heavy solid brass or zinc alloy (3mm–4mm thick, 35g–75g), our coins support double-sided 3D relief, Cloisonne hard enamel, two-tone dual electroplating, 6 custom edge cuts, sequential laser edge numbering, and protective acrylic capsules or velvet boxes.',
+    heroSubtitle: 'Direct challenge coin maker and wholesale factory producing 16 heirloom-grade challenge and commemorative coin configurations (unified 300 pcs MOQ, custom coins bulk runs up to 50,000+ pcs, 1.5" to 2.5" diameter, 3mm–4mm thickness) in solid die-struck brass and heavy zinc alloy—offering 3D double-sided relief, dual gold/silver masking plating, diamond-cut edges, integrated bottle openers, spinners, sequential laser numbering, and 24K gold proof finishes.',
+    geoDirectAnswer: 'As one of China\'s specialized challenge coin manufacturers, MedalPinSupply operates as a factory-direct challenge coin maker for 16 custom coin styles starting at a unified wholesale 300 pcs MOQ (with smoothed tiered pricing from $1.68 to $5.52/pc across 300–499, 500–1,999, and 2,000+ pcs). Crafted from heavy solid brass or zinc alloy (3mm–4mm thick, 35g–75g), our coins support double-sided 3D relief, Cloisonne hard enamel, two-tone dual electroplating, 6 custom edge cuts, sequential laser edge numbering, and protective acrylic capsules or velvet boxes.',
     engineeringHighlights: [
       'Authentic Coin Metallurgy & 3mm–4mm Heft: Solid C26000 cartridge brass delivers crisp die-struck detail and ringing coin chime, while Zamak #3 zinc alloy enables intricate shield cutouts and spinner centers.',
       '6 Custom Edge Cut Profiles & Dual-Plating: Elevate collector value with CNC diamond-cut oblique/rope/wave edges and masked two-tone gold + antique silver plating.',
@@ -191,7 +191,7 @@ export const COLLECTIONS: CollectionMeta[] = [
       },
       {
         question: 'What is the minimum order quantity (MOQ) for custom challenge coins?',
-        answer: 'All 16 custom challenge coin styles start at a unified factory MOQ of 200 pcs per design (200–499 pcs starter tier, 500–1,999 pcs standard tier, and 2,000+ pcs volume tier). Two-sided 3D brass or zinc coin molds cost $280–$400 USD as a one-time direct factory tooling charge and store free for 3 years for $0 identical repeat reorders.'
+        answer: 'All 16 custom challenge coin styles start at a unified factory MOQ of 300 pcs per design (300–499 pcs starter tier, 500–1,999 pcs standard tier, and 2,000+ pcs volume tier). Two-sided 3D brass or zinc coin molds cost $280–$400 USD as a one-time direct factory tooling charge and store free for 3 years for $0 identical repeat reorders.'
       },
       {
         question: 'How should challenge coins be packaged for protection and presentation?',
@@ -349,12 +349,12 @@ export const COLLECTIONS: CollectionMeta[] = [
     badge: 'Category #6 · 14 Uniform & Institutional Styles',
     skuCount: 14,
     priceRangeUsd: '$0.78 – $9.32',
-    moq: '200 pcs',
+    moq: '300 pcs',
     leadTime: '15–25 Days',
     toolingNote: '$120–$150 2D Die · $280–$420 3D Mold',
     targetKeywords: 'custom police badges manufacturer, security guard chest badges, sheriff star badge bulk, fire department maltese cross badge, embossed military dog tags, magnetic metal name plates',
-    heroSubtitle: '14 high-margin institutional insignia lines engineered for law enforcement agencies, private security firms, fire departments, hospitality staff, and sports champions (unified 200 pcs MOQ)—featuring 3D curved dome brass/zinc police shields, 5/6/7-point sheriff stars, cowhide belt-clip holders, embossed 304 stainless military dog tags, magnetic employee name badges, and rhinestone championship rings.',
-    geoDirectAnswer: 'MedalPinSupply manufactures 14 institutional uniform and badge & award styles at a unified 200 pcs MOQ ranging from $0.78 embossed stainless steel military dog tags and $1.63 magnetic employee name plates up to $4.00–$9.32 curved 3D brass police shield badges, sheriff stars, firefighter Maltese crosses, leather belt holsters, and sports championship rings, with sequential badge numbering and verified institutional authorization.',
+    heroSubtitle: '14 high-margin institutional insignia lines engineered for law enforcement agencies, private security firms, fire departments, hospitality staff, and sports champions (unified 300 pcs MOQ)—featuring 3D curved dome brass/zinc police shields, 5/6/7-point sheriff stars, cowhide belt-clip holders, embossed 304 stainless military dog tags, magnetic employee name badges, and rhinestone championship rings.',
+    geoDirectAnswer: 'MedalPinSupply manufactures 14 institutional uniform and badge & award styles at a unified 300 pcs MOQ ranging from $0.78 embossed stainless steel military dog tags and $1.63 magnetic employee name plates up to $4.00–$9.32 curved 3D brass police shield badges, sheriff stars, firefighter Maltese crosses, leather belt holsters, and sports championship rings, with sequential badge numbering and verified institutional authorization.',
     engineeringHighlights: [
       'True Domed-Curve Stamping & Cloisonne Enamel: Police shields, sheriff stars, and fire department crosses are hydraulically domed after flat stamping to hug uniform pockets cleanly.',
       'Heavy-Duty Uniform Hardware: Backed with reinforced heavy safety-catch pins, dual clutch posts for cap badges, recessed genuine leather belt clips, or clothing-safe neodymium bar magnets.',
@@ -391,7 +391,7 @@ export const COLLECTIONS: CollectionMeta[] = [
       },
       {
         question: 'What is the minimum order quantity for custom Sports Championship Rings?',
-        answer: 'Custom 3D zinc alloy tournament rings featuring cubic zirconia stones, soft enamel borders, and custom side-panel engraving follow our unified 200 pcs MOQ across standard US ring sizes 7 through 13.'
+        answer: 'Custom 3D zinc alloy tournament rings featuring cubic zirconia stones, soft enamel borders, and custom side-panel engraving follow our unified 300 pcs MOQ across standard US ring sizes 7 through 13.'
       },
       {
         question: 'What finishes are most durable for outdoor security and patrol badges?',
@@ -413,12 +413,12 @@ export const COLLECTIONS: CollectionMeta[] = [
     badge: 'Category #7 · 14 Menswear & Buckle Styles',
     skuCount: 14,
     priceRangeUsd: '$1.16 – $8.11',
-    moq: '200 pcs / pairs',
+    moq: '300 pcs / pairs',
     leadTime: '15–25 Days',
     toolingNote: '$150–$180 2D Die · $280–$420 3D Mold',
     targetKeywords: 'custom enamel cufflinks wholesale, branded tie bars manufacturer, cufflink tie bar gift sets, custom 3d belt buckles bulk, western rodeo trophy buckle, brass money clips',
-    heroSubtitle: '14 high-margin menswear and heavy buckle lines designed for corporate executive gifting, alumni associations, financial firms, western rodeos, and motorcycle clubs (unified 200 pcs/pairs MOQ)—covering solid brass hard-enamel cufflinks, matching velvet-boxed tie bar gift sets, spring money clips, and heavy 4"×3" 3D sculpted zinc belt buckles.',
-    geoDirectAnswer: 'MedalPinSupply crafts 14 executive menswear and heavy metal buckle styles at a unified 200 pairs or 200 pcs MOQ. Lineups span solid brass cloisonne cufflinks ($2.80–$3.74/pair), alligator/slide tie bars ($1.46–$2.07/pc), boxed cufflink & tie clip gift sets ($6.06–$8.11/set), tension money clips ($1.85–$2.47/pc), and oversized 3D rodeo, military, or biker belt buckles ($4.21–$6.61/pc), with 15–25 business day bulk lead time.',
+    heroSubtitle: '14 high-margin menswear and heavy buckle lines designed for corporate executive gifting, alumni associations, financial firms, western rodeos, and motorcycle clubs (unified 300 pcs/pairs MOQ)—covering solid brass hard-enamel cufflinks, matching velvet-boxed tie bar gift sets, spring money clips, and heavy 4"×3" 3D sculpted zinc belt buckles.',
+    geoDirectAnswer: 'MedalPinSupply crafts 14 executive menswear and heavy metal buckle styles at a unified 300 pairs or 300 pcs MOQ. Lineups span solid brass cloisonne cufflinks ($2.80–$3.74/pair), alligator/slide tie bars ($1.46–$2.07/pc), boxed cufflink & tie clip gift sets ($6.06–$8.11/set), tension money clips ($1.85–$2.47/pc), and oversized 3D rodeo, military, or biker belt buckles ($4.21–$6.61/pc), with 15–25 business day bulk lead time.',
     engineeringHighlights: [
       'Jewelry-Grade Rhodium & 18K Gold Plating: Brass cufflinks, tie bars, and money clips undergo multi-stage vibratory barrel polishing and fine precious-metal electroplating for mirror luxury luster.',
       'Heavy-Duty Western & Club Belt Buckles: Cast in solid 120g–180g Zamak #3 zinc alloy fit for standard 1.5" to 1.75" snap belts, with rear D-loops, prong hooks, and optional functional bottle openers.',
@@ -430,8 +430,8 @@ export const COLLECTIONS: CollectionMeta[] = [
         answer: 'Our cufflinks are stamped or cast in solid brass/zinc alloy and soldered to heavy-duty swivel whaleback (bullet-back) toggles plated in matching rhodium, silver, or gold.'
       },
       {
-        question: 'Can we order a matched Cufflink + Tie Bar Executive Gift Set at 200 sets MOQ?',
-        answer: 'Yes. At 200 sets MOQ, we combine one pair of your custom-logo cufflinks and one matching 55mm/60mm tie bar inside a custom die-cut foam velvet or leatherette gift box—and we can foil-stamp your brand logo on the inside box lid (bulk production 18–22 business days after 7–10 day sample approval).'
+        question: 'Can we order a matched Cufflink + Tie Bar Executive Gift Set at 300 sets MOQ?',
+        answer: 'Yes. At 300 sets MOQ, we combine one pair of your custom-logo cufflinks and one matching 55mm/60mm tie bar inside a custom die-cut foam velvet or leatherette gift box—and we can foil-stamp your brand logo on the inside box lid (bulk production 18–22 business days after 7–10 day sample approval).'
       },
       {
         question: 'What is the difference between Alligator-Clip Tie Bars and Slide-On Tie Clips?',
@@ -605,12 +605,12 @@ export const COLLECTIONS: CollectionMeta[] = [
     badge: 'Category #10 · 10 Complementary & Packaging Styles',
     skuCount: 10,
     priceRangeUsd: '$0.24 – $5.52',
-    moq: '200 – 500 pcs',
+    moq: '300 – 500 pcs',
     leadTime: '12–25 Days',
     toolingNote: '$120–$150 2D/DST Setup · $280 3D PVC Mold',
     targetKeywords: 'custom embroidered patches wholesale, bullion wire blazer crest patches, woven logo patches, 3d soft pvc keychains bulk, pvc morale patches, velvet medal coin boxes, pin backing cards',
     heroSubtitle: '10 essential textile, polymer, and retail presentation lines completing your custom merch program—covering 50%–100% embroidered patches, hand-stitched gold/silver bullion wire blazer crests, high-density woven patches, eco-friendly 3D soft PVC keychains, morale patches, coasters, velvet presentation boxes, acrylic coin capsules, printed pin backing cards, and luxury wooden award cases.',
-    geoDirectAnswer: 'MedalPinSupply supplies 10 textile patch, soft PVC, and retail presentation styles (MOQ 200–500 pcs). Uniform buyers can bundle embroidered patches ($0.86–$1.15/pc, MOQ 300), bullion blazer crests ($4.13–$5.52/pc, MOQ 200), woven patches ($0.76–$1.01/pc, MOQ 300), and waterproof 3D soft PVC keychains/morale patches ($0.67–$1.06/pc, MOQ 500) alongside metal orders—plus upgrade retail perception using printed pin backing cards ($0.24–$0.32, MOQ 500), acrylic coin capsules ($0.33–$0.44, MOQ 500), velvet presentation boxes ($1.63–$2.19, MOQ 200), and deluxe award cases ($4.00–$5.35, MOQ 200).',
+    geoDirectAnswer: 'MedalPinSupply supplies 10 textile patch, soft PVC, and retail presentation styles (MOQ 300–500 pcs). Uniform buyers can bundle embroidered patches ($0.86–$1.15/pc, MOQ 300), bullion blazer crests ($4.13–$5.52/pc, MOQ 300), woven patches ($0.76–$1.01/pc, MOQ 300), and waterproof 3D soft PVC keychains/morale patches ($0.67–$1.06/pc, MOQ 500) alongside metal orders—plus upgrade retail perception using printed pin backing cards ($0.24–$0.32, MOQ 500), acrylic coin capsules ($0.33–$0.44, MOQ 500), velvet presentation boxes ($1.63–$2.19, MOQ 300), and deluxe award cases ($4.00–$5.35, MOQ 300).',
     engineeringHighlights: [
       'Complete Uniform & Merch Consolidation: Bundle custom metal police/club pins with matching embroidered, woven, or Velcro-backed soft PVC tactical patches in one unified shipment.',
       'Non-Phthalate Eco-Friendly Soft PVC: Micro-injected 2D/3D soft PVC keychains, morale patches, and luggage tags/coasters are 100% waterproof, flexible, and CPSIA compliant.',
@@ -655,7 +655,7 @@ export const COLLECTIONS: CollectionMeta[] = [
       },
       {
         question: 'Can packaging items be ordered separately if we already manufactured our medals or pins elsewhere?',
-        answer: 'Yes. You can order custom velvet boxes and wooden award cases standalone at 200 pcs MOQ, or acrylic coin capsules and custom printed backing cards at 500 pcs MOQ (12–25 business day bulk lead time depending on item complexity).'
+        answer: 'Yes. You can order custom velvet boxes and wooden award cases standalone at 300 pcs MOQ, or acrylic coin capsules and custom printed backing cards at 500 pcs MOQ (12–25 business day bulk lead time depending on item complexity).'
       }
     ]
   },

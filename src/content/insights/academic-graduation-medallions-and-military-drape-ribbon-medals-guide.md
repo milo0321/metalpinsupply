@@ -83,14 +83,14 @@ relatedSkus: ["MPS-035","MPS-038","MPS-041","MPS-044","MPS-045","MPS-147","MPS-1
         <td><a href="/products/military-3d-brass-challenge-coins"><strong>Custom Military 3D Die-Struck Brass Challenge Coins</strong></a></td>
         <td>Solid C26000 Brass<br/><small>High-Pressure Double-Sided 3D Brass Stamping</small></td>
         <td>Ø44.5×3.2mm (1.75") · 42g</td>
-        <td>200 pcs<br/><small>$350 One-Time 3D Mold</small></td>
+        <td>300 pcs<br/><small>$350 One-Time 3D Mold</small></td>
         <td>$3.28 / $2.85 / <strong>$2.45</strong></td>
       </tr>
       <tr>
         <td><a href="/products/velvet-presentation-boxes"><strong>Custom Velvet Presentation Boxes (Medals, Coins & Cufflinks)</strong></a></td>
         <td>Flocked Velvet + EVA Foam Core<br/><small>Hinged Velvet Gift Box + Die-Cut Tray + Foil Logo</small></td>
         <td>90×90×30mm · 85g</td>
-        <td>200 pcs<br/><small>$120 One-Time 2D Setup Die</small></td>
+        <td>300 pcs<br/><small>$120 One-Time 2D Setup Die</small></td>
         <td>$2.19 / $1.90 / <strong>$1.63</strong></td>
       </tr>
     </tbody>

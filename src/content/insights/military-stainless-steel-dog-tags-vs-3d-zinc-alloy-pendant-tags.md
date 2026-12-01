@@ -55,28 +55,28 @@ relatedSkus: ["MPS-097","MPS-098","MPS-099","MPS-104","MPS-074","MPS-061","MPS-0
         <td><a href="/products/embossed-stainless-military-dog-tags"><strong>Custom Embossed Stainless Steel Military Dog Tags</strong></a></td>
         <td>0.4mm Rolled-Edge 304 Stainless<br/><small>5-Line Mechanical Embossing + Rubber Silencers + Chain</small></td>
         <td>50×28×0.4mm · 18g</td>
-        <td>200 pcs<br/><small>$120 One-Time 2D Setup Die</small></td>
+        <td>300 pcs<br/><small>$120 One-Time 2D Setup Die</small></td>
         <td>$1.05 / $0.91 / <strong>$0.78</strong></td>
       </tr>
       <tr>
         <td><a href="/products/3d-zinc-alloy-dog-tags"><strong>Custom 3D Zinc Alloy Cut-Out Dog Tag Pendants</strong></a></td>
         <td>Zamak #3 Zinc Alloy<br/><small>Deep 3D Sculpted Dog Tag + Cut-Out + Enamel Fill</small></td>
         <td>50×28×3.0mm · 32g</td>
-        <td>200 pcs<br/><small>$280 One-Time 3D Mold</small></td>
+        <td>300 pcs<br/><small>$280 One-Time 3D Mold</small></td>
         <td>$1.73 / $1.50 / <strong>$1.29</strong></td>
       </tr>
       <tr>
         <td><a href="/products/enamel-printed-dog-tags"><strong>Custom Soft Enamel & Printed Epoxy Dog Tags</strong></a></td>
         <td>Stamped Brass / Aluminum<br/><small>Recessed Soft Enamel or CMYK Epoxy Dog Tag</small></td>
         <td>50×28×1.5mm · 16g</td>
-        <td>200 pcs<br/><small>$150 One-Time 2D Stamping Die</small></td>
+        <td>300 pcs<br/><small>$150 One-Time 2D Stamping Die</small></td>
         <td>$1.38 / $1.20 / <strong>$1.03</strong></td>
       </tr>
       <tr>
         <td><a href="/products/custom-enamel-charm-jewelry"><strong>Custom Enamel Charm Bracelets & Metal Necklaces</strong></a></td>
         <td>304 Stainless / Brass + Enamel<br/><small>Custom Cloisonne Logo Charms on Link Chain</small></td>
         <td>18mm Charms + 18cm/45cm Chain · 22g</td>
-        <td>200 pcs<br/><small>$150 One-Time 2D Stamping Die</small></td>
+        <td>300 pcs<br/><small>$150 One-Time 2D Stamping Die</small></td>
         <td>$2.13 / $1.85 / <strong>$1.59</strong></td>
       </tr>
       <tr>

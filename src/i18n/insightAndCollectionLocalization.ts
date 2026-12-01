@@ -943,7 +943,7 @@ const INSIGHT_META_ALL: Record<string, Record<SupportedLanguage, { title: string
   "custom-championship-rings-vs-trophy-medals-for-sports-tournaments": {
     "en": {
       "title": "Custom Sports Championship Rings vs. Heavy Trophy Medals: Tooling, Ring Sizing & Athlete Perception",
-      "summary": "Compare 3D sculpted championship tournament rings set with cubic zirconia stones (MOQ 200 pcs) vs 4\" heavy trophy medals across cost and player hype."
+      "summary": "Compare 3D sculpted championship tournament rings set with cubic zirconia stones (MOQ 300 pcs) vs 4\" heavy trophy medals across cost and player hype."
     },
     "de": {
       "title": "Meisterschaftsringe vs. Schwere Turnier-Medaillen",
@@ -3489,7 +3489,7 @@ export function localizeCollectionContent(col: any, lang: SupportedLanguage) {
   const shortName = t(`col.${col.slug}.short` as any);
   const pcs = t('unit.pcs');
   const pc = t('unit.pc');
-  const moq = String(col.moq || '200–500 pcs').replace(/\bpcs\b/gi, pcs);
+  const moq = String(col.moq || '300–500 pcs').replace(/\bpcs\b/gi, pcs);
   const leadTime = col.leadTime ? col.leadTime : '12–25d';
 
   const heroSubtitle = `${name} (${col.skuCount} ${t('nav.modelsCount')} · ${col.priceRangeUsd}). ${t('pdp.declQuote')}`;
@@ -3754,17 +3754,17 @@ ${skuCraftBulletsHtml}
     <tbody>
       <tr>
         <td><strong>${t('pdp.opt1Title')}</strong></td>
-        <td>${(guideData.cols && (guideData.cols[0] === 'custom-enamel-pins' || guideData.cols[0] === 'custom-medals')) ? '300' : '200–500'} ${t('unit.pcs')}</td>
+        <td>${(guideData.cols && (guideData.cols[0] === 'custom-enamel-pins' || guideData.cols[0] === 'custom-medals')) ? '300' : '300–500'} ${t('unit.pcs')}</td>
         <td>${t('pdp.opt1Desc')}</td>
       </tr>
       <tr>
         <td><strong>${t('pdp.opt2Title')}</strong></td>
-        <td>200–300 ${t('unit.pcs')}</td>
+        <td>300 ${t('unit.pcs')}</td>
         <td>${t('pdp.opt2Desc')}</td>
       </tr>
       <tr>
         <td><strong>${t('pdp.opt3Title')}</strong></td>
-        <td>200–500 ${t('unit.pcs')}</td>
+        <td>300–500 ${t('unit.pcs')}</td>
         <td>${t('pdp.opt3Desc')}</td>
       </tr>
       <tr>
@@ -3812,7 +3812,7 @@ ${fig2}
       </tr>
       <tr>
         <td><strong>${t('pkg.card3Title')}</strong></td>
-        <td>200 ${t('unit.pcs')}</td>
+        <td>300 ${t('unit.pcs')}</td>
         <td>+$1.63–$2.19 / ${t('unit.pc')}</td>
       </tr>
     </tbody>

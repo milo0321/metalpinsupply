@@ -55,42 +55,42 @@ relatedSkus: ["MPS-091","MPS-092","MPS-093","MPS-094","MPS-095","MPS-096","MPS-0
         <td><a href="/products/3d-curved-police-security-badges"><strong>Custom 3D Curved Shield Police & Security Badges</strong></a></td>
         <td>Solid Brass / Heavy Zinc Alloy<br/><small>Hydraulic Curved Dome + Cloisonne Hard Enamel</small></td>
         <td>72×54×3.5mm · 58g</td>
-        <td>200 pcs<br/><small>$400 One-Time 3D Mold</small></td>
+        <td>300 pcs<br/><small>$400 One-Time 3D Mold</small></td>
         <td>$5.52 / $4.80 / <strong>$4.13</strong></td>
       </tr>
       <tr>
         <td><a href="/products/custom-sheriff-star-badges"><strong>Custom 5-Point, 6-Point & 7-Point Sheriff Star Badges</strong></a></td>
         <td>Solid Brass / Zinc Alloy<br/><small>Ball-Tipped Star Die Strike + Domed Center Seal</small></td>
         <td>68×68×3.5mm · 54g</td>
-        <td>200 pcs<br/><small>$380 One-Time 3D Mold</small></td>
+        <td>300 pcs<br/><small>$380 One-Time 3D Mold</small></td>
         <td>$5.35 / $4.65 / <strong>$4.00</strong></td>
       </tr>
       <tr>
         <td><a href="/products/fire-department-maltese-cross-badges"><strong>Custom Fire Department Maltese Cross Badges</strong></a></td>
         <td>Solid Brass / Heavy Zinc<br/><small>Curved Maltese Cross + Hard Enamel Banner Panels</small></td>
         <td>65×65×3.5mm · 56g</td>
-        <td>200 pcs<br/><small>$400 One-Time 3D Mold</small></td>
+        <td>300 pcs<br/><small>$400 One-Time 3D Mold</small></td>
         <td>$5.69 / $4.95 / <strong>$4.26</strong></td>
       </tr>
       <tr>
         <td><a href="/products/security-guard-uniform-badges"><strong>Custom Security Guard & Patrol Uniform Chest Badges</strong></a></td>
         <td>Zamak #3 Zinc Alloy<br/><small>Flat or Curved Uniform Shield + Sequential Guard ID #</small></td>
         <td>65×50×3.0mm · 45g</td>
-        <td>200 pcs<br/><small>$280 One-Time 3D Mold</small></td>
+        <td>300 pcs<br/><small>$280 One-Time 3D Mold</small></td>
         <td>$3.62 / $3.15 / <strong>$2.71</strong></td>
       </tr>
       <tr>
         <td><a href="/products/police-badge-leather-belt-clip"><strong>Custom Police Badges with Recessed Leather Belt Clip</strong></a></td>
         <td>Top-Grain Cowhide + Brass/Zinc<br/><small>Custom Die-Cut Recessed Leather Holster + Shield Badge</small></td>
         <td>92×72×8.0mm · 88g</td>
-        <td>200 pcs<br/><small>$420 One-Time Heavy 3D Mold</small></td>
+        <td>300 pcs<br/><small>$420 One-Time Heavy 3D Mold</small></td>
         <td>$9.32 / $8.10 / <strong>$6.97</strong></td>
       </tr>
       <tr>
         <td><a href="/products/miniature-collar-hat-police-badges"><strong>Custom Miniature Collar & Hat Police Badges</strong></a></td>
         <td>Die-Struck Brass / Zinc<br/><small>1.0"–1.5" Scaled Cap/Collar Replica + Hard Enamel</small></td>
         <td>32×25×2.2mm · 16g</td>
-        <td>200 pcs<br/><small>$150 One-Time 2D Stamping Die</small></td>
+        <td>300 pcs<br/><small>$150 One-Time 2D Stamping Die</small></td>
         <td>$2.36 / $2.05 / <strong>$1.76</strong></td>
       </tr>
     </tbody>

@@ -90,7 +90,7 @@ relatedSkus: ["MPS-006","MPS-021","MPS-066","MPS-074","MPS-081","MPS-097","MPS-1
         <td><a href="/products/embossed-stainless-military-dog-tags"><strong>Custom Embossed Stainless Steel Military Dog Tags</strong></a></td>
         <td>0.4mm Rolled-Edge 304 Stainless<br/><small>5-Line Mechanical Embossing + Rubber Silencers + Chain</small></td>
         <td>50×28×0.4mm · 18g</td>
-        <td>200 pcs<br/><small>$120 One-Time 2D Setup Die</small></td>
+        <td>300 pcs<br/><small>$120 One-Time 2D Setup Die</small></td>
         <td>$1.05 / $0.91 / <strong>$0.78</strong></td>
       </tr>
     </tbody>

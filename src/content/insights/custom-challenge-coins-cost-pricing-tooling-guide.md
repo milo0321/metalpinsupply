@@ -16,7 +16,7 @@ relatedSkus: ["MPS-045","MPS-046","MPS-048","MPS-049","MPS-050","MPS-055","MPS-0
 
 <h2 id="challenge-coin-cost-overview">1. Custom Challenge Coins Cost Overview: Real Ex-Works Unit Pricing ($1.68–$5.52/pc)</h2>
 
-<p><strong>Direct Answer:</strong> Custom challenge coins cost $2.24–$5.52/pc at 200 pcs MOQ, $1.95–$4.80/pc at 500 pcs, and $1.68–$4.13/pc at 2,000+ pcs EXW, plus a one-time direct factory 3D coin mold fee of $280–$400 USD stored free for 3 years.</p>
+<p><strong>Direct Answer:</strong> Custom challenge coins cost $2.24–$5.52/pc at 300 pcs MOQ, $1.95–$4.80/pc at 500 pcs, and $1.68–$4.13/pc at 2,000+ pcs EXW, plus a one-time direct factory 3D coin mold fee of $280–$400 USD stored free for 3 years.</p>
 
 <p>Most online quotes obscure steel die amortization behind inflated starter unit prices. As one of Asia's specialized challenge coin manufacturers and a factory-direct challenge coin maker for custom coins bulk programs globally, we separate one-time CNC tooling from per-piece coining, enamel, plating, and freight costs.</p>
 
@@ -41,7 +41,7 @@ relatedSkus: ["MPS-045","MPS-046","MPS-048","MPS-049","MPS-050","MPS-055","MPS-0
         <th>Coin Architecture &amp; Target SKU</th>
         <th>Base Alloy &amp; Size</th>
         <th>MOQ &amp; Custom Tooling</th>
-        <th>Starter Tier (200–499 pcs)</th>
+        <th>Starter Tier (300–499 pcs)</th>
         <th>Mid &amp; Bulk Tiers (500 / 2,000+ pcs)</th>
       </tr>
     </thead>
@@ -49,56 +49,56 @@ relatedSkus: ["MPS-045","MPS-046","MPS-048","MPS-049","MPS-050","MPS-055","MPS-0
       <tr>
         <td><a href="/products/custom-sobriety-recovery-coins"><strong>Custom Sobriety &amp; Recovery Medallion Coins</strong></a></td>
         <td>Antique Bronze / Brass · Ø34×2.5mm (22g)</td>
-        <td>200 pcs · $280 One-Time 3D Mold</td>
+        <td>300 pcs · $280 One-Time 3D Mold</td>
         <td>$2.24 / pc</td>
         <td>$1.95 / <strong>$1.68</strong></td>
       </tr>
       <tr>
         <td><a href="/products/antique-bronze-commemorative-coins"><strong>Custom Antique Bronze &amp; Copper Commemorative Coins</strong></a></td>
         <td>Brass / Zinc · Ø44.5×3.5mm (48g)</td>
-        <td>200 pcs · $280 One-Time 3D Mold</td>
+        <td>300 pcs · $280 One-Time 3D Mold</td>
         <td>$2.70 / pc</td>
         <td>$2.35 / <strong>$2.02</strong></td>
       </tr>
       <tr>
         <td><a href="/products/firefighter-ems-challenge-coins"><strong>Custom Soft Enamel Firefighter &amp; EMS Challenge Coins</strong></a></td>
         <td>Die-Cast Zinc / Brass · Ø50.8×3.5mm (54g)</td>
-        <td>200 pcs · $280 One-Time 3D Mold</td>
+        <td>300 pcs · $280 One-Time 3D Mold</td>
         <td>$2.82 / pc</td>
         <td>$2.45 / <strong>$2.11</strong></td>
       </tr>
       <tr>
         <td><a href="/products/bottle-opener-challenge-coins"><strong>Custom Bottle Opener Challenge Coins</strong></a></td>
         <td>Reinforced 4mm Zinc · Ø54×4.0mm (64g)</td>
-        <td>200 pcs · $280 One-Time 3D Mold</td>
+        <td>300 pcs · $280 One-Time 3D Mold</td>
         <td>$3.16 / pc</td>
         <td>$2.75 / <strong>$2.37</strong></td>
       </tr>
       <tr>
         <td><a href="/products/military-3d-brass-challenge-coins"><strong>Custom Military 3D Die-Struck Brass Challenge Coins</strong></a></td>
         <td>Solid C26000 Brass · Ø44.5×3.2mm (42g)</td>
-        <td>200 pcs · $350 One-Time 3D Mold</td>
+        <td>300 pcs · $350 One-Time 3D Mold</td>
         <td>$3.28 / pc</td>
         <td>$2.85 / <strong>$2.45</strong></td>
       </tr>
       <tr>
         <td><a href="/products/corporate-anniversary-coins"><strong>Custom Corporate Milestone &amp; Anniversary Coins</strong></a></td>
         <td>Solid Brass / Zinc · Ø44.5×3.5mm (46g)</td>
-        <td>200 pcs · $350 One-Time 3D Mold</td>
+        <td>300 pcs · $350 One-Time 3D Mold</td>
         <td>$4.20 / pc</td>
         <td>$3.65 / <strong>$3.14</strong></td>
       </tr>
       <tr>
         <td><a href="/products/dual-plated-challenge-coins"><strong>Custom Dual-Plated Gold &amp; Silver Challenge Coins</strong></a></td>
         <td>Solid Brass / Zinc · Ø44.5×3.5mm (46g)</td>
-        <td>200 pcs · $380 One-Time 3D Mold</td>
+        <td>300 pcs · $380 One-Time 3D Mold</td>
         <td>$4.08 / pc</td>
         <td>$3.55 / <strong>$3.05</strong></td>
       </tr>
       <tr>
         <td><a href="/products/24k-gold-plated-proof-coins"><strong>Custom 24K Gold-Plated Proof Collector Coins</strong></a></td>
         <td>Solid Mint Brass · Ø40×3.0mm (36g)</td>
-        <td>200 pcs · $380 One-Time 3D Mold</td>
+        <td>300 pcs · $380 One-Time 3D Mold</td>
         <td>$5.52 / pc</td>
         <td>$4.80 / <strong>$4.13</strong></td>
       </tr>
@@ -163,7 +163,7 @@ relatedSkus: ["MPS-045","MPS-046","MPS-048","MPS-049","MPS-050","MPS-055","MPS-0
         <td><strong>Standard Protection</strong></td>
         <td>Individual Thick PVC Pouch / Polybag</td>
         <td><strong>$0.00</strong> (Included Factory Standard)</td>
-        <td>200 pcs: +$1.75/pc mold share</td>
+        <td>300 pcs: +$1.75/pc mold share</td>
       </tr>
       <tr>
         <td><strong>Capsule &amp; Display Stand</strong></td>
@@ -180,13 +180,13 @@ relatedSkus: ["MPS-045","MPS-046","MPS-048","MPS-049","MPS-050","MPS-055","MPS-0
       <tr>
         <td><strong>Presentation Gift Box</strong></td>
         <td><a href="/products/velvet-presentation-boxes">Custom Velvet Presentation Boxes</a> (90×90mm)</td>
-        <td>+$2.19 / +$1.90 / <strong>+$1.63</strong> (MOQ 200)</td>
+        <td>+$2.19 / +$1.90 / <strong>+$1.63</strong> (MOQ 300)</td>
         <td>500 pcs: +$0.70/pc mold share</td>
       </tr>
       <tr>
         <td><strong>Executive Timber / Leather</strong></td>
         <td><a href="/products/deluxe-award-display-cases">Custom Leatherette &amp; Wooden Deluxe Award Cases</a></td>
-        <td>+$5.35 / +$4.65 / <strong>+$4.00</strong> (MOQ 200)</td>
+        <td>+$5.35 / +$4.65 / <strong>+$4.00</strong> (MOQ 300)</td>
         <td><strong>1,000+ pcs: +$0.35/pc (Stored Free 3 Yrs)</strong></td>
       </tr>
     </tbody>

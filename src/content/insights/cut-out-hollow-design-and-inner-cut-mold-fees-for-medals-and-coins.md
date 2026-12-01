@@ -76,14 +76,14 @@ relatedSkus: ["MPS-015","MPS-028","MPS-031","MPS-050","MPS-051","MPS-061","MPS-0
         <td><a href="/products/bottle-opener-challenge-coins"><strong>Custom Bottle Opener Challenge Coins</strong></a></td>
         <td>Reinforced 4mm Zinc Alloy<br/><small>Double-Sided Coin Relief + Integrated Opener Slot</small></td>
         <td>Ø54×4.0mm (2.15") · 64g</td>
-        <td>200 pcs<br/><small>$280 One-Time 3D Mold</small></td>
+        <td>300 pcs<br/><small>$280 One-Time 3D Mold</small></td>
         <td>$3.16 / $2.75 / <strong>$2.37</strong></td>
       </tr>
       <tr>
         <td><a href="/products/custom-shape-shield-challenge-coins"><strong>Custom Cut-Out Shape & Shield Challenge Coins</strong></a></td>
         <td>Zamak #3 Zinc Alloy<br/><small>Custom Die-Cut Perimeter (Shield, Skull, Aircraft, Star)</small></td>
         <td>50×45×3.5mm · 52g</td>
-        <td>200 pcs<br/><small>$350 One-Time 3D Mold</small></td>
+        <td>300 pcs<br/><small>$350 One-Time 3D Mold</small></td>
         <td>$3.11 / $2.70 / <strong>$2.32</strong></td>
       </tr>
       <tr>

@@ -62,35 +62,35 @@ relatedSkus: ["MPS-019","MPS-055","MPS-058","MPS-105","MPS-109","MPS-112","MPS-1
         <td><a href="/products/corporate-anniversary-coins"><strong>Custom Corporate Milestone & Anniversary Coins</strong></a></td>
         <td>Solid Brass / Zinc Alloy<br/><small>Mirror-Proof Dual Finish + Hard Enamel + Velvet Box</small></td>
         <td>Ø44.5×3.5mm (1.75") · 46g</td>
-        <td>200 pcs<br/><small>$350 One-Time 3D Mold</small></td>
+        <td>300 pcs<br/><small>$350 One-Time 3D Mold</small></td>
         <td>$4.20 / $3.65 / <strong>$3.14</strong></td>
       </tr>
       <tr>
         <td><a href="/products/24k-gold-plated-proof-coins"><strong>Custom 24K Gold-Plated Proof Collector Coins</strong></a></td>
         <td>Solid Mint Brass<br/><small>Real 24K Gold Flash Plating + Frosted Relief + Capsule</small></td>
         <td>Ø40×3.0mm (1.57") · 36g</td>
-        <td>200 pcs<br/><small>$380 One-Time 3D Mold</small></td>
+        <td>300 pcs<br/><small>$380 One-Time 3D Mold</small></td>
         <td>$5.52 / $4.80 / <strong>$4.13</strong></td>
       </tr>
       <tr>
         <td><a href="/products/custom-hard-enamel-cufflinks"><strong>Custom Hard Enamel Brass Cufflinks (Pair)</strong></a></td>
         <td>Solid Brass + Swivel Toggle<br/><small>Flush Polished Cloisonne Hard Enamel + Bullet Back</small></td>
         <td>18×18×2.0mm · 18g/pair</td>
-        <td>200 pcs<br/><small>$180 One-Time 2D Stamping Die</small></td>
+        <td>300 pcs<br/><small>$180 One-Time 2D Stamping Die</small></td>
         <td>$3.74 / $3.25 / <strong>$2.80</strong></td>
       </tr>
       <tr>
         <td><a href="/products/cufflink-tie-bar-gift-sets"><strong>Custom Cufflink & Tie Bar Executive Gift Box Sets</strong></a></td>
         <td>Solid Brass + Velvet Gift Box<br/><small>Matched Cufflink Pair + 55mm Tie Bar in Velvet Box</small></td>
         <td>18mm Cufflinks + 55mm Bar · 115g/set</td>
-        <td>200 pcs<br/><small>$150 One-Time 2D Stamping Die</small></td>
+        <td>300 pcs<br/><small>$150 One-Time 2D Stamping Die</small></td>
         <td>$8.11 / $7.05 / <strong>$6.06</strong></td>
       </tr>
       <tr>
         <td><a href="/products/die-struck-crest-tie-tacks"><strong>Custom Die-Struck Crest Tie Tacks with Chain</strong></a></td>
         <td>Solid Brass / Iron<br/><small>18mm Crest Emblem + Clutch Pin & Shirt-Button Chain</small></td>
         <td>Ø18×1.5mm · 9g</td>
-        <td>200 pcs<br/><small>$150 One-Time 2D Stamping Die</small></td>
+        <td>300 pcs<br/><small>$150 One-Time 2D Stamping Die</small></td>
         <td>$1.55 / $1.35 / <strong>$1.16</strong></td>
       </tr>
     </tbody>

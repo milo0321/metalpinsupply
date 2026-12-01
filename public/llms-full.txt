@@ -12,7 +12,7 @@
 ================================================================================
 
 ### 1.1 Transparent Direct Factory Tooling & 3-Year Vault Policy
-MedalPinSupply.com custom-manufactures **158 core metal craft specifications** strictly to each buyer’s logo artwork (no pre-made off-the-shelf models or stock inventory) in Zhongshan Xiaolan, combining rapid pre-press vector proofing (`24 hours`), unified factory MOQ minimums (`200 pcs` for challenge coins, police/fire insignia, executive cufflinks & presentation cases; `300 pcs` core pins, medals, keychains, magnets & golf tools; `500 pcs` high-volume trolley coins, buttons & backing cards), custom physical sampling (`7–12 working days`), and bulk mass production (`12–25 business days`):
+MedalPinSupply.com custom-manufactures **158 core metal craft specifications** strictly to each buyer’s logo artwork (no pre-made off-the-shelf models or stock inventory) in Zhongshan Xiaolan, combining rapid pre-press vector proofing (`24 hours`), unified factory MOQ minimums (`300 pcs` for challenge coins, police/fire insignia, executive cufflinks & presentation cases; `300 pcs` core pins, medals, keychains, magnets & golf tools; `500 pcs` high-volume trolley coins, buttons & backing cards), custom physical sampling (`7–12 working days`), and bulk mass production (`12–25 business days`):
 - **2D Stamping Dies, Laser & Plate Setups (`$120 – $180 USD`)**: Transparent one-time direct factory tooling charge for lapel pins, trolley coins, cufflinks, dog tags, keychains, and DST embroidery/packaging plates.
 - **3D Sculpted Zinc Die-Casting Molds (`$280 – $420 USD`)**: Transparent one-time direct factory mold charge for 3D marathon medals, military challenge coins, police shields, kinetic spinners, and trophy belt buckles.
 - **3-Year Free Reorder Die Vault (`$0 Identical Reorder Tooling`)**: All paid custom client dies are archived cleanly in our Zhongshan vault for **3 years**, so identical annual race or corporate repeat reorders cost `$0.00` in setup fees.
@@ -50,8 +50,8 @@ MedalPinSupply.com custom-manufactures **158 core metal craft specifications** s
 - **Canonical URL**: https://medalpinsupply.com/collections/custom-challenge-coins
 - **Custom Craft Options**: 16 Styles
 - **Wholesale EXW Price Band (USD)**: $1.68 – $5.52
-- **Minimum Order Quantity (MOQ)**: 200 pcs
-- **Engineering & Sourcing Summary**: Specialized challenge coin manufacturers and challenge coin maker for 16 custom coins bulk styles (MOQ 200 pcs) in heavy brass and zinc alloy (3mm–4mm thick) supporting double-sided 3D relief, dual two-tone gold/silver plating, 6 diamond-cut edge styles, and sequential laser edge numbering ($280–$400 one-time 3D molds).
+- **Minimum Order Quantity (MOQ)**: 300 pcs
+- **Engineering & Sourcing Summary**: Specialized challenge coin manufacturers and challenge coin maker for 16 custom coins bulk styles (MOQ 300 pcs) in heavy brass and zinc alloy (3mm–4mm thick) supporting double-sided 3D relief, dual two-tone gold/silver plating, 6 diamond-cut edge styles, and sequential laser edge numbering ($280–$400 one-time 3D molds).
 
 ### Collection #4: Custom Metal Keychains & Branded Keyrings
 - **Canonical URL**: https://medalpinsupply.com/collections/custom-metal-keychains
@@ -71,15 +71,15 @@ MedalPinSupply.com custom-manufactures **158 core metal craft specifications** s
 - **Canonical URL**: https://medalpinsupply.com/collections/police-badges-insignia
 - **Custom Craft Options**: 14 Styles
 - **Wholesale EXW Price Band (USD)**: $0.78 – $9.32
-- **Minimum Order Quantity (MOQ)**: 200 pcs
-- **Engineering & Sourcing Summary**: 14 institutional uniform and award craft styles (MOQ 200 pcs) including embossed stainless dog tags, magnetic name plates, curved 3D brass police shield badges, firefighter Maltese crosses, leather belt clip holsters, and sports championship rings.
+- **Minimum Order Quantity (MOQ)**: 300 pcs
+- **Engineering & Sourcing Summary**: 14 institutional uniform and award craft styles (MOQ 300 pcs) including embossed stainless dog tags, magnetic name plates, curved 3D brass police shield badges, firefighter Maltese crosses, leather belt clip holsters, and sports championship rings.
 
 ### Collection #7: Executive Cufflinks, Tie Bars & Heavy Belt Buckles
 - **Canonical URL**: https://medalpinsupply.com/collections/executive-cufflinks-tie-bars
 - **Custom Craft Options**: 14 Styles
 - **Wholesale EXW Price Band (USD)**: $1.16 – $8.11
-- **Minimum Order Quantity (MOQ)**: 200 pcs / pairs
-- **Engineering & Sourcing Summary**: 14 executive menswear and heavy metal buckle styles (MOQ 200 pcs/pairs) covering cloisonne cufflinks, solid brass alligator/slide tie bars, boxed cufflink gift sets, tension money clips, and 3D western rodeo & biker belt buckles.
+- **Minimum Order Quantity (MOQ)**: 300 pcs / pairs
+- **Engineering & Sourcing Summary**: 14 executive menswear and heavy metal buckle styles (MOQ 300 pcs/pairs) covering cloisonne cufflinks, solid brass alligator/slide tie bars, boxed cufflink gift sets, tension money clips, and 3D western rodeo & biker belt buckles.
 
 ### Collection #8: Custom Golf Divot Tools & Magnetic Ball Markers
 - **Canonical URL**: https://medalpinsupply.com/collections/custom-golf-accessories
@@ -99,8 +99,8 @@ MedalPinSupply.com custom-manufactures **158 core metal craft specifications** s
 - **Canonical URL**: https://medalpinsupply.com/collections/patches-pvc-packaging
 - **Custom Craft Options**: 10 Styles
 - **Wholesale EXW Price Band (USD)**: $0.24 – $5.52
-- **Minimum Order Quantity (MOQ)**: 200 – 500 pcs
-- **Engineering & Sourcing Summary**: 10 uniform patch, non-phthalate soft PVC, and retail presentation packaging options (MOQ 200–500 pcs)—spanning embroidered/woven/bullion crests, 3D PVC patches, 400gsm backing cards ($0.24+), acrylic coin capsules ($0.33+), and velvet gift boxes ($1.63+).
+- **Minimum Order Quantity (MOQ)**: 300 – 500 pcs
+- **Engineering & Sourcing Summary**: 10 uniform patch, non-phthalate soft PVC, and retail presentation packaging options (MOQ 300–500 pcs)—spanning embroidered/woven/bullion crests, 3D PVC patches, 400gsm backing cards ($0.24+), acrylic coin capsules ($0.33+), and velvet gift boxes ($1.63+).
 
 ### Collection #11: Custom Metal Fridge Magnets
 - **Canonical URL**: https://medalpinsupply.com/collections/custom-metal-fridge-magnets
@@ -616,9 +616,9 @@ MedalPinSupply.com custom-manufactures **158 core metal craft specifications** s
 - **Dimensions**: Ø44.5×3.2mm (1.75") | **Net Weight**: 42g
 - **Standard Attachment & Hardware**: Individual Thick PVC Protective Pouch
 - **Available Plating Finishes**: Antique Brass / Gold / Dual-Plated
-- **Factory-Direct USD EXW Pricing**: 200 pcs: **$3.28/pc** | 500 pcs: **$2.85/pc** | 2,000+ pcs: **$2.45/pc**
-- **Tooling Policy**: $350 One-Time 3D Mold | **MOQ**: 200 pcs | **Sample**: 10–12 Days | **Bulk Lead Time**: 18–22 Days
-- **Engineering Overview**: Custom Military 3D Die-Struck Brass Challenge Coins is custom-manufactured to order in our Zhongshan Xiaolan hardware facility using Solid C26000 Brass (Ø44.5×3.2mm (1.75"), 42g) via High-Pressure Double-Sided 3D Brass Stamping. Available in Antique Brass / Gold / Dual-Plated with Individual Thick PVC Protective Pouch, starting at 200 pcs MOQ with 24-hour free digital proofs, 10–12-day physical sampling, 18–22 Days bulk mass production lead time, and factory-direct pricing from $2.45 to $3.28/pc.
+- **Factory-Direct USD EXW Pricing**: 300 pcs: **$3.28/pc** | 500 pcs: **$2.85/pc** | 2,000+ pcs: **$2.45/pc**
+- **Tooling Policy**: $350 One-Time 3D Mold | **MOQ**: 300 pcs | **Sample**: 10–12 Days | **Bulk Lead Time**: 18–22 Days
+- **Engineering Overview**: Custom Military 3D Die-Struck Brass Challenge Coins is custom-manufactured to order in our Zhongshan Xiaolan hardware facility using Solid C26000 Brass (Ø44.5×3.2mm (1.75"), 42g) via High-Pressure Double-Sided 3D Brass Stamping. Available in Antique Brass / Gold / Dual-Plated with Individual Thick PVC Protective Pouch, starting at 300 pcs MOQ with 24-hour free digital proofs, 10–12-day physical sampling, 18–22 Days bulk mass production lead time, and factory-direct pricing from $2.45 to $3.28/pc.
 
 ### Custom Hard Enamel Law Enforcement Challenge Coins
 - **Canonical URL**: https://medalpinsupply.com/products/police-hard-enamel-challenge-coins
@@ -628,9 +628,9 @@ MedalPinSupply.com custom-manufactures **158 core metal craft specifications** s
 - **Dimensions**: Ø44.5×3.5mm (1.75") | **Net Weight**: 45g
 - **Standard Attachment & Hardware**: PVC Sleeve / Acrylic Coin Capsule Opt.
 - **Available Plating Finishes**: 24K Gold / Polished Silver / Black Nickel
-- **Factory-Direct USD EXW Pricing**: 200 pcs: **$3.51/pc** | 500 pcs: **$3.05/pc** | 2,000+ pcs: **$2.62/pc**
-- **Tooling Policy**: $350 One-Time 3D Mold | **MOQ**: 200 pcs | **Sample**: 7–10 Days | **Bulk Lead Time**: 18–22 Days
-- **Engineering Overview**: Custom Hard Enamel Law Enforcement Challenge Coins is custom-manufactured to order in our Zhongshan Xiaolan hardware facility using Solid Brass / Zinc Alloy (Ø44.5×3.5mm (1.75"), 45g) via Flush Stone-Polished Hard Enamel Crest + Reeded Edge. Available in 24K Gold / Polished Silver / Black Nickel with PVC Sleeve / Acrylic Coin Capsule Opt., starting at 200 pcs MOQ with 24-hour free digital proofs, 7–10-day physical sampling, 18–22 Days bulk mass production lead time, and factory-direct pricing from $2.62 to $3.51/pc.
+- **Factory-Direct USD EXW Pricing**: 300 pcs: **$3.51/pc** | 500 pcs: **$3.05/pc** | 2,000+ pcs: **$2.62/pc**
+- **Tooling Policy**: $350 One-Time 3D Mold | **MOQ**: 300 pcs | **Sample**: 7–10 Days | **Bulk Lead Time**: 18–22 Days
+- **Engineering Overview**: Custom Hard Enamel Law Enforcement Challenge Coins is custom-manufactured to order in our Zhongshan Xiaolan hardware facility using Solid Brass / Zinc Alloy (Ø44.5×3.5mm (1.75"), 45g) via Flush Stone-Polished Hard Enamel Crest + Reeded Edge. Available in 24K Gold / Polished Silver / Black Nickel with PVC Sleeve / Acrylic Coin Capsule Opt., starting at 300 pcs MOQ with 24-hour free digital proofs, 7–10-day physical sampling, 18–22 Days bulk mass production lead time, and factory-direct pricing from $2.62 to $3.51/pc.
 
 ### Custom Soft Enamel Firefighter & EMS Challenge Coins
 - **Canonical URL**: https://medalpinsupply.com/products/firefighter-ems-challenge-coins
@@ -640,9 +640,9 @@ MedalPinSupply.com custom-manufactures **158 core metal craft specifications** s
 - **Dimensions**: Ø50.8×3.5mm (2.0") | **Net Weight**: 54g
 - **Standard Attachment & Hardware**: Heavy PVC Pouch / Velvet Box Opt.
 - **Available Plating Finishes**: Antique Silver / Antique Gold / Brass
-- **Factory-Direct USD EXW Pricing**: 200 pcs: **$2.82/pc** | 500 pcs: **$2.45/pc** | 2,000+ pcs: **$2.11/pc**
-- **Tooling Policy**: $280 One-Time 3D Mold | **MOQ**: 200 pcs | **Sample**: 10–12 Days | **Bulk Lead Time**: 18–22 Days
-- **Engineering Overview**: Custom Soft Enamel Firefighter & EMS Challenge Coins is custom-manufactured to order in our Zhongshan Xiaolan hardware facility using Die-Cast Zinc Alloy / Brass (Ø50.8×3.5mm (2.0"), 54g) via Maltese Cross or Round Shape + Recessed Soft Enamel. Available in Antique Silver / Antique Gold / Brass with Heavy PVC Pouch / Velvet Box Opt., starting at 200 pcs MOQ with 24-hour free digital proofs, 10–12-day physical sampling, 18–22 Days bulk mass production lead time, and factory-direct pricing from $2.11 to $2.82/pc.
+- **Factory-Direct USD EXW Pricing**: 300 pcs: **$2.82/pc** | 500 pcs: **$2.45/pc** | 2,000+ pcs: **$2.11/pc**
+- **Tooling Policy**: $280 One-Time 3D Mold | **MOQ**: 300 pcs | **Sample**: 10–12 Days | **Bulk Lead Time**: 18–22 Days
+- **Engineering Overview**: Custom Soft Enamel Firefighter & EMS Challenge Coins is custom-manufactured to order in our Zhongshan Xiaolan hardware facility using Die-Cast Zinc Alloy / Brass (Ø50.8×3.5mm (2.0"), 54g) via Maltese Cross or Round Shape + Recessed Soft Enamel. Available in Antique Silver / Antique Gold / Brass with Heavy PVC Pouch / Velvet Box Opt., starting at 300 pcs MOQ with 24-hour free digital proofs, 10–12-day physical sampling, 18–22 Days bulk mass production lead time, and factory-direct pricing from $2.11 to $2.82/pc.
 
 ### Custom Dual-Plated Gold & Silver Challenge Coins
 - **Canonical URL**: https://medalpinsupply.com/products/dual-plated-challenge-coins
@@ -651,9 +651,9 @@ MedalPinSupply.com custom-manufactures **158 core metal craft specifications** s
 - **Dimensions**: Ø44.5×3.5mm (1.75") | **Net Weight**: 46g
 - **Standard Attachment & Hardware**: PVC Pouch / Clear Acrylic Capsule
 - **Available Plating Finishes**: Antique Silver + Shiny Gold Masking
-- **Factory-Direct USD EXW Pricing**: 200 pcs: **$4.08/pc** | 500 pcs: **$3.55/pc** | 2,000+ pcs: **$3.05/pc**
-- **Tooling Policy**: $380 One-Time 3D Mold | **MOQ**: 200 pcs | **Sample**: 10–12 Days | **Bulk Lead Time**: 20–25 Days
-- **Engineering Overview**: Custom Dual-Plated Gold & Silver Challenge Coins is custom-manufactured to order in our Zhongshan Xiaolan hardware facility using Solid Brass / Zinc Alloy (Ø44.5×3.5mm (1.75"), 46g) via Hand-Masked Two-Tone Dual Electroplating. Available in Antique Silver + Shiny Gold Masking with PVC Pouch / Clear Acrylic Capsule, starting at 200 pcs MOQ with 24-hour free digital proofs, 10–12-day physical sampling, 20–25 Days bulk mass production lead time, and factory-direct pricing from $3.05 to $4.08/pc.
+- **Factory-Direct USD EXW Pricing**: 300 pcs: **$4.08/pc** | 500 pcs: **$3.55/pc** | 2,000+ pcs: **$3.05/pc**
+- **Tooling Policy**: $380 One-Time 3D Mold | **MOQ**: 300 pcs | **Sample**: 10–12 Days | **Bulk Lead Time**: 20–25 Days
+- **Engineering Overview**: Custom Dual-Plated Gold & Silver Challenge Coins is custom-manufactured to order in our Zhongshan Xiaolan hardware facility using Solid Brass / Zinc Alloy (Ø44.5×3.5mm (1.75"), 46g) via Hand-Masked Two-Tone Dual Electroplating. Available in Antique Silver + Shiny Gold Masking with PVC Pouch / Clear Acrylic Capsule, starting at 300 pcs MOQ with 24-hour free digital proofs, 10–12-day physical sampling, 20–25 Days bulk mass production lead time, and factory-direct pricing from $3.05 to $4.08/pc.
 
 ### Custom Antique Bronze & Copper Commemorative Coins
 - **Canonical URL**: https://medalpinsupply.com/products/antique-bronze-commemorative-coins
@@ -662,9 +662,9 @@ MedalPinSupply.com custom-manufactures **158 core metal craft specifications** s
 - **Dimensions**: Ø44.5×3.5mm (1.75") | **Net Weight**: 48g
 - **Standard Attachment & Hardware**: PVC Pouch / Velvet Case Opt.
 - **Available Plating Finishes**: Antique Bronze / Antique Copper / Silver
-- **Factory-Direct USD EXW Pricing**: 200 pcs: **$2.70/pc** | 500 pcs: **$2.35/pc** | 2,000+ pcs: **$2.02/pc**
-- **Tooling Policy**: $280 One-Time 3D Mold | **MOQ**: 200 pcs | **Sample**: 10–12 Days | **Bulk Lead Time**: 18–22 Days
-- **Engineering Overview**: Custom Antique Bronze & Copper Commemorative Coins is custom-manufactured to order in our Zhongshan Xiaolan hardware facility using Brass / High-Density Zinc (Ø44.5×3.5mm (1.75"), 48g) via Deep 3D Relief Sculpting + Hand-Brushed Patina. Available in Antique Bronze / Antique Copper / Silver with PVC Pouch / Velvet Case Opt., starting at 200 pcs MOQ with 24-hour free digital proofs, 10–12-day physical sampling, 18–22 Days bulk mass production lead time, and factory-direct pricing from $2.02 to $2.70/pc.
+- **Factory-Direct USD EXW Pricing**: 300 pcs: **$2.70/pc** | 500 pcs: **$2.35/pc** | 2,000+ pcs: **$2.02/pc**
+- **Tooling Policy**: $280 One-Time 3D Mold | **MOQ**: 300 pcs | **Sample**: 10–12 Days | **Bulk Lead Time**: 18–22 Days
+- **Engineering Overview**: Custom Antique Bronze & Copper Commemorative Coins is custom-manufactured to order in our Zhongshan Xiaolan hardware facility using Brass / High-Density Zinc (Ø44.5×3.5mm (1.75"), 48g) via Deep 3D Relief Sculpting + Hand-Brushed Patina. Available in Antique Bronze / Antique Copper / Silver with PVC Pouch / Velvet Case Opt., starting at 300 pcs MOQ with 24-hour free digital proofs, 10–12-day physical sampling, 18–22 Days bulk mass production lead time, and factory-direct pricing from $2.02 to $2.70/pc.
 
 ### Custom Bottle Opener Challenge Coins
 - **Canonical URL**: https://medalpinsupply.com/products/bottle-opener-challenge-coins
@@ -674,9 +674,9 @@ MedalPinSupply.com custom-manufactures **158 core metal craft specifications** s
 - **Dimensions**: Ø54×4.0mm (2.15") | **Net Weight**: 64g
 - **Standard Attachment & Hardware**: PVC Pouch / Custom Backing Card
 - **Available Plating Finishes**: Antique Silver / Copper / Black Nickel
-- **Factory-Direct USD EXW Pricing**: 200 pcs: **$3.16/pc** | 500 pcs: **$2.75/pc** | 2,000+ pcs: **$2.37/pc**
-- **Tooling Policy**: $280 One-Time 3D Mold | **MOQ**: 200 pcs | **Sample**: 10–12 Days | **Bulk Lead Time**: 20–25 Days
-- **Engineering Overview**: Custom Bottle Opener Challenge Coins is custom-manufactured to order in our Zhongshan Xiaolan hardware facility using Reinforced 4mm Zinc Alloy (Ø54×4.0mm (2.15"), 64g) via Double-Sided Coin Relief + Integrated Opener Slot. Available in Antique Silver / Copper / Black Nickel with PVC Pouch / Custom Backing Card, starting at 200 pcs MOQ with 24-hour free digital proofs, 10–12-day physical sampling, 20–25 Days bulk mass production lead time, and factory-direct pricing from $2.37 to $3.16/pc.
+- **Factory-Direct USD EXW Pricing**: 300 pcs: **$3.16/pc** | 500 pcs: **$2.75/pc** | 2,000+ pcs: **$2.37/pc**
+- **Tooling Policy**: $280 One-Time 3D Mold | **MOQ**: 300 pcs | **Sample**: 10–12 Days | **Bulk Lead Time**: 20–25 Days
+- **Engineering Overview**: Custom Bottle Opener Challenge Coins is custom-manufactured to order in our Zhongshan Xiaolan hardware facility using Reinforced 4mm Zinc Alloy (Ø54×4.0mm (2.15"), 64g) via Double-Sided Coin Relief + Integrated Opener Slot. Available in Antique Silver / Copper / Black Nickel with PVC Pouch / Custom Backing Card, starting at 300 pcs MOQ with 24-hour free digital proofs, 10–12-day physical sampling, 20–25 Days bulk mass production lead time, and factory-direct pricing from $2.37 to $3.16/pc.
 
 ### Custom Cut-Out Shape & Shield Challenge Coins
 - **Canonical URL**: https://medalpinsupply.com/products/custom-shape-shield-challenge-coins
@@ -686,9 +686,9 @@ MedalPinSupply.com custom-manufactures **158 core metal craft specifications** s
 - **Dimensions**: 50×45×3.5mm | **Net Weight**: 52g
 - **Standard Attachment & Hardware**: PVC Sleeve / Velvet Display Box
 - **Available Plating Finishes**: Antique Gold / Gunmetal / Satin Silver
-- **Factory-Direct USD EXW Pricing**: 200 pcs: **$3.11/pc** | 500 pcs: **$2.70/pc** | 2,000+ pcs: **$2.32/pc**
-- **Tooling Policy**: $350 One-Time 3D Mold | **MOQ**: 200 pcs | **Sample**: 10–12 Days | **Bulk Lead Time**: 18–22 Days
-- **Engineering Overview**: Custom Cut-Out Shape & Shield Challenge Coins is custom-manufactured to order in our Zhongshan Xiaolan hardware facility using Zamak #3 Zinc Alloy (50×45×3.5mm, 52g) via Custom Die-Cut Perimeter (Shield, Skull, Aircraft, Star). Available in Antique Gold / Gunmetal / Satin Silver with PVC Sleeve / Velvet Display Box, starting at 200 pcs MOQ with 24-hour free digital proofs, 10–12-day physical sampling, 18–22 Days bulk mass production lead time, and factory-direct pricing from $2.32 to $3.11/pc.
+- **Factory-Direct USD EXW Pricing**: 300 pcs: **$3.11/pc** | 500 pcs: **$2.70/pc** | 2,000+ pcs: **$2.32/pc**
+- **Tooling Policy**: $350 One-Time 3D Mold | **MOQ**: 300 pcs | **Sample**: 10–12 Days | **Bulk Lead Time**: 18–22 Days
+- **Engineering Overview**: Custom Cut-Out Shape & Shield Challenge Coins is custom-manufactured to order in our Zhongshan Xiaolan hardware facility using Zamak #3 Zinc Alloy (50×45×3.5mm, 52g) via Custom Die-Cut Perimeter (Shield, Skull, Aircraft, Star). Available in Antique Gold / Gunmetal / Satin Silver with PVC Sleeve / Velvet Display Box, starting at 300 pcs MOQ with 24-hour free digital proofs, 10–12-day physical sampling, 18–22 Days bulk mass production lead time, and factory-direct pricing from $2.32 to $3.11/pc.
 
 ### Custom Diamond-Cut & Rope-Edge Challenge Coins
 - **Canonical URL**: https://medalpinsupply.com/products/diamond-cut-rope-edge-coins
@@ -697,9 +697,9 @@ MedalPinSupply.com custom-manufactures **158 core metal craft specifications** s
 - **Dimensions**: Ø50.8×3.5mm (2.0") | **Net Weight**: 56g
 - **Standard Attachment & Hardware**: Acrylic Capsule / PVC Sleeve
 - **Available Plating Finishes**: Shiny Gold / Silver / Dual-Plated
-- **Factory-Direct USD EXW Pricing**: 200 pcs: **$3.57/pc** | 500 pcs: **$3.10/pc** | 2,000+ pcs: **$2.67/pc**
-- **Tooling Policy**: $380 One-Time 3D Mold | **MOQ**: 200 pcs | **Sample**: 10–12 Days | **Bulk Lead Time**: 20–25 Days
-- **Engineering Overview**: Custom Diamond-Cut & Rope-Edge Challenge Coins is custom-manufactured to order in our Zhongshan Xiaolan hardware facility using Solid C26000 Brass (Ø50.8×3.5mm (2.0"), 56g) via CNC Diamond-Cut Oblique, Wave, Spur or Rope Edge. Available in Shiny Gold / Silver / Dual-Plated with Acrylic Capsule / PVC Sleeve, starting at 200 pcs MOQ with 24-hour free digital proofs, 10–12-day physical sampling, 20–25 Days bulk mass production lead time, and factory-direct pricing from $2.67 to $3.57/pc.
+- **Factory-Direct USD EXW Pricing**: 300 pcs: **$3.57/pc** | 500 pcs: **$3.10/pc** | 2,000+ pcs: **$2.67/pc**
+- **Tooling Policy**: $380 One-Time 3D Mold | **MOQ**: 300 pcs | **Sample**: 10–12 Days | **Bulk Lead Time**: 20–25 Days
+- **Engineering Overview**: Custom Diamond-Cut & Rope-Edge Challenge Coins is custom-manufactured to order in our Zhongshan Xiaolan hardware facility using Solid C26000 Brass (Ø50.8×3.5mm (2.0"), 56g) via CNC Diamond-Cut Oblique, Wave, Spur or Rope Edge. Available in Shiny Gold / Silver / Dual-Plated with Acrylic Capsule / PVC Sleeve, starting at 300 pcs MOQ with 24-hour free digital proofs, 10–12-day physical sampling, 20–25 Days bulk mass production lead time, and factory-direct pricing from $2.67 to $3.57/pc.
 
 ### Custom Spinner Center Challenge Coins
 - **Canonical URL**: https://medalpinsupply.com/products/spinner-center-challenge-coins
@@ -708,9 +708,9 @@ MedalPinSupply.com custom-manufactures **158 core metal craft specifications** s
 - **Dimensions**: Ø50.8×4.5mm (2.0") | **Net Weight**: 62g
 - **Standard Attachment & Hardware**: Acrylic Display Capsule / Velvet Box
 - **Available Plating Finishes**: Antique Gold / Black Nickel / Chrome
-- **Factory-Direct USD EXW Pricing**: 200 pcs: **$4.26/pc** | 500 pcs: **$3.70/pc** | 2,000+ pcs: **$3.18/pc**
-- **Tooling Policy**: $400 One-Time 3D Mold | **MOQ**: 200 pcs | **Sample**: 10–12 Days | **Bulk Lead Time**: 20–25 Days
-- **Engineering Overview**: Custom Spinner Center Challenge Coins is custom-manufactured to order in our Zhongshan Xiaolan hardware facility using 2-Piece Brass / Zinc Alloy (Ø50.8×4.5mm (2.0"), 62g) via Concentric 360° Rotating Inner Medallion Inside Ring. Available in Antique Gold / Black Nickel / Chrome with Acrylic Display Capsule / Velvet Box, starting at 200 pcs MOQ with 24-hour free digital proofs, 10–12-day physical sampling, 20–25 Days bulk mass production lead time, and factory-direct pricing from $3.18 to $4.26/pc.
+- **Factory-Direct USD EXW Pricing**: 300 pcs: **$4.26/pc** | 500 pcs: **$3.70/pc** | 2,000+ pcs: **$3.18/pc**
+- **Tooling Policy**: $400 One-Time 3D Mold | **MOQ**: 300 pcs | **Sample**: 10–12 Days | **Bulk Lead Time**: 20–25 Days
+- **Engineering Overview**: Custom Spinner Center Challenge Coins is custom-manufactured to order in our Zhongshan Xiaolan hardware facility using 2-Piece Brass / Zinc Alloy (Ø50.8×4.5mm (2.0"), 62g) via Concentric 360° Rotating Inner Medallion Inside Ring. Available in Antique Gold / Black Nickel / Chrome with Acrylic Display Capsule / Velvet Box, starting at 300 pcs MOQ with 24-hour free digital proofs, 10–12-day physical sampling, 20–25 Days bulk mass production lead time, and factory-direct pricing from $3.18 to $4.26/pc.
 
 ### Custom Sequential Laser-Numbered Edition Coins
 - **Canonical URL**: https://medalpinsupply.com/products/sequential-numbered-challenge-coins
@@ -719,9 +719,9 @@ MedalPinSupply.com custom-manufactures **158 core metal craft specifications** s
 - **Dimensions**: Ø44.5×3.5mm (1.75") | **Net Weight**: 45g
 - **Standard Attachment & Hardware**: Clear Acrylic Capsule + Velvet Box Opt.
 - **Available Plating Finishes**: Antique Gold / Silver / Bronze
-- **Factory-Direct USD EXW Pricing**: 200 pcs: **$3.39/pc** | 500 pcs: **$2.95/pc** | 2,000+ pcs: **$2.54/pc**
-- **Tooling Policy**: $280 One-Time 3D Mold | **MOQ**: 200 pcs | **Sample**: 10–12 Days | **Bulk Lead Time**: 18–22 Days
-- **Engineering Overview**: Custom Sequential Laser-Numbered Edition Coins is custom-manufactured to order in our Zhongshan Xiaolan hardware facility using Solid Brass / Zinc Alloy (Ø44.5×3.5mm (1.75"), 45g) via Galvo Fiber Laser Edge or Face Serialization (001/500). Available in Antique Gold / Silver / Bronze with Clear Acrylic Capsule + Velvet Box Opt., starting at 200 pcs MOQ with 24-hour free digital proofs, 10–12-day physical sampling, 18–22 Days bulk mass production lead time, and factory-direct pricing from $2.54 to $3.39/pc.
+- **Factory-Direct USD EXW Pricing**: 300 pcs: **$3.39/pc** | 500 pcs: **$2.95/pc** | 2,000+ pcs: **$2.54/pc**
+- **Tooling Policy**: $280 One-Time 3D Mold | **MOQ**: 300 pcs | **Sample**: 10–12 Days | **Bulk Lead Time**: 18–22 Days
+- **Engineering Overview**: Custom Sequential Laser-Numbered Edition Coins is custom-manufactured to order in our Zhongshan Xiaolan hardware facility using Solid Brass / Zinc Alloy (Ø44.5×3.5mm (1.75"), 45g) via Galvo Fiber Laser Edge or Face Serialization (001/500). Available in Antique Gold / Silver / Bronze with Clear Acrylic Capsule + Velvet Box Opt., starting at 300 pcs MOQ with 24-hour free digital proofs, 10–12-day physical sampling, 18–22 Days bulk mass production lead time, and factory-direct pricing from $2.54 to $3.39/pc.
 
 ### Custom Corporate Milestone & Anniversary Coins
 - **Canonical URL**: https://medalpinsupply.com/products/corporate-anniversary-coins
@@ -731,9 +731,9 @@ MedalPinSupply.com custom-manufactures **158 core metal craft specifications** s
 - **Dimensions**: Ø44.5×3.5mm (1.75") | **Net Weight**: 46g
 - **Standard Attachment & Hardware**: Included Flocked Velvet Gift Box
 - **Available Plating Finishes**: Mirror Gold / Rhodium Silver / Dual-Tone
-- **Factory-Direct USD EXW Pricing**: 200 pcs: **$4.20/pc** | 500 pcs: **$3.65/pc** | 2,000+ pcs: **$3.14/pc**
-- **Tooling Policy**: $350 One-Time 3D Mold | **MOQ**: 200 pcs | **Sample**: 7–10 Days | **Bulk Lead Time**: 18–22 Days
-- **Engineering Overview**: Custom Corporate Milestone & Anniversary Coins is custom-manufactured to order in our Zhongshan Xiaolan hardware facility using Solid Brass / Zinc Alloy (Ø44.5×3.5mm (1.75"), 46g) via Mirror-Proof Dual Finish + Hard Enamel + Velvet Box. Available in Mirror Gold / Rhodium Silver / Dual-Tone with Included Flocked Velvet Gift Box, starting at 200 pcs MOQ with 24-hour free digital proofs, 7–10-day physical sampling, 18–22 Days bulk mass production lead time, and factory-direct pricing from $3.14 to $4.20/pc.
+- **Factory-Direct USD EXW Pricing**: 300 pcs: **$4.20/pc** | 500 pcs: **$3.65/pc** | 2,000+ pcs: **$3.14/pc**
+- **Tooling Policy**: $350 One-Time 3D Mold | **MOQ**: 300 pcs | **Sample**: 7–10 Days | **Bulk Lead Time**: 18–22 Days
+- **Engineering Overview**: Custom Corporate Milestone & Anniversary Coins is custom-manufactured to order in our Zhongshan Xiaolan hardware facility using Solid Brass / Zinc Alloy (Ø44.5×3.5mm (1.75"), 46g) via Mirror-Proof Dual Finish + Hard Enamel + Velvet Box. Available in Mirror Gold / Rhodium Silver / Dual-Tone with Included Flocked Velvet Gift Box, starting at 300 pcs MOQ with 24-hour free digital proofs, 7–10-day physical sampling, 18–22 Days bulk mass production lead time, and factory-direct pricing from $3.14 to $4.20/pc.
 
 ### Custom UV-Printed Full-Color Photo Challenge Coins
 - **Canonical URL**: https://medalpinsupply.com/products/uv-printed-photo-challenge-coins
@@ -742,9 +742,9 @@ MedalPinSupply.com custom-manufactures **158 core metal craft specifications** s
 - **Dimensions**: Ø44.5×3.0mm (1.75") | **Net Weight**: 40g
 - **Standard Attachment & Hardware**: PVC Pouch / Acrylic Capsule
 - **Available Plating Finishes**: Shiny Gold / Silver / Reeded Rim
-- **Factory-Direct USD EXW Pricing**: 200 pcs: **$2.93/pc** | 500 pcs: **$2.55/pc** | 2,000+ pcs: **$2.19/pc**
-- **Tooling Policy**: $350 One-Time 3D Mold | **MOQ**: 200 pcs | **Sample**: 7–10 Days | **Bulk Lead Time**: 12–15 Days
-- **Engineering Overview**: Custom UV-Printed Full-Color Photo Challenge Coins is custom-manufactured to order in our Zhongshan Xiaolan hardware facility using Stamped Brass / Zinc Alloy (Ø44.5×3.0mm (1.75"), 40g) via Flatbed High-Res UV Photo Print + Clear Epoxy Dome. Available in Shiny Gold / Silver / Reeded Rim with PVC Pouch / Acrylic Capsule, starting at 200 pcs MOQ with 24-hour free digital proofs, 7–10-day physical sampling, 12–15 Days bulk mass production lead time, and factory-direct pricing from $2.19 to $2.93/pc.
+- **Factory-Direct USD EXW Pricing**: 300 pcs: **$2.93/pc** | 500 pcs: **$2.55/pc** | 2,000+ pcs: **$2.19/pc**
+- **Tooling Policy**: $350 One-Time 3D Mold | **MOQ**: 300 pcs | **Sample**: 7–10 Days | **Bulk Lead Time**: 12–15 Days
+- **Engineering Overview**: Custom UV-Printed Full-Color Photo Challenge Coins is custom-manufactured to order in our Zhongshan Xiaolan hardware facility using Stamped Brass / Zinc Alloy (Ø44.5×3.0mm (1.75"), 40g) via Flatbed High-Res UV Photo Print + Clear Epoxy Dome. Available in Shiny Gold / Silver / Reeded Rim with PVC Pouch / Acrylic Capsule, starting at 300 pcs MOQ with 24-hour free digital proofs, 7–10-day physical sampling, 12–15 Days bulk mass production lead time, and factory-direct pricing from $2.19 to $2.93/pc.
 
 ### Custom Glow-in-the-Dark & Translucent Enamel Coins
 - **Canonical URL**: https://medalpinsupply.com/products/translucent-glow-challenge-coins
@@ -753,9 +753,9 @@ MedalPinSupply.com custom-manufactures **158 core metal craft specifications** s
 - **Dimensions**: Ø50.8×3.5mm (2.0") | **Net Weight**: 50g
 - **Standard Attachment & Hardware**: PVC Sleeve / Velvet Box Opt.
 - **Available Plating Finishes**: Black Nickel / Antique Silver / Gold
-- **Factory-Direct USD EXW Pricing**: 200 pcs: **$3.28/pc** | 500 pcs: **$2.85/pc** | 2,000+ pcs: **$2.45/pc**
-- **Tooling Policy**: $280 One-Time 3D Mold | **MOQ**: 200 pcs | **Sample**: 10–12 Days | **Bulk Lead Time**: 18–22 Days
-- **Engineering Overview**: Custom Glow-in-the-Dark & Translucent Enamel Coins is custom-manufactured to order in our Zhongshan Xiaolan hardware facility using Die-Cast Zinc / Brass (Ø50.8×3.5mm (2.0"), 50g) via Textured Diamond Background + Translucent / Luminous Ink. Available in Black Nickel / Antique Silver / Gold with PVC Sleeve / Velvet Box Opt., starting at 200 pcs MOQ with 24-hour free digital proofs, 10–12-day physical sampling, 18–22 Days bulk mass production lead time, and factory-direct pricing from $2.45 to $3.28/pc.
+- **Factory-Direct USD EXW Pricing**: 300 pcs: **$3.28/pc** | 500 pcs: **$2.85/pc** | 2,000+ pcs: **$2.45/pc**
+- **Tooling Policy**: $280 One-Time 3D Mold | **MOQ**: 300 pcs | **Sample**: 10–12 Days | **Bulk Lead Time**: 18–22 Days
+- **Engineering Overview**: Custom Glow-in-the-Dark & Translucent Enamel Coins is custom-manufactured to order in our Zhongshan Xiaolan hardware facility using Die-Cast Zinc / Brass (Ø50.8×3.5mm (2.0"), 50g) via Textured Diamond Background + Translucent / Luminous Ink. Available in Black Nickel / Antique Silver / Gold with PVC Sleeve / Velvet Box Opt., starting at 300 pcs MOQ with 24-hour free digital proofs, 10–12-day physical sampling, 18–22 Days bulk mass production lead time, and factory-direct pricing from $2.45 to $3.28/pc.
 
 ### Custom 24K Gold-Plated Proof Collector Coins
 - **Canonical URL**: https://medalpinsupply.com/products/24k-gold-plated-proof-coins
@@ -765,9 +765,9 @@ MedalPinSupply.com custom-manufactures **158 core metal craft specifications** s
 - **Dimensions**: Ø40×3.0mm (1.57") | **Net Weight**: 36g
 - **Standard Attachment & Hardware**: 40mm Snap Acrylic Capsule Included
 - **Available Plating Finishes**: Real 24K Mirror Proof Gold
-- **Factory-Direct USD EXW Pricing**: 200 pcs: **$5.52/pc** | 500 pcs: **$4.80/pc** | 2,000+ pcs: **$4.13/pc**
-- **Tooling Policy**: $380 One-Time 3D Mold | **MOQ**: 200 pcs | **Sample**: 10–12 Days | **Bulk Lead Time**: 20–25 Days
-- **Engineering Overview**: Custom 24K Gold-Plated Proof Collector Coins is custom-manufactured to order in our Zhongshan Xiaolan hardware facility using Solid Mint Brass (Ø40×3.0mm (1.57"), 36g) via Real 24K Gold Flash Plating + Frosted Relief + Capsule. Available in Real 24K Mirror Proof Gold with 40mm Snap Acrylic Capsule Included, starting at 200 pcs MOQ with 24-hour free digital proofs, 10–12-day physical sampling, 20–25 Days bulk mass production lead time, and factory-direct pricing from $4.13 to $5.52/pc.
+- **Factory-Direct USD EXW Pricing**: 300 pcs: **$5.52/pc** | 500 pcs: **$4.80/pc** | 2,000+ pcs: **$4.13/pc**
+- **Tooling Policy**: $380 One-Time 3D Mold | **MOQ**: 300 pcs | **Sample**: 10–12 Days | **Bulk Lead Time**: 20–25 Days
+- **Engineering Overview**: Custom 24K Gold-Plated Proof Collector Coins is custom-manufactured to order in our Zhongshan Xiaolan hardware facility using Solid Mint Brass (Ø40×3.0mm (1.57"), 36g) via Real 24K Gold Flash Plating + Frosted Relief + Capsule. Available in Real 24K Mirror Proof Gold with 40mm Snap Acrylic Capsule Included, starting at 300 pcs MOQ with 24-hour free digital proofs, 10–12-day physical sampling, 20–25 Days bulk mass production lead time, and factory-direct pricing from $4.13 to $5.52/pc.
 
 ### Custom Sobriety & Recovery AA Medallion Coins
 - **Canonical URL**: https://medalpinsupply.com/products/custom-sobriety-recovery-coins
@@ -776,9 +776,9 @@ MedalPinSupply.com custom-manufactures **158 core metal craft specifications** s
 - **Dimensions**: Ø34×2.5mm (1.34") | **Net Weight**: 22g
 - **Standard Attachment & Hardware**: Individual Polybag / PVC Sleeve
 - **Available Plating Finishes**: Antique Bronze / Tri-Plate Gold & Black
-- **Factory-Direct USD EXW Pricing**: 200 pcs: **$2.24/pc** | 500 pcs: **$1.95/pc** | 2,000+ pcs: **$1.68/pc**
-- **Tooling Policy**: $280 One-Time 3D Mold | **MOQ**: 200 pcs | **Sample**: 7–10 Days | **Bulk Lead Time**: 18–22 Days
-- **Engineering Overview**: Custom Sobriety & Recovery AA Medallion Coins is custom-manufactured to order in our Zhongshan Xiaolan hardware facility using Antique Bronze / Brass (Ø34×2.5mm (1.34"), 22g) via Tri-Plate or Antique Bronze Milestone Tokens (1–50 Yrs). Available in Antique Bronze / Tri-Plate Gold & Black with Individual Polybag / PVC Sleeve, starting at 200 pcs MOQ with 24-hour free digital proofs, 7–10-day physical sampling, 18–22 Days bulk mass production lead time, and factory-direct pricing from $1.68 to $2.24/pc.
+- **Factory-Direct USD EXW Pricing**: 300 pcs: **$2.24/pc** | 500 pcs: **$1.95/pc** | 2,000+ pcs: **$1.68/pc**
+- **Tooling Policy**: $280 One-Time 3D Mold | **MOQ**: 300 pcs | **Sample**: 7–10 Days | **Bulk Lead Time**: 18–22 Days
+- **Engineering Overview**: Custom Sobriety & Recovery AA Medallion Coins is custom-manufactured to order in our Zhongshan Xiaolan hardware facility using Antique Bronze / Brass (Ø34×2.5mm (1.34"), 22g) via Tri-Plate or Antique Bronze Milestone Tokens (1–50 Yrs). Available in Antique Bronze / Tri-Plate Gold & Black with Individual Polybag / PVC Sleeve, starting at 300 pcs MOQ with 24-hour free digital proofs, 7–10-day physical sampling, 18–22 Days bulk mass production lead time, and factory-direct pricing from $1.68 to $2.24/pc.
 
 ### Custom Masonic, Fraternal & Lodge Challenge Coins
 - **Canonical URL**: https://medalpinsupply.com/products/masonic-fraternal-lodge-coins
@@ -787,9 +787,9 @@ MedalPinSupply.com custom-manufactures **158 core metal craft specifications** s
 - **Dimensions**: Ø44.5×3.5mm (1.75") | **Net Weight**: 46g
 - **Standard Attachment & Hardware**: PVC Pouch / Velvet Display Box
 - **Available Plating Finishes**: 24K Gold + Royal Blue Cloisonne
-- **Factory-Direct USD EXW Pricing**: 200 pcs: **$3.16/pc** | 500 pcs: **$2.75/pc** | 2,000+ pcs: **$2.37/pc**
-- **Tooling Policy**: $350 One-Time 3D Mold | **MOQ**: 200 pcs | **Sample**: 10–12 Days | **Bulk Lead Time**: 18–22 Days
-- **Engineering Overview**: Custom Masonic, Fraternal & Lodge Challenge Coins is custom-manufactured to order in our Zhongshan Xiaolan hardware facility using Heavy Solid Brass / Zinc (Ø44.5×3.5mm (1.75"), 46g) via 2-Sided Masonic Crest Die Strike + Hard Enamel. Available in 24K Gold + Royal Blue Cloisonne with PVC Pouch / Velvet Display Box, starting at 200 pcs MOQ with 24-hour free digital proofs, 10–12-day physical sampling, 18–22 Days bulk mass production lead time, and factory-direct pricing from $2.37 to $3.16/pc.
+- **Factory-Direct USD EXW Pricing**: 300 pcs: **$3.16/pc** | 500 pcs: **$2.75/pc** | 2,000+ pcs: **$2.37/pc**
+- **Tooling Policy**: $350 One-Time 3D Mold | **MOQ**: 300 pcs | **Sample**: 10–12 Days | **Bulk Lead Time**: 18–22 Days
+- **Engineering Overview**: Custom Masonic, Fraternal & Lodge Challenge Coins is custom-manufactured to order in our Zhongshan Xiaolan hardware facility using Heavy Solid Brass / Zinc (Ø44.5×3.5mm (1.75"), 46g) via 2-Sided Masonic Crest Die Strike + Hard Enamel. Available in 24K Gold + Royal Blue Cloisonne with PVC Pouch / Velvet Display Box, starting at 300 pcs MOQ with 24-hour free digital proofs, 10–12-day physical sampling, 18–22 Days bulk mass production lead time, and factory-direct pricing from $2.37 to $3.16/pc.
 
 ### Custom 3D Zinc Alloy Die-Cast Keychains
 - **Canonical URL**: https://medalpinsupply.com/products/3d-zinc-alloy-keychains
@@ -1138,9 +1138,9 @@ MedalPinSupply.com custom-manufactures **158 core metal craft specifications** s
 - **Dimensions**: 72×54×3.5mm | **Net Weight**: 58g
 - **Standard Attachment & Hardware**: Heavy Soldered Safety Catch / Belt Clip
 - **Available Plating Finishes**: 18K Gold / Rhodium Silver / Two-Tone
-- **Factory-Direct USD EXW Pricing**: 200 pcs: **$5.52/pc** | 500 pcs: **$4.80/pc** | 2,000+ pcs: **$4.13/pc**
-- **Tooling Policy**: $400 One-Time 3D Mold | **MOQ**: 200 pcs | **Sample**: 10–12 Days | **Bulk Lead Time**: 20–25 Days
-- **Engineering Overview**: Custom 3D Curved Shield Police & Security Badges is custom-manufactured to order in our Zhongshan Xiaolan hardware facility using Solid Brass / Heavy Zinc Alloy (72×54×3.5mm, 58g) via Hydraulic Curved Dome + Cloisonne Hard Enamel. Available in 18K Gold / Rhodium Silver / Two-Tone with Heavy Soldered Safety Catch / Belt Clip, starting at 200 pcs MOQ with 24-hour free digital proofs, 10–12-day physical sampling, 20–25 Days bulk mass production lead time, and factory-direct pricing from $4.13 to $5.52/pc.
+- **Factory-Direct USD EXW Pricing**: 300 pcs: **$5.52/pc** | 500 pcs: **$4.80/pc** | 2,000+ pcs: **$4.13/pc**
+- **Tooling Policy**: $400 One-Time 3D Mold | **MOQ**: 300 pcs | **Sample**: 10–12 Days | **Bulk Lead Time**: 20–25 Days
+- **Engineering Overview**: Custom 3D Curved Shield Police & Security Badges is custom-manufactured to order in our Zhongshan Xiaolan hardware facility using Solid Brass / Heavy Zinc Alloy (72×54×3.5mm, 58g) via Hydraulic Curved Dome + Cloisonne Hard Enamel. Available in 18K Gold / Rhodium Silver / Two-Tone with Heavy Soldered Safety Catch / Belt Clip, starting at 300 pcs MOQ with 24-hour free digital proofs, 10–12-day physical sampling, 20–25 Days bulk mass production lead time, and factory-direct pricing from $4.13 to $5.52/pc.
 
 ### Custom 5-Point, 6-Point & 7-Point Sheriff Star Badges
 - **Canonical URL**: https://medalpinsupply.com/products/custom-sheriff-star-badges
@@ -1149,9 +1149,9 @@ MedalPinSupply.com custom-manufactures **158 core metal craft specifications** s
 - **Dimensions**: 68×68×3.5mm | **Net Weight**: 54g
 - **Standard Attachment & Hardware**: Heavy Safety Bar Pin / Leather Holder
 - **Available Plating Finishes**: Gold / Silver / Two-Tone Masking
-- **Factory-Direct USD EXW Pricing**: 200 pcs: **$5.35/pc** | 500 pcs: **$4.65/pc** | 2,000+ pcs: **$4.00/pc**
-- **Tooling Policy**: $380 One-Time 3D Mold | **MOQ**: 200 pcs | **Sample**: 10–12 Days | **Bulk Lead Time**: 20–25 Days
-- **Engineering Overview**: Custom 5-Point, 6-Point & 7-Point Sheriff Star Badges is custom-manufactured to order in our Zhongshan Xiaolan hardware facility using Solid Brass / Zinc Alloy (68×68×3.5mm, 54g) via Ball-Tipped Star Die Strike + Domed Center Seal. Available in Gold / Silver / Two-Tone Masking with Heavy Safety Bar Pin / Leather Holder, starting at 200 pcs MOQ with 24-hour free digital proofs, 10–12-day physical sampling, 20–25 Days bulk mass production lead time, and factory-direct pricing from $4.00 to $5.35/pc.
+- **Factory-Direct USD EXW Pricing**: 300 pcs: **$5.35/pc** | 500 pcs: **$4.65/pc** | 2,000+ pcs: **$4.00/pc**
+- **Tooling Policy**: $380 One-Time 3D Mold | **MOQ**: 300 pcs | **Sample**: 10–12 Days | **Bulk Lead Time**: 20–25 Days
+- **Engineering Overview**: Custom 5-Point, 6-Point & 7-Point Sheriff Star Badges is custom-manufactured to order in our Zhongshan Xiaolan hardware facility using Solid Brass / Zinc Alloy (68×68×3.5mm, 54g) via Ball-Tipped Star Die Strike + Domed Center Seal. Available in Gold / Silver / Two-Tone Masking with Heavy Safety Bar Pin / Leather Holder, starting at 300 pcs MOQ with 24-hour free digital proofs, 10–12-day physical sampling, 20–25 Days bulk mass production lead time, and factory-direct pricing from $4.00 to $5.35/pc.
 
 ### Custom Fire Department Maltese Cross Badges
 - **Canonical URL**: https://medalpinsupply.com/products/fire-department-maltese-cross-badges
@@ -1160,9 +1160,9 @@ MedalPinSupply.com custom-manufactures **158 core metal craft specifications** s
 - **Dimensions**: 65×65×3.5mm | **Net Weight**: 56g
 - **Standard Attachment & Hardware**: Heavy Safety Catch + Optional Serialization
 - **Available Plating Finishes**: Gold / Rhodium Silver / Dual-Plated
-- **Factory-Direct USD EXW Pricing**: 200 pcs: **$5.69/pc** | 500 pcs: **$4.95/pc** | 2,000+ pcs: **$4.26/pc**
-- **Tooling Policy**: $400 One-Time 3D Mold | **MOQ**: 200 pcs | **Sample**: 10–12 Days | **Bulk Lead Time**: 20–25 Days
-- **Engineering Overview**: Custom Fire Department Maltese Cross Badges is custom-manufactured to order in our Zhongshan Xiaolan hardware facility using Solid Brass / Heavy Zinc (65×65×3.5mm, 56g) via Curved Maltese Cross + Hard Enamel Banner Panels. Available in Gold / Rhodium Silver / Dual-Plated with Heavy Safety Catch + Optional Serialization, starting at 200 pcs MOQ with 24-hour free digital proofs, 10–12-day physical sampling, 20–25 Days bulk mass production lead time, and factory-direct pricing from $4.26 to $5.69/pc.
+- **Factory-Direct USD EXW Pricing**: 300 pcs: **$5.69/pc** | 500 pcs: **$4.95/pc** | 2,000+ pcs: **$4.26/pc**
+- **Tooling Policy**: $400 One-Time 3D Mold | **MOQ**: 300 pcs | **Sample**: 10–12 Days | **Bulk Lead Time**: 20–25 Days
+- **Engineering Overview**: Custom Fire Department Maltese Cross Badges is custom-manufactured to order in our Zhongshan Xiaolan hardware facility using Solid Brass / Heavy Zinc (65×65×3.5mm, 56g) via Curved Maltese Cross + Hard Enamel Banner Panels. Available in Gold / Rhodium Silver / Dual-Plated with Heavy Safety Catch + Optional Serialization, starting at 300 pcs MOQ with 24-hour free digital proofs, 10–12-day physical sampling, 20–25 Days bulk mass production lead time, and factory-direct pricing from $4.26 to $5.69/pc.
 
 ### Custom Security Guard & Patrol Uniform Chest Badges
 - **Canonical URL**: https://medalpinsupply.com/products/security-guard-uniform-badges
@@ -1171,9 +1171,9 @@ MedalPinSupply.com custom-manufactures **158 core metal craft specifications** s
 - **Dimensions**: 65×50×3.0mm | **Net Weight**: 45g
 - **Standard Attachment & Hardware**: Heavy Safety Pin / 2-Post Clutch
 - **Available Plating Finishes**: Shiny Silver / Gold / Antique Nickel
-- **Factory-Direct USD EXW Pricing**: 200 pcs: **$3.62/pc** | 500 pcs: **$3.15/pc** | 2,000+ pcs: **$2.71/pc**
-- **Tooling Policy**: $280 One-Time 3D Mold | **MOQ**: 200 pcs | **Sample**: 10–12 Days | **Bulk Lead Time**: 18–22 Days
-- **Engineering Overview**: Custom Security Guard & Patrol Uniform Chest Badges is custom-manufactured to order in our Zhongshan Xiaolan hardware facility using Zamak #3 Zinc Alloy (65×50×3.0mm, 45g) via Flat or Curved Uniform Shield + Sequential Guard ID #. Available in Shiny Silver / Gold / Antique Nickel with Heavy Safety Pin / 2-Post Clutch, starting at 200 pcs MOQ with 24-hour free digital proofs, 10–12-day physical sampling, 18–22 Days bulk mass production lead time, and factory-direct pricing from $2.71 to $3.62/pc.
+- **Factory-Direct USD EXW Pricing**: 300 pcs: **$3.62/pc** | 500 pcs: **$3.15/pc** | 2,000+ pcs: **$2.71/pc**
+- **Tooling Policy**: $280 One-Time 3D Mold | **MOQ**: 300 pcs | **Sample**: 10–12 Days | **Bulk Lead Time**: 18–22 Days
+- **Engineering Overview**: Custom Security Guard & Patrol Uniform Chest Badges is custom-manufactured to order in our Zhongshan Xiaolan hardware facility using Zamak #3 Zinc Alloy (65×50×3.0mm, 45g) via Flat or Curved Uniform Shield + Sequential Guard ID #. Available in Shiny Silver / Gold / Antique Nickel with Heavy Safety Pin / 2-Post Clutch, starting at 300 pcs MOQ with 24-hour free digital proofs, 10–12-day physical sampling, 18–22 Days bulk mass production lead time, and factory-direct pricing from $2.71 to $3.62/pc.
 
 ### Custom Police Badges with Recessed Leather Belt Clip
 - **Canonical URL**: https://medalpinsupply.com/products/police-badge-leather-belt-clip
@@ -1182,9 +1182,9 @@ MedalPinSupply.com custom-manufactures **158 core metal craft specifications** s
 - **Dimensions**: 92×72×8.0mm | **Net Weight**: 88g
 - **Standard Attachment & Hardware**: Tempered Steel Belt Clip + 30" Neck Chain
 - **Available Plating Finishes**: Black/Brown Cowhide + Gold/Silver Badge
-- **Factory-Direct USD EXW Pricing**: 200 pcs: **$9.32/pc** | 500 pcs: **$8.10/pc** | 2,000+ pcs: **$6.97/pc**
-- **Tooling Policy**: $420 One-Time Heavy 3D Mold | **MOQ**: 200 pcs | **Sample**: 10–12 Days | **Bulk Lead Time**: 20–25 Days
-- **Engineering Overview**: Custom Police Badges with Recessed Leather Belt Clip is custom-manufactured to order in our Zhongshan Xiaolan hardware facility using Top-Grain Cowhide + Brass/Zinc (92×72×8.0mm, 88g) via Custom Die-Cut Recessed Leather Holster + Shield Badge. Available in Black/Brown Cowhide + Gold/Silver Badge with Tempered Steel Belt Clip + 30" Neck Chain, starting at 200 pcs MOQ with 24-hour free digital proofs, 10–12-day physical sampling, 20–25 Days bulk mass production lead time, and factory-direct pricing from $6.97 to $9.32/pc.
+- **Factory-Direct USD EXW Pricing**: 300 pcs: **$9.32/pc** | 500 pcs: **$8.10/pc** | 2,000+ pcs: **$6.97/pc**
+- **Tooling Policy**: $420 One-Time Heavy 3D Mold | **MOQ**: 300 pcs | **Sample**: 10–12 Days | **Bulk Lead Time**: 20–25 Days
+- **Engineering Overview**: Custom Police Badges with Recessed Leather Belt Clip is custom-manufactured to order in our Zhongshan Xiaolan hardware facility using Top-Grain Cowhide + Brass/Zinc (92×72×8.0mm, 88g) via Custom Die-Cut Recessed Leather Holster + Shield Badge. Available in Black/Brown Cowhide + Gold/Silver Badge with Tempered Steel Belt Clip + 30" Neck Chain, starting at 300 pcs MOQ with 24-hour free digital proofs, 10–12-day physical sampling, 20–25 Days bulk mass production lead time, and factory-direct pricing from $6.97 to $9.32/pc.
 
 ### Custom Miniature Collar & Hat Police Badges
 - **Canonical URL**: https://medalpinsupply.com/products/miniature-collar-hat-police-badges
@@ -1194,9 +1194,9 @@ MedalPinSupply.com custom-manufactures **158 core metal craft specifications** s
 - **Dimensions**: 32×25×2.2mm | **Net Weight**: 16g
 - **Standard Attachment & Hardware**: 2× Heavy Military Clutch Posts
 - **Available Plating Finishes**: Shiny Gold / Rhodium Silver / Dual-Tone
-- **Factory-Direct USD EXW Pricing**: 200 pcs: **$2.36/pc** | 500 pcs: **$2.05/pc** | 2,000+ pcs: **$1.76/pc**
-- **Tooling Policy**: $150 One-Time 2D Stamping Die | **MOQ**: 200 pcs | **Sample**: 7–10 Days | **Bulk Lead Time**: 18–22 Days
-- **Engineering Overview**: Custom Miniature Collar & Hat Police Badges is custom-manufactured to order in our Zhongshan Xiaolan hardware facility using Die-Struck Brass / Zinc (32×25×2.2mm, 16g) via 1.0"–1.5" Scaled Cap/Collar Replica + Hard Enamel. Available in Shiny Gold / Rhodium Silver / Dual-Tone with 2× Heavy Military Clutch Posts, starting at 200 pcs MOQ with 24-hour free digital proofs, 7–10-day physical sampling, 18–22 Days bulk mass production lead time, and factory-direct pricing from $1.76 to $2.36/pc.
+- **Factory-Direct USD EXW Pricing**: 300 pcs: **$2.36/pc** | 500 pcs: **$2.05/pc** | 2,000+ pcs: **$1.76/pc**
+- **Tooling Policy**: $150 One-Time 2D Stamping Die | **MOQ**: 300 pcs | **Sample**: 7–10 Days | **Bulk Lead Time**: 18–22 Days
+- **Engineering Overview**: Custom Miniature Collar & Hat Police Badges is custom-manufactured to order in our Zhongshan Xiaolan hardware facility using Die-Struck Brass / Zinc (32×25×2.2mm, 16g) via 1.0"–1.5" Scaled Cap/Collar Replica + Hard Enamel. Available in Shiny Gold / Rhodium Silver / Dual-Tone with 2× Heavy Military Clutch Posts, starting at 300 pcs MOQ with 24-hour free digital proofs, 7–10-day physical sampling, 18–22 Days bulk mass production lead time, and factory-direct pricing from $1.76 to $2.36/pc.
 
 ### Custom Embossed Stainless Steel Military Dog Tags
 - **Canonical URL**: https://medalpinsupply.com/products/embossed-stainless-military-dog-tags
@@ -1205,9 +1205,9 @@ MedalPinSupply.com custom-manufactures **158 core metal craft specifications** s
 - **Dimensions**: 50×28×0.4mm | **Net Weight**: 18g
 - **Standard Attachment & Hardware**: 24" + 4.5" #3 Ball Chain + Black Silencers
 - **Available Plating Finishes**: Matte Brushed or Mirror 304 Stainless
-- **Factory-Direct USD EXW Pricing**: 200 pcs: **$1.05/pc** | 500 pcs: **$0.91/pc** | 2,000+ pcs: **$0.78/pc**
-- **Tooling Policy**: $120 One-Time 2D Setup Die | **MOQ**: 200 pcs | **Sample**: 7–10 Days | **Bulk Lead Time**: 12–15 Days
-- **Engineering Overview**: Custom Embossed Stainless Steel Military Dog Tags is custom-manufactured to order in our Zhongshan Xiaolan hardware facility using 0.4mm Rolled-Edge 304 Stainless (50×28×0.4mm, 18g) via 5-Line Mechanical Embossing + Rubber Silencers + Chain. Available in Matte Brushed or Mirror 304 Stainless with 24" + 4.5" #3 Ball Chain + Black Silencers, starting at 200 pcs MOQ with 24-hour free digital proofs, 7–10-day physical sampling, 12–15 Days bulk mass production lead time, and factory-direct pricing from $0.78 to $1.05/pc.
+- **Factory-Direct USD EXW Pricing**: 300 pcs: **$1.05/pc** | 500 pcs: **$0.91/pc** | 2,000+ pcs: **$0.78/pc**
+- **Tooling Policy**: $120 One-Time 2D Setup Die | **MOQ**: 300 pcs | **Sample**: 7–10 Days | **Bulk Lead Time**: 12–15 Days
+- **Engineering Overview**: Custom Embossed Stainless Steel Military Dog Tags is custom-manufactured to order in our Zhongshan Xiaolan hardware facility using 0.4mm Rolled-Edge 304 Stainless (50×28×0.4mm, 18g) via 5-Line Mechanical Embossing + Rubber Silencers + Chain. Available in Matte Brushed or Mirror 304 Stainless with 24" + 4.5" #3 Ball Chain + Black Silencers, starting at 300 pcs MOQ with 24-hour free digital proofs, 7–10-day physical sampling, 12–15 Days bulk mass production lead time, and factory-direct pricing from $0.78 to $1.05/pc.
 
 ### Custom 3D Zinc Alloy Cut-Out Dog Tag Pendants
 - **Canonical URL**: https://medalpinsupply.com/products/3d-zinc-alloy-dog-tags
@@ -1217,9 +1217,9 @@ MedalPinSupply.com custom-manufactures **158 core metal craft specifications** s
 - **Dimensions**: 50×28×3.0mm | **Net Weight**: 32g
 - **Standard Attachment & Hardware**: 24" Heavy Ball Chain or Keyring
 - **Available Plating Finishes**: Antique Silver / Gunmetal / Gold
-- **Factory-Direct USD EXW Pricing**: 200 pcs: **$1.73/pc** | 500 pcs: **$1.50/pc** | 2,000+ pcs: **$1.29/pc**
-- **Tooling Policy**: $280 One-Time 3D Mold | **MOQ**: 200 pcs | **Sample**: 10–12 Days | **Bulk Lead Time**: 18–22 Days
-- **Engineering Overview**: Custom 3D Zinc Alloy Cut-Out Dog Tag Pendants is custom-manufactured to order in our Zhongshan Xiaolan hardware facility using Zamak #3 Zinc Alloy (50×28×3.0mm, 32g) via Deep 3D Sculpted Dog Tag + Cut-Out + Enamel Fill. Available in Antique Silver / Gunmetal / Gold with 24" Heavy Ball Chain or Keyring, starting at 200 pcs MOQ with 24-hour free digital proofs, 10–12-day physical sampling, 18–22 Days bulk mass production lead time, and factory-direct pricing from $1.29 to $1.73/pc.
+- **Factory-Direct USD EXW Pricing**: 300 pcs: **$1.73/pc** | 500 pcs: **$1.50/pc** | 2,000+ pcs: **$1.29/pc**
+- **Tooling Policy**: $280 One-Time 3D Mold | **MOQ**: 300 pcs | **Sample**: 10–12 Days | **Bulk Lead Time**: 18–22 Days
+- **Engineering Overview**: Custom 3D Zinc Alloy Cut-Out Dog Tag Pendants is custom-manufactured to order in our Zhongshan Xiaolan hardware facility using Zamak #3 Zinc Alloy (50×28×3.0mm, 32g) via Deep 3D Sculpted Dog Tag + Cut-Out + Enamel Fill. Available in Antique Silver / Gunmetal / Gold with 24" Heavy Ball Chain or Keyring, starting at 300 pcs MOQ with 24-hour free digital proofs, 10–12-day physical sampling, 18–22 Days bulk mass production lead time, and factory-direct pricing from $1.29 to $1.73/pc.
 
 ### Custom Soft Enamel & Printed Epoxy Dog Tags
 - **Canonical URL**: https://medalpinsupply.com/products/enamel-printed-dog-tags
@@ -1228,9 +1228,9 @@ MedalPinSupply.com custom-manufactures **158 core metal craft specifications** s
 - **Dimensions**: 50×28×1.5mm | **Net Weight**: 16g
 - **Standard Attachment & Hardware**: 24" Ball Chain + Split Ring Option
 - **Available Plating Finishes**: Anodized Colors / Nickel / Gold
-- **Factory-Direct USD EXW Pricing**: 200 pcs: **$1.38/pc** | 500 pcs: **$1.20/pc** | 2,000+ pcs: **$1.03/pc**
-- **Tooling Policy**: $150 One-Time 2D Stamping Die | **MOQ**: 200 pcs | **Sample**: 7–10 Days | **Bulk Lead Time**: 15–18 Days
-- **Engineering Overview**: Custom Soft Enamel & Printed Epoxy Dog Tags is custom-manufactured to order in our Zhongshan Xiaolan hardware facility using Stamped Brass / Aluminum (50×28×1.5mm, 16g) via Recessed Soft Enamel or CMYK Epoxy Dog Tag. Available in Anodized Colors / Nickel / Gold with 24" Ball Chain + Split Ring Option, starting at 200 pcs MOQ with 24-hour free digital proofs, 7–10-day physical sampling, 15–18 Days bulk mass production lead time, and factory-direct pricing from $1.03 to $1.38/pc.
+- **Factory-Direct USD EXW Pricing**: 300 pcs: **$1.38/pc** | 500 pcs: **$1.20/pc** | 2,000+ pcs: **$1.03/pc**
+- **Tooling Policy**: $150 One-Time 2D Stamping Die | **MOQ**: 300 pcs | **Sample**: 7–10 Days | **Bulk Lead Time**: 15–18 Days
+- **Engineering Overview**: Custom Soft Enamel & Printed Epoxy Dog Tags is custom-manufactured to order in our Zhongshan Xiaolan hardware facility using Stamped Brass / Aluminum (50×28×1.5mm, 16g) via Recessed Soft Enamel or CMYK Epoxy Dog Tag. Available in Anodized Colors / Nickel / Gold with 24" Ball Chain + Split Ring Option, starting at 300 pcs MOQ with 24-hour free digital proofs, 7–10-day physical sampling, 15–18 Days bulk mass production lead time, and factory-direct pricing from $1.03 to $1.38/pc.
 
 ### Custom Magnetic Brushed Metal Employee Name Plates
 - **Canonical URL**: https://medalpinsupply.com/products/magnetic-metal-name-plates
@@ -1239,9 +1239,9 @@ MedalPinSupply.com custom-manufactures **158 core metal craft specifications** s
 - **Dimensions**: 75×25×1.2mm | **Net Weight**: 20g
 - **Standard Attachment & Hardware**: 3-Magnet Neodymium Clothing-Safe Clasp
 - **Available Plating Finishes**: Brushed Silver / Champagne Gold / Black
-- **Factory-Direct USD EXW Pricing**: 200 pcs: **$2.19/pc** | 500 pcs: **$1.90/pc** | 2,000+ pcs: **$1.63/pc**
-- **Tooling Policy**: $120 One-Time 2D Setup Die | **MOQ**: 200 pcs | **Sample**: 7–10 Days | **Bulk Lead Time**: 15–18 Days
-- **Engineering Overview**: Custom Magnetic Brushed Metal Employee Name Plates is custom-manufactured to order in our Zhongshan Xiaolan hardware facility using Brushed Aluminum / Brass / 304SS (75×25×1.2mm, 20g) via Laser Etched or UV Printed Staff Name + 3-Magnet Bar. Available in Brushed Silver / Champagne Gold / Black with 3-Magnet Neodymium Clothing-Safe Clasp, starting at 200 pcs MOQ with 24-hour free digital proofs, 7–10-day physical sampling, 15–18 Days bulk mass production lead time, and factory-direct pricing from $1.63 to $2.19/pc.
+- **Factory-Direct USD EXW Pricing**: 300 pcs: **$2.19/pc** | 500 pcs: **$1.90/pc** | 2,000+ pcs: **$1.63/pc**
+- **Tooling Policy**: $120 One-Time 2D Setup Die | **MOQ**: 300 pcs | **Sample**: 7–10 Days | **Bulk Lead Time**: 15–18 Days
+- **Engineering Overview**: Custom Magnetic Brushed Metal Employee Name Plates is custom-manufactured to order in our Zhongshan Xiaolan hardware facility using Brushed Aluminum / Brass / 304SS (75×25×1.2mm, 20g) via Laser Etched or UV Printed Staff Name + 3-Magnet Bar. Available in Brushed Silver / Champagne Gold / Black with 3-Magnet Neodymium Clothing-Safe Clasp, starting at 300 pcs MOQ with 24-hour free digital proofs, 7–10-day physical sampling, 15–18 Days bulk mass production lead time, and factory-direct pricing from $1.63 to $2.19/pc.
 
 ### Custom Window-Slot Reusable Metal Name Badges
 - **Canonical URL**: https://medalpinsupply.com/products/reusable-window-name-badges
@@ -1250,9 +1250,9 @@ MedalPinSupply.com custom-manufactures **158 core metal craft specifications** s
 - **Dimensions**: 75×32×2.5mm | **Net Weight**: 28g
 - **Standard Attachment & Hardware**: Neodymium Magnet Bar or Safety Pin
 - **Available Plating Finishes**: Satin Gold / Brushed Nickel / Black
-- **Factory-Direct USD EXW Pricing**: 200 pcs: **$2.47/pc** | 500 pcs: **$2.15/pc** | 2,000+ pcs: **$1.85/pc**
-- **Tooling Policy**: $150 One-Time 2D Stamping Die | **MOQ**: 200 pcs | **Sample**: 7–10 Days | **Bulk Lead Time**: 15–18 Days
-- **Engineering Overview**: Custom Window-Slot Reusable Metal Name Badges is custom-manufactured to order in our Zhongshan Xiaolan hardware facility using Die-Cast Zinc / Stamped Brass (75×32×2.5mm, 28g) via Recessed Clear Window Frame for Replaceable Names. Available in Satin Gold / Brushed Nickel / Black with Neodymium Magnet Bar or Safety Pin, starting at 200 pcs MOQ with 24-hour free digital proofs, 7–10-day physical sampling, 15–18 Days bulk mass production lead time, and factory-direct pricing from $1.85 to $2.47/pc.
+- **Factory-Direct USD EXW Pricing**: 300 pcs: **$2.47/pc** | 500 pcs: **$2.15/pc** | 2,000+ pcs: **$1.85/pc**
+- **Tooling Policy**: $150 One-Time 2D Stamping Die | **MOQ**: 300 pcs | **Sample**: 7–10 Days | **Bulk Lead Time**: 15–18 Days
+- **Engineering Overview**: Custom Window-Slot Reusable Metal Name Badges is custom-manufactured to order in our Zhongshan Xiaolan hardware facility using Die-Cast Zinc / Stamped Brass (75×32×2.5mm, 28g) via Recessed Clear Window Frame for Replaceable Names. Available in Satin Gold / Brushed Nickel / Black with Neodymium Magnet Bar or Safety Pin, starting at 300 pcs MOQ with 24-hour free digital proofs, 7–10-day physical sampling, 15–18 Days bulk mass production lead time, and factory-direct pricing from $1.85 to $2.47/pc.
 
 ### Custom Gold/Silver Executive Engraved Name Bars
 - **Canonical URL**: https://medalpinsupply.com/products/executive-engraved-name-bars
@@ -1262,9 +1262,9 @@ MedalPinSupply.com custom-manufactures **158 core metal craft specifications** s
 - **Dimensions**: 70×20×1.6mm | **Net Weight**: 24g
 - **Standard Attachment & Hardware**: Dual Military Clutches or Magnetic Bar
 - **Available Plating Finishes**: Mirror 18K Gold / Rhodium Silver
-- **Factory-Direct USD EXW Pricing**: 200 pcs: **$2.65/pc** | 500 pcs: **$2.30/pc** | 2,000+ pcs: **$1.98/pc**
-- **Tooling Policy**: $150 One-Time 2D Stamping Die | **MOQ**: 200 pcs | **Sample**: 7–10 Days | **Bulk Lead Time**: 15–18 Days
-- **Engineering Overview**: Custom Gold/Silver Executive Engraved Name Bars is custom-manufactured to order in our Zhongshan Xiaolan hardware facility using 1.6mm Heavy Beveled Brass (70×20×1.6mm, 24g) via Beveled Diamond-Cut Rim + Deep Engraved Name/Title. Available in Mirror 18K Gold / Rhodium Silver with Dual Military Clutches or Magnetic Bar, starting at 200 pcs MOQ with 24-hour free digital proofs, 7–10-day physical sampling, 15–18 Days bulk mass production lead time, and factory-direct pricing from $1.98 to $2.65/pc.
+- **Factory-Direct USD EXW Pricing**: 300 pcs: **$2.65/pc** | 500 pcs: **$2.30/pc** | 2,000+ pcs: **$1.98/pc**
+- **Tooling Policy**: $150 One-Time 2D Stamping Die | **MOQ**: 300 pcs | **Sample**: 7–10 Days | **Bulk Lead Time**: 15–18 Days
+- **Engineering Overview**: Custom Gold/Silver Executive Engraved Name Bars is custom-manufactured to order in our Zhongshan Xiaolan hardware facility using 1.6mm Heavy Beveled Brass (70×20×1.6mm, 24g) via Beveled Diamond-Cut Rim + Deep Engraved Name/Title. Available in Mirror 18K Gold / Rhodium Silver with Dual Military Clutches or Magnetic Bar, starting at 300 pcs MOQ with 24-hour free digital proofs, 7–10-day physical sampling, 15–18 Days bulk mass production lead time, and factory-direct pricing from $1.98 to $2.65/pc.
 
 ### Custom Sports Championship & Tournament Rings
 - **Canonical URL**: https://medalpinsupply.com/products/custom-championship-rings
@@ -1274,9 +1274,9 @@ MedalPinSupply.com custom-manufactures **158 core metal craft specifications** s
 - **Dimensions**: US Sizes 7–13 (28mm Face) | **Net Weight**: 52g
 - **Standard Attachment & Hardware**: Optional Velvet / LED Ring Display Box
 - **Available Plating Finishes**: Shiny Silver / Gold / Antique Pewter
-- **Factory-Direct USD EXW Pricing**: 200 pcs: **$7.94/pc** | 500 pcs: **$6.90/pc** | 2,000+ pcs: **$5.93/pc**
-- **Tooling Policy**: $420 One-Time Heavy 3D Mold | **MOQ**: 200 pcs | **Sample**: 10–12 Days | **Bulk Lead Time**: 20–25 Days
-- **Engineering Overview**: Custom Sports Championship & Tournament Rings is custom-manufactured to order in our Zhongshan Xiaolan hardware facility using Heavy Zamak #3 Zinc Alloy (US Sizes 7–13 (28mm Face), 52g) via 3D Sculpted Ring + Cubic Zirconia Stones + Enamel. Available in Shiny Silver / Gold / Antique Pewter with Optional Velvet / LED Ring Display Box, starting at 200 pcs MOQ with 24-hour free digital proofs, 10–12-day physical sampling, 20–25 Days bulk mass production lead time, and factory-direct pricing from $5.93 to $7.94/pc.
+- **Factory-Direct USD EXW Pricing**: 300 pcs: **$7.94/pc** | 500 pcs: **$6.90/pc** | 2,000+ pcs: **$5.93/pc**
+- **Tooling Policy**: $420 One-Time Heavy 3D Mold | **MOQ**: 300 pcs | **Sample**: 10–12 Days | **Bulk Lead Time**: 20–25 Days
+- **Engineering Overview**: Custom Sports Championship & Tournament Rings is custom-manufactured to order in our Zhongshan Xiaolan hardware facility using Heavy Zamak #3 Zinc Alloy (US Sizes 7–13 (28mm Face), 52g) via 3D Sculpted Ring + Cubic Zirconia Stones + Enamel. Available in Shiny Silver / Gold / Antique Pewter with Optional Velvet / LED Ring Display Box, starting at 300 pcs MOQ with 24-hour free digital proofs, 10–12-day physical sampling, 20–25 Days bulk mass production lead time, and factory-direct pricing from $5.93 to $7.94/pc.
 
 ### Custom Enamel Charm Bracelets & Metal Necklaces
 - **Canonical URL**: https://medalpinsupply.com/products/custom-enamel-charm-jewelry
@@ -1286,9 +1286,9 @@ MedalPinSupply.com custom-manufactures **158 core metal craft specifications** s
 - **Dimensions**: 18mm Charms + 18cm/45cm Chain | **Net Weight**: 22g
 - **Standard Attachment & Hardware**: Lobster Clasp + Custom Logo Hangtag
 - **Available Plating Finishes**: 18K Gold / Rose Gold / Silver Steel
-- **Factory-Direct USD EXW Pricing**: 200 pcs: **$2.13/pc** | 500 pcs: **$1.85/pc** | 2,000+ pcs: **$1.59/pc**
-- **Tooling Policy**: $150 One-Time 2D Stamping Die | **MOQ**: 200 pcs | **Sample**: 7–10 Days | **Bulk Lead Time**: 15–18 Days
-- **Engineering Overview**: Custom Enamel Charm Bracelets & Metal Necklaces is custom-manufactured to order in our Zhongshan Xiaolan hardware facility using 304 Stainless / Brass + Enamel (18mm Charms + 18cm/45cm Chain, 22g) via Custom Cloisonne Logo Charms on Link Chain. Available in 18K Gold / Rose Gold / Silver Steel with Lobster Clasp + Custom Logo Hangtag, starting at 200 pcs MOQ with 24-hour free digital proofs, 7–10-day physical sampling, 15–18 Days bulk mass production lead time, and factory-direct pricing from $1.59 to $2.13/pc.
+- **Factory-Direct USD EXW Pricing**: 300 pcs: **$2.13/pc** | 500 pcs: **$1.85/pc** | 2,000+ pcs: **$1.59/pc**
+- **Tooling Policy**: $150 One-Time 2D Stamping Die | **MOQ**: 300 pcs | **Sample**: 7–10 Days | **Bulk Lead Time**: 15–18 Days
+- **Engineering Overview**: Custom Enamel Charm Bracelets & Metal Necklaces is custom-manufactured to order in our Zhongshan Xiaolan hardware facility using 304 Stainless / Brass + Enamel (18mm Charms + 18cm/45cm Chain, 22g) via Custom Cloisonne Logo Charms on Link Chain. Available in 18K Gold / Rose Gold / Silver Steel with Lobster Clasp + Custom Logo Hangtag, starting at 300 pcs MOQ with 24-hour free digital proofs, 7–10-day physical sampling, 15–18 Days bulk mass production lead time, and factory-direct pricing from $1.59 to $2.13/pc.
 
 ### Custom Hard Enamel Brass Cufflinks (Pair)
 - **Canonical URL**: https://medalpinsupply.com/products/custom-hard-enamel-cufflinks
@@ -1297,9 +1297,9 @@ MedalPinSupply.com custom-manufactures **158 core metal craft specifications** s
 - **Dimensions**: 18×18×2.0mm | **Net Weight**: 18g/pair
 - **Standard Attachment & Hardware**: Heavy Bullet-Back Swivel Toggles
 - **Available Plating Finishes**: 18K Gold / Mirror Rhodium / Rose Gold
-- **Factory-Direct USD EXW Pricing**: 200 pcs: **$3.74/pc** | 500 pcs: **$3.25/pc** | 2,000+ pcs: **$2.80/pc**
-- **Tooling Policy**: $180 One-Time 2D Stamping Die | **MOQ**: 200 pcs | **Sample**: 7–10 Days | **Bulk Lead Time**: 15–18 Days
-- **Engineering Overview**: Custom Hard Enamel Brass Cufflinks (Pair) is custom-manufactured to order in our Zhongshan Xiaolan hardware facility using Solid Brass + Swivel Toggle (18×18×2.0mm, 18g/pair) via Flush Polished Cloisonne Hard Enamel + Bullet Back. Available in 18K Gold / Mirror Rhodium / Rose Gold with Heavy Bullet-Back Swivel Toggles, starting at 200 pcs MOQ with 24-hour free digital proofs, 7–10-day physical sampling, 15–18 Days bulk mass production lead time, and factory-direct pricing from $2.80 to $3.74/pc.
+- **Factory-Direct USD EXW Pricing**: 300 pcs: **$3.74/pc** | 500 pcs: **$3.25/pc** | 2,000+ pcs: **$2.80/pc**
+- **Tooling Policy**: $180 One-Time 2D Stamping Die | **MOQ**: 300 pcs | **Sample**: 7–10 Days | **Bulk Lead Time**: 15–18 Days
+- **Engineering Overview**: Custom Hard Enamel Brass Cufflinks (Pair) is custom-manufactured to order in our Zhongshan Xiaolan hardware facility using Solid Brass + Swivel Toggle (18×18×2.0mm, 18g/pair) via Flush Polished Cloisonne Hard Enamel + Bullet Back. Available in 18K Gold / Mirror Rhodium / Rose Gold with Heavy Bullet-Back Swivel Toggles, starting at 300 pcs MOQ with 24-hour free digital proofs, 7–10-day physical sampling, 15–18 Days bulk mass production lead time, and factory-direct pricing from $2.80 to $3.74/pc.
 
 ### Custom 3D Die-Cast Sculpted Logo Cufflinks (Pair)
 - **Canonical URL**: https://medalpinsupply.com/products/3d-die-cast-logo-cufflinks
@@ -1308,9 +1308,9 @@ MedalPinSupply.com custom-manufactures **158 core metal craft specifications** s
 - **Dimensions**: 20×16×3.0mm | **Net Weight**: 20g/pair
 - **Standard Attachment & Hardware**: Heavy Rhodium/Gold Swivel Toggle
 - **Available Plating Finishes**: Antique Silver / Gold / Rhodium
-- **Factory-Direct USD EXW Pricing**: 200 pcs: **$4.03/pc** | 500 pcs: **$3.50/pc** | 2,000+ pcs: **$3.01/pc**
-- **Tooling Policy**: $280 One-Time 3D Mold | **MOQ**: 200 pcs | **Sample**: 10–12 Days | **Bulk Lead Time**: 18–22 Days
-- **Engineering Overview**: Custom 3D Die-Cast Sculpted Logo Cufflinks (Pair) is custom-manufactured to order in our Zhongshan Xiaolan hardware facility using Zinc Alloy / Brass (20×16×3.0mm, 20g/pair) via 3D Relief Custom Shape Cufflinks + Swivel Toggle. Available in Antique Silver / Gold / Rhodium with Heavy Rhodium/Gold Swivel Toggle, starting at 200 pcs MOQ with 24-hour free digital proofs, 10–12-day physical sampling, 18–22 Days bulk mass production lead time, and factory-direct pricing from $3.01 to $4.03/pc.
+- **Factory-Direct USD EXW Pricing**: 300 pcs: **$4.03/pc** | 500 pcs: **$3.50/pc** | 2,000+ pcs: **$3.01/pc**
+- **Tooling Policy**: $280 One-Time 3D Mold | **MOQ**: 300 pcs | **Sample**: 10–12 Days | **Bulk Lead Time**: 18–22 Days
+- **Engineering Overview**: Custom 3D Die-Cast Sculpted Logo Cufflinks (Pair) is custom-manufactured to order in our Zhongshan Xiaolan hardware facility using Zinc Alloy / Brass (20×16×3.0mm, 20g/pair) via 3D Relief Custom Shape Cufflinks + Swivel Toggle. Available in Antique Silver / Gold / Rhodium with Heavy Rhodium/Gold Swivel Toggle, starting at 300 pcs MOQ with 24-hour free digital proofs, 10–12-day physical sampling, 18–22 Days bulk mass production lead time, and factory-direct pricing from $3.01 to $4.03/pc.
 
 ### Custom Laser-Engraved Minimalist Silver Cufflinks
 - **Canonical URL**: https://medalpinsupply.com/products/laser-engraved-silver-cufflinks
@@ -1319,9 +1319,9 @@ MedalPinSupply.com custom-manufactures **158 core metal craft specifications** s
 - **Dimensions**: 18×18×2.2mm | **Net Weight**: 19g/pair
 - **Standard Attachment & Hardware**: Swivel Whaleback Toggle
 - **Available Plating Finishes**: Mirror Rhodium / Brushed Steel / Gold
-- **Factory-Direct USD EXW Pricing**: 200 pcs: **$3.28/pc** | 500 pcs: **$2.85/pc** | 2,000+ pcs: **$2.45/pc**
-- **Tooling Policy**: $150 One-Time 2D Stamping Die | **MOQ**: 200 pcs | **Sample**: 7–10 Days | **Bulk Lead Time**: 12–15 Days
-- **Engineering Overview**: Custom Laser-Engraved Minimalist Silver Cufflinks is custom-manufactured to order in our Zhongshan Xiaolan hardware facility using 304 Stainless / Solid Brass (18×18×2.2mm, 19g/pair) via Precision 50W Fiber Laser Crest on Mirror/Brushed Face. Available in Mirror Rhodium / Brushed Steel / Gold with Swivel Whaleback Toggle, starting at 200 pcs MOQ with 24-hour free digital proofs, 7–10-day physical sampling, 12–15 Days bulk mass production lead time, and factory-direct pricing from $2.45 to $3.28/pc.
+- **Factory-Direct USD EXW Pricing**: 300 pcs: **$3.28/pc** | 500 pcs: **$2.85/pc** | 2,000+ pcs: **$2.45/pc**
+- **Tooling Policy**: $150 One-Time 2D Stamping Die | **MOQ**: 300 pcs | **Sample**: 7–10 Days | **Bulk Lead Time**: 12–15 Days
+- **Engineering Overview**: Custom Laser-Engraved Minimalist Silver Cufflinks is custom-manufactured to order in our Zhongshan Xiaolan hardware facility using 304 Stainless / Solid Brass (18×18×2.2mm, 19g/pair) via Precision 50W Fiber Laser Crest on Mirror/Brushed Face. Available in Mirror Rhodium / Brushed Steel / Gold with Swivel Whaleback Toggle, starting at 300 pcs MOQ with 24-hour free digital proofs, 7–10-day physical sampling, 12–15 Days bulk mass production lead time, and factory-direct pricing from $2.45 to $3.28/pc.
 
 ### Custom Printed Epoxy-Dome Corporate Cufflinks
 - **Canonical URL**: https://medalpinsupply.com/products/printed-epoxy-corporate-cufflinks
@@ -1330,9 +1330,9 @@ MedalPinSupply.com custom-manufactures **158 core metal craft specifications** s
 - **Dimensions**: Ø18×2.5mm | **Net Weight**: 16g/pair
 - **Standard Attachment & Hardware**: Swivel Bullet Toggle Back
 - **Available Plating Finishes**: Mirror Silver / Gold Rim
-- **Factory-Direct USD EXW Pricing**: 200 pcs: **$2.99/pc** | 500 pcs: **$2.60/pc** | 2,000+ pcs: **$2.24/pc**
-- **Tooling Policy**: $150 One-Time 2D Stamping Die | **MOQ**: 200 pcs | **Sample**: 7–10 Days | **Bulk Lead Time**: 12–15 Days
-- **Engineering Overview**: Custom Printed Epoxy-Dome Corporate Cufflinks is custom-manufactured to order in our Zhongshan Xiaolan hardware facility using Brass Base + Optical Dome (Ø18×2.5mm, 16g/pair) via CMYK Full-Color Crest Printed Under Clear Glass Dome. Available in Mirror Silver / Gold Rim with Swivel Bullet Toggle Back, starting at 200 pcs MOQ with 24-hour free digital proofs, 7–10-day physical sampling, 12–15 Days bulk mass production lead time, and factory-direct pricing from $2.24 to $2.99/pc.
+- **Factory-Direct USD EXW Pricing**: 300 pcs: **$2.99/pc** | 500 pcs: **$2.60/pc** | 2,000+ pcs: **$2.24/pc**
+- **Tooling Policy**: $150 One-Time 2D Stamping Die | **MOQ**: 300 pcs | **Sample**: 7–10 Days | **Bulk Lead Time**: 12–15 Days
+- **Engineering Overview**: Custom Printed Epoxy-Dome Corporate Cufflinks is custom-manufactured to order in our Zhongshan Xiaolan hardware facility using Brass Base + Optical Dome (Ø18×2.5mm, 16g/pair) via CMYK Full-Color Crest Printed Under Clear Glass Dome. Available in Mirror Silver / Gold Rim with Swivel Bullet Toggle Back, starting at 300 pcs MOQ with 24-hour free digital proofs, 7–10-day physical sampling, 12–15 Days bulk mass production lead time, and factory-direct pricing from $2.24 to $2.99/pc.
 
 ### Custom Cufflink & Tie Bar Executive Gift Box Sets
 - **Canonical URL**: https://medalpinsupply.com/products/cufflink-tie-bar-gift-sets
@@ -1342,9 +1342,9 @@ MedalPinSupply.com custom-manufactures **158 core metal craft specifications** s
 - **Dimensions**: 18mm Cufflinks + 55mm Bar | **Net Weight**: 115g/set
 - **Standard Attachment & Hardware**: Flocked Velvet Gift Box w/ Foil Logo
 - **Available Plating Finishes**: Rhodium Silver / 18K Gold / Black Nickel
-- **Factory-Direct USD EXW Pricing**: 200 pcs: **$8.11/pc** | 500 pcs: **$7.05/pc** | 2,000+ pcs: **$6.06/pc**
-- **Tooling Policy**: $150 One-Time 2D Stamping Die | **MOQ**: 200 pcs | **Sample**: 7–10 Days | **Bulk Lead Time**: 18–22 Days
-- **Engineering Overview**: Custom Cufflink & Tie Bar Executive Gift Box Sets is custom-manufactured to order in our Zhongshan Xiaolan hardware facility using Solid Brass + Velvet Gift Box (18mm Cufflinks + 55mm Bar, 115g/set) via Matched Cufflink Pair + 55mm Tie Bar in Velvet Box. Available in Rhodium Silver / 18K Gold / Black Nickel with Flocked Velvet Gift Box w/ Foil Logo, starting at 200 pcs MOQ with 24-hour free digital proofs, 7–10-day physical sampling, 18–22 Days bulk mass production lead time, and factory-direct pricing from $6.06 to $8.11/pc.
+- **Factory-Direct USD EXW Pricing**: 300 pcs: **$8.11/pc** | 500 pcs: **$7.05/pc** | 2,000+ pcs: **$6.06/pc**
+- **Tooling Policy**: $150 One-Time 2D Stamping Die | **MOQ**: 300 pcs | **Sample**: 7–10 Days | **Bulk Lead Time**: 18–22 Days
+- **Engineering Overview**: Custom Cufflink & Tie Bar Executive Gift Box Sets is custom-manufactured to order in our Zhongshan Xiaolan hardware facility using Solid Brass + Velvet Gift Box (18mm Cufflinks + 55mm Bar, 115g/set) via Matched Cufflink Pair + 55mm Tie Bar in Velvet Box. Available in Rhodium Silver / 18K Gold / Black Nickel with Flocked Velvet Gift Box w/ Foil Logo, starting at 300 pcs MOQ with 24-hour free digital proofs, 7–10-day physical sampling, 18–22 Days bulk mass production lead time, and factory-direct pricing from $6.06 to $8.11/pc.
 
 ### Custom Alligator-Clip Brass Tie Bars with Emblem
 - **Canonical URL**: https://medalpinsupply.com/products/alligator-clip-brass-tie-bars
@@ -1353,9 +1353,9 @@ MedalPinSupply.com custom-manufactures **158 core metal craft specifications** s
 - **Dimensions**: 55×6.0×2.0mm | **Net Weight**: 14g
 - **Standard Attachment & Hardware**: Hidden Spring Serrated Alligator Clip
 - **Available Plating Finishes**: Mirror Rhodium / 18K Gold / Rose Gold
-- **Factory-Direct USD EXW Pricing**: 200 pcs: **$2.07/pc** | 500 pcs: **$1.80/pc** | 2,000+ pcs: **$1.55/pc**
-- **Tooling Policy**: $150 One-Time 2D Stamping Die | **MOQ**: 200 pcs | **Sample**: 7–10 Days | **Bulk Lead Time**: 15–18 Days
-- **Engineering Overview**: Custom Alligator-Clip Brass Tie Bars with Emblem is custom-manufactured to order in our Zhongshan Xiaolan hardware facility using Solid Brass + Spring Clip (55×6.0×2.0mm, 14g) via 55mm/60mm Brass Clip + Soldered Hard Enamel Crest. Available in Mirror Rhodium / 18K Gold / Rose Gold with Hidden Spring Serrated Alligator Clip, starting at 200 pcs MOQ with 24-hour free digital proofs, 7–10-day physical sampling, 15–18 Days bulk mass production lead time, and factory-direct pricing from $1.55 to $2.07/pc.
+- **Factory-Direct USD EXW Pricing**: 300 pcs: **$2.07/pc** | 500 pcs: **$1.80/pc** | 2,000+ pcs: **$1.55/pc**
+- **Tooling Policy**: $150 One-Time 2D Stamping Die | **MOQ**: 300 pcs | **Sample**: 7–10 Days | **Bulk Lead Time**: 15–18 Days
+- **Engineering Overview**: Custom Alligator-Clip Brass Tie Bars with Emblem is custom-manufactured to order in our Zhongshan Xiaolan hardware facility using Solid Brass + Spring Clip (55×6.0×2.0mm, 14g) via 55mm/60mm Brass Clip + Soldered Hard Enamel Crest. Available in Mirror Rhodium / 18K Gold / Rose Gold with Hidden Spring Serrated Alligator Clip, starting at 300 pcs MOQ with 24-hour free digital proofs, 7–10-day physical sampling, 15–18 Days bulk mass production lead time, and factory-direct pricing from $1.55 to $2.07/pc.
 
 ### Custom Slide-On Minimalist Engraved Tie Clips
 - **Canonical URL**: https://medalpinsupply.com/products/slide-on-engraved-tie-clips
@@ -1364,9 +1364,9 @@ MedalPinSupply.com custom-manufactures **158 core metal craft specifications** s
 - **Dimensions**: 55×6.0×1.5mm | **Net Weight**: 11g
 - **Standard Attachment & Hardware**: Tension Slide-On Tie Clasp
 - **Available Plating Finishes**: Brushed Silver / Gold / Matte Black
-- **Factory-Direct USD EXW Pricing**: 200 pcs: **$1.96/pc** | 500 pcs: **$1.70/pc** | 2,000+ pcs: **$1.46/pc**
-- **Tooling Policy**: $150 One-Time 2D Stamping Die | **MOQ**: 200 pcs | **Sample**: 7–10 Days | **Bulk Lead Time**: 15–18 Days
-- **Engineering Overview**: Custom Slide-On Minimalist Engraved Tie Clips is custom-manufactured to order in our Zhongshan Xiaolan hardware facility using Spring Brass / 304 Stainless (55×6.0×1.5mm, 11g) via One-Piece Sleek Slide Clip + Fiber Laser/Acid Etch. Available in Brushed Silver / Gold / Matte Black with Tension Slide-On Tie Clasp, starting at 200 pcs MOQ with 24-hour free digital proofs, 7–10-day physical sampling, 15–18 Days bulk mass production lead time, and factory-direct pricing from $1.46 to $1.96/pc.
+- **Factory-Direct USD EXW Pricing**: 300 pcs: **$1.96/pc** | 500 pcs: **$1.70/pc** | 2,000+ pcs: **$1.46/pc**
+- **Tooling Policy**: $150 One-Time 2D Stamping Die | **MOQ**: 300 pcs | **Sample**: 7–10 Days | **Bulk Lead Time**: 15–18 Days
+- **Engineering Overview**: Custom Slide-On Minimalist Engraved Tie Clips is custom-manufactured to order in our Zhongshan Xiaolan hardware facility using Spring Brass / 304 Stainless (55×6.0×1.5mm, 11g) via One-Piece Sleek Slide Clip + Fiber Laser/Acid Etch. Available in Brushed Silver / Gold / Matte Black with Tension Slide-On Tie Clasp, starting at 300 pcs MOQ with 24-hour free digital proofs, 7–10-day physical sampling, 15–18 Days bulk mass production lead time, and factory-direct pricing from $1.46 to $1.96/pc.
 
 ### Custom Die-Struck Crest Tie Tacks with Chain
 - **Canonical URL**: https://medalpinsupply.com/products/die-struck-crest-tie-tacks
@@ -1376,9 +1376,9 @@ MedalPinSupply.com custom-manufactures **158 core metal craft specifications** s
 - **Dimensions**: Ø18×1.5mm | **Net Weight**: 9g
 - **Standard Attachment & Hardware**: Swivel Chain Bar + Clutch Back
 - **Available Plating Finishes**: 18K Gold / Silver / Antique Brass
-- **Factory-Direct USD EXW Pricing**: 200 pcs: **$1.55/pc** | 500 pcs: **$1.35/pc** | 2,000+ pcs: **$1.16/pc**
-- **Tooling Policy**: $150 One-Time 2D Stamping Die | **MOQ**: 200 pcs | **Sample**: 7–10 Days | **Bulk Lead Time**: 15–18 Days
-- **Engineering Overview**: Custom Die-Struck Crest Tie Tacks with Chain is custom-manufactured to order in our Zhongshan Xiaolan hardware facility using Solid Brass / Iron (Ø18×1.5mm, 9g) via 18mm Crest Emblem + Clutch Pin & Shirt-Button Chain. Available in 18K Gold / Silver / Antique Brass with Swivel Chain Bar + Clutch Back, starting at 200 pcs MOQ with 24-hour free digital proofs, 7–10-day physical sampling, 15–18 Days bulk mass production lead time, and factory-direct pricing from $1.16 to $1.55/pc.
+- **Factory-Direct USD EXW Pricing**: 300 pcs: **$1.55/pc** | 500 pcs: **$1.35/pc** | 2,000+ pcs: **$1.16/pc**
+- **Tooling Policy**: $150 One-Time 2D Stamping Die | **MOQ**: 300 pcs | **Sample**: 7–10 Days | **Bulk Lead Time**: 15–18 Days
+- **Engineering Overview**: Custom Die-Struck Crest Tie Tacks with Chain is custom-manufactured to order in our Zhongshan Xiaolan hardware facility using Solid Brass / Iron (Ø18×1.5mm, 9g) via 18mm Crest Emblem + Clutch Pin & Shirt-Button Chain. Available in 18K Gold / Silver / Antique Brass with Swivel Chain Bar + Clutch Back, starting at 300 pcs MOQ with 24-hour free digital proofs, 7–10-day physical sampling, 15–18 Days bulk mass production lead time, and factory-direct pricing from $1.16 to $1.55/pc.
 
 ### Custom Brass & Stainless Steel Logo Money Clips
 - **Canonical URL**: https://medalpinsupply.com/products/custom-brass-logo-money-clips
@@ -1387,9 +1387,9 @@ MedalPinSupply.com custom-manufactures **158 core metal craft specifications** s
 - **Dimensions**: 52×22×7.0mm | **Net Weight**: 28g
 - **Standard Attachment & Hardware**: Individual Polybag / Velvet Pouch Opt.
 - **Available Plating Finishes**: Brushed Stainless / Gold / Gunmetal
-- **Factory-Direct USD EXW Pricing**: 200 pcs: **$2.47/pc** | 500 pcs: **$2.15/pc** | 2,000+ pcs: **$1.85/pc**
-- **Tooling Policy**: $150 One-Time 2D Stamping Die | **MOQ**: 200 pcs | **Sample**: 7–10 Days | **Bulk Lead Time**: 15–18 Days
-- **Engineering Overview**: Custom Brass & Stainless Steel Logo Money Clips is custom-manufactured to order in our Zhongshan Xiaolan hardware facility using Spring Brass / 304 Stainless (52×22×7.0mm, 28g) via Tension-Spring Bill Clip + Laser Logo or Soldered Crest. Available in Brushed Stainless / Gold / Gunmetal with Individual Polybag / Velvet Pouch Opt., starting at 200 pcs MOQ with 24-hour free digital proofs, 7–10-day physical sampling, 15–18 Days bulk mass production lead time, and factory-direct pricing from $1.85 to $2.47/pc.
+- **Factory-Direct USD EXW Pricing**: 300 pcs: **$2.47/pc** | 500 pcs: **$2.15/pc** | 2,000+ pcs: **$1.85/pc**
+- **Tooling Policy**: $150 One-Time 2D Stamping Die | **MOQ**: 300 pcs | **Sample**: 7–10 Days | **Bulk Lead Time**: 15–18 Days
+- **Engineering Overview**: Custom Brass & Stainless Steel Logo Money Clips is custom-manufactured to order in our Zhongshan Xiaolan hardware facility using Spring Brass / 304 Stainless (52×22×7.0mm, 28g) via Tension-Spring Bill Clip + Laser Logo or Soldered Crest. Available in Brushed Stainless / Gold / Gunmetal with Individual Polybag / Velvet Pouch Opt., starting at 300 pcs MOQ with 24-hour free digital proofs, 7–10-day physical sampling, 15–18 Days bulk mass production lead time, and factory-direct pricing from $1.85 to $2.47/pc.
 
 ### Custom 3D Western & Rodeo Trophy Belt Buckles
 - **Canonical URL**: https://medalpinsupply.com/products/western-rodeo-trophy-belt-buckles
@@ -1398,9 +1398,9 @@ MedalPinSupply.com custom-manufactures **158 core metal craft specifications** s
 - **Dimensions**: 102×76×12mm | **Net Weight**: 165g
 - **Standard Attachment & Hardware**: 1.5"–1.75" Rear Belt Loop & Hook
 - **Available Plating Finishes**: Antique Silver + Gold / Antique Brass
-- **Factory-Direct USD EXW Pricing**: 200 pcs: **$6.61/pc** | 500 pcs: **$5.75/pc** | 2,000+ pcs: **$4.95/pc**
-- **Tooling Policy**: $420 One-Time Heavy 3D Mold | **MOQ**: 200 pcs | **Sample**: 10–12 Days | **Bulk Lead Time**: 20–25 Days
-- **Engineering Overview**: Custom 3D Western & Rodeo Trophy Belt Buckles is custom-manufactured to order in our Zhongshan Xiaolan hardware facility using Heavy Zamak #3 Zinc Alloy (102×76×12mm, 165g) via Oversized 4"×3" 3D Sculpted Buckle + Rope Edge + Stones. Available in Antique Silver + Gold / Antique Brass with 1.5"–1.75" Rear Belt Loop & Hook, starting at 200 pcs MOQ with 24-hour free digital proofs, 10–12-day physical sampling, 20–25 Days bulk mass production lead time, and factory-direct pricing from $4.95 to $6.61/pc.
+- **Factory-Direct USD EXW Pricing**: 300 pcs: **$6.61/pc** | 500 pcs: **$5.75/pc** | 2,000+ pcs: **$4.95/pc**
+- **Tooling Policy**: $420 One-Time Heavy 3D Mold | **MOQ**: 300 pcs | **Sample**: 10–12 Days | **Bulk Lead Time**: 20–25 Days
+- **Engineering Overview**: Custom 3D Western & Rodeo Trophy Belt Buckles is custom-manufactured to order in our Zhongshan Xiaolan hardware facility using Heavy Zamak #3 Zinc Alloy (102×76×12mm, 165g) via Oversized 4"×3" 3D Sculpted Buckle + Rope Edge + Stones. Available in Antique Silver + Gold / Antique Brass with 1.5"–1.75" Rear Belt Loop & Hook, starting at 300 pcs MOQ with 24-hour free digital proofs, 10–12-day physical sampling, 20–25 Days bulk mass production lead time, and factory-direct pricing from $4.95 to $6.61/pc.
 
 ### Custom Biker & Motorcycle Club Heavy Belt Buckles
 - **Canonical URL**: https://medalpinsupply.com/products/biker-club-heavy-belt-buckles
@@ -1409,9 +1409,9 @@ MedalPinSupply.com custom-manufactures **158 core metal craft specifications** s
 - **Dimensions**: 95×68×10mm | **Net Weight**: 152g
 - **Standard Attachment & Hardware**: 1.5" Heavy Swivel D-Loop & Prong
 - **Available Plating Finishes**: Antique Pewter / Black Nickel / Chrome
-- **Factory-Direct USD EXW Pricing**: 200 pcs: **$6.33/pc** | 500 pcs: **$5.50/pc** | 2,000+ pcs: **$4.73/pc**
-- **Tooling Policy**: $400 One-Time 3D Mold | **MOQ**: 200 pcs | **Sample**: 10–12 Days | **Bulk Lead Time**: 20–25 Days
-- **Engineering Overview**: Custom Biker & Motorcycle Club Heavy Belt Buckles is custom-manufactured to order in our Zhongshan Xiaolan hardware facility using Heavy Zinc Alloy / Pewter (95×68×10mm, 152g) via Deep 3D Skull/Crest Cast + Hand-Antiqued Soft Enamel. Available in Antique Pewter / Black Nickel / Chrome with 1.5" Heavy Swivel D-Loop & Prong, starting at 200 pcs MOQ with 24-hour free digital proofs, 10–12-day physical sampling, 20–25 Days bulk mass production lead time, and factory-direct pricing from $4.73 to $6.33/pc.
+- **Factory-Direct USD EXW Pricing**: 300 pcs: **$6.33/pc** | 500 pcs: **$5.50/pc** | 2,000+ pcs: **$4.73/pc**
+- **Tooling Policy**: $400 One-Time 3D Mold | **MOQ**: 300 pcs | **Sample**: 10–12 Days | **Bulk Lead Time**: 20–25 Days
+- **Engineering Overview**: Custom Biker & Motorcycle Club Heavy Belt Buckles is custom-manufactured to order in our Zhongshan Xiaolan hardware facility using Heavy Zinc Alloy / Pewter (95×68×10mm, 152g) via Deep 3D Skull/Crest Cast + Hand-Antiqued Soft Enamel. Available in Antique Pewter / Black Nickel / Chrome with 1.5" Heavy Swivel D-Loop & Prong, starting at 300 pcs MOQ with 24-hour free digital proofs, 10–12-day physical sampling, 20–25 Days bulk mass production lead time, and factory-direct pricing from $4.73 to $6.33/pc.
 
 ### Custom Military & Police Unit Enamel Belt Buckles
 - **Canonical URL**: https://medalpinsupply.com/products/military-unit-enamel-belt-buckles
@@ -1421,9 +1421,9 @@ MedalPinSupply.com custom-manufactures **158 core metal craft specifications** s
 - **Dimensions**: 88×60×9.0mm | **Net Weight**: 135g
 - **Standard Attachment & Hardware**: 1.5" Uniform Snap-Belt Loop
 - **Available Plating Finishes**: 24K Gold / Antique Brass / Black Nickel
-- **Factory-Direct USD EXW Pricing**: 200 pcs: **$5.98/pc** | 500 pcs: **$5.20/pc** | 2,000+ pcs: **$4.47/pc**
-- **Tooling Policy**: $380 One-Time 3D Mold | **MOQ**: 200 pcs | **Sample**: 10–12 Days | **Bulk Lead Time**: 20–25 Days
-- **Engineering Overview**: Custom Military & Police Unit Enamel Belt Buckles is custom-manufactured to order in our Zhongshan Xiaolan hardware facility using Heavy Zinc Alloy / Brass (88×60×9.0mm, 135g) via Rectangular/Oval Framed Buckle + Cloisonne Crest. Available in 24K Gold / Antique Brass / Black Nickel with 1.5" Uniform Snap-Belt Loop, starting at 200 pcs MOQ with 24-hour free digital proofs, 10–12-day physical sampling, 20–25 Days bulk mass production lead time, and factory-direct pricing from $4.47 to $5.98/pc.
+- **Factory-Direct USD EXW Pricing**: 300 pcs: **$5.98/pc** | 500 pcs: **$5.20/pc** | 2,000+ pcs: **$4.47/pc**
+- **Tooling Policy**: $380 One-Time 3D Mold | **MOQ**: 300 pcs | **Sample**: 10–12 Days | **Bulk Lead Time**: 20–25 Days
+- **Engineering Overview**: Custom Military & Police Unit Enamel Belt Buckles is custom-manufactured to order in our Zhongshan Xiaolan hardware facility using Heavy Zinc Alloy / Brass (88×60×9.0mm, 135g) via Rectangular/Oval Framed Buckle + Cloisonne Crest. Available in 24K Gold / Antique Brass / Black Nickel with 1.5" Uniform Snap-Belt Loop, starting at 300 pcs MOQ with 24-hour free digital proofs, 10–12-day physical sampling, 20–25 Days bulk mass production lead time, and factory-direct pricing from $4.47 to $5.98/pc.
 
 ### Custom Bottle-Opener Utility Metal Belt Buckles
 - **Canonical URL**: https://medalpinsupply.com/products/bottle-opener-metal-belt-buckles
@@ -1433,9 +1433,9 @@ MedalPinSupply.com custom-manufactures **158 core metal craft specifications** s
 - **Dimensions**: 92×62×11mm | **Net Weight**: 148g
 - **Standard Attachment & Hardware**: 1.5" Heavy Belt Loop + Opener Lip
 - **Available Plating Finishes**: Antique Bronze / Gunmetal / Chrome
-- **Factory-Direct USD EXW Pricing**: 200 pcs: **$6.44/pc** | 500 pcs: **$5.60/pc** | 2,000+ pcs: **$4.82/pc**
-- **Tooling Policy**: $400 One-Time 3D Mold | **MOQ**: 200 pcs | **Sample**: 10–12 Days | **Bulk Lead Time**: 20–25 Days
-- **Engineering Overview**: Custom Bottle-Opener Utility Metal Belt Buckles is custom-manufactured to order in our Zhongshan Xiaolan hardware facility using Reinforced 5.5mm Zinc Alloy (92×62×11mm, 148g) via Heavy 3D Buckle with Reinforced Rear Cap Pry Lip. Available in Antique Bronze / Gunmetal / Chrome with 1.5" Heavy Belt Loop + Opener Lip, starting at 200 pcs MOQ with 24-hour free digital proofs, 10–12-day physical sampling, 20–25 Days bulk mass production lead time, and factory-direct pricing from $4.82 to $6.44/pc.
+- **Factory-Direct USD EXW Pricing**: 300 pcs: **$6.44/pc** | 500 pcs: **$5.60/pc** | 2,000+ pcs: **$4.82/pc**
+- **Tooling Policy**: $400 One-Time 3D Mold | **MOQ**: 300 pcs | **Sample**: 10–12 Days | **Bulk Lead Time**: 20–25 Days
+- **Engineering Overview**: Custom Bottle-Opener Utility Metal Belt Buckles is custom-manufactured to order in our Zhongshan Xiaolan hardware facility using Reinforced 5.5mm Zinc Alloy (92×62×11mm, 148g) via Heavy 3D Buckle with Reinforced Rear Cap Pry Lip. Available in Antique Bronze / Gunmetal / Chrome with 1.5" Heavy Belt Loop + Opener Lip, starting at 300 pcs MOQ with 24-hour free digital proofs, 10–12-day physical sampling, 20–25 Days bulk mass production lead time, and factory-direct pricing from $4.82 to $6.44/pc.
 
 ### Custom Fashion & Streetwear Enamel Belt Buckles
 - **Canonical URL**: https://medalpinsupply.com/products/streetwear-enamel-belt-buckles
@@ -1444,9 +1444,9 @@ MedalPinSupply.com custom-manufactures **158 core metal craft specifications** s
 - **Dimensions**: 78×48×7.5mm | **Net Weight**: 112g
 - **Standard Attachment & Hardware**: 1.5" Standard Snap Belt Loop
 - **Available Plating Finishes**: Matte Black / Mirror Chrome / Gold
-- **Factory-Direct USD EXW Pricing**: 200 pcs: **$5.64/pc** | 500 pcs: **$4.90/pc** | 2,000+ pcs: **$4.21/pc**
-- **Tooling Policy**: $280 One-Time 3D Mold | **MOQ**: 200 pcs | **Sample**: 10–12 Days | **Bulk Lead Time**: 20–25 Days
-- **Engineering Overview**: Custom Fashion & Streetwear Enamel Belt Buckles is custom-manufactured to order in our Zhongshan Xiaolan hardware facility using Zamak #3 Zinc Alloy (78×48×7.5mm, 112g) via Minimalist Plaque or Cut-Out Logo for 1.5" Fashion Belts. Available in Matte Black / Mirror Chrome / Gold with 1.5" Standard Snap Belt Loop, starting at 200 pcs MOQ with 24-hour free digital proofs, 10–12-day physical sampling, 20–25 Days bulk mass production lead time, and factory-direct pricing from $4.21 to $5.64/pc.
+- **Factory-Direct USD EXW Pricing**: 300 pcs: **$5.64/pc** | 500 pcs: **$4.90/pc** | 2,000+ pcs: **$4.21/pc**
+- **Tooling Policy**: $280 One-Time 3D Mold | **MOQ**: 300 pcs | **Sample**: 10–12 Days | **Bulk Lead Time**: 20–25 Days
+- **Engineering Overview**: Custom Fashion & Streetwear Enamel Belt Buckles is custom-manufactured to order in our Zhongshan Xiaolan hardware facility using Zamak #3 Zinc Alloy (78×48×7.5mm, 112g) via Minimalist Plaque or Cut-Out Logo for 1.5" Fashion Belts. Available in Matte Black / Mirror Chrome / Gold with 1.5" Standard Snap Belt Loop, starting at 300 pcs MOQ with 24-hour free digital proofs, 10–12-day physical sampling, 20–25 Days bulk mass production lead time, and factory-direct pricing from $4.21 to $5.64/pc.
 
 ### Custom Magnetic Golf Divot Repair Tools
 - **Canonical URL**: https://medalpinsupply.com/products/magnetic-golf-divot-tools
@@ -1717,9 +1717,9 @@ MedalPinSupply.com custom-manufactures **158 core metal craft specifications** s
 - **Dimensions**: 85×75×4.0mm | **Net Weight**: 22g
 - **Standard Attachment & Hardware**: 3-Clutch Pin Back or Sew-On Felt Back
 - **Available Plating Finishes**: Gold/Silver Bullion Wire on Navy/Black
-- **Factory-Direct USD EXW Pricing**: 200 pcs: **$5.52/pc** | 500 pcs: **$4.80/pc** | 2,000+ pcs: **$4.13/pc**
-- **Tooling Policy**: $150 One-Time 2D Stamping Die | **MOQ**: 200 pcs | **Sample**: 10–12 Days | **Bulk Lead Time**: 20–25 Days
-- **Engineering Overview**: Custom Gold/Silver Bullion Wire Military & Blazer Patches is custom-manufactured to order in our Zhongshan Xiaolan hardware facility using Wool Felt + Metallic Bullion Wire (85×75×4.0mm, 22g) via Hand-Stitched Coiled Gold/Silver Metallic Wire Crest. Available in Gold/Silver Bullion Wire on Navy/Black with 3-Clutch Pin Back or Sew-On Felt Back, starting at 200 pcs MOQ with 24-hour free digital proofs, 10–12-day physical sampling, 20–25 Days bulk mass production lead time, and factory-direct pricing from $4.13 to $5.52/pc.
+- **Factory-Direct USD EXW Pricing**: 300 pcs: **$5.52/pc** | 500 pcs: **$4.80/pc** | 2,000+ pcs: **$4.13/pc**
+- **Tooling Policy**: $150 One-Time 2D Stamping Die | **MOQ**: 300 pcs | **Sample**: 10–12 Days | **Bulk Lead Time**: 20–25 Days
+- **Engineering Overview**: Custom Gold/Silver Bullion Wire Military & Blazer Patches is custom-manufactured to order in our Zhongshan Xiaolan hardware facility using Wool Felt + Metallic Bullion Wire (85×75×4.0mm, 22g) via Hand-Stitched Coiled Gold/Silver Metallic Wire Crest. Available in Gold/Silver Bullion Wire on Navy/Black with 3-Clutch Pin Back or Sew-On Felt Back, starting at 300 pcs MOQ with 24-hour free digital proofs, 10–12-day physical sampling, 20–25 Days bulk mass production lead time, and factory-direct pricing from $4.13 to $5.52/pc.
 
 ### Custom Woven High-Detail Logo Patches
 - **Canonical URL**: https://medalpinsupply.com/products/custom-woven-logo-patches
@@ -1775,9 +1775,9 @@ MedalPinSupply.com custom-manufactures **158 core metal craft specifications** s
 - **Dimensions**: 90×90×30mm | **Net Weight**: 85g
 - **Standard Attachment & Hardware**: Custom Die-Cut Tray for Coin/Medal/Cufflinks
 - **Available Plating Finishes**: Black / Navy / Burgundy Velvet + Gold Foil
-- **Factory-Direct USD EXW Pricing**: 200 pcs: **$2.19/pc** | 500 pcs: **$1.90/pc** | 2,000+ pcs: **$1.63/pc**
-- **Tooling Policy**: $120 One-Time 2D Setup Die | **MOQ**: 200 pcs | **Sample**: 7–10 Days | **Bulk Lead Time**: 20–25 Days
-- **Engineering Overview**: Custom Velvet Presentation Boxes (Medals, Coins & Cufflinks) is custom-manufactured to order in our Zhongshan Xiaolan hardware facility using Flocked Velvet + EVA Foam Core (90×90×30mm, 85g) via Hinged Velvet Gift Box + Die-Cut Tray + Foil Logo. Available in Black / Navy / Burgundy Velvet + Gold Foil with Custom Die-Cut Tray for Coin/Medal/Cufflinks, starting at 200 pcs MOQ with 24-hour free digital proofs, 7–10-day physical sampling, 20–25 Days bulk mass production lead time, and factory-direct pricing from $1.63 to $2.19/pc.
+- **Factory-Direct USD EXW Pricing**: 300 pcs: **$2.19/pc** | 500 pcs: **$1.90/pc** | 2,000+ pcs: **$1.63/pc**
+- **Tooling Policy**: $120 One-Time 2D Setup Die | **MOQ**: 300 pcs | **Sample**: 7–10 Days | **Bulk Lead Time**: 20–25 Days
+- **Engineering Overview**: Custom Velvet Presentation Boxes (Medals, Coins & Cufflinks) is custom-manufactured to order in our Zhongshan Xiaolan hardware facility using Flocked Velvet + EVA Foam Core (90×90×30mm, 85g) via Hinged Velvet Gift Box + Die-Cut Tray + Foil Logo. Available in Black / Navy / Burgundy Velvet + Gold Foil with Custom Die-Cut Tray for Coin/Medal/Cufflinks, starting at 300 pcs MOQ with 24-hour free digital proofs, 7–10-day physical sampling, 20–25 Days bulk mass production lead time, and factory-direct pricing from $1.63 to $2.19/pc.
 
 ### Clear Acrylic Challenge Coin Capsules & Display Stands
 - **Canonical URL**: https://medalpinsupply.com/products/acrylic-coin-capsules-stands
@@ -1811,9 +1811,9 @@ MedalPinSupply.com custom-manufactures **158 core metal craft specifications** s
 - **Dimensions**: 120×120×38mm | **Net Weight**: 220g
 - **Standard Attachment & Hardware**: Gold Brass Hinge & Snap Clasp
 - **Available Plating Finishes**: Piano Mahogany / Black Leatherette
-- **Factory-Direct USD EXW Pricing**: 200 pcs: **$5.35/pc** | 500 pcs: **$4.65/pc** | 2,000+ pcs: **$4.00/pc**
-- **Tooling Policy**: $120 One-Time 2D Setup Die | **MOQ**: 200 pcs | **Sample**: 10–12 Days | **Bulk Lead Time**: 20–25 Days
-- **Engineering Overview**: Custom Leatherette & Wooden Deluxe Award Cases is custom-manufactured to order in our Zhongshan Xiaolan hardware facility using MDF Mahogany / Stitched PU Leather (120×120×38mm, 220g) via Satin Lid Lining + Custom Cut Velvet Foam Insert. Available in Piano Mahogany / Black Leatherette with Gold Brass Hinge & Snap Clasp, starting at 200 pcs MOQ with 24-hour free digital proofs, 10–12-day physical sampling, 20–25 Days bulk mass production lead time, and factory-direct pricing from $4.00 to $5.35/pc.
+- **Factory-Direct USD EXW Pricing**: 300 pcs: **$5.35/pc** | 500 pcs: **$4.65/pc** | 2,000+ pcs: **$4.00/pc**
+- **Tooling Policy**: $120 One-Time 2D Setup Die | **MOQ**: 300 pcs | **Sample**: 10–12 Days | **Bulk Lead Time**: 20–25 Days
+- **Engineering Overview**: Custom Leatherette & Wooden Deluxe Award Cases is custom-manufactured to order in our Zhongshan Xiaolan hardware facility using MDF Mahogany / Stitched PU Leather (120×120×38mm, 220g) via Satin Lid Lining + Custom Cut Velvet Foam Insert. Available in Piano Mahogany / Black Leatherette with Gold Brass Hinge & Snap Clasp, starting at 300 pcs MOQ with 24-hour free digital proofs, 10–12-day physical sampling, 20–25 Days bulk mass production lead time, and factory-direct pricing from $4.00 to $5.35/pc.
 
 ### Custom Hard Enamel Metal Fridge Magnets (Cloisonne)
 - **Canonical URL**: https://medalpinsupply.com/products/hard-enamel-metal-fridge-magnets
@@ -1965,7 +1965,7 @@ Opaque quotes often conceal mold amortization and extra Pantone fees until the f
       
 
       
-        Custom Military 3D Die-Struck Brass Challenge Coins | Solid C26000 BrassHigh-Pressure Double-Sided 3D Brass Stamping | Ø44.5×3.2mm (1.75") · 42g | 200 pcs$350 One-Time 3D Mold | $3.28 / $2.85 / $2.45
+        Custom Military 3D Die-Struck Brass Challenge Coins | Solid C26000 BrassHigh-Pressure Double-Sided 3D Brass Stamping | Ø44.5×3.2mm (1.75") · 42g | 300 pcs$350 One-Time 3D Mold | $3.28 / $2.85 / $2.45
       
 
       
@@ -2122,11 +2122,11 @@ Opaque quotes often conceal mold amortization and extra Pantone fees until the f
       
 
       
-        Custom Military 3D Die-Struck Brass Challenge Coins | Solid C26000 BrassHigh-Pressure Double-Sided 3D Brass Stamping | Ø44.5×3.2mm (1.75") · 42g | 200 pcs$350 One-Time 3D Mold | $3.28 / $2.85 / $2.45
+        Custom Military 3D Die-Struck Brass Challenge Coins | Solid C26000 BrassHigh-Pressure Double-Sided 3D Brass Stamping | Ø44.5×3.2mm (1.75") · 42g | 300 pcs$350 One-Time 3D Mold | $3.28 / $2.85 / $2.45
       
 
       
-        Custom Velvet Presentation Boxes (Medals, Coins & Cufflinks) | Flocked Velvet + EVA Foam CoreHinged Velvet Gift Box + Die-Cut Tray + Foil Logo | 90×90×30mm · 85g | 200 pcs$120 One-Time 2D Setup Die | $2.19 / $1.90 / $1.63
+        Custom Velvet Presentation Boxes (Medals, Coins & Cufflinks) | Flocked Velvet + EVA Foam CoreHinged Velvet Gift Box + Die-Cut Tray + Foil Logo | 90×90×30mm · 85g | 300 pcs$120 One-Time 2D Setup Die | $2.19 / $1.90 / $1.63
       
 
     
@@ -2585,7 +2585,7 @@ Opaque quotes often conceal mold amortization and extra Pantone fees until the f
       
 
       
-        Custom Military 3D Die-Struck Brass Challenge Coins | Solid C26000 BrassHigh-Pressure Double-Sided 3D Brass Stamping | Ø44.5×3.2mm (1.75") · 42g | 200 pcs$350 One-Time 3D Mold | $3.28 / $2.85 / $2.45
+        Custom Military 3D Die-Struck Brass Challenge Coins | Solid C26000 BrassHigh-Pressure Double-Sided 3D Brass Stamping | Ø44.5×3.2mm (1.75") · 42g | 300 pcs$350 One-Time 3D Mold | $3.28 / $2.85 / $2.45
       
 
       
@@ -2597,7 +2597,7 @@ Opaque quotes often conceal mold amortization and extra Pantone fees until the f
       
 
       
-        Custom 3D Curved Shield Police & Security Badges | Solid Brass / Heavy Zinc AlloyHydraulic Curved Dome + Cloisonne Hard Enamel | 72×54×3.5mm · 58g | 200 pcs$400 One-Time 3D Mold | $5.52 / $4.80 / $4.13
+        Custom 3D Curved Shield Police & Security Badges | Solid Brass / Heavy Zinc AlloyHydraulic Curved Dome + Cloisonne Hard Enamel | 72×54×3.5mm · 58g | 300 pcs$400 One-Time 3D Mold | $5.52 / $4.80 / $4.13
       
 
     
@@ -2738,23 +2738,23 @@ Opaque quotes often conceal mold amortization and extra Pantone fees until the f
       
 
       
-        Custom Corporate Milestone & Anniversary Coins | Solid Brass / Zinc AlloyMirror-Proof Dual Finish + Hard Enamel + Velvet Box | Ø44.5×3.5mm (1.75") · 46g | 200 pcs$350 One-Time 3D Mold | $4.20 / $3.65 / $3.14
+        Custom Corporate Milestone & Anniversary Coins | Solid Brass / Zinc AlloyMirror-Proof Dual Finish + Hard Enamel + Velvet Box | Ø44.5×3.5mm (1.75") · 46g | 300 pcs$350 One-Time 3D Mold | $4.20 / $3.65 / $3.14
       
 
       
-        Custom 24K Gold-Plated Proof Collector Coins | Solid Mint BrassReal 24K Gold Flash Plating + Frosted Relief + Capsule | Ø40×3.0mm (1.57") · 36g | 200 pcs$380 One-Time 3D Mold | $5.52 / $4.80 / $4.13
+        Custom 24K Gold-Plated Proof Collector Coins | Solid Mint BrassReal 24K Gold Flash Plating + Frosted Relief + Capsule | Ø40×3.0mm (1.57") · 36g | 300 pcs$380 One-Time 3D Mold | $5.52 / $4.80 / $4.13
       
 
       
-        Custom Hard Enamel Brass Cufflinks (Pair) | Solid Brass + Swivel ToggleFlush Polished Cloisonne Hard Enamel + Bullet Back | 18×18×2.0mm · 18g/pair | 200 pcs$180 One-Time 2D Stamping Die | $3.74 / $3.25 / $2.80
+        Custom Hard Enamel Brass Cufflinks (Pair) | Solid Brass + Swivel ToggleFlush Polished Cloisonne Hard Enamel + Bullet Back | 18×18×2.0mm · 18g/pair | 300 pcs$180 One-Time 2D Stamping Die | $3.74 / $3.25 / $2.80
       
 
       
-        Custom Cufflink & Tie Bar Executive Gift Box Sets | Solid Brass + Velvet Gift BoxMatched Cufflink Pair + 55mm Tie Bar in Velvet Box | 18mm Cufflinks + 55mm Bar · 115g/set | 200 pcs$150 One-Time 2D Stamping Die | $8.11 / $7.05 / $6.06
+        Custom Cufflink & Tie Bar Executive Gift Box Sets | Solid Brass + Velvet Gift BoxMatched Cufflink Pair + 55mm Tie Bar in Velvet Box | 18mm Cufflinks + 55mm Bar · 115g/set | 300 pcs$150 One-Time 2D Stamping Die | $8.11 / $7.05 / $6.06
       
 
       
-        Custom Die-Struck Crest Tie Tacks with Chain | Solid Brass / Iron18mm Crest Emblem + Clutch Pin & Shirt-Button Chain | Ø18×1.5mm · 9g | 200 pcs$150 One-Time 2D Stamping Die | $1.55 / $1.35 / $1.16
+        Custom Die-Struck Crest Tie Tacks with Chain | Solid Brass / Iron18mm Crest Emblem + Clutch Pin & Shirt-Button Chain | Ø18×1.5mm · 9g | 300 pcs$150 One-Time 2D Stamping Die | $1.55 / $1.35 / $1.16
       
 
     
@@ -2901,11 +2901,11 @@ Opaque quotes often conceal mold amortization and extra Pantone fees until the f
       
 
       
-        Custom Military 3D Die-Struck Brass Challenge Coins | Solid C26000 BrassHigh-Pressure Double-Sided 3D Brass Stamping | Ø44.5×3.2mm (1.75") · 42g | 200 pcs$350 One-Time 3D Mold | $3.28 / $2.85 / $2.45
+        Custom Military 3D Die-Struck Brass Challenge Coins | Solid C26000 BrassHigh-Pressure Double-Sided 3D Brass Stamping | Ø44.5×3.2mm (1.75") · 42g | 300 pcs$350 One-Time 3D Mold | $3.28 / $2.85 / $2.45
       
 
       
-        Custom Enamel Charm Bracelets & Metal Necklaces | 304 Stainless / Brass + EnamelCustom Cloisonne Logo Charms on Link Chain | 18mm Charms + 18cm/45cm Chain · 22g | 200 pcs$150 One-Time 2D Stamping Die | $2.13 / $1.85 / $1.59
+        Custom Enamel Charm Bracelets & Metal Necklaces | 304 Stainless / Brass + EnamelCustom Cloisonne Logo Charms on Link Chain | 18mm Charms + 18cm/45cm Chain · 22g | 300 pcs$150 One-Time 2D Stamping Die | $2.13 / $1.85 / $1.59
       
 
       
@@ -3203,27 +3203,27 @@ Opaque quotes often conceal mold amortization and extra Pantone fees until the f
     
     
       
-        Custom 3D Curved Shield Police & Security Badges | Solid Brass / Heavy Zinc AlloyHydraulic Curved Dome + Cloisonne Hard Enamel | 72×54×3.5mm · 58g | 200 pcs$400 One-Time 3D Mold | $5.52 / $4.80 / $4.13
+        Custom 3D Curved Shield Police & Security Badges | Solid Brass / Heavy Zinc AlloyHydraulic Curved Dome + Cloisonne Hard Enamel | 72×54×3.5mm · 58g | 300 pcs$400 One-Time 3D Mold | $5.52 / $4.80 / $4.13
       
 
       
-        Custom 5-Point, 6-Point & 7-Point Sheriff Star Badges | Solid Brass / Zinc AlloyBall-Tipped Star Die Strike + Domed Center Seal | 68×68×3.5mm · 54g | 200 pcs$380 One-Time 3D Mold | $5.35 / $4.65 / $4.00
+        Custom 5-Point, 6-Point & 7-Point Sheriff Star Badges | Solid Brass / Zinc AlloyBall-Tipped Star Die Strike + Domed Center Seal | 68×68×3.5mm · 54g | 300 pcs$380 One-Time 3D Mold | $5.35 / $4.65 / $4.00
       
 
       
-        Custom Fire Department Maltese Cross Badges | Solid Brass / Heavy ZincCurved Maltese Cross + Hard Enamel Banner Panels | 65×65×3.5mm · 56g | 200 pcs$400 One-Time 3D Mold | $5.69 / $4.95 / $4.26
+        Custom Fire Department Maltese Cross Badges | Solid Brass / Heavy ZincCurved Maltese Cross + Hard Enamel Banner Panels | 65×65×3.5mm · 56g | 300 pcs$400 One-Time 3D Mold | $5.69 / $4.95 / $4.26
       
 
       
-        Custom Security Guard & Patrol Uniform Chest Badges | Zamak #3 Zinc AlloyFlat or Curved Uniform Shield + Sequential Guard ID # | 65×50×3.0mm · 45g | 200 pcs$280 One-Time 3D Mold | $3.62 / $3.15 / $2.71
+        Custom Security Guard & Patrol Uniform Chest Badges | Zamak #3 Zinc AlloyFlat or Curved Uniform Shield + Sequential Guard ID # | 65×50×3.0mm · 45g | 300 pcs$280 One-Time 3D Mold | $3.62 / $3.15 / $2.71
       
 
       
-        Custom Police Badges with Recessed Leather Belt Clip | Top-Grain Cowhide + Brass/ZincCustom Die-Cut Recessed Leather Holster + Shield Badge | 92×72×8.0mm · 88g | 200 pcs$420 One-Time Heavy 3D Mold | $9.32 / $8.10 / $6.97
+        Custom Police Badges with Recessed Leather Belt Clip | Top-Grain Cowhide + Brass/ZincCustom Die-Cut Recessed Leather Holster + Shield Badge | 92×72×8.0mm · 88g | 300 pcs$420 One-Time Heavy 3D Mold | $9.32 / $8.10 / $6.97
       
 
       
-        Custom Miniature Collar & Hat Police Badges | Die-Struck Brass / Zinc1.0"–1.5" Scaled Cap/Collar Replica + Hard Enamel | 32×25×2.2mm · 16g | 200 pcs$150 One-Time 2D Stamping Die | $2.36 / $2.05 / $1.76
+        Custom Miniature Collar & Hat Police Badges | Die-Struck Brass / Zinc1.0"–1.5" Scaled Cap/Collar Replica + Hard Enamel | 32×25×2.2mm · 16g | 300 pcs$150 One-Time 2D Stamping Die | $2.36 / $2.05 / $1.76
       
 
     
@@ -3360,27 +3360,27 @@ Opaque quotes often conceal mold amortization and extra Pantone fees until the f
     
     
       
-        Custom 3D Western & Rodeo Trophy Belt Buckles | Heavy Zamak #3 Zinc AlloyOversized 4"×3" 3D Sculpted Buckle + Rope Edge + Stones | 102×76×12mm · 165g | 200 pcs$420 One-Time Heavy 3D Mold | $6.61 / $5.75 / $4.95
+        Custom 3D Western & Rodeo Trophy Belt Buckles | Heavy Zamak #3 Zinc AlloyOversized 4"×3" 3D Sculpted Buckle + Rope Edge + Stones | 102×76×12mm · 165g | 300 pcs$420 One-Time Heavy 3D Mold | $6.61 / $5.75 / $4.95
       
 
       
-        Custom Biker & Motorcycle Club Heavy Belt Buckles | Heavy Zinc Alloy / PewterDeep 3D Skull/Crest Cast + Hand-Antiqued Soft Enamel | 95×68×10mm · 152g | 200 pcs$400 One-Time 3D Mold | $6.33 / $5.50 / $4.73
+        Custom Biker & Motorcycle Club Heavy Belt Buckles | Heavy Zinc Alloy / PewterDeep 3D Skull/Crest Cast + Hand-Antiqued Soft Enamel | 95×68×10mm · 152g | 300 pcs$400 One-Time 3D Mold | $6.33 / $5.50 / $4.73
       
 
       
-        Custom Military & Police Unit Enamel Belt Buckles | Heavy Zinc Alloy / BrassRectangular/Oval Framed Buckle + Cloisonne Crest | 88×60×9.0mm · 135g | 200 pcs$380 One-Time 3D Mold | $5.98 / $5.20 / $4.47
+        Custom Military & Police Unit Enamel Belt Buckles | Heavy Zinc Alloy / BrassRectangular/Oval Framed Buckle + Cloisonne Crest | 88×60×9.0mm · 135g | 300 pcs$380 One-Time 3D Mold | $5.98 / $5.20 / $4.47
       
 
       
-        Custom Bottle-Opener Utility Metal Belt Buckles | Reinforced 5.5mm Zinc AlloyHeavy 3D Buckle with Reinforced Rear Cap Pry Lip | 92×62×11mm · 148g | 200 pcs$400 One-Time 3D Mold | $6.44 / $5.60 / $4.82
+        Custom Bottle-Opener Utility Metal Belt Buckles | Reinforced 5.5mm Zinc AlloyHeavy 3D Buckle with Reinforced Rear Cap Pry Lip | 92×62×11mm · 148g | 300 pcs$400 One-Time 3D Mold | $6.44 / $5.60 / $4.82
       
 
       
-        Custom Fashion & Streetwear Enamel Belt Buckles | Zamak #3 Zinc AlloyMinimalist Plaque or Cut-Out Logo for 1.5" Fashion Belts | 78×48×7.5mm · 112g | 200 pcs$280 One-Time 3D Mold | $5.64 / $4.90 / $4.21
+        Custom Fashion & Streetwear Enamel Belt Buckles | Zamak #3 Zinc AlloyMinimalist Plaque or Cut-Out Logo for 1.5" Fashion Belts | 78×48×7.5mm · 112g | 300 pcs$280 One-Time 3D Mold | $5.64 / $4.90 / $4.21
       
 
       
-        Custom Antique Bronze & Copper Commemorative Coins | Brass / High-Density ZincDeep 3D Relief Sculpting + Hand-Brushed Patina | Ø44.5×3.5mm (1.75") · 48g | 200 pcs$280 One-Time 3D Mold | $2.70 / $2.35 / $2.02
+        Custom Antique Bronze & Copper Commemorative Coins | Brass / High-Density ZincDeep 3D Relief Sculpting + Hand-Brushed Patina | Ø44.5×3.5mm (1.75") · 48g | 300 pcs$280 One-Time 3D Mold | $2.70 / $2.35 / $2.02
       
 
     
@@ -3647,7 +3647,7 @@ Review matched craft specs across Custom Metal Keychains and Metal Bookmarks, Op
 
 #### 1. Custom Challenge Coins Cost Overview: Real Ex-Works Unit Pricing ($1.68–$5.52/pc)
 
-Direct Answer: Custom challenge coins cost $2.24–$5.52/pc at 200 pcs MOQ, $1.95–$4.80/pc at 500 pcs, and $1.68–$4.13/pc at 2,000+ pcs EXW, plus a one-time direct factory 3D coin mold fee of $280–$400 USD stored free for 3 years.
+Direct Answer: Custom challenge coins cost $2.24–$5.52/pc at 300 pcs MOQ, $1.95–$4.80/pc at 500 pcs, and $1.68–$4.13/pc at 2,000+ pcs EXW, plus a one-time direct factory 3D coin mold fee of $280–$400 USD stored free for 3 years.
 
 Most online quotes obscure steel die amortization behind inflated starter unit prices. As one of Asia's specialized challenge coin manufacturers and a factory-direct challenge coin maker for custom coins bulk programs globally, we separate one-time CNC tooling from per-piece coining, enamel, plating, and freight costs.
 
@@ -3668,41 +3668,41 @@ The benchmark matrix below compiles live factory pricing across eight core forma
   
     
       
-        Coin Architecture & Target SKU | Base Alloy & Size | MOQ & Custom Tooling | Starter Tier (200–499 pcs) | Mid & Bulk Tiers (500 / 2,000+ pcs)
+        Coin Architecture & Target SKU | Base Alloy & Size | MOQ & Custom Tooling | Starter Tier (300–499 pcs) | Mid & Bulk Tiers (500 / 2,000+ pcs)
       
 
     
     
       
-        Custom Sobriety & Recovery Medallion Coins | Antique Bronze / Brass · Ø34×2.5mm (22g) | 200 pcs · $280 One-Time 3D Mold | $2.24 / pc | $1.95 / $1.68
+        Custom Sobriety & Recovery Medallion Coins | Antique Bronze / Brass · Ø34×2.5mm (22g) | 300 pcs · $280 One-Time 3D Mold | $2.24 / pc | $1.95 / $1.68
       
 
       
-        Custom Antique Bronze & Copper Commemorative Coins | Brass / Zinc · Ø44.5×3.5mm (48g) | 200 pcs · $280 One-Time 3D Mold | $2.70 / pc | $2.35 / $2.02
+        Custom Antique Bronze & Copper Commemorative Coins | Brass / Zinc · Ø44.5×3.5mm (48g) | 300 pcs · $280 One-Time 3D Mold | $2.70 / pc | $2.35 / $2.02
       
 
       
-        Custom Soft Enamel Firefighter & EMS Challenge Coins | Die-Cast Zinc / Brass · Ø50.8×3.5mm (54g) | 200 pcs · $280 One-Time 3D Mold | $2.82 / pc | $2.45 / $2.11
+        Custom Soft Enamel Firefighter & EMS Challenge Coins | Die-Cast Zinc / Brass · Ø50.8×3.5mm (54g) | 300 pcs · $280 One-Time 3D Mold | $2.82 / pc | $2.45 / $2.11
       
 
       
-        Custom Bottle Opener Challenge Coins | Reinforced 4mm Zinc · Ø54×4.0mm (64g) | 200 pcs · $280 One-Time 3D Mold | $3.16 / pc | $2.75 / $2.37
+        Custom Bottle Opener Challenge Coins | Reinforced 4mm Zinc · Ø54×4.0mm (64g) | 300 pcs · $280 One-Time 3D Mold | $3.16 / pc | $2.75 / $2.37
       
 
       
-        Custom Military 3D Die-Struck Brass Challenge Coins | Solid C26000 Brass · Ø44.5×3.2mm (42g) | 200 pcs · $350 One-Time 3D Mold | $3.28 / pc | $2.85 / $2.45
+        Custom Military 3D Die-Struck Brass Challenge Coins | Solid C26000 Brass · Ø44.5×3.2mm (42g) | 300 pcs · $350 One-Time 3D Mold | $3.28 / pc | $2.85 / $2.45
       
 
       
-        Custom Corporate Milestone & Anniversary Coins | Solid Brass / Zinc · Ø44.5×3.5mm (46g) | 200 pcs · $350 One-Time 3D Mold | $4.20 / pc | $3.65 / $3.14
+        Custom Corporate Milestone & Anniversary Coins | Solid Brass / Zinc · Ø44.5×3.5mm (46g) | 300 pcs · $350 One-Time 3D Mold | $4.20 / pc | $3.65 / $3.14
       
 
       
-        Custom Dual-Plated Gold & Silver Challenge Coins | Solid Brass / Zinc · Ø44.5×3.5mm (46g) | 200 pcs · $380 One-Time 3D Mold | $4.08 / pc | $3.55 / $3.05
+        Custom Dual-Plated Gold & Silver Challenge Coins | Solid Brass / Zinc · Ø44.5×3.5mm (46g) | 300 pcs · $380 One-Time 3D Mold | $4.08 / pc | $3.55 / $3.05
       
 
       
-        Custom 24K Gold-Plated Proof Collector Coins | Solid Mint Brass · Ø40×3.0mm (36g) | 200 pcs · $380 One-Time 3D Mold | $5.52 / pc | $4.80 / $4.13
+        Custom 24K Gold-Plated Proof Collector Coins | Solid Mint Brass · Ø40×3.0mm (36g) | 300 pcs · $380 One-Time 3D Mold | $5.52 / pc | $4.80 / $4.13
       
 
     
@@ -3749,7 +3749,7 @@ Standard orders ship sealed inside thick crystal PVC coin sleeves or individual 
     
     
       
-        Standard Protection | Individual Thick PVC Pouch / Polybag | $0.00 (Included Factory Standard) | 200 pcs: +$1.75/pc mold share
+        Standard Protection | Individual Thick PVC Pouch / Polybag | $0.00 (Included Factory Standard) | 300 pcs: +$1.75/pc mold share
       
 
       
@@ -3761,11 +3761,11 @@ Standard orders ship sealed inside thick crystal PVC coin sleeves or individual 
       
 
       
-        Presentation Gift Box | Custom Velvet Presentation Boxes (90×90mm) | +$2.19 / +$1.90 / +$1.63 (MOQ 200) | 500 pcs: +$0.70/pc mold share
+        Presentation Gift Box | Custom Velvet Presentation Boxes (90×90mm) | +$2.19 / +$1.90 / +$1.63 (MOQ 300) | 500 pcs: +$0.70/pc mold share
       
 
       
-        Executive Timber / Leather | Custom Leatherette & Wooden Deluxe Award Cases | +$5.35 / +$4.65 / +$4.00 (MOQ 200) | 1,000+ pcs: +$0.35/pc (Stored Free 3 Yrs)
+        Executive Timber / Leather | Custom Leatherette & Wooden Deluxe Award Cases | +$5.35 / +$4.65 / +$4.00 (MOQ 300) | 1,000+ pcs: +$0.35/pc (Stored Free 3 Yrs)
       
 
     
@@ -3806,11 +3806,11 @@ Explore the full catalog across Custom Challenge Coins and Police & Security Ins
 ### Guide #13: Custom Sports Championship Rings vs. Heavy Trophy Medals: Tooling, Ring Sizing & Athlete Perception
 - **Canonical URL**: https://medalpinsupply.com/insights/custom-championship-rings-vs-trophy-medals-for-sports-tournaments
 - **Category**: Medals & Sports Events | **Reading Time**: 10 min read | **Updated**: 2026-11-30
-- **Executive Summary**: Compare 3D sculpted championship tournament rings set with cubic zirconia stones (MOQ 200 pcs) vs 4-inch trophy medals across cost and player hype.
+- **Executive Summary**: Compare 3D sculpted championship tournament rings set with cubic zirconia stones (MOQ 300 pcs) vs 4-inch trophy medals across cost and player hype.
 
 #### 1. Engineering Overview: Championship Rings vs Trophy Medals Comparison
 
-Direct Answer: Custom 3D tournament championship rings (US sizes 7–13, bezel cubic zirconia stones, 200 pcs MOQ) command trophy prestige from $5.93–$7.94/pc compared with oversized 4-inch heavyweight finisher medals (300 pcs MOQ).
+Direct Answer: Custom 3D tournament championship rings (US sizes 7–13, bezel cubic zirconia stones, 300 pcs MOQ) command trophy prestige from $5.93–$7.94/pc compared with oversized 4-inch heavyweight finisher medals (300 pcs MOQ).
 
 Wholesale buyers access factory-direct pricing from $5.93 to $7.94/pc on custom options like Custom Sports Championship & Tournament Rings. Every custom production run includes complimentary 24-hour vector proofs.
 
@@ -3837,7 +3837,7 @@ Opaque quotes often conceal mold amortization and extra Pantone fees until the f
     
     
       
-        Custom Sports Championship & Tournament Rings | Heavy Zamak #3 Zinc Alloy3D Sculpted Ring + Cubic Zirconia Stones + Enamel | US Sizes 7–13 (28mm Face) · 52g | 200 pcs$420 One-Time Heavy 3D Mold | $7.94 / $6.90 / $5.93
+        Custom Sports Championship & Tournament Rings | Heavy Zamak #3 Zinc Alloy3D Sculpted Ring + Cubic Zirconia Stones + Enamel | US Sizes 7–13 (28mm Face) · 52g | 300 pcs$420 One-Time Heavy 3D Mold | $7.94 / $6.90 / $5.93
       
 
       
@@ -3857,7 +3857,7 @@ Opaque quotes often conceal mold amortization and extra Pantone fees until the f
       
 
       
-        Custom Velvet Presentation Boxes (Medals, Coins & Cufflinks) | Flocked Velvet + EVA Foam CoreHinged Velvet Gift Box + Die-Cut Tray + Foil Logo | 90×90×30mm · 85g | 200 pcs$120 One-Time 2D Setup Die | $2.19 / $1.90 / $1.63
+        Custom Velvet Presentation Boxes (Medals, Coins & Cufflinks) | Flocked Velvet + EVA Foam CoreHinged Velvet Gift Box + Die-Cut Tray + Foil Logo | 90×90×30mm · 85g | 300 pcs$120 One-Time 2D Setup Die | $2.19 / $1.90 / $1.63
       
 
     
@@ -3998,7 +3998,7 @@ Opaque quotes often conceal mold amortization and extra Pantone fees until the f
       
 
       
-        Custom Gold/Silver Bullion Wire Military & Blazer Patches | Wool Felt + Metallic Bullion WireHand-Stitched Coiled Gold/Silver Metallic Wire Crest | 85×75×4.0mm · 22g | 200 pcs$150 One-Time 2D Stamping Die | $5.52 / $4.80 / $4.13
+        Custom Gold/Silver Bullion Wire Military & Blazer Patches | Wool Felt + Metallic Bullion WireHand-Stitched Coiled Gold/Silver Metallic Wire Crest | 85×75×4.0mm · 22g | 300 pcs$150 One-Time 2D Stamping Die | $5.52 / $4.80 / $4.13
       
 
       
@@ -4151,27 +4151,27 @@ Opaque quotes often conceal mold amortization and extra Pantone fees until the f
     
     
       
-        Custom Hard Enamel Brass Cufflinks (Pair) | Solid Brass + Swivel ToggleFlush Polished Cloisonne Hard Enamel + Bullet Back | 18×18×2.0mm · 18g/pair | 200 pcs$180 One-Time 2D Stamping Die | $3.74 / $3.25 / $2.80
+        Custom Hard Enamel Brass Cufflinks (Pair) | Solid Brass + Swivel ToggleFlush Polished Cloisonne Hard Enamel + Bullet Back | 18×18×2.0mm · 18g/pair | 300 pcs$180 One-Time 2D Stamping Die | $3.74 / $3.25 / $2.80
       
 
       
-        Custom 3D Die-Cast Sculpted Logo Cufflinks (Pair) | Zinc Alloy / Brass3D Relief Custom Shape Cufflinks + Swivel Toggle | 20×16×3.0mm · 20g/pair | 200 pcs$280 One-Time 3D Mold | $4.03 / $3.50 / $3.01
+        Custom 3D Die-Cast Sculpted Logo Cufflinks (Pair) | Zinc Alloy / Brass3D Relief Custom Shape Cufflinks + Swivel Toggle | 20×16×3.0mm · 20g/pair | 300 pcs$280 One-Time 3D Mold | $4.03 / $3.50 / $3.01
       
 
       
-        Custom Laser-Engraved Minimalist Silver Cufflinks | 304 Stainless / Solid BrassPrecision 50W Fiber Laser Crest on Mirror/Brushed Face | 18×18×2.2mm · 19g/pair | 200 pcs$150 One-Time 2D Stamping Die | $3.28 / $2.85 / $2.45
+        Custom Laser-Engraved Minimalist Silver Cufflinks | 304 Stainless / Solid BrassPrecision 50W Fiber Laser Crest on Mirror/Brushed Face | 18×18×2.2mm · 19g/pair | 300 pcs$150 One-Time 2D Stamping Die | $3.28 / $2.85 / $2.45
       
 
       
-        Custom Printed Epoxy-Dome Corporate Cufflinks | Brass Base + Optical DomeCMYK Full-Color Crest Printed Under Clear Glass Dome | Ø18×2.5mm · 16g/pair | 200 pcs$150 One-Time 2D Stamping Die | $2.99 / $2.60 / $2.24
+        Custom Printed Epoxy-Dome Corporate Cufflinks | Brass Base + Optical DomeCMYK Full-Color Crest Printed Under Clear Glass Dome | Ø18×2.5mm · 16g/pair | 300 pcs$150 One-Time 2D Stamping Die | $2.99 / $2.60 / $2.24
       
 
       
-        Custom Cufflink & Tie Bar Executive Gift Box Sets | Solid Brass + Velvet Gift BoxMatched Cufflink Pair + 55mm Tie Bar in Velvet Box | 18mm Cufflinks + 55mm Bar · 115g/set | 200 pcs$150 One-Time 2D Stamping Die | $8.11 / $7.05 / $6.06
+        Custom Cufflink & Tie Bar Executive Gift Box Sets | Solid Brass + Velvet Gift BoxMatched Cufflink Pair + 55mm Tie Bar in Velvet Box | 18mm Cufflinks + 55mm Bar · 115g/set | 300 pcs$150 One-Time 2D Stamping Die | $8.11 / $7.05 / $6.06
       
 
       
-        Custom Alligator-Clip Brass Tie Bars with Emblem | Solid Brass + Spring Clip55mm/60mm Brass Clip + Soldered Hard Enamel Crest | 55×6.0×2.0mm · 14g | 200 pcs$150 One-Time 2D Stamping Die | $2.07 / $1.80 / $1.55
+        Custom Alligator-Clip Brass Tie Bars with Emblem | Solid Brass + Spring Clip55mm/60mm Brass Clip + Soldered Hard Enamel Crest | 55×6.0×2.0mm · 14g | 300 pcs$150 One-Time 2D Stamping Die | $2.07 / $1.80 / $1.55
       
 
     
@@ -4932,27 +4932,27 @@ Opaque quotes often conceal mold amortization and extra Pantone fees until the f
     
     
       
-        Custom Military 3D Die-Struck Brass Challenge Coins | Solid C26000 BrassHigh-Pressure Double-Sided 3D Brass Stamping | Ø44.5×3.2mm (1.75") · 42g | 200 pcs$350 One-Time 3D Mold | $3.28 / $2.85 / $2.45
+        Custom Military 3D Die-Struck Brass Challenge Coins | Solid C26000 BrassHigh-Pressure Double-Sided 3D Brass Stamping | Ø44.5×3.2mm (1.75") · 42g | 300 pcs$350 One-Time 3D Mold | $3.28 / $2.85 / $2.45
       
 
       
-        Custom Hard Enamel Law Enforcement Challenge Coins | Solid Brass / Zinc AlloyFlush Stone-Polished Hard Enamel Crest + Reeded Edge | Ø44.5×3.5mm (1.75") · 45g | 200 pcs$350 One-Time 3D Mold | $3.51 / $3.05 / $2.62
+        Custom Hard Enamel Law Enforcement Challenge Coins | Solid Brass / Zinc AlloyFlush Stone-Polished Hard Enamel Crest + Reeded Edge | Ø44.5×3.5mm (1.75") · 45g | 300 pcs$350 One-Time 3D Mold | $3.51 / $3.05 / $2.62
       
 
       
-        Custom Soft Enamel Firefighter & EMS Challenge Coins | Die-Cast Zinc Alloy / BrassMaltese Cross or Round Shape + Recessed Soft Enamel | Ø50.8×3.5mm (2.0") · 54g | 200 pcs$280 One-Time 3D Mold | $2.82 / $2.45 / $2.11
+        Custom Soft Enamel Firefighter & EMS Challenge Coins | Die-Cast Zinc Alloy / BrassMaltese Cross or Round Shape + Recessed Soft Enamel | Ø50.8×3.5mm (2.0") · 54g | 300 pcs$280 One-Time 3D Mold | $2.82 / $2.45 / $2.11
       
 
       
-        Custom Diamond-Cut & Rope-Edge Challenge Coins | Solid C26000 BrassCNC Diamond-Cut Oblique, Wave, Spur or Rope Edge | Ø50.8×3.5mm (2.0") · 56g | 200 pcs$380 One-Time 3D Mold | $3.57 / $3.10 / $2.67
+        Custom Diamond-Cut & Rope-Edge Challenge Coins | Solid C26000 BrassCNC Diamond-Cut Oblique, Wave, Spur or Rope Edge | Ø50.8×3.5mm (2.0") · 56g | 300 pcs$380 One-Time 3D Mold | $3.57 / $3.10 / $2.67
       
 
       
-        Custom Cut-Out Shape & Shield Challenge Coins | Zamak #3 Zinc AlloyCustom Die-Cut Perimeter (Shield, Skull, Aircraft, Star) | 50×45×3.5mm · 52g | 200 pcs$350 One-Time 3D Mold | $3.11 / $2.70 / $2.32
+        Custom Cut-Out Shape & Shield Challenge Coins | Zamak #3 Zinc AlloyCustom Die-Cut Perimeter (Shield, Skull, Aircraft, Star) | 50×45×3.5mm · 52g | 300 pcs$350 One-Time 3D Mold | $3.11 / $2.70 / $2.32
       
 
       
-        Custom Sequential Laser-Numbered Edition Coins | Solid Brass / Zinc AlloyGalvo Fiber Laser Edge or Face Serialization (001/500) | Ø44.5×3.5mm (1.75") · 45g | 200 pcs$280 One-Time 3D Mold | $3.39 / $2.95 / $2.54
+        Custom Sequential Laser-Numbered Edition Coins | Solid Brass / Zinc AlloyGalvo Fiber Laser Edge or Face Serialization (001/500) | Ø44.5×3.5mm (1.75") · 45g | 300 pcs$280 One-Time 3D Mold | $3.39 / $2.95 / $2.54
       
 
     
@@ -5109,7 +5109,7 @@ Opaque quotes often conceal mold amortization and extra Pantone fees until the f
       
 
       
-        Custom Embossed Stainless Steel Military Dog Tags | 0.4mm Rolled-Edge 304 Stainless5-Line Mechanical Embossing + Rubber Silencers + Chain | 50×28×0.4mm · 18g | 200 pcs$120 One-Time 2D Setup Die | $1.05 / $0.91 / $0.78
+        Custom Embossed Stainless Steel Military Dog Tags | 0.4mm Rolled-Edge 304 Stainless5-Line Mechanical Embossing + Rubber Silencers + Chain | 50×28×0.4mm · 18g | 300 pcs$120 One-Time 2D Setup Die | $1.05 / $0.91 / $0.78
       
 
     
@@ -5246,7 +5246,7 @@ Opaque quotes often conceal mold amortization and extra Pantone fees until the f
     
     
       
-        Custom Velvet Presentation Boxes (Medals, Coins & Cufflinks) | Flocked Velvet + EVA Foam CoreHinged Velvet Gift Box + Die-Cut Tray + Foil Logo | 90×90×30mm · 85g | 200 pcs$120 One-Time 2D Setup Die | $2.19 / $1.90 / $1.63
+        Custom Velvet Presentation Boxes (Medals, Coins & Cufflinks) | Flocked Velvet + EVA Foam CoreHinged Velvet Gift Box + Die-Cut Tray + Foil Logo | 90×90×30mm · 85g | 300 pcs$120 One-Time 2D Setup Die | $2.19 / $1.90 / $1.63
       
 
       
@@ -5258,7 +5258,7 @@ Opaque quotes often conceal mold amortization and extra Pantone fees until the f
       
 
       
-        Custom Leatherette & Wooden Deluxe Award Cases | MDF Mahogany / Stitched PU LeatherSatin Lid Lining + Custom Cut Velvet Foam Insert | 120×120×38mm · 220g | 200 pcs$120 One-Time 2D Setup Die | $5.35 / $4.65 / $4.00
+        Custom Leatherette & Wooden Deluxe Award Cases | MDF Mahogany / Stitched PU LeatherSatin Lid Lining + Custom Cut Velvet Foam Insert | 120×120×38mm · 220g | 300 pcs$120 One-Time 2D Setup Die | $5.35 / $4.65 / $4.00
       
 
       
@@ -5266,7 +5266,7 @@ Opaque quotes often conceal mold amortization and extra Pantone fees until the f
       
 
       
-        Custom Cufflink & Tie Bar Executive Gift Box Sets | Solid Brass + Velvet Gift BoxMatched Cufflink Pair + 55mm Tie Bar in Velvet Box | 18mm Cufflinks + 55mm Bar · 115g/set | 200 pcs$150 One-Time 2D Stamping Die | $8.11 / $7.05 / $6.06
+        Custom Cufflink & Tie Bar Executive Gift Box Sets | Solid Brass + Velvet Gift BoxMatched Cufflink Pair + 55mm Tie Bar in Velvet Box | 18mm Cufflinks + 55mm Bar · 115g/set | 300 pcs$150 One-Time 2D Stamping Die | $8.11 / $7.05 / $6.06
       
 
     
@@ -5415,11 +5415,11 @@ Opaque quotes often conceal mold amortization and extra Pantone fees until the f
       
 
       
-        Custom Bottle Opener Challenge Coins | Reinforced 4mm Zinc AlloyDouble-Sided Coin Relief + Integrated Opener Slot | Ø54×4.0mm (2.15") · 64g | 200 pcs$280 One-Time 3D Mold | $3.16 / $2.75 / $2.37
+        Custom Bottle Opener Challenge Coins | Reinforced 4mm Zinc AlloyDouble-Sided Coin Relief + Integrated Opener Slot | Ø54×4.0mm (2.15") · 64g | 300 pcs$280 One-Time 3D Mold | $3.16 / $2.75 / $2.37
       
 
       
-        Custom Cut-Out Shape & Shield Challenge Coins | Zamak #3 Zinc AlloyCustom Die-Cut Perimeter (Shield, Skull, Aircraft, Star) | 50×45×3.5mm · 52g | 200 pcs$350 One-Time 3D Mold | $3.11 / $2.70 / $2.32
+        Custom Cut-Out Shape & Shield Challenge Coins | Zamak #3 Zinc AlloyCustom Die-Cut Perimeter (Shield, Skull, Aircraft, Star) | 50×45×3.5mm · 52g | 300 pcs$350 One-Time 3D Mold | $3.11 / $2.70 / $2.32
       
 
       
@@ -5560,7 +5560,7 @@ Opaque quotes often conceal mold amortization and extra Pantone fees until the f
     
     
       
-        Custom Dual-Plated Gold & Silver Challenge Coins | Solid Brass / Zinc AlloyHand-Masked Two-Tone Dual Electroplating | Ø44.5×3.5mm (1.75") · 46g | 200 pcs$380 One-Time 3D Mold | $4.08 / $3.55 / $3.05
+        Custom Dual-Plated Gold & Silver Challenge Coins | Solid Brass / Zinc AlloyHand-Masked Two-Tone Dual Electroplating | Ø44.5×3.5mm (1.75") · 46g | 300 pcs$380 One-Time 3D Mold | $4.08 / $3.55 / $3.05
       
 
       
@@ -5568,19 +5568,19 @@ Opaque quotes often conceal mold amortization and extra Pantone fees until the f
       
 
       
-        Custom Corporate Milestone & Anniversary Coins | Solid Brass / Zinc AlloyMirror-Proof Dual Finish + Hard Enamel + Velvet Box | Ø44.5×3.5mm (1.75") · 46g | 200 pcs$350 One-Time 3D Mold | $4.20 / $3.65 / $3.14
+        Custom Corporate Milestone & Anniversary Coins | Solid Brass / Zinc AlloyMirror-Proof Dual Finish + Hard Enamel + Velvet Box | Ø44.5×3.5mm (1.75") · 46g | 300 pcs$350 One-Time 3D Mold | $4.20 / $3.65 / $3.14
       
 
       
-        Custom 24K Gold-Plated Proof Collector Coins | Solid Mint BrassReal 24K Gold Flash Plating + Frosted Relief + Capsule | Ø40×3.0mm (1.57") · 36g | 200 pcs$380 One-Time 3D Mold | $5.52 / $4.80 / $4.13
+        Custom 24K Gold-Plated Proof Collector Coins | Solid Mint BrassReal 24K Gold Flash Plating + Frosted Relief + Capsule | Ø40×3.0mm (1.57") · 36g | 300 pcs$380 One-Time 3D Mold | $5.52 / $4.80 / $4.13
       
 
       
-        Custom 3D Curved Shield Police & Security Badges | Solid Brass / Heavy Zinc AlloyHydraulic Curved Dome + Cloisonne Hard Enamel | 72×54×3.5mm · 58g | 200 pcs$400 One-Time 3D Mold | $5.52 / $4.80 / $4.13
+        Custom 3D Curved Shield Police & Security Badges | Solid Brass / Heavy Zinc AlloyHydraulic Curved Dome + Cloisonne Hard Enamel | 72×54×3.5mm · 58g | 300 pcs$400 One-Time 3D Mold | $5.52 / $4.80 / $4.13
       
 
       
-        Custom 5-Point, 6-Point & 7-Point Sheriff Star Badges | Solid Brass / Zinc AlloyBall-Tipped Star Die Strike + Domed Center Seal | 68×68×3.5mm · 54g | 200 pcs$380 One-Time 3D Mold | $5.35 / $4.65 / $4.00
+        Custom 5-Point, 6-Point & 7-Point Sheriff Star Badges | Solid Brass / Zinc AlloyBall-Tipped Star Die Strike + Domed Center Seal | 68×68×3.5mm · 54g | 300 pcs$380 One-Time 3D Mold | $5.35 / $4.65 / $4.00
       
 
     
@@ -5882,15 +5882,15 @@ Opaque quotes often conceal mold amortization and extra Pantone fees until the f
       
 
       
-        Custom Dual-Plated Gold & Silver Challenge Coins | Solid Brass / Zinc AlloyHand-Masked Two-Tone Dual Electroplating | Ø44.5×3.5mm (1.75") · 46g | 200 pcs$380 One-Time 3D Mold | $4.08 / $3.55 / $3.05
+        Custom Dual-Plated Gold & Silver Challenge Coins | Solid Brass / Zinc AlloyHand-Masked Two-Tone Dual Electroplating | Ø44.5×3.5mm (1.75") · 46g | 300 pcs$380 One-Time 3D Mold | $4.08 / $3.55 / $3.05
       
 
       
-        Custom Antique Bronze & Copper Commemorative Coins | Brass / High-Density ZincDeep 3D Relief Sculpting + Hand-Brushed Patina | Ø44.5×3.5mm (1.75") · 48g | 200 pcs$280 One-Time 3D Mold | $2.70 / $2.35 / $2.02
+        Custom Antique Bronze & Copper Commemorative Coins | Brass / High-Density ZincDeep 3D Relief Sculpting + Hand-Brushed Patina | Ø44.5×3.5mm (1.75") · 48g | 300 pcs$280 One-Time 3D Mold | $2.70 / $2.35 / $2.02
       
 
       
-        Custom 24K Gold-Plated Proof Collector Coins | Solid Mint BrassReal 24K Gold Flash Plating + Frosted Relief + Capsule | Ø40×3.0mm (1.57") · 36g | 200 pcs$380 One-Time 3D Mold | $5.52 / $4.80 / $4.13
+        Custom 24K Gold-Plated Proof Collector Coins | Solid Mint BrassReal 24K Gold Flash Plating + Frosted Relief + Capsule | Ø40×3.0mm (1.57") · 36g | 300 pcs$380 One-Time 3D Mold | $5.52 / $4.80 / $4.13
       
 
       
@@ -6522,7 +6522,7 @@ Opaque quotes often conceal mold amortization and extra Pantone fees until the f
       
 
       
-        Custom Brass & Stainless Steel Logo Money Clips | Spring Brass / 304 StainlessTension-Spring Bill Clip + Laser Logo or Soldered Crest | 52×22×7.0mm · 28g | 200 pcs$150 One-Time 2D Stamping Die | $2.47 / $2.15 / $1.85
+        Custom Brass & Stainless Steel Logo Money Clips | Spring Brass / 304 StainlessTension-Spring Bill Clip + Laser Logo or Soldered Crest | 52×22×7.0mm · 28g | 300 pcs$150 One-Time 2D Stamping Die | $2.47 / $2.15 / $1.85
       
 
     
@@ -6989,11 +6989,11 @@ Opaque quotes often conceal mold amortization and extra Pantone fees until the f
       
 
       
-        Custom 3D Curved Shield Police & Security Badges | Solid Brass / Heavy Zinc AlloyHydraulic Curved Dome + Cloisonne Hard Enamel | 72×54×3.5mm · 58g | 200 pcs$400 One-Time 3D Mold | $5.52 / $4.80 / $4.13
+        Custom 3D Curved Shield Police & Security Badges | Solid Brass / Heavy Zinc AlloyHydraulic Curved Dome + Cloisonne Hard Enamel | 72×54×3.5mm · 58g | 300 pcs$400 One-Time 3D Mold | $5.52 / $4.80 / $4.13
       
 
       
-        Custom Miniature Collar & Hat Police Badges | Die-Struck Brass / Zinc1.0"–1.5" Scaled Cap/Collar Replica + Hard Enamel | 32×25×2.2mm · 16g | 200 pcs$150 One-Time 2D Stamping Die | $2.36 / $2.05 / $1.76
+        Custom Miniature Collar & Hat Police Badges | Die-Struck Brass / Zinc1.0"–1.5" Scaled Cap/Collar Replica + Hard Enamel | 32×25×2.2mm · 16g | 300 pcs$150 One-Time 2D Stamping Die | $2.36 / $2.05 / $1.76
       
 
     
@@ -7287,15 +7287,15 @@ Opaque quotes often conceal mold amortization and extra Pantone fees until the f
     
     
       
-        Custom Magnetic Brushed Metal Employee Name Plates | Brushed Aluminum / Brass / 304SSLaser Etched or UV Printed Staff Name + 3-Magnet Bar | 75×25×1.2mm · 20g | 200 pcs$120 One-Time 2D Setup Die | $2.19 / $1.90 / $1.63
+        Custom Magnetic Brushed Metal Employee Name Plates | Brushed Aluminum / Brass / 304SSLaser Etched or UV Printed Staff Name + 3-Magnet Bar | 75×25×1.2mm · 20g | 300 pcs$120 One-Time 2D Setup Die | $2.19 / $1.90 / $1.63
       
 
       
-        Custom Window-Slot Reusable Metal Name Badges | Die-Cast Zinc / Stamped BrassRecessed Clear Window Frame for Replaceable Names | 75×32×2.5mm · 28g | 200 pcs$150 One-Time 2D Stamping Die | $2.47 / $2.15 / $1.85
+        Custom Window-Slot Reusable Metal Name Badges | Die-Cast Zinc / Stamped BrassRecessed Clear Window Frame for Replaceable Names | 75×32×2.5mm · 28g | 300 pcs$150 One-Time 2D Stamping Die | $2.47 / $2.15 / $1.85
       
 
       
-        Custom Gold/Silver Executive Engraved Name Bars | 1.6mm Heavy Beveled BrassBeveled Diamond-Cut Rim + Deep Engraved Name/Title | 70×20×1.6mm · 24g | 200 pcs$150 One-Time 2D Stamping Die | $2.65 / $2.30 / $1.98
+        Custom Gold/Silver Executive Engraved Name Bars | 1.6mm Heavy Beveled BrassBeveled Diamond-Cut Rim + Deep Engraved Name/Title | 70×20×1.6mm · 24g | 300 pcs$150 One-Time 2D Stamping Die | $2.65 / $2.30 / $1.98
       
 
       
@@ -7444,19 +7444,19 @@ Opaque quotes often conceal mold amortization and extra Pantone fees until the f
     
     
       
-        Custom Embossed Stainless Steel Military Dog Tags | 0.4mm Rolled-Edge 304 Stainless5-Line Mechanical Embossing + Rubber Silencers + Chain | 50×28×0.4mm · 18g | 200 pcs$120 One-Time 2D Setup Die | $1.05 / $0.91 / $0.78
+        Custom Embossed Stainless Steel Military Dog Tags | 0.4mm Rolled-Edge 304 Stainless5-Line Mechanical Embossing + Rubber Silencers + Chain | 50×28×0.4mm · 18g | 300 pcs$120 One-Time 2D Setup Die | $1.05 / $0.91 / $0.78
       
 
       
-        Custom 3D Zinc Alloy Cut-Out Dog Tag Pendants | Zamak #3 Zinc AlloyDeep 3D Sculpted Dog Tag + Cut-Out + Enamel Fill | 50×28×3.0mm · 32g | 200 pcs$280 One-Time 3D Mold | $1.73 / $1.50 / $1.29
+        Custom 3D Zinc Alloy Cut-Out Dog Tag Pendants | Zamak #3 Zinc AlloyDeep 3D Sculpted Dog Tag + Cut-Out + Enamel Fill | 50×28×3.0mm · 32g | 300 pcs$280 One-Time 3D Mold | $1.73 / $1.50 / $1.29
       
 
       
-        Custom Soft Enamel & Printed Epoxy Dog Tags | Stamped Brass / AluminumRecessed Soft Enamel or CMYK Epoxy Dog Tag | 50×28×1.5mm · 16g | 200 pcs$150 One-Time 2D Stamping Die | $1.38 / $1.20 / $1.03
+        Custom Soft Enamel & Printed Epoxy Dog Tags | Stamped Brass / AluminumRecessed Soft Enamel or CMYK Epoxy Dog Tag | 50×28×1.5mm · 16g | 300 pcs$150 One-Time 2D Stamping Die | $1.38 / $1.20 / $1.03
       
 
       
-        Custom Enamel Charm Bracelets & Metal Necklaces | 304 Stainless / Brass + EnamelCustom Cloisonne Logo Charms on Link Chain | 18mm Charms + 18cm/45cm Chain · 22g | 200 pcs$150 One-Time 2D Stamping Die | $2.13 / $1.85 / $1.59
+        Custom Enamel Charm Bracelets & Metal Necklaces | 304 Stainless / Brass + EnamelCustom Cloisonne Logo Charms on Link Chain | 18mm Charms + 18cm/45cm Chain · 22g | 300 pcs$150 One-Time 2D Stamping Die | $2.13 / $1.85 / $1.59
       
 
       
@@ -8072,19 +8072,19 @@ Opaque quotes often conceal mold amortization and extra Pantone fees until the f
     
     
       
-        Custom Sequential Laser-Numbered Edition Coins | Solid Brass / Zinc AlloyGalvo Fiber Laser Edge or Face Serialization (001/500) | Ø44.5×3.5mm (1.75") · 45g | 200 pcs$280 One-Time 3D Mold | $3.39 / $2.95 / $2.54
+        Custom Sequential Laser-Numbered Edition Coins | Solid Brass / Zinc AlloyGalvo Fiber Laser Edge or Face Serialization (001/500) | Ø44.5×3.5mm (1.75") · 45g | 300 pcs$280 One-Time 3D Mold | $3.39 / $2.95 / $2.54
       
 
       
-        Custom 24K Gold-Plated Proof Collector Coins | Solid Mint BrassReal 24K Gold Flash Plating + Frosted Relief + Capsule | Ø40×3.0mm (1.57") · 36g | 200 pcs$380 One-Time 3D Mold | $5.52 / $4.80 / $4.13
+        Custom 24K Gold-Plated Proof Collector Coins | Solid Mint BrassReal 24K Gold Flash Plating + Frosted Relief + Capsule | Ø40×3.0mm (1.57") · 36g | 300 pcs$380 One-Time 3D Mold | $5.52 / $4.80 / $4.13
       
 
       
-        Custom Corporate Milestone & Anniversary Coins | Solid Brass / Zinc AlloyMirror-Proof Dual Finish + Hard Enamel + Velvet Box | Ø44.5×3.5mm (1.75") · 46g | 200 pcs$350 One-Time 3D Mold | $4.20 / $3.65 / $3.14
+        Custom Corporate Milestone & Anniversary Coins | Solid Brass / Zinc AlloyMirror-Proof Dual Finish + Hard Enamel + Velvet Box | Ø44.5×3.5mm (1.75") · 46g | 300 pcs$350 One-Time 3D Mold | $4.20 / $3.65 / $3.14
       
 
       
-        Custom Dual-Plated Gold & Silver Challenge Coins | Solid Brass / Zinc AlloyHand-Masked Two-Tone Dual Electroplating | Ø44.5×3.5mm (1.75") · 46g | 200 pcs$380 One-Time 3D Mold | $4.08 / $3.55 / $3.05
+        Custom Dual-Plated Gold & Silver Challenge Coins | Solid Brass / Zinc AlloyHand-Masked Two-Tone Dual Electroplating | Ø44.5×3.5mm (1.75") · 46g | 300 pcs$380 One-Time 3D Mold | $4.08 / $3.55 / $3.05
       
 
       
@@ -8092,7 +8092,7 @@ Opaque quotes often conceal mold amortization and extra Pantone fees until the f
       
 
       
-        Custom Velvet Presentation Boxes (Medals, Coins & Cufflinks) | Flocked Velvet + EVA Foam CoreHinged Velvet Gift Box + Die-Cut Tray + Foil Logo | 90×90×30mm · 85g | 200 pcs$120 One-Time 2D Setup Die | $2.19 / $1.90 / $1.63
+        Custom Velvet Presentation Boxes (Medals, Coins & Cufflinks) | Flocked Velvet + EVA Foam CoreHinged Velvet Gift Box + Die-Cut Tray + Foil Logo | 90×90×30mm · 85g | 300 pcs$120 One-Time 2D Setup Die | $2.19 / $1.90 / $1.63
       
 
     
@@ -8873,7 +8873,7 @@ Opaque quotes often conceal mold amortization and extra Pantone fees until the f
       
 
       
-        Custom Military 3D Die-Struck Brass Challenge Coins | Solid C26000 BrassHigh-Pressure Double-Sided 3D Brass Stamping | Ø44.5×3.2mm (1.75") · 42g | 200 pcs$350 One-Time 3D Mold | $3.28 / $2.85 / $2.45
+        Custom Military 3D Die-Struck Brass Challenge Coins | Solid C26000 BrassHigh-Pressure Double-Sided 3D Brass Stamping | Ø44.5×3.2mm (1.75") · 42g | 300 pcs$350 One-Time 3D Mold | $3.28 / $2.85 / $2.45
       
 
       

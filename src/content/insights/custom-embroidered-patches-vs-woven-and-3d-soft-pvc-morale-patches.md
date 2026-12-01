@@ -62,7 +62,7 @@ relatedSkus: ["MPS-141","MPS-142","MPS-143","MPS-144","MPS-145","MPS-146","MPS-0
         <td><a href="/products/bullion-wire-crest-patches"><strong>Custom Gold/Silver Bullion Wire Military & Blazer Patches</strong></a></td>
         <td>Wool Felt + Metallic Bullion Wire<br/><small>Hand-Stitched Coiled Gold/Silver Metallic Wire Crest</small></td>
         <td>85×75×4.0mm · 22g</td>
-        <td>200 pcs<br/><small>$150 One-Time 2D Stamping Die</small></td>
+        <td>300 pcs<br/><small>$150 One-Time 2D Stamping Die</small></td>
         <td>$5.52 / $4.80 / <strong>$4.13</strong></td>
       </tr>
       <tr>

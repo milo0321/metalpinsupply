@@ -55,21 +55,21 @@ relatedSkus: ["MPS-100","MPS-101","MPS-102","MPS-018","MPS-007","MPS-019","MPS-0
         <td><a href="/products/magnetic-metal-name-plates"><strong>Custom Magnetic Brushed Metal Employee Name Plates</strong></a></td>
         <td>Brushed Aluminum / Brass / 304SS<br/><small>Laser Etched or UV Printed Staff Name + 3-Magnet Bar</small></td>
         <td>75×25×1.2mm · 20g</td>
-        <td>200 pcs<br/><small>$120 One-Time 2D Setup Die</small></td>
+        <td>300 pcs<br/><small>$120 One-Time 2D Setup Die</small></td>
         <td>$2.19 / $1.90 / <strong>$1.63</strong></td>
       </tr>
       <tr>
         <td><a href="/products/reusable-window-name-badges"><strong>Custom Window-Slot Reusable Metal Name Badges</strong></a></td>
         <td>Die-Cast Zinc / Stamped Brass<br/><small>Recessed Clear Window Frame for Replaceable Names</small></td>
         <td>75×32×2.5mm · 28g</td>
-        <td>200 pcs<br/><small>$150 One-Time 2D Stamping Die</small></td>
+        <td>300 pcs<br/><small>$150 One-Time 2D Stamping Die</small></td>
         <td>$2.47 / $2.15 / <strong>$1.85</strong></td>
       </tr>
       <tr>
         <td><a href="/products/executive-engraved-name-bars"><strong>Custom Gold/Silver Executive Engraved Name Bars</strong></a></td>
         <td>1.6mm Heavy Beveled Brass<br/><small>Beveled Diamond-Cut Rim + Deep Engraved Name/Title</small></td>
         <td>70×20×1.6mm · 24g</td>
-        <td>200 pcs<br/><small>$150 One-Time 2D Stamping Die</small></td>
+        <td>300 pcs<br/><small>$150 One-Time 2D Stamping Die</small></td>
         <td>$2.65 / $2.30 / <strong>$1.98</strong></td>
       </tr>
       <tr>
