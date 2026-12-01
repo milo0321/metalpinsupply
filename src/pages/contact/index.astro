@@ -852,7 +852,8 @@ const CONTACT_META_DESC_MAP: Record<string, string> = {
     // 3. Popular Category Pills & Scenario Presets append to productInput / inquiryDetails
     var formStartedTracked = false;
     if (form) {
-      form.addEventListener('focusin', function () {
+      form.addEventListener('focusin', function (e) {
+        if (e && e.isTrusted === false) return;
         if (!formStartedTracked) {
           formStartedTracked = true;
           if (typeof window.gtag === 'function') {

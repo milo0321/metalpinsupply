@@ -385,12 +385,13 @@ const allSchemas = [...defaultSchemas, ...extraSchemas];
           } catch (_) {}
         }
 
-        // Track rfq_form_start once per page on initial focus in inline or contact RFQ forms
+        // Track rfq_form_start once per page on real user interaction in inline, modal, or contact RFQ forms
         var formStartSent = false;
         document.addEventListener('focusin', function (e) {
-          if (formStartSent) return;
+          if (formStartSent || e.isTrusted === false) return;
           var el = e.target;
           if (!el || !el.matches) return;
+          if (el.matches('.proactive-rfq-input') || (el.closest && el.closest('#mps-proactive-rfq-modal'))) return;
           if (el.matches('.inline-qrfq-input') || (el.matches('input, textarea, select') && el.closest('form#contact-form, form.contact-form, form.inline-quick-sheet-form'))) {
             formStartSent = true;
             emitGtagEvent('rfq_form_start', {
@@ -400,6 +401,19 @@ const allSchemas = [...defaultSchemas, ...extraSchemas];
               field_name: el.getAttribute('name') || el.id || 'email'
             });
           }
+        }, { passive: true });
+        document.addEventListener('input', function (e) {
+          if (formStartSent || e.isTrusted === false) return;
+          var el = e.target;
+          if (!el || !el.matches || !el.matches('.proactive-rfq-input')) return;
+          if (!(el.value || '').trim().length) return;
+          formStartSent = true;
+          emitGtagEvent('rfq_form_start', {
+            event_category: 'conversion_intent',
+            source_path: window.location.pathname,
+            form_type: 'proactive_rfq_modal',
+            field_name: el.getAttribute('name') || el.id || 'email'
+          });
         }, { passive: true });
 
         // Track scroll milestones (25% & 50%) and active reading dwell
@@ -985,13 +999,6 @@ const allSchemas = [...defaultSchemas, ...extraSchemas];
           var waNudge = document.getElementById('whatsappSmartNudge');
           if (waNudge) waNudge.classList.remove('is-visible');
           modalEl.hidden = false;
-
-          var inp = modalEl.querySelector('.proactive-rfq-input');
-          if (inp) {
-            setTimeout(function () {
-              try { inp.focus({ preventScroll: true }); } catch (_) {}
-            }, 80);
-          }
 
           try {
             if (typeof window.gtag === 'function') {
