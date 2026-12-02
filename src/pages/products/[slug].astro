@@ -372,7 +372,7 @@ const breadcrumbSchema = {
 
           <div class="radio-grid" id="custom-radio-group">
             <label class="radio-card active">
-              <input type="radio" name="custom_mode" value="Standard Enamel / Cast Spec" data-addon="0" data-min-qty={String(defaultCalcQty)} checked />
+              <input type="radio" name="custom_mode" value="Standard Stamping / Casting & Electroplating" data-addon="0" data-min-qty={String(defaultCalcQty)} checked />
               <div class="radio-info">
                 <strong>{t('pdp.opt1Title')}</strong>
                 <span>{t('pdp.opt1Desc')}</span>
@@ -380,7 +380,7 @@ const breadcrumbSchema = {
             </label>
 
             <label class="radio-card">
-              <input type="radio" name="custom_mode" value="Two-Tone / Specialty Enamel (+$0.18-$0.45/pc)" data-addon="0.28" data-min-qty={String(defaultCalcQty)} />
+              <input type="radio" name="custom_mode" value="Dual-Tone Plating / Glitter / Glow / Epoxy" data-addon="0.28" data-min-qty={String(defaultCalcQty)} />
               <div class="radio-info">
                 <strong>{t('pdp.opt2Title')}</strong>
                 <span>{t('pdp.opt2Desc')}</span>
@@ -388,7 +388,7 @@ const breadcrumbSchema = {
             </label>
 
             <label class="radio-card">
-              <input type="radio" name="custom_mode" value="Backing Cards, Capsules or Velvet Gift Box" data-addon="0.32" data-min-qty={String(defaultCalcQty)} />
+              <input type="radio" name="custom_mode" value="Retail Backing Cards, Velvet Boxes or Capsules" data-addon="0.32" data-min-qty={String(defaultCalcQty)} />
               <div class="radio-info">
                 <strong>{t('pdp.opt3Title')}</strong>
                 <span>{t('pdp.opt3Desc')}</span>
@@ -396,7 +396,7 @@ const breadcrumbSchema = {
             </label>
 
             <label class="radio-card">
-              <input type="radio" name="custom_mode" value="Pre-Production Physical Sample + 24h Free Proof" data-addon="0" data-min-qty={String(prodMoq)} />
+              <input type="radio" name="custom_mode" value="Pre-Production Physical Sample + Free 24h Proof" data-addon="0" data-min-qty={String(prodMoq)} />
               <div class="radio-info">
                 <strong>{t('pdp.opt4Title')}</strong>
                 <span>{t('pdp.opt4Desc')}</span>
@@ -461,7 +461,7 @@ const breadcrumbSchema = {
               id="pdp-rfq-btn"
               data-rfq-base={rfqBaseUrl}
               data-rfq-sku={lp.title}
-              data-rfq-mode="Standard Enamel / Cast Spec"
+              data-rfq-mode="Standard Stamping / Casting & Electroplating"
               data-rfq-qty={String(p.moqNum || 300)}
               href={rfqBaseUrl}
               class="pdp-full-form-link"
@@ -730,7 +730,7 @@ const breadcrumbSchema = {
     function updateRfqHref() {
       if (!rfqBtn) return;
       const checkedRadio = document.querySelector('input[name="custom_mode"]:checked');
-      const mode = currentQty === 1 ? 'Pre-Production Sample + Free 24h Proof' : (checkedRadio ? checkedRadio.value : 'Standard Spec');
+      const mode = currentQty === 1 ? 'Pre-Production Physical Sample + Free 24h Proof' : (checkedRadio ? checkedRadio.value : 'Standard Stamping / Casting & Electroplating');
       const addon = checkedRadio ? parseFloat(checkedRadio.getAttribute('data-addon') || '0') : 0;
       const minQty = checkedRadio ? parseInt(checkedRadio.getAttribute('data-min-qty') || String(defaultMoq), 10) : defaultMoq;
 

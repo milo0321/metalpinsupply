@@ -571,6 +571,12 @@ const allSchemas = [...defaultSchemas, ...extraSchemas];
                   page_location: window.location.href,
                   page_title: document.title
                 });
+                window.gtag('event', 'whatsapp_lead_capture', {
+                  event_category: 'conversion_intent',
+                  trigger_source: opts.triggerSource || 'WhatsApp Direct Click',
+                  source_page: window.location.pathname,
+                  product_name: opts.productName || defaultProd
+                });
               }
 
               fetch('/api/whatsapp-track', {
