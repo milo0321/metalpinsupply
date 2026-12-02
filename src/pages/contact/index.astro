@@ -825,7 +825,7 @@ const CONTACT_META_DESC_MAP: Record<string, string> = {
         var qNum = parseInt(qtyParam, 10);
         var targetVal = (qNum === 1 || String(qtyParam).toLowerCase().indexOf('sample') !== -1)
           ? 'Sample / Prototype'
-          : qNum >= 2000 ? '2,000+' : qNum >= 500 ? '500 - 1,999' : qNum >= 300 ? '300 - 499' : qNum >= 100 ? '100 - 299' : '50 - 99';
+          : qNum >= 2000 ? '2,000+' : qNum >= 1000 ? '1,000 - 1,999' : qNum >= 500 ? '500 - 999' : '300 - 499';
         for (var j = 0; j < qtySelect.options.length; j++) {
           if (qtySelect.options[j].value.indexOf(targetVal) !== -1) {
             qtySelect.selectedIndex = j;
@@ -839,10 +839,25 @@ const CONTACT_META_DESC_MAP: Record<string, string> = {
       }
     } catch (e) {}
 
+    function trackContactFormStart(fieldName) {
+      if (window.__mpsRfqFormStartSent) return;
+      window.__mpsRfqFormStartSent = true;
+      if (typeof window.gtag === 'function') {
+        window.gtag('event', 'rfq_form_start', {
+          event_category: 'conversion_intent',
+          source_path: window.location.pathname,
+          page_path: window.location.pathname,
+          form_type: 'contact_rfq_form',
+          field_name: fieldName || 'contact_field'
+        });
+      }
+    }
+
     // 2. Quick SKU Dropdown appends to productInput
     if (quickSelect && productInput) {
       quickSelect.addEventListener('change', function () {
         if (!quickSelect.value) return;
+        trackContactFormStart('quickSkuSelect');
         var curr = productInput.value.trim();
         productInput.value = curr ? curr + ', ' + quickSelect.value : quickSelect.value;
         quickSelect.value = '';
@@ -850,21 +865,16 @@ const CONTACT_META_DESC_MAP: Record<string, string> = {
     }
 
     // 3. Popular Category Pills & Scenario Presets append to productInput / inquiryDetails
-    var formStartedTracked = false;
     if (form) {
       form.addEventListener('focusin', function (e) {
         if (e && e.isTrusted === false) return;
-        if (!formStartedTracked) {
-          formStartedTracked = true;
-          if (typeof window.gtag === 'function') {
-            window.gtag('event', 'rfq_form_start', { page_path: window.location.pathname });
-          }
-        }
+        trackContactFormStart((e && e.target && (e.target.name || e.target.id)) || 'contact_field');
       });
     }
 
     pills.forEach(function (pill) {
       pill.addEventListener('click', function () {
+        trackContactFormStart('quick_preset_or_pill');
         if (pill.classList.contains('rfq-preset-btn')) {
           var presetQty = pill.getAttribute('data-qty') || '';
           var presetMode = pill.getAttribute('data-mode') || '';

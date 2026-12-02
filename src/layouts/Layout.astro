@@ -386,14 +386,15 @@ const allSchemas = [...defaultSchemas, ...extraSchemas];
         }
 
         // Track rfq_form_start once per page on real user interaction in inline, modal, or contact RFQ forms
-        var formStartSent = false;
+        var formStartSent = Boolean(window.__mpsRfqFormStartSent);
         document.addEventListener('focusin', function (e) {
-          if (formStartSent || e.isTrusted === false) return;
+          if (formStartSent || window.__mpsRfqFormStartSent || e.isTrusted === false) return;
           var el = e.target;
           if (!el || !el.matches) return;
           if (el.matches('.proactive-rfq-input') || (el.closest && el.closest('#mps-proactive-rfq-modal'))) return;
-          if (el.matches('.inline-qrfq-input') || (el.matches('input, textarea, select') && el.closest('form#contact-form, form.contact-form, form.inline-quick-sheet-form'))) {
+          if (el.matches('.inline-qrfq-input') || (el.matches('input, textarea, select') && el.closest('form#rfqForm, form.rfq-form, form#contact-form, form.contact-form, form.inline-quick-sheet-form'))) {
             formStartSent = true;
+            window.__mpsRfqFormStartSent = true;
             emitGtagEvent('rfq_form_start', {
               event_category: 'conversion_intent',
               source_path: window.location.pathname,
@@ -403,11 +404,12 @@ const allSchemas = [...defaultSchemas, ...extraSchemas];
           }
         }, { passive: true });
         document.addEventListener('input', function (e) {
-          if (formStartSent || e.isTrusted === false) return;
+          if (formStartSent || window.__mpsRfqFormStartSent || e.isTrusted === false) return;
           var el = e.target;
           if (!el || !el.matches || !el.matches('.proactive-rfq-input')) return;
           if (!(el.value || '').trim().length) return;
           formStartSent = true;
+          window.__mpsRfqFormStartSent = true;
           emitGtagEvent('rfq_form_start', {
             event_category: 'conversion_intent',
             source_path: window.location.pathname,
