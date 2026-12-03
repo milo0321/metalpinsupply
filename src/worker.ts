@@ -289,7 +289,11 @@ export default {
       }
       return new Response(JSON.stringify({ error: 'Method Not Allowed' }), {
         status: 405,
-        headers: { 'Content-Type': 'application/json', 'Access-Control-Allow-Origin': '*' },
+        headers: {
+          'Content-Type': 'application/json',
+          'Access-Control-Allow-Origin': '*',
+          'X-Robots-Tag': 'noindex, nofollow',
+        },
       });
     }
 
@@ -303,7 +307,11 @@ export default {
       }
       return new Response(JSON.stringify({ error: 'Method Not Allowed' }), {
         status: 405,
-        headers: { 'Content-Type': 'application/json', 'Access-Control-Allow-Origin': '*' },
+        headers: {
+          'Content-Type': 'application/json',
+          'Access-Control-Allow-Origin': '*',
+          'X-Robots-Tag': 'noindex, nofollow',
+        },
       });
     }
 

@@ -278,6 +278,26 @@ const SPEC_KEY_MAP: Record<string, Record<SupportedLanguage, string>> = {
     "ko": "안전 인증 및 규제 준수",
     "id": "Keamanan & Kepatuhan",
     "ar": "معايير السلامة الدولية"
+  },
+  "Production Lead Time": {
+    "en": "Production Lead Time",
+    "de": "Produktionszeit",
+    "fr": "Délai de Production",
+    "nl": "Productietijd",
+    "es": "Plazo de Producción",
+    "it": "Tempi di Produzione",
+    "pt": "Prazo de Produção",
+    "sv": "Produktionstid",
+    "da": "Produktionstid",
+    "no": "Produksjonstid",
+    "fi": "Tuotantoaika",
+    "pl": "Czas Produkcji",
+    "cs": "Doba Výroby",
+    "ru": "Срок производства",
+    "ja": "量産納期",
+    "ko": "양산 납기",
+    "id": "Waktu Produksi",
+    "ar": "مدة الإنتاج"
   }
 };
 
@@ -3225,6 +3245,1501 @@ const PHRASE_TRANSLATIONS: Array<[string, Record<SupportedLanguage, string>]> = 
       "id": "dengan",
       "ar": "مع"
     }
+  ],
+  [
+    "One-Time 2D Stamping Die",
+    {
+      "en": "One-Time 2D Stamping Die",
+      "de": "Einmalige 2D-Prägeform",
+      "fr": "Moule d'Estampage 2D Unique",
+      "nl": "Eenmalige 2D Stansmatrijs",
+      "es": "Troquel de Estampado 2D Único",
+      "it": "Stampo 2D Una Tantum",
+      "pt": "Molde de Estampagem 2D Único",
+      "sv": "Engångs 2D-Präglingsverktyg",
+      "da": "Engangs 2D-Prægeform",
+      "no": "Engangs 2D-Pregeform",
+      "fi": "Kertaluonteinen 2D-Meistimuotti",
+      "pl": "Jednorazowa Matryca 2D",
+      "cs": "Jednorázová Raznice 2D",
+      "ru": "Разовый 2D-штамп",
+      "ja": "初回のみ 2D金型代",
+      "ko": "1회성 2D 스탬핑 금형비",
+      "id": "Cetakan Stamping 2D Sekali Pakai",
+      "ar": "قالب ختم 2D لمرة واحدة"
+    }
+  ],
+  [
+    "One-Time 3D Mold",
+    {
+      "en": "One-Time 3D Mold",
+      "de": "Einmalige 3D-Gussform",
+      "fr": "Moule 3D Unique",
+      "nl": "Eenmalige 3D Gietmatrijs",
+      "es": "Molde 3D de Fundición Único",
+      "it": "Stampo 3D Una Tantum",
+      "pt": "Molde 3D de Fundição Único",
+      "sv": "Engångs 3D-Gjutform",
+      "da": "Engangs 3D-Støbeform",
+      "no": "Engangs 3D-Støpeform",
+      "fi": "Kertaluonteinen 3D-Valumuotti",
+      "pl": "Jednorazowa Forma 3D",
+      "cs": "Jednorázová Forma 3D",
+      "ru": "Разовая 3D-пресс-форма",
+      "ja": "初回のみ 3D金型代",
+      "ko": "1회성 3D 입체 금형비",
+      "id": "Cetakan 3D Sekali Pakai",
+      "ar": "قالب صب 3D لمرة واحدة"
+    }
+  ],
+  [
+    "One-Time Setup Die",
+    {
+      "en": "One-Time Setup Die",
+      "de": "Einmalige Werkzeugkosten",
+      "fr": "Frais de Matrice Uniques",
+      "nl": "Eenmalige Instelmatrijs",
+      "es": "Troquel de Configuración Único",
+      "it": "Stampo di Avvio Una Tantum",
+      "pt": "Matriz de Configuração Única",
+      "sv": "Engångs Startverktyg",
+      "da": "Engangs Opsætningsform",
+      "no": "Engangs Oppsettsform",
+      "fi": "Kertaluonteinen Aloitusmuotti",
+      "pl": "Jednorazowa Matryca Startowa",
+      "cs": "Jednorázová Startovací Forma",
+      "ru": "Разовая оснастка штампа",
+      "ja": "初回のみ版代・セットアップ",
+      "ko": "1회성 초기 세팅 금형비",
+      "id": "Biaya Cetakan Awal Sekali Bayar",
+      "ar": "رسوم قالب تأسيس لمرة واحدة"
+    }
+  ],
+  [
+    "One-Time 2D Die",
+    {
+      "en": "One-Time 2D Die",
+      "de": "Einmalige 2D-Form",
+      "fr": "Moule 2D Unique",
+      "nl": "Eenmalige 2D Matrijs",
+      "es": "Troquel 2D Único",
+      "it": "Stampo 2D Una Tantum",
+      "pt": "Matriz 2D Única",
+      "sv": "Engångs 2D-Form",
+      "da": "Engangs 2D-Form",
+      "no": "Engangs 2D-Form",
+      "fi": "Kertaluonteinen 2D-Muotti",
+      "pl": "Jednorazowa Matryca 2D",
+      "cs": "Jednorázová Forma 2D",
+      "ru": "Разовый 2D-штамп",
+      "ja": "初回のみ 2D金型代",
+      "ko": "1회성 2D 금형비",
+      "id": "Cetakan 2D Sekali Pakai",
+      "ar": "قالب 2D لمرة واحدة"
+    }
+  ],
+  [
+    "One-Time Mold",
+    {
+      "en": "One-Time Mold",
+      "de": "Einmalige Werkzeugform",
+      "fr": "Moule Unique",
+      "nl": "Eenmalige Matrijs",
+      "es": "Molde Único",
+      "it": "Stampo Una Tantum",
+      "pt": "Molde Único",
+      "sv": "Engångsform",
+      "da": "Engangsform",
+      "no": "Engangsform",
+      "fi": "Kertaluonteinen Muotti",
+      "pl": "Jednorazowa Forma",
+      "cs": "Jednorázová Forma",
+      "ru": "Разовая пресс-форма",
+      "ja": "初回のみ金型代",
+      "ko": "1회성 금형비",
+      "id": "Cetakan Sekali Bayar",
+      "ar": "قالب لمرة واحدة"
+    }
+  ],
+  [
+    "One-Time",
+    {
+      "en": "One-Time",
+      "de": "Einmalig",
+      "fr": "Frais Uniques",
+      "nl": "Eenmalig",
+      "es": "Pago Único",
+      "it": "Una Tantum",
+      "pt": "Pagamento Único",
+      "sv": "Engångsavgift",
+      "da": "Engangsgebyr",
+      "no": "Engangsgebyr",
+      "fi": "Kertaluonteinen",
+      "pl": "Jednorazowa",
+      "cs": "Jednorázová",
+      "ru": "Разовая",
+      "ja": "初回のみ",
+      "ko": "1회성",
+      "id": "Sekali Bayar",
+      "ar": "لمرة واحدة"
+    }
+  ],
+  [
+    "Stamping Die",
+    {
+      "en": "Stamping Die",
+      "de": "Prägeform",
+      "fr": "Matrice d'Estampage",
+      "nl": "Stansmatrijs",
+      "es": "Troquel de Estampado",
+      "it": "Stampo di Coniatura",
+      "pt": "Matriz de Estampagem",
+      "sv": "Präglingsverktyg",
+      "da": "Prægeværktøj",
+      "no": "Pregeverktøy",
+      "fi": "Meistimuotti",
+      "pl": "Matryca Tłocząca",
+      "cs": "Razící Forma",
+      "ru": "Штамповочная матрица",
+      "ja": "プレス金型",
+      "ko": "스탬핑 금형",
+      "id": "Cetakan Stamping",
+      "ar": "قالب ختم"
+    }
+  ],
+  [
+    "Setup Die",
+    {
+      "en": "Setup Die",
+      "de": "Werkzeugkosten",
+      "fr": "Frais de Matrice",
+      "nl": "Instelmatrijs",
+      "es": "Matriz de Ajuste",
+      "it": "Stampo di Avvio",
+      "pt": "Matriz de Ajuste",
+      "sv": "Startverktyg",
+      "da": "Opsætningsform",
+      "no": "Oppsettsform",
+      "fi": "Aloitusmuotti",
+      "pl": "Matryca Startowa",
+      "cs": "Přípravná Forma",
+      "ru": "Оснастка",
+      "ja": "初期金型",
+      "ko": "세팅 금형",
+      "id": "Cetakan Awal",
+      "ar": "قالب تأسيس"
+    }
+  ],
+  [
+    "Mold",
+    {
+      "en": "Mold",
+      "de": "Form",
+      "fr": "Moule",
+      "nl": "Matrijs",
+      "es": "Molde",
+      "it": "Stampo",
+      "pt": "Molde",
+      "sv": "Form",
+      "da": "Form",
+      "no": "Form",
+      "fi": "Muotti",
+      "pl": "Forma",
+      "cs": "Forma",
+      "ru": "Пресс-форма",
+      "ja": "金型",
+      "ko": "금형",
+      "id": "Cetakan",
+      "ar": "قالب"
+    }
+  ],
+  [
+    "Days",
+    {
+      "en": "Days",
+      "de": "Tage",
+      "fr": "Jours",
+      "nl": "Dagen",
+      "es": "Días",
+      "it": "Giorni",
+      "pt": "Dias",
+      "sv": "Dagar",
+      "da": "Dage",
+      "no": "Dager",
+      "fi": "Päivää",
+      "pl": "Dni",
+      "cs": "Dní",
+      "ru": "дн.",
+      "ja": "日",
+      "ko": "일",
+      "id": "Hari",
+      "ar": "أيام"
+    }
+  ],
+  [
+    "Challenge",
+    {
+      "en": "Challenge",
+      "de": "Challenge",
+      "fr": "Challenge",
+      "nl": "Challenge",
+      "es": "Conmemorativa",
+      "it": "Celebrativa",
+      "pt": "Comemorativa",
+      "sv": "Minnes-",
+      "da": "Minde-",
+      "no": "Minne-",
+      "fi": "Haaste-",
+      "pl": "Okolicznościowa",
+      "cs": "Pamětní",
+      "ru": "Памятный",
+      "ja": "記念",
+      "ko": "기념",
+      "id": "Peringatan",
+      "ar": "تذكارية"
+    }
+  ],
+  [
+    "Stained-Glass",
+    {
+      "en": "Stained-Glass",
+      "de": "Buntglas-Optik",
+      "fr": "Effet Vitrail",
+      "nl": "Glas-in-Lood",
+      "es": "Efecto Vitral",
+      "it": "Effetto Vetrata",
+      "pt": "Efeito Vitral",
+      "sv": "Glasmålningseffekt",
+      "da": "Glasmalerieffekt",
+      "no": "Glassmalerieffekt",
+      "fi": "Lasimaalausefekti",
+      "pl": "Efekt Witrażu",
+      "cs": "Vitrážový Efekt",
+      "ru": "Витражная эмаль",
+      "ja": "ステンドグラス風",
+      "ko": "스테인드글라스",
+      "id": "Kaca Patri",
+      "ar": "زجاج ملون"
+    }
+  ],
+  [
+    "Hollow",
+    {
+      "en": "Hollow",
+      "de": "Durchbrochen",
+      "fr": "Ajouré",
+      "nl": "Opengewerkt",
+      "es": "Calado",
+      "it": "Traforato",
+      "pt": "Vazado",
+      "sv": "Utstansad",
+      "da": "Udskåret",
+      "no": "Utstanset",
+      "fi": "Lävistetty",
+      "pl": "Ażurowy",
+      "cs": "Prořezávaný",
+      "ru": "Ажурный",
+      "ja": "透かし彫り",
+      "ko": "투각 컷아웃",
+      "id": "Berongga",
+      "ar": "مفرغ"
+    }
+  ],
+  [
+    "Interactive",
+    {
+      "en": "Interactive",
+      "de": "Interaktiv",
+      "fr": "Interactif",
+      "nl": "Interactief",
+      "es": "Interactivo",
+      "it": "Interattivo",
+      "pt": "Interativo",
+      "sv": "Interaktiv",
+      "da": "Interaktiv",
+      "no": "Interaktiv",
+      "fi": "Interaktiivinen",
+      "pl": "Interaktywny",
+      "cs": "Interaktivní",
+      "ru": "Интерактивный",
+      "ja": "可動ギミック付き",
+      "ko": "회전·슬라이드형",
+      "id": "Interaktif",
+      "ar": "تفاعلي"
+    }
+  ],
+  [
+    "Luxury",
+    {
+      "en": "Luxury",
+      "de": "Luxus",
+      "fr": "Luxe",
+      "nl": "Luxe",
+      "es": "Lujo",
+      "it": "Lusso",
+      "pt": "Luxo",
+      "sv": "Lyx",
+      "da": "Luksus",
+      "no": "Luksus",
+      "fi": "Luksus",
+      "pl": "Luksusowy",
+      "cs": "Luxusní",
+      "ru": "Премиум",
+      "ja": "高級",
+      "ko": "프리미엄",
+      "id": "Mewah",
+      "ar": "فاخر"
+    }
+  ],
+  [
+    "Reinforced",
+    {
+      "en": "Reinforced",
+      "de": "Verstärkt",
+      "fr": "Renforcé",
+      "nl": "Versterkt",
+      "es": "Reforzado",
+      "it": "Rinforzato",
+      "pt": "Reforçado",
+      "sv": "Förstärkt",
+      "da": "Forstærket",
+      "no": "Forsterket",
+      "fi": "Vahvistettu",
+      "pl": "Wzmocniony",
+      "cs": "Zesílený",
+      "ru": "Усиленный",
+      "ja": "高強度",
+      "ko": "고강도 보강",
+      "id": "Diperkuat",
+      "ar": "مقوى"
+    }
+  ],
+  [
+    "Removable",
+    {
+      "en": "Removable",
+      "de": "Abnehmbar",
+      "fr": "Amovible",
+      "nl": "Afneembaar",
+      "es": "Extraíble",
+      "it": "Rimovibile",
+      "pt": "Removível",
+      "sv": "Avtagbar",
+      "da": "Aftagelig",
+      "no": "Avtakbar",
+      "fi": "Irrotettava",
+      "pl": "Wyjmowany",
+      "cs": "Odnímatelný",
+      "ru": "Съёмный",
+      "ja": "着脱式",
+      "ko": "탈착식",
+      "id": "Dapat Dilepas",
+      "ar": "قابل للإزالة"
+    }
+  ],
+  [
+    "Recessed",
+    {
+      "en": "Recessed",
+      "de": "Vertieft",
+      "fr": "En Creux",
+      "nl": "Verdiept",
+      "es": "En Bajorrelieve",
+      "it": "Ribassato",
+      "pt": "Em Baixo-Relevo",
+      "sv": "Försänkt",
+      "da": "Forsænket",
+      "no": "Nedsenket",
+      "fi": "Upotettu",
+      "pl": "Wgłębiony",
+      "cs": "Zapuštený",
+      "ru": "Углублённый",
+      "ja": "凹部加工",
+      "ko": "음각 오목",
+      "id": "Terbenam",
+      "ar": "غائر"
+    }
+  ],
+  [
+    "Heavy",
+    {
+      "en": "Heavy",
+      "de": "Schwer",
+      "fr": "Épais",
+      "nl": "Zwaar",
+      "es": "Pesado",
+      "it": "Pesante",
+      "pt": "Pesado",
+      "sv": "Kraftig",
+      "da": "Kraftig",
+      "no": "Kraftig",
+      "fi": "Raskas",
+      "pl": "Masywny",
+      "cs": "Těžký",
+      "ru": "Массивный",
+      "ja": "重厚",
+      "ko": "중량감 있는",
+      "id": "Tebal",
+      "ar": "ثقيل"
+    }
+  ],
+  [
+    "Emblem",
+    {
+      "en": "Emblem",
+      "de": "Emblem",
+      "fr": "Emblème",
+      "nl": "Embleem",
+      "es": "Emblema",
+      "it": "Emblema",
+      "pt": "Emblema",
+      "sv": "Emblem",
+      "da": "Emblem",
+      "no": "Emblem",
+      "fi": "Tunnus",
+      "pl": "Emblemat",
+      "cs": "Emblém",
+      "ru": "Эмблема",
+      "ja": "エンブレム",
+      "ko": "엠블럼",
+      "id": "Emblem",
+      "ar": "شعار"
+    }
+  ],
+  [
+    "Marker",
+    {
+      "en": "Marker",
+      "de": "Marker",
+      "fr": "Marqueur",
+      "nl": "Marker",
+      "es": "Marcador",
+      "it": "Marcatore",
+      "pt": "Marcador",
+      "sv": "Markör",
+      "da": "Markør",
+      "no": "Markør",
+      "fi": "Merkki",
+      "pl": "Znacznik",
+      "cs": "Značkovač",
+      "ru": "Маркер",
+      "ja": "マーカー",
+      "ko": "마커",
+      "id": "Penanda",
+      "ar": "علامة"
+    }
+  ],
+  [
+    "Holder",
+    {
+      "en": "Holder",
+      "de": "Halter",
+      "fr": "Support",
+      "nl": "Houder",
+      "es": "Soporte",
+      "it": "Supporto",
+      "pt": "Suporte",
+      "sv": "Hållare",
+      "da": "Holder",
+      "no": "Holder",
+      "fi": "Pidike",
+      "pl": "Uchwyt",
+      "cs": "Držák",
+      "ru": "Держатель",
+      "ja": "ホルダー",
+      "ko": "홀더",
+      "id": "Penahan",
+      "ar": "حامل"
+    }
+  ],
+  [
+    "Charm",
+    {
+      "en": "Charm",
+      "de": "Anhänger",
+      "fr": "Breloque",
+      "nl": "Bedel",
+      "es": "Colgante",
+      "it": "Ciondolo",
+      "pt": "Berloque",
+      "sv": "Berlock",
+      "da": "Vedhæng",
+      "no": "Anheng",
+      "fi": "Riipus",
+      "pl": "Zawieszka",
+      "cs": "Přívěsek",
+      "ru": "Подвеска",
+      "ja": "チャーム",
+      "ko": "참 장식",
+      "id": "Liontin",
+      "ar": "حلية"
+    }
+  ],
+  [
+    "Shape",
+    {
+      "en": "Shape",
+      "de": "Form",
+      "fr": "Forme",
+      "nl": "Vorm",
+      "es": "Forma",
+      "it": "Forma",
+      "pt": "Formato",
+      "sv": "Form",
+      "da": "Form",
+      "no": "Form",
+      "fi": "Muoto",
+      "pl": "Kształt",
+      "cs": "Tvar",
+      "ru": "Форма",
+      "ja": "形状",
+      "ko": "모양",
+      "id": "Bentuk",
+      "ar": "شكل"
+    }
+  ],
+  [
+    "Point",
+    {
+      "en": "Point",
+      "de": "Zackig",
+      "fr": "Branches",
+      "nl": "Punten",
+      "es": "Puntas",
+      "it": "Punte",
+      "pt": "Pontas",
+      "sv": "Uddar",
+      "da": "Takker",
+      "no": "Takker",
+      "fi": "Sakarainen",
+      "pl": "Ramion",
+      "cs": "Cípý",
+      "ru": "Лучей",
+      "ja": "角星",
+      "ko": "각",
+      "id": "Sudut",
+      "ar": "رؤوس"
+    }
+  ],
+  [
+    "Baseball",
+    {
+      "en": "Baseball",
+      "de": "Baseball",
+      "fr": "Baseball",
+      "nl": "Honkbal",
+      "es": "Béisbol",
+      "it": "Baseball",
+      "pt": "Beisebol",
+      "sv": "Baseboll",
+      "da": "Baseball",
+      "no": "Baseball",
+      "fi": "Baseball",
+      "pl": "Baseball",
+      "cs": "Baseball",
+      "ru": "Бейсбол",
+      "ja": "野球・ベースボール",
+      "ko": "야구",
+      "id": "Bisbol",
+      "ar": "البيسبول"
+    }
+  ],
+  [
+    "Logo",
+    {
+      "en": "Logo",
+      "de": "Logo",
+      "fr": "Logo",
+      "nl": "Logo",
+      "es": "Logotipo",
+      "it": "Logo",
+      "pt": "Logotipo",
+      "sv": "Logotyp",
+      "da": "Logo",
+      "no": "Logo",
+      "fi": "Logo",
+      "pl": "Logo",
+      "cs": "Logo",
+      "ru": "Логотип",
+      "ja": "ロゴ",
+      "ko": "로고",
+      "id": "Logo",
+      "ar": "الشعار"
+    }
+  ],
+  [
+    "Piece",
+    {
+      "en": "Piece",
+      "de": "Teilig",
+      "fr": "Pièces",
+      "nl": "Delig",
+      "es": "Piezas",
+      "it": "Pezzi",
+      "pt": "Peças",
+      "sv": "Delar",
+      "da": "Dele",
+      "no": "Deler",
+      "fi": "Osainen",
+      "pl": "Części",
+      "cs": "Dílů",
+      "ru": "Составной",
+      "ja": "ピース",
+      "ko": "피스",
+      "id": "Bagian",
+      "ar": "قطعة"
+    }
+  ],
+  [
+    "Pair",
+    {
+      "en": "Pair",
+      "de": "Paar",
+      "fr": "Paire",
+      "nl": "Paar",
+      "es": "Par",
+      "it": "Paio",
+      "pt": "Par",
+      "sv": "Par",
+      "da": "Par",
+      "no": "Par",
+      "fi": "Pari",
+      "pl": "Para",
+      "cs": "Pár",
+      "ru": "Пара",
+      "ja": "ペア",
+      "ko": "쌍",
+      "id": "Pasang",
+      "ar": "زوج"
+    }
+  ],
+  [
+    "Back",
+    {
+      "en": "Back",
+      "de": "Rückseite",
+      "fr": "Attache Arrière",
+      "nl": "Achterzijde",
+      "es": "Parte Trasera",
+      "it": "Retro",
+      "pt": "Verso",
+      "sv": "Baksida",
+      "da": "Bagside",
+      "no": "Bakside",
+      "fi": "Taustapuoli",
+      "pl": "Tył",
+      "cs": "Zadní Strana",
+      "ru": "Оборотная сторона",
+      "ja": "裏面",
+      "ko": "후면",
+      "id": "Bagian Belakang",
+      "ar": "الجهة الخلفية"
+    }
+  ],
+  [
+    "Coin",
+    {
+      "en": "Coin",
+      "de": "Münze",
+      "fr": "Pièce",
+      "nl": "Munt",
+      "es": "Moneda",
+      "it": "Moneta",
+      "pt": "Moeda",
+      "sv": "Mynt",
+      "da": "Mønt",
+      "no": "Mynt",
+      "fi": "Kolikko",
+      "pl": "Moneta",
+      "cs": "Mince",
+      "ru": "Монета",
+      "ja": "コイン",
+      "ko": "코인",
+      "id": "Koin",
+      "ar": "عملة"
+    }
+  ],
+  [
+    "Individual Polybag",
+    {
+      "en": "Individual Polybag",
+      "de": "Einzel-Polybeutel",
+      "fr": "Sachet OPP Individuel",
+      "nl": "Individueel Polybag-Zakje",
+      "es": "Bolsa OPP Individual",
+      "it": "Busta OPP Singola",
+      "pt": "Saquinho OPP Individual",
+      "sv": "Individuell OPP-Påse",
+      "da": "Individuel OPP-Pose",
+      "no": "Individuell OPP-Pose",
+      "fi": "Yksittäinen OPP-Pussi",
+      "pl": "Indywidualny Woreczek OPP",
+      "cs": "Samostatný OPP Sáček",
+      "ru": "Индивидуальный OPP-пакет",
+      "ja": "個別OPP袋包装",
+      "ko": "개별 OPP 폴리백 포장",
+      "id": "Plastik OPP Satuan",
+      "ar": "كيس OPP فردي"
+    }
+  ],
+  [
+    "Velvet Pouch Opt.",
+    {
+      "en": "Velvet Pouch Opt.",
+      "de": "Samtbeutel Optional",
+      "fr": "Pochette Velours en Option",
+      "nl": "Fluwelen Zakje Optioneel",
+      "es": "Bolsa de Terciopelo Opc.",
+      "it": "Sacchetto Velluto Opz.",
+      "pt": "Saquinho Veludo Opc.",
+      "sv": "Sammetspåse Valfritt",
+      "da": "Fløjlsposen Valgfri",
+      "no": "Fløyelsposen Valgfri",
+      "fi": "Samettipussi Valinnainen",
+      "pl": "Woreczek Welurowy Opc.",
+      "cs": "Sametový Sáček Volit.",
+      "ru": "Бархатный мешочек (опция)",
+      "ja": "ベルベット巾着(選択可)",
+      "ko": "벨벳 파우치(선택)",
+      "id": "Kantong Beludru Opsional",
+      "ar": "كيس مخملي (اختياري)"
+    }
+  ],
+  [
+    "Velvet Box Opt.",
+    {
+      "en": "Velvet Box Opt.",
+      "de": "Samtetui Optional",
+      "fr": "Coffret Velours en Option",
+      "nl": "Fluwelen Doosje Optioneel",
+      "es": "Estuche Terciopelo Opc.",
+      "it": "Cofanetto Velluto Opz.",
+      "pt": "Estojo Veludo Opc.",
+      "sv": "Sammetsask Valfritt",
+      "da": "Fløjlsæske Valgfri",
+      "no": "Fløyelsboks Valgfri",
+      "fi": "Samettirasia Valinnainen",
+      "pl": "Pudełko Welurowe Opc.",
+      "cs": "Sametová Krabička Volit.",
+      "ru": "Бархатный футляр (опция)",
+      "ja": "ベルベット化粧箱(選択可)",
+      "ko": "벨벳 케이스(선택)",
+      "id": "Kotak Beludru Opsional",
+      "ar": "علبة مخملية (اختياري)"
+    }
+  ],
+  [
+    "Velvet Pouch",
+    {
+      "en": "Velvet Pouch",
+      "de": "Samtbeutel",
+      "fr": "Pochette Velours",
+      "nl": "Fluwelen Zakje",
+      "es": "Bolsa de Terciopelo",
+      "it": "Sacchetto in Velluto",
+      "pt": "Saquinho de Veludo",
+      "sv": "Sammetspåse",
+      "da": "Fløjlspose",
+      "no": "Fløyelspose",
+      "fi": "Samettipussi",
+      "pl": "Woreczek Welurowy",
+      "cs": "Sametový Sáček",
+      "ru": "Бархатный мешочек",
+      "ja": "ベルベット巾着",
+      "ko": "벨벳 파우치",
+      "id": "Kantong Beludru",
+      "ar": "كيس مخملي"
+    }
+  ],
+  [
+    "PVC Sleeve",
+    {
+      "en": "PVC Sleeve",
+      "de": "PVC-Schutzhülle",
+      "fr": "Pochette PVC",
+      "nl": "PVC-Beschermhoes",
+      "es": "Funda de PVC",
+      "it": "Bustina in PVC",
+      "pt": "Capa de PVC",
+      "sv": "PVC-Ficka",
+      "da": "PVC-Lomme",
+      "no": "PVC-Lomme",
+      "fi": "PVC-Tasku",
+      "pl": "Etui PVC",
+      "cs": "PVC Obal",
+      "ru": "ПВХ-конверт",
+      "ja": "PVC透明スリーブ",
+      "ko": "PVC 보호 슬리브",
+      "id": "Sarung PVC",
+      "ar": "غلاف PVC واقٍ"
+    }
+  ],
+  [
+    "PVC Pouch",
+    {
+      "en": "PVC Pouch",
+      "de": "PVC-Beutel",
+      "fr": "Pochette PVC",
+      "nl": "PVC-Zakje",
+      "es": "Bolsa de PVC",
+      "it": "Bustina in PVC",
+      "pt": "Saquinho de PVC",
+      "sv": "PVC-Ficka",
+      "da": "PVC-Pose",
+      "no": "PVC-Pose",
+      "fi": "PVC-Pussi",
+      "pl": "Saszetka PVC",
+      "cs": "PVC Pouzdro",
+      "ru": "ПВХ-чехол",
+      "ja": "PVCポーチ",
+      "ko": "PVC 파우치",
+      "id": "Kantong PVC",
+      "ar": "حافظة PVC"
+    }
+  ],
+  [
+    "Polybag",
+    {
+      "en": "Polybag",
+      "de": "Polybeutel",
+      "fr": "Sachet OPP",
+      "nl": "Polybag-Zakje",
+      "es": "Bolsa OPP",
+      "it": "Busta OPP",
+      "pt": "Saquinho OPP",
+      "sv": "OPP-Påse",
+      "da": "OPP-Pose",
+      "no": "OPP-Pose",
+      "fi": "OPP-Pussi",
+      "pl": "Woreczek OPP",
+      "cs": "OPP Sáček",
+      "ru": "OPP-пакет",
+      "ja": "OPP袋",
+      "ko": "OPP 폴리백",
+      "id": "Plastik OPP",
+      "ar": "كيس OPP"
+    }
+  ],
+  [
+    "Rubber Clutch",
+    {
+      "en": "Rubber Clutch",
+      "de": "Gummi-Pinverschluss",
+      "fr": "Fermoir Caoutchouc",
+      "nl": "Rubberen Vlindersluiting",
+      "es": "Cierre de Goma",
+      "it": "Chiusura in Gomma",
+      "pt": "Tarraxa de Borracha",
+      "sv": "Gummifäste",
+      "da": "Gummilås",
+      "no": "Gummilås",
+      "fi": "Kumikiinnike",
+      "pl": "Zapinka Gumowa",
+      "cs": "Gumová Zapínací Krytka",
+      "ru": "Резиновый фиксатор",
+      "ja": "ラバークラッチ",
+      "ko": "고무 클러치",
+      "id": "Pengunci Karet",
+      "ar": "قفل مطاطي"
+    }
+  ],
+  [
+    "Split Keyring",
+    {
+      "en": "Split Keyring",
+      "de": "Spaltring-Schlüsselring",
+      "fr": "Anneau Brisé Porte-Clés",
+      "nl": "Stevige Sleutelring",
+      "es": "Anilla Partida para Llaves",
+      "it": "Anello Portachiavi Aperto",
+      "pt": "Argola de Chaveiro Reforçada",
+      "sv": "Nyckelring (Spaltring)",
+      "da": "Nøglering (Splitring)",
+      "no": "Nøkkelring (Splittring)",
+      "fi": "Avainrengas",
+      "pl": "Kółko do Kluczy",
+      "cs": "Kroužek na Klíče",
+      "ru": "Заводное кольцо для ключей",
+      "ja": "二重カン付きキーリング",
+      "ko": "이중 키링",
+      "id": "Ring Gantungan Kunci",
+      "ar": "حلقة مفاتيح مشقوقة"
+    }
+  ],
+  [
+    "Ball Chain",
+    {
+      "en": "Ball Chain",
+      "de": "Kugelkette",
+      "fr": "Chaînette à Boules",
+      "nl": "Kogeltjesketting",
+      "es": "Cadena de Bolas",
+      "it": "Catenina a Sfere",
+      "pt": "Corrente de Bolinha",
+      "sv": "Kulkedja",
+      "da": "Kuglekæde",
+      "no": "Kulekjede",
+      "fi": "Kuulaketju",
+      "pl": "Łańcuszek Kulkowy",
+      "cs": "Kuličkový Řetízek",
+      "ru": "Шариковая цепочка",
+      "ja": "ボールチェーン",
+      "ko": "군번줄 볼체인",
+      "id": "Rantai Biji Lada",
+      "ar": "سلسلة خرزية"
+    }
+  ],
+  [
+    "Swivel Hook",
+    {
+      "en": "Swivel Hook",
+      "de": "Drehkarabiner",
+      "fr": "Mousqueton Pivotant",
+      "nl": "Draaibare Karabijnhaak",
+      "es": "Mosquetón Giratorio",
+      "it": "Moschettone Girevole",
+      "pt": "Mosquetão Giratório",
+      "sv": "Svivelhake",
+      "da": "Drejelig Karabin",
+      "no": "Svingbar Krok",
+      "fi": "Kääntyvä Lukko",
+      "pl": "Karabińczyk Obrotowy",
+      "cs": "Otočná Karabinka",
+      "ru": "Поворотный карабин",
+      "ja": "回転ナスカン",
+      "ko": "회전 고리 카라비너",
+      "id": "Pengait Putar",
+      "ar": "خطاف دوار"
+    }
+  ],
+  [
+    "Lobster Clip",
+    {
+      "en": "Lobster Clip",
+      "de": "Karabinerhaken",
+      "fr": "Mousqueton Homard",
+      "nl": "Karabijnsluiting",
+      "es": "Mosquetón Pinza",
+      "it": "Moschettone a Pinza",
+      "pt": "Fecho Mosquetão",
+      "sv": "Karbinhake",
+      "da": "Karabinhage",
+      "no": "Karabinkrok",
+      "fi": "Rapulukko",
+      "pl": "Zapięcie Karabińczykowe",
+      "cs": "Karabinka na Klíče",
+      "ru": "Карабин-лобстер",
+      "ja": "カニカン・ナスカン",
+      "ko": "랍스터 클립",
+      "id": "Kait Lobster",
+      "ar": "مشبك كركند"
+    }
+  ],
+  [
+    "Screw Lock",
+    {
+      "en": "Screw Lock",
+      "de": "Schraubverschluss",
+      "fr": "Fermoir à Vis",
+      "nl": "Schroefsluiting",
+      "es": "Cierre de Rosca",
+      "it": "Chiusura a Vite",
+      "pt": "Trava de Rosca",
+      "sv": "Skruvlås",
+      "da": "Skruelås",
+      "no": "Skruelås",
+      "fi": "Kierrerengaslukko",
+      "pl": "Zapięcie Śrubowe",
+      "cs": "Šroubovací Pojistka",
+      "ru": "Винтовой замок",
+      "ja": "スクリューロック式",
+      "ko": "나사 잠금 고리",
+      "id": "Kunci Sekrup",
+      "ar": "قفل لولبي"
+    }
+  ],
+  [
+    "Alligator Clip",
+    {
+      "en": "Alligator Clip",
+      "de": "Krokodilklemme",
+      "fr": "Pince Crocodile",
+      "nl": "Krokodillenklem",
+      "es": "Pinza Cocodrilo",
+      "it": "Pinza Coccodrillo",
+      "pt": "Presilha Jacaré",
+      "sv": "Krokodilklämma",
+      "da": "Krokodillenæb",
+      "no": "Krokodilleklemme",
+      "fi": "Hauenleuka-klipsi",
+      "pl": "Klips Krokodylek",
+      "cs": "Krokodýlí Klip",
+      "ru": "Зажим-крокодил",
+      "ja": "ワニ口クリップ",
+      "ko": "악어 클립",
+      "id": "Penjepit Buaya",
+      "ar": "مشبك تمساح"
+    }
+  ],
+  [
+    "Swivel Toggle",
+    {
+      "en": "Swivel Toggle",
+      "de": "Schwenkmechanik",
+      "fr": "Fermoir Basculant",
+      "nl": "Kantelbare Sluiting",
+      "es": "Cierre Basculante",
+      "it": "Chiusura Basculante",
+      "pt": "Fecho Giratório",
+      "sv": "Svänglås",
+      "da": "Drejbar Lås",
+      "no": "Svinglås",
+      "fi": "Kääntölukko",
+      "pl": "Zapięcie Obrotowe",
+      "cs": "Otočné Zapínání",
+      "ru": "Поворотная застёжка",
+      "ja": "回転式留め具",
+      "ko": "회전 토글 잠금",
+      "id": "Pengunci Putar",
+      "ar": "مفصل دوار"
+    }
+  ],
+  [
+    "Belt Loop",
+    {
+      "en": "Belt Loop",
+      "de": "Gürtelschlaufe",
+      "fr": "Passant de Ceinture",
+      "nl": "Riemlus",
+      "es": "Trabilla de Cinturón",
+      "it": "Passante per Cintura",
+      "pt": "Passador de Cinto",
+      "sv": "Bälteshälla",
+      "da": "Bælteløkke",
+      "no": "Belteløkke",
+      "fi": "Vyölenkki",
+      "pl": "Szlufka na Pasek",
+      "cs": "Poutko na Opasek",
+      "ru": "Петля на ремень",
+      "ja": "ベルトループ",
+      "ko": "벨트 루프",
+      "id": "Lubang Sabuk",
+      "ar": "حلقة حزام"
+    }
+  ],
+  [
+    "Leather Strap",
+    {
+      "en": "Leather Strap",
+      "de": "Lederband",
+      "fr": "Lanière en Cuir",
+      "nl": "Leren Bandje",
+      "es": "Correa de Cuero",
+      "it": "Cinturino in Pelle",
+      "pt": "Alça de Couro",
+      "sv": "Läderrem",
+      "da": "Læderrem",
+      "no": "Lærrem",
+      "fi": "Nahkahihna",
+      "pl": "Pasek Skórzany",
+      "cs": "Kožený Řemínek",
+      "ru": "Кожаный ремешок",
+      "ja": "本革ストラップ",
+      "ko": "가죽 스트랩",
+      "id": "Tali Kulit",
+      "ar": "حزام جلدي"
+    }
+  ],
+  [
+    "Top-Grain Cowhide",
+    {
+      "en": "Top-Grain Cowhide",
+      "de": "Vollrindleder",
+      "fr": "Cuir de Vachette Pleine Fleur",
+      "nl": "Volnerf Rundleer",
+      "es": "Cuero Vacuno Flor",
+      "it": "Pelle Bovina Pieno Fiore",
+      "pt": "Couro Bovino Legítimo",
+      "sv": "Narvat Nötläder",
+      "da": "Ægte Okselæder",
+      "no": "Ekte Okseskinn",
+      "fi": "Aito Naudannahka",
+      "pl": "Naturalna Skóra Bydlęca",
+      "cs": "Pravá Hovězí Kůže",
+      "ru": "Натуральная телячья кожа",
+      "ja": "トップグレイン牛革",
+      "ko": "천연 소가죽",
+      "id": "Kulit Sapi Asli",
+      "ar": "جلد بقر طبيعي فاخر"
+    }
+  ],
+  [
+    "Chain",
+    {
+      "en": "Chain",
+      "de": "Kette",
+      "fr": "Chaînette",
+      "nl": "Ketting",
+      "es": "Cadena",
+      "it": "Catena",
+      "pt": "Corrente",
+      "sv": "Kedja",
+      "da": "Kæde",
+      "no": "Kjede",
+      "fi": "Ketju",
+      "pl": "Łańcuszek",
+      "cs": "Řetízek",
+      "ru": "Цепочка",
+      "ja": "チェーン",
+      "ko": "체인",
+      "id": "Rantai",
+      "ar": "سلسلة"
+    }
+  ],
+  [
+    "Spring",
+    {
+      "en": "Spring",
+      "de": "Federstahl",
+      "fr": "Ressort",
+      "nl": "Veerstaal",
+      "es": "Resorte",
+      "it": "Molla",
+      "pt": "Mola",
+      "sv": "Fjäder",
+      "da": "Fjeder",
+      "no": "Fjær",
+      "fi": "Jousi",
+      "pl": "Sprężyna",
+      "cs": "Pružina",
+      "ru": "Пружинный",
+      "ja": "スプリング式",
+      "ko": "스프링",
+      "id": "Pegas",
+      "ar": "زنبرك"
+    }
+  ],
+  [
+    "Solid C26000",
+    {
+      "en": "Solid C26000",
+      "de": "Massives C26000",
+      "fr": "Laiton Massif C26000",
+      "nl": "Massief C26000",
+      "es": "Latón Macizo C26000",
+      "it": "Ottone Massiccio C26000",
+      "pt": "Latão Maciço C26000",
+      "sv": "Massiv C26000",
+      "da": "Massiv C26000",
+      "no": "Massiv C26000",
+      "fi": "Täysi C26000",
+      "pl": "Lity C26000",
+      "cs": "Masivní C26000",
+      "ru": "Сплошная латунь C26000",
+      "ja": "無垢 C26000",
+      "ko": "솔리드 C26000",
+      "id": "Kuningan Padat C26000",
+      "ar": "نحاس صلب C26000"
+    }
+  ],
+  [
+    "Matte Black",
+    {
+      "en": "Matte Black",
+      "de": "Mattschwarz",
+      "fr": "Noir Mat",
+      "nl": "Mat Zwart",
+      "es": "Negro Mate",
+      "it": "Nero Opaco",
+      "pt": "Preto Fosco",
+      "sv": "Mattsvart",
+      "da": "Mat Sort",
+      "no": "Matt Svart",
+      "fi": "Mattamusta",
+      "pl": "Matowa Czerń",
+      "cs": "Matně Černá",
+      "ru": "Матовый чёрный",
+      "ja": "マットブラック",
+      "ko": "매트 블랙",
+      "id": "Hitam Matte",
+      "ar": "أسود مطفي"
+    }
+  ],
+  [
+    "Shiny Chrome",
+    {
+      "en": "Shiny Chrome",
+      "de": "Glanzchrom",
+      "fr": "Chrome Brillant",
+      "nl": "Glanzend Chroom",
+      "es": "Cromo Brillante",
+      "it": "Cromo Lucido",
+      "pt": "Cromo Brilhante",
+      "sv": "Blank Krom",
+      "da": "Blank Krom",
+      "no": "Blank Krom",
+      "fi": "Kiiltävä Kromi",
+      "pl": "Błyszczący Chrom",
+      "cs": "Lesklý Chrom",
+      "ru": "Глянцевый хром",
+      "ja": "鏡面クローム",
+      "ko": "유광 크롬",
+      "id": "Krom Mengkilap",
+      "ar": "كروم لامع"
+    }
+  ],
+  [
+    "Brushed Stainless",
+    {
+      "en": "Brushed Stainless",
+      "de": "Gebürsteter Edelstahl",
+      "fr": "Acier Inoxydable Brossé",
+      "nl": "Geborsteld RVS",
+      "es": "Acero Inoxidable Cepillado",
+      "it": "Acciaio Inox Spazzolato",
+      "pt": "Aço Inox Escovado",
+      "sv": "Borstat Rostfritt",
+      "da": "Børstet Rustfrit Stål",
+      "no": "Børstet Rustfritt",
+      "fi": "Harjattu Teräs",
+      "pl": "Szczotkowana Stal",
+      "cs": "Kartáčovaná Nerez",
+      "ru": "Шлифованная сталь",
+      "ja": "ヘアラインステンレス",
+      "ko": "브러쉬드 스테인리스",
+      "id": "Baja Tahan Karat Brushed",
+      "ar": "فولاذ مقاوم للصدأ مصقول"
+    }
+  ],
+  [
+    "Gunmetal",
+    {
+      "en": "Gunmetal",
+      "de": "Gunmetal-Grau",
+      "fr": "Canon de Fusil",
+      "nl": "Gunmetal Grijs",
+      "es": "Gris Gunmetal",
+      "it": "Canna di Fucile",
+      "pt": "Grafite Gunmetal",
+      "sv": "Gunmetal",
+      "da": "Gunmetal",
+      "no": "Gunmetal",
+      "fi": "Tumma Metalli",
+      "pl": "Grafitowy Gunmetal",
+      "cs": "Tmavý Nikl Gunmetal",
+      "ru": "Тёмный графит",
+      "ja": "ガンメタル",
+      "ko": "건메탈 흑니켈",
+      "id": "Abu Gunmetal",
+      "ar": "رمادي داكن معدني"
+    }
+  ],
+  [
+    "Chrome",
+    {
+      "en": "Chrome",
+      "de": "Chrom",
+      "fr": "Chrome",
+      "nl": "Chroom",
+      "es": "Cromo",
+      "it": "Cromo",
+      "pt": "Cromo",
+      "sv": "Krom",
+      "da": "Krom",
+      "no": "Krom",
+      "fi": "Kromi",
+      "pl": "Chrom",
+      "cs": "Chrom",
+      "ru": "Хром",
+      "ja": "クローム",
+      "ko": "크롬",
+      "id": "Krom",
+      "ar": "كروم"
+    }
+  ],
+  [
+    "Stainless",
+    {
+      "en": "Stainless",
+      "de": "Edelstahl",
+      "fr": "Acier Inox",
+      "nl": "RVS",
+      "es": "Acero Inox",
+      "it": "Acciaio Inox",
+      "pt": "Aço Inox",
+      "sv": "Rostfritt",
+      "da": "Rustfrit",
+      "no": "Rustfritt",
+      "fi": "Ruostumaton",
+      "pl": "Stal Nierdzewna",
+      "cs": "Nerez",
+      "ru": "Нержавеющая сталь",
+      "ja": "ステンレス",
+      "ko": "스테인리스",
+      "id": "Baja Tahan Karat",
+      "ar": "فولاذ مقاوم للصدأ"
+    }
+  ],
+  [
+    "Bronze",
+    {
+      "en": "Bronze",
+      "de": "Bronze",
+      "fr": "Bronze",
+      "nl": "Brons",
+      "es": "Bronce",
+      "it": "Bronzo",
+      "pt": "Bronze",
+      "sv": "Brons",
+      "da": "Bronze",
+      "no": "Bronse",
+      "fi": "Pronssi",
+      "pl": "Brąz",
+      "cs": "Bronz",
+      "ru": "Бронза",
+      "ja": "ブロンズ",
+      "ko": "브론즈",
+      "id": "Perunggu",
+      "ar": "برونز"
+    }
+  ],
+  [
+    "Zinc",
+    {
+      "en": "Zinc",
+      "de": "Zink",
+      "fr": "Zamak",
+      "nl": "Zink",
+      "es": "Zinc",
+      "it": "Zama",
+      "pt": "Zinco",
+      "sv": "Zink",
+      "da": "Zink",
+      "no": "Sink",
+      "fi": "Sinkki",
+      "pl": "Cynk",
+      "cs": "Zinek",
+      "ru": "Цинк",
+      "ja": "亜鉛",
+      "ko": "아연",
+      "id": "Seng",
+      "ar": "الزنك"
+    }
+  ],
+  [
+    "Shiny",
+    {
+      "en": "Shiny",
+      "de": "Glänzend",
+      "fr": "Brillant",
+      "nl": "Glanzend",
+      "es": "Brillante",
+      "it": "Lucido",
+      "pt": "Brilhante",
+      "sv": "Blank",
+      "da": "Blank",
+      "no": "Blank",
+      "fi": "Kiiltävä",
+      "pl": "Błyszczący",
+      "cs": "Lesklý",
+      "ru": "Глянцевый",
+      "ja": "鏡面仕上げ",
+      "ko": "유광",
+      "id": "Mengkilap",
+      "ar": "لامع"
+    }
+  ],
+  [
+    "Clear",
+    {
+      "en": "Clear",
+      "de": "Transparent",
+      "fr": "Transparent",
+      "nl": "Transparant",
+      "es": "Transparente",
+      "it": "Trasparente",
+      "pt": "Transparente",
+      "sv": "Klar",
+      "da": "Klar",
+      "no": "Klar",
+      "fi": "Kirkas",
+      "pl": "Przezroczysty",
+      "cs": "Čirý",
+      "ru": "Прозрачный",
+      "ja": "透明クリア",
+      "ko": "투명",
+      "id": "Bening",
+      "ar": "شفاف"
+    }
+  ],
+  [
+    "Black",
+    {
+      "en": "Black",
+      "de": "Schwarz",
+      "fr": "Noir",
+      "nl": "Zwart",
+      "es": "Negro",
+      "it": "Nero",
+      "pt": "Preto",
+      "sv": "Svart",
+      "da": "Sort",
+      "no": "Svart",
+      "fi": "Musta",
+      "pl": "Czarny",
+      "cs": "Černá",
+      "ru": "Чёрный",
+      "ja": "ブラック",
+      "ko": "블랙",
+      "id": "Hitam",
+      "ar": "أسود"
+    }
+  ],
+  [
+    "Brushed",
+    {
+      "en": "Brushed",
+      "de": "Gebürstet",
+      "fr": "Brossé",
+      "nl": "Geborsteld",
+      "es": "Cepillado",
+      "it": "Spazzolato",
+      "pt": "Escovado",
+      "sv": "Borstad",
+      "da": "Børstet",
+      "no": "Børstet",
+      "fi": "Harjattu",
+      "pl": "Szczotkowany",
+      "cs": "Kartáčovaný",
+      "ru": "Матовый шлифованный",
+      "ja": "ヘアライン",
+      "ko": "브러쉬드 무광",
+      "id": "Brushed",
+      "ar": "مصقول"
+    }
+  ],
+  [
+    "Resin",
+    {
+      "en": "Resin",
+      "de": "Kunstharz",
+      "fr": "Résine",
+      "nl": "Hars",
+      "es": "Resina",
+      "it": "Resina",
+      "pt": "Resina",
+      "sv": "Harts",
+      "da": "Harpiks",
+      "no": "Harpiks",
+      "fi": "Hartsi",
+      "pl": "Żywica",
+      "cs": "Pryskyřice",
+      "ru": "Смола",
+      "ja": "樹脂レジン",
+      "ko": "레진 수지",
+      "id": "Resin",
+      "ar": "راتينج"
+    }
   ]
 ];
 
@@ -3320,16 +4835,32 @@ const ALL_INSIGHT_SLUGS: string[] = [
   "fridge-magnet-pull-force-neodymium-vs-ferrite-rubber-backing-and-retail-cards"
 ];
 
+const compiledPhraseMatchers = new Map<SupportedLanguage, { regex: RegExp; lookup: Map<string, string> }>();
+
+function getPhraseMatcher(lang: SupportedLanguage) {
+  let cached = compiledPhraseMatchers.get(lang);
+  if (cached) return cached;
+  const lookup = new Map<string, string>();
+  const entries: string[] = [];
+  const sorted = [...PHRASE_TRANSLATIONS].sort((a, b) => b[0].length - a[0].length);
+  for (const [enPhrase, map] of sorted) {
+    const target = map[lang];
+    if (!target) continue;
+    const key = enPhrase.toLowerCase();
+    if (lookup.has(key)) continue;
+    lookup.set(key, target);
+    entries.push(enPhrase.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'));
+  }
+  const regex = new RegExp(`(?<![A-Za-z])(?:${entries.join('|')})(?![A-Za-z])`, 'gi');
+  cached = { regex, lookup };
+  compiledPhraseMatchers.set(lang, cached);
+  return cached;
+}
+
 function applyPhraseTranslations(text: string, lang: SupportedLanguage): string {
   if (!text || lang === 'en') return text || '';
-  let result = text;
-  for (const [enPhrase, map] of PHRASE_TRANSLATIONS) {
-    const target = map[lang];
-    if (!target || target === enPhrase) continue;
-    const escaped = enPhrase.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
-    result = result.replace(new RegExp(`\\b${escaped}\\b`, 'gi'), target);
-  }
-  return result;
+  const { regex, lookup } = getPhraseMatcher(lang);
+  return text.replace(regex, (match) => lookup.get(match.toLowerCase()) || match);
 }
 
 export function localizeMaterial(raw: string, lang: SupportedLanguage): string {
@@ -3796,6 +5327,9 @@ export function localizeProduct(p: any, lang: SupportedLanguage): LocalizedProdu
   const locAtt = localizeHardwareOrMagnets(p.attachmentEn, lang);
   const locProc = applyPhraseTranslations(p.process || '', lang);
   const locPlating = localizeColors(p.platingEn, lang);
+  const locTooling = applyPhraseTranslations(String(p.toolingFee || ''), lang);
+  const locSampleTime = applyPhraseTranslations(String(p.sampleTime || '7–10 Days'), lang);
+  const locLeadTime = applyPhraseTranslations(String(p.leadTime || '15–18 Days'), lang);
 
   const overview =
     lang === 'en'
@@ -3811,11 +5345,11 @@ export function localizeProduct(p: any, lang: SupportedLanguage): LocalizedProdu
     ['Unit Net Weight', p.weight],
     ['Electroplating & Finishes', locPlating],
     ['Attachment & Hardware', locAtt],
-    ['Tooling / Mold Policy', applyPhraseTranslations(String(p.toolingFee || ''), lang)],
+    ['Tooling / Mold Policy', locTooling],
     ['Wholesale MOQ', `${p.moqNum || 300} ${t('unit.pcs')}`],
     ['Digital Artwork Proof', t('geo.metricLogoMoqVal')],
-    ['Pre-Production Sample', `${p.sampleTime || '7–10 Days'} (${t('pdp.orderSample')})`],
-    [t('col.thLead'), p.leadTime || '15–18 Days'],
+    ['Pre-Production Sample', `${locSampleTime} (${t('pdp.orderSample')})`],
+    ['Production Lead Time', locLeadTime],
     ['Compliance & Safety', t('geo.metricSafetyVal')]
   ];
 
@@ -3835,7 +5369,7 @@ export function localizeProduct(p: any, lang: SupportedLanguage): LocalizedProdu
       : [
           `${t('col.thMaterial')}: ${locMat} (${p.size}, ${p.weight})`,
           `${t('col.thMagnet')}: ${locAtt}`,
-          `${t('geo.metricTooling')}: ${p.toolingFee} · ${t('pdp.noMoldFee')}`,
+          `${t('geo.metricTooling')}: ${locTooling} · ${t('pdp.noMoldFee')}`,
           `${t('geo.metricSafety')}: ${t('pdp.trust1')} · ${t('pdp.trust2')}`
         ];
 
@@ -3853,7 +5387,7 @@ export function localizeProduct(p: any, lang: SupportedLanguage): LocalizedProdu
       : [
           {
             question: `1. ${locTitle} — ${t('pdp.blankMoq')} & ${t('geo.metricTooling')}?`,
-            answer: `MOQ: ${p.moqNum || 300} ${pcs}. ${p.toolingFee}. ${t('pdp.declQuote')}`
+            answer: `MOQ: ${p.moqNum || 300} ${pcs}. ${locTooling}. ${t('pdp.declQuote')}`
           },
           {
             question: `2. ${locTitle} — ${t('pdp.pricingTitle')} (${faqTier1Start} / ${faqTier2Start.toLocaleString()} / 2,000+ ${pcs})?`,

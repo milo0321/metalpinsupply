@@ -101,7 +101,8 @@ function arrayBufferToBase64(buffer) {
 const corsHeaders = {
   'Access-Control-Allow-Origin': '*',
   'Access-Control-Allow-Methods': 'POST, GET, OPTIONS',
-  'Access-Control-Allow-Headers': 'Content-Type, Accept, Authorization, X-Requested-With'
+  'Access-Control-Allow-Headers': 'Content-Type, Accept, Authorization, X-Requested-With',
+  'X-Robots-Tag': 'noindex, nofollow'
 };
 
 export async function onRequestPost(context) {

@@ -101,7 +101,8 @@ function escapeHtml(str) {
 const corsHeaders = {
   'Access-Control-Allow-Origin': '*',
   'Access-Control-Allow-Methods': 'GET, POST, OPTIONS',
-  'Access-Control-Allow-Headers': 'Content-Type, Accept, Authorization, X-Requested-With'
+  'Access-Control-Allow-Headers': 'Content-Type, Accept, Authorization, X-Requested-With',
+  'X-Robots-Tag': 'noindex, nofollow'
 };
 
 export async function onRequestOptions() {
