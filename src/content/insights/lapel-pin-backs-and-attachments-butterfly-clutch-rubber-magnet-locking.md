@@ -7,7 +7,7 @@ author: "MedalPinSupply Engineering Team"
 category: "Sourcing, Packaging & Compliance"
 summary: "Compare 6 pin backing options—military butterfly clutches, colored PVC rubber caps, spring locking pin backs, safety pins, and no-hole bar magnets."
 metaTitle: "Lapel Pin Backs: Clutches, Locking & Magnets"
-metaDescription: "Compare 6 pin backing options—military butterfly clutches, colored PVC rubber caps, spring locking pin backs, safety pins, and no-hole bar magnets."
+metaDescription: "Compare 6 lapel pin backings ($0.67–$2.05/pc, MOQ 300): butterfly clutches, PVC caps, spring locking backs, safety pins & bar magnets, 24h proof."
 featuredImage: "/images/insights/lapel-pin-backs-and-attachments-butterfly-clutch-rubber-magnet-locking-hero.webp"
 readTime: "10 min read"
 tags: ["Pin Backs","Butterfly Clutch","Locking Clutch","Magnetic Pins"]

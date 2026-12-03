@@ -7,7 +7,7 @@ author: "MedalPinSupply Engineering Team"
 category: "Materials & Manufacturing"
 summary: "Engineering breakdown of 360-degree spinning race medals, sliding track enamel pins, hinged danglers, and double-sided spinner keychains."
 metaTitle: "Interactive Spinner, Slider & Hinged Pins Guide"
-metaDescription: "Engineering breakdown of 360-degree spinning race medals, sliding track enamel pins, hinged danglers, and double-sided spinner keychains."
+metaDescription: "Bulk 360° spinning medals, slider pins & hinged dangler coins ($1.65–$4.26/pc, MOQ 300). Axle tolerances, $380–$420 3D mold, 24h free proof & DDP."
 featuredImage: "/images/insights/interactive-kinetic-pins-and-medals-spinner-slider-hinged-mechanisms-hero.webp"
 readTime: "10 min read"
 tags: ["Spinner Medals","Slider Pins","Kinetic Fridge Magnets","Kinetic Hardware"]

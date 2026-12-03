@@ -7,7 +7,7 @@ author: "MedalPinSupply Engineering Team"
 category: "Sourcing, Packaging & Compliance"
 summary: "Turn wholesale pins, medals, and challenge coins into retail-ready gifts with 350gsm foil backing cards, 38–50mm acrylic capsules, and velvet boxes."
 metaTitle: "Pin Backing Cards, Velvet Boxes & Coin Capsules"
-metaDescription: "Turn wholesale pins, medals, and challenge coins into retail-ready gifts with 350gsm foil backing cards, 38–50mm acrylic capsules, and velvet boxes."
+metaDescription: "Upgrade wholesale pins & coins with 400gsm backing cards (+$0.24/pc, MOQ 500), acrylic capsules (+$0.33/pc, MOQ 500) & velvet boxes (+$1.63/pc)."
 featuredImage: "/images/insights/custom-retail-backing-cards-velvet-boxes-and-acrylic-display-packaging-hero.webp"
 readTime: "10 min read"
 tags: ["Backing Cards","Velvet Boxes","Coin Capsules","Retail Packaging"]

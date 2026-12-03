@@ -7,7 +7,7 @@ author: "MedalPinSupply Engineering Team"
 category: "Coins & Military Insignia"
 summary: "Specify authentic 1.75-inch and 2.0-inch die-struck brass military and police challenge coins with 3.5mm heft and 6 CNC diamond-cut edge profiles."
 metaTitle: "Challenge Coin Size Guide: 1.5–2.5 Inch, Thickness, Edges"
-metaDescription: "Complete challenge coin size chart (1.5, 1.75, 2.0, 2.5 inch), 3.0–4.0mm thickness specs, weight benchmarks and 6 CNC diamond-cut edge profiles."
+metaDescription: "Wholesale challenge coin size chart (1.5–2.5 in, 3–4mm) & 6 CNC edge cuts ($1.85–$5.52/pc, MOQ 300). Brass vs zinc weights, 24h proof & 3-yr mold."
 featuredImage: "/images/insights/custom-military-and-law-enforcement-challenge-coins-sizing-edge-guide-hero.webp"
 readTime: "10 min read"
 tags: ["Challenge Coins","Diamond-Cut Edge","Military Coins","Brass"]

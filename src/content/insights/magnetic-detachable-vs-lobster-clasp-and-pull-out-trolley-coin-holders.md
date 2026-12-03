@@ -7,7 +7,7 @@ author: "MedalPinSupply Engineering Team"
 category: "Keychains & Trolley Coins"
 summary: "Compare 4 promotional trolley token hardware styles: quick-snap magnetic zinc holders, classic lobster clips, front-pull key unlockers, and leather loops."
 metaTitle: "Magnetic vs Clasp vs Key Trolley Coin Holders"
-metaDescription: "Compare 4 promotional trolley token hardware styles: quick-snap magnetic zinc holders, classic lobster clips, front-pull key unlockers, and leather loops."
+metaDescription: "Compare 4 €1/£1 trolley token hardware styles ($0.58–$1.28/pc, MOQ 500): magnetic zinc holders, lobster clips, pull-out key tools & leather, 24h proof."
 featuredImage: "/images/insights/magnetic-detachable-vs-lobster-clasp-and-pull-out-trolley-coin-holders-hero.webp"
 readTime: "10 min read"
 tags: ["Magnetic Coin Holder","Trolley Unlocker Key","Keyrings","Promo"]

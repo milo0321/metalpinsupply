@@ -7,7 +7,7 @@ author: "MedalPinSupply Engineering Team"
 category: "Materials & Manufacturing"
 summary: "Understand how CNC 3D Z-axis sculpting differs from stepped 2D metal layers on custom marathon medals, challenge coins, and western belt buckles."
 metaTitle: "3D Relief Sculpting vs 2D Multi-Level Molds (2026 Guide)"
-metaDescription: "Understand how CNC 3D Z-axis sculpting differs from stepped 2D metal layers on custom marathon medals, challenge coins, and western belt buckles."
+metaDescription: "Compare CNC 3D sculpting ($280–$420 mold) vs 2D stepped layers ($120–$180 die) on medals & coins (MOQ 300): 24h free proof & 3-yr mold storage."
 featuredImage: "/images/insights/3d-relief-sculpting-vs-2d-multi-level-die-casting-mold-engineering-hero.webp"
 readTime: "10 min read"
 tags: ["3D Sculpting","Mold Engineering","Medals","Belt Buckles"]

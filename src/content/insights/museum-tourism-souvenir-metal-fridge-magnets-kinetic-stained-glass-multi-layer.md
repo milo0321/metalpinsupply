@@ -7,7 +7,7 @@ author: "MedalPinSupply Engineering Team"
 category: "Executive, Golf & Souvenirs"
 summary: "Design high-margin museum and city souvenir fridge magnets with 360° spinners, sliding tracks, stained-glass cut-outs, and multi-layer 3D zinc relief."
 metaTitle: "Museum & Tourism Kinetic & 3D Metal Fridge Magnets"
-metaDescription: "Design high-margin museum and city souvenir fridge magnets with 360° spinners, sliding tracks, stained-glass cut-outs, and multi-layer 3D zinc relief."
+metaDescription: "Wholesale museum souvenir fridge magnets ($1.25–$3.39/pc, MOQ 300) with 360° spinners, sliders, stained-glass & 3D zinc relief, 24h proof & DDP."
 featuredImage: "/images/insights/museum-tourism-souvenir-metal-fridge-magnets-kinetic-stained-glass-multi-layer-hero.webp"
 readTime: "10 min read"
 tags: ["Museum Magnets","Kinetic Magnets","Stained Glass","Multi-Layer 3D"]

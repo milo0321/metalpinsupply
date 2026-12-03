@@ -7,7 +7,7 @@ author: "MedalPinSupply Engineering Team"
 category: "Coins & Military Insignia"
 summary: "Inside the hand-masking dual electroplating workflow that combines 24K gold and antique silver or black nickel on luxury coins, badges, and medallions."
 metaTitle: "Dual-Plated Gold & Silver Challenge Coins Guide"
-metaDescription: "Inside the hand-masking dual electroplating workflow that combines 24K gold and antique silver or black nickel on luxury coins, badges, and medallions."
+metaDescription: "Factory guide to dual-plated 24K gold + black nickel or antique silver coins & badges ($2.15–$4.60/pc, MOQ 300). Masking tolerances & 24h proof."
 featuredImage: "/images/insights/dual-plated-two-tone-gold-silver-challenge-coins-masking-process-hero.webp"
 readTime: "10 min read"
 tags: ["Dual Plating","Two-Tone","Challenge Coins","Electroplating"]

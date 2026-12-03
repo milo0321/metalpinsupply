@@ -7,7 +7,7 @@ author: "MedalPinSupply Engineering Team"
 category: "Executive, Golf & Souvenirs"
 summary: "Compare 4.2mm heavy 3D zinc brewery openers, stainless speed-rail paddles, credit-card wallet openers, and high-hold 3D landmark souvenir magnets."
 metaTitle: "Brewery Bottle Openers & 3D Metal Magnets Guide"
-metaDescription: "Compare 4.2mm heavy 3D zinc brewery openers, stainless speed-rail paddles, credit-card wallet openers, and high-hold 3D landmark souvenir magnets."
+metaDescription: "Bulk 4.2mm 3D zinc brewery bottle openers & N45 landmark magnets ($1.65–$2.85/pc, MOQ 300) vs stainless speed paddles, $280 3D mold & 24h proof."
 featuredImage: "/images/insights/craft-brewery-heavy-zinc-bottle-openers-and-3d-souvenir-fridge-magnets-hero.webp"
 readTime: "10 min read"
 tags: ["Bottle Openers","Fridge Magnets","Craft Breweries","Souvenirs"]

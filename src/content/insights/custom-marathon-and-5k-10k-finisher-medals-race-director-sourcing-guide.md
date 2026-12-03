@@ -7,7 +7,7 @@ author: "MedalPinSupply Engineering Team"
 category: "Medals & Sports Events"
 summary: "Complete race director sourcing blueprint for custom 2.5 to 4.5-inch marathon finisher medals, weight specs (54g–178g), and race-day scheduling."
 metaTitle: "Custom Marathon Medals & 5K Finisher Sourcing Guide"
-metaDescription: "Complete race director sourcing blueprint for custom 2.5 to 4.5-inch marathon finisher medals, weight specs (54g–178g), and race-day scheduling."
+metaDescription: "Bulk custom marathon & 5K/10K finisher medals ($1.45–$4.31/pc, MOQ 300): 2.5–4.5 in sizing, 54–178g specs, $280 3D mold, 24h proof & DDP schedule."
 featuredImage: "/images/insights/custom-marathon-and-5k-10k-finisher-medals-race-director-sourcing-guide-hero.webp"
 readTime: "10 min read"
 tags: ["Marathon Medals","5K Medals","Race Directors","Sports Events"]

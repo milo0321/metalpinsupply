@@ -7,7 +7,7 @@ author: "MedalPinSupply Engineering Team"
 category: "Coins & Military Insignia"
 summary: "Manufacturing standards for curved brass/zinc police shields, 5/6/7-point sheriff stars, Maltese crosses, safety pin backs, and leather belt clips."
 metaTitle: "3D Curved Police, Security & Fire Badges Guide"
-metaDescription: "Manufacturing standards for curved brass/zinc police shields, 5/6/7-point sheriff stars, Maltese crosses, safety pin backs, and leather belt clips."
+metaDescription: "Direct factory 3D curved police shields, sheriff stars & fire Maltese cross badges ($2.71–$5.80/pc, MOQ 300) with holsters, $280–$380 die & 24h proof."
 featuredImage: "/images/insights/custom-3d-curved-police-security-and-fire-department-badges-guide-hero.webp"
 readTime: "10 min read"
 tags: ["Police Badges","Sheriff Stars","Firefighter Badges","Security Uniforms"]

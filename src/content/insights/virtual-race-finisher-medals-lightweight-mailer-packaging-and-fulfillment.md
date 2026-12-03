@@ -7,7 +7,7 @@ author: "MedalPinSupply Engineering Team"
 category: "Medals & Sports Events"
 summary: "Cut domestic postage costs by 35% on virtual runs using weight-optimized 2.8mm finisher medals, flat-fold ribbons, and FNSKU/barcode pre-pack kits."
 metaTitle: "Virtual Race Finisher Medals: Weight & Mailer Guide"
-metaDescription: "Cut domestic postage costs by 35% on virtual runs using weight-optimized 2.8mm finisher medals, flat-fold ribbons, and FNSKU/barcode pre-pack kits."
+metaDescription: "Cut virtual race postage 35% with 2.8mm mail-ready finisher medals ($1.48–$2.15/pc, MOQ 300), flat-fold ribbons & barcode pre-pack kits, 24h proof."
 featuredImage: "/images/insights/virtual-race-finisher-medals-lightweight-mailer-packaging-and-fulfillment-hero.webp"
 readTime: "10 min read"
 tags: ["Virtual Races","Mail-Ready Medals","Fulfillment","Logistics"]

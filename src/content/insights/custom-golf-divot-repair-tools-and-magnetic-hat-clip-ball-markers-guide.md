@@ -7,7 +7,7 @@ author: "MedalPinSupply Engineering Team"
 category: "Executive, Golf & Souvenirs"
 summary: "Specify magnetic 2-prong divot tools, folding switchblade forks, visor hat clips, antique brass/poker chip markers, and tournament window tin sets."
 metaTitle: "Custom Golf Divot Tools & Ball Markers Guide"
-metaDescription: "Specify magnetic 2-prong divot tools, folding switchblade forks, visor hat clips, antique brass/poker chip markers, and tournament window tin sets."
+metaDescription: "Bulk magnetic 2-prong golf divot tools, switchblade forks, visor clips & poker chip markers ($0.95–$5.40/pc, MOQ 300). 24h free proof & gift tins."
 featuredImage: "/images/insights/custom-golf-divot-repair-tools-and-magnetic-hat-clip-ball-markers-guide-hero.webp"
 readTime: "10 min read"
 tags: ["Golf Divot Tools","Ball Markers","Golf Tournaments","Pro Shops"]

@@ -7,7 +7,7 @@ author: "MedalPinSupply Engineering Team"
 category: "Medals & Sports Events"
 summary: "Boost race registrations with 360° spinning center medallions, integrated brewery bottle openers, and 2-to-4 piece magnetic interlocking medal series."
 metaTitle: "Spinner, Opener & Magnetic Race Medal Trends"
-metaDescription: "Boost race registrations with 360° spinning center medallions, integrated brewery bottle openers, and 2-to-4 piece magnetic interlocking medal series."
+metaDescription: "Wholesale 360° spinner medallions, brewery bottle opener medals & interlocking magnetic series ($2.32–$4.85/pc, MOQ 300), 38mm ribbon & 24h proof."
 featuredImage: "/images/insights/spinner-bottle-opener-and-magnetic-interlocking-race-medal-trends-hero.webp"
 readTime: "10 min read"
 tags: ["Spinner Medals","Interlocking Medals","Bottle Opener Medals","Trends"]

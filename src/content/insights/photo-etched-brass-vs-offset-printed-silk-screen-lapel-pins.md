@@ -7,7 +7,7 @@ author: "MedalPinSupply Engineering Team"
 category: "Materials & Manufacturing"
 summary: "Choose between 0.8mm photo-etched brass, CMYK offset litho epoxy domes, and spot silk-screen printing for intricate gradients and thin line art."
 metaTitle: "Photo-Etched Brass vs Offset Printed Pins Guide"
-metaDescription: "Choose between 0.8mm photo-etched brass, CMYK offset litho epoxy domes, and spot silk-screen printing for intricate gradients and thin line art."
+metaDescription: "Compare 0.8mm photo-etched brass, CMYK offset epoxy domes & spot silk-screen lapel pins ($0.65–$1.35/pc, MOQ 300). $120–$150 die & 24h free proof."
 featuredImage: "/images/insights/photo-etched-brass-vs-offset-printed-silk-screen-lapel-pins-hero.webp"
 readTime: "10 min read"
 tags: ["Photo-Etched Brass","Offset Printing","Silk-Screen","CMYK"]

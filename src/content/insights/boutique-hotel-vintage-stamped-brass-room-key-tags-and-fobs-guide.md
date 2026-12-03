@@ -7,7 +7,7 @@ author: "MedalPinSupply Engineering Team"
 category: "Keychains & Trolley Coins"
 summary: "Specify 2.0mm solid C26000 brass diamond and oval hotel room key fobs with antique brass patina, deep laser room numbers, and solid brass split rings."
 metaTitle: "Custom Brass Hotel Room Key Tags + Fobs Guide (MOQ 300)"
-metaDescription: "Specify 2.0mm solid C26000 brass diamond and oval hotel room key fobs with antique brass patina, deep laser room numbers, and solid brass split rings."
+metaDescription: "Bulk 2.0mm antique brass hotel room key fobs ($1.76–$2.36/pc, MOQ 300) with laser room numbers, heavy brass rings, $150 die & 24h free proof."
 featuredImage: "/images/insights/boutique-hotel-vintage-stamped-brass-room-key-tags-and-fobs-guide-hero.webp"
 readTime: "10 min read"
 tags: ["Hotel Key Tags","Solid Brass","Antique Patina","Hospitality"]

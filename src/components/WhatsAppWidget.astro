@@ -21,6 +21,28 @@ const t = useTranslations(currentLang);
 
 const cleanDigits = (phoneNumber || '').replace(/[^0-9]/g, '');
 const isEnabled = cleanDigits.length >= 7;
+
+const WA_EXTRA_I18N: Record<SupportedLanguage, { backupPlaceholder: string; fallbackLink: string; nudgePrefix: string; nudgePrice: string; nudgeOr: string; nudgeProof: string }> = {
+  en: { backupPlaceholder: 'Optional: Work email for backup PDF quote', fallbackLink: 'No WhatsApp on this device? Send via Email Quote Form →', nudgePrefix: '📊 Get', nudgePrice: 'Custom Price Guide', nudgeOr: 'or', nudgeProof: 'Free 24h Proof' },
+  de: { backupPlaceholder: 'Optional: Geschäfts-E-Mail für PDF-Angebot', fallbackLink: 'Kein WhatsApp auf diesem Gerät? Per E-Mail-Formular anfragen →', nudgePrefix: '📊 Jetzt erhalten:', nudgePrice: 'Preisliste PDF', nudgeOr: 'oder', nudgeProof: '24h Gratis-Entwurf' },
+  fr: { backupPlaceholder: 'Optionnel : E-mail pro pour devis PDF', fallbackLink: 'Pas de WhatsApp sur cet appareil ? Envoyer via formulaire e-mail →', nudgePrefix: '📊 Obtenir :', nudgePrice: 'Tarifs PDF', nudgeOr: 'ou', nudgeProof: 'BAT Gratuit 24h' },
+  nl: { backupPlaceholder: 'Optioneel: Zakelijk e-mailadres voor PDF-offerte', fallbackLink: 'Geen WhatsApp op dit apparaat? Verstuur via e-mailformulier →', nudgePrefix: '📊 Ontvang', nudgePrice: 'Prijslijst PDF', nudgeOr: 'of', nudgeProof: 'Gratis 24u Proefdruk' },
+  es: { backupPlaceholder: 'Opcional: Correo laboral para cotización PDF', fallbackLink: '¿Sin WhatsApp en este dispositivo? Enviar por formulario de correo →', nudgePrefix: '📊 Recibir', nudgePrice: 'Guía de Precios', nudgeOr: 'o', nudgeProof: 'Boceto Gratis 24h' },
+  it: { backupPlaceholder: 'Opzionale: Email aziendale per preventivo PDF', fallbackLink: 'Niente WhatsApp su questo dispositivo? Invia tramite modulo email →', nudgePrefix: '📊 Ricevi', nudgePrice: 'Listino Prezzi PDF', nudgeOr: 'o', nudgeProof: 'Bozza Gratuita 24h' },
+  pt: { backupPlaceholder: 'Opcional: E-mail comercial para cotação em PDF', fallbackLink: 'Sem WhatsApp neste dispositivo? Enviar pelo formulário de e-mail →', nudgePrefix: '📊 Receba', nudgePrice: 'Tabela de Preços', nudgeOr: 'ou', nudgeProof: 'Arte Grátis 24h' },
+  sv: { backupPlaceholder: 'Valfritt: Arbetsmejl för PDF-offert som backup', fallbackLink: 'Ingen WhatsApp på enheten? Skicka via e-postformulär →', nudgePrefix: '📊 Få', nudgePrice: 'Prislista PDF', nudgeOr: 'eller', nudgeProof: 'Fri Skiss 24h' },
+  da: { backupPlaceholder: 'Valgfrit: Arbejds-e-mail til backup PDF-tilbud', fallbackLink: 'Ingen WhatsApp på enheden? Send via e-mailformular →', nudgePrefix: '📊 Få', nudgePrice: 'Prisliste PDF', nudgeOr: 'eller', nudgeProof: 'Gratis 24t Udkast' },
+  no: { backupPlaceholder: 'Valgfritt: Jobb-e-post for backup PDF-tilbud', fallbackLink: 'Ingen WhatsApp på denne enheten? Send via e-postskjema →', nudgePrefix: '📊 Få', nudgePrice: 'Prisliste PDF', nudgeOr: 'eller', nudgeProof: 'Gratis 24t Skisse' },
+  fi: { backupPlaceholder: 'Valinnainen: Työsähköposti PDF-tarjoukselle', fallbackLink: 'Ei WhatsAppia laitteella? Lähetä sähköpostilomakkeella →', nudgePrefix: '📊 Pyydä', nudgePrice: 'Hintaopas PDF', nudgeOr: 'tai', nudgeProof: 'Ilmainen 24h Vedos' },
+  pl: { backupPlaceholder: 'Opcjonalnie: E-mail firmowy na wycenę PDF', fallbackLink: 'Brak WhatsApp na tym urządzeniu? Wyślij przez formularz e-mail →', nudgePrefix: '📊 Pobierz', nudgePrice: 'Cennik PDF', nudgeOr: 'lub', nudgeProof: 'Projekt 24h Gratis' },
+  cs: { backupPlaceholder: 'Volitelně: Pracovní e-mail pro PDF nabídku', fallbackLink: 'Nemáte WhatsApp? Odeslat přes e-mailový formulář →', nudgePrefix: '📊 Získat', nudgePrice: 'Ceník PDF', nudgeOr: 'nebo', nudgeProof: '24h Náhled Zdarma' },
+  ru: { backupPlaceholder: 'Доп.: Рабочий e-mail для дубля PDF-расчёта', fallbackLink: 'Нет WhatsApp на устройстве? Отправить через форму e-mail →', nudgePrefix: '📊 Получить', nudgePrice: 'Прайс-лист PDF', nudgeOr: 'или', nudgeProof: 'Макет за 24ч' },
+  ja: { backupPlaceholder: '任意：PDF見積書控え用の法人メールアドレス', fallbackLink: 'WhatsApp未対応端末の場合はメール見積フォームへ →', nudgePrefix: '📊 取得：', nudgePrice: '卸売価格表PDF', nudgeOr: '・', nudgeProof: '24時間無料校正' },
+  ko: { backupPlaceholder: '선택: 백업 PDF 견적서용 업무 이메일', fallbackLink: '기기에 WhatsApp이 없나요? 이메일 견적 폼으로 보내기 →', nudgePrefix: '📊 받기:', nudgePrice: '도매 단가표 PDF', nudgeOr: '또는', nudgeProof: '24시간 무료 시안' },
+  id: { backupPlaceholder: 'Opsional: Email kantor untuk salinan PDF penawaran', fallbackLink: 'Tidak ada WhatsApp di perangkat ini? Kirim lewat Form Email →', nudgePrefix: '📊 Dapatkan', nudgePrice: 'Daftar Harga PDF', nudgeOr: 'atau', nudgeProof: 'Desain Gratis 24 Jam' },
+  ar: { backupPlaceholder: 'اختياري: بريد العمل لإرسال نسخة PDF من عرض السعر', fallbackLink: 'لا يوجد واتساب على هذا الجهاز؟ أرسل عبر نموذج البريد →', nudgePrefix: '📊 احصل على', nudgePrice: 'دليل الأسعار PDF', nudgeOr: 'أو', nudgeProof: 'تصميم مجاني 24 ساعة' }
+};
+const waExtra = WA_EXTRA_I18N[currentLang] || WA_EXTRA_I18N.en;
 ---
 
 {isEnabled && (
@@ -100,9 +122,9 @@ const isEnabled = cleanDigits.length >= 7;
             type="email"
             id="whatsappBackupEmail"
             class="wa-email-backup-input"
-            placeholder="Optional: Work email for backup PDF quote"
+            placeholder={waExtra.backupPlaceholder}
             autocomplete="email"
-            aria-label="Optional work email for backup quote"
+            aria-label={waExtra.backupPlaceholder}
           />
         </div>
 
@@ -119,7 +141,7 @@ const isEnabled = cleanDigits.length >= 7;
           id="whatsappFallbackQuoteLink"
           class="wa-fallback-quote-link"
         >
-          No WhatsApp on this device? Send via Email Quote Form &rarr;
+          {waExtra.fallbackLink}
         </a>
 
         <!-- PRIVACY FOOTNOTE -->
@@ -133,7 +155,7 @@ const isEnabled = cleanDigits.length >= 7;
     <div class="whatsapp-smart-nudge" id="whatsappSmartNudge" aria-hidden="true">
       <button type="button" class="nudge-open-btn" id="whatsappNudgeOpenBtn">
         <span class="nudge-dot"></span>
-        <span>📊 Get <strong>Custom Price Guide</strong> or <strong>Free 24h Proof</strong></span>
+        <span>{waExtra.nudgePrefix} <strong>{waExtra.nudgePrice}</strong> {waExtra.nudgeOr} <strong>{waExtra.nudgeProof}</strong></span>
       </button>
       <button type="button" class="nudge-dismiss-btn" id="whatsappNudgeDismissBtn" aria-label="Dismiss prompt">&times;</button>
     </div>

@@ -7,7 +7,7 @@ author: "MedalPinSupply Engineering Team"
 category: "Sourcing, Packaging & Compliance"
 summary: "Meet US CPSIA (<90 ppm lead), California Prop 65, EU REACH SVHC, and EN 1811 nickel-release regulations across zinc alloy, brass, enamel, and PVC."
 metaTitle: "CPSIA, Prop 65 & REACH Metal Craft Compliance"
-metaDescription: "Meet US CPSIA (<90 ppm lead), California Prop 65, EU REACH SVHC, and EN 1811 nickel-release regulations across zinc alloy, brass, enamel, and PVC."
+metaDescription: "Meet US CPSIA (<90ppm lead), Prop 65, EU REACH & EN 1811 nickel-free standards across zinc, brass & enamel pins/medals (MOQ 300, SGS/Intertek + DDP)."
 featuredImage: "/images/insights/cpsia-lead-free-en71-reach-nickel-free-electroplating-metal-craft-compliance-hero.webp"
 readTime: "10 min read"
 tags: ["CPSIA","California Prop 65","REACH","Nickel-Free"]

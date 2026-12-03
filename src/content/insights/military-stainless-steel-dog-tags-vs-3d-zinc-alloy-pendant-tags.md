@@ -7,7 +7,7 @@ author: "MedalPinSupply Engineering Team"
 category: "Coins & Military Insignia"
 summary: "Compare classic 0.4mm rolled-edge embossed 304 stainless steel military dog tags with rubber silencers against heavy 3D sculpted zinc alloy pendant tags."
 metaTitle: "Stainless Military Dog Tags vs 3D Zinc Tags ($0.38+)"
-metaDescription: "Compare classic 0.4mm rolled-edge embossed 304 stainless steel military dog tags with rubber silencers against heavy 3D sculpted zinc alloy pendant tags."
+metaDescription: "Compare embossed 0.4mm 304 stainless dog tags ($0.55–$1.20/pc, MOQ 300) with silencers vs 3D zinc pendant tags ($1.45–$2.35/pc) & 24h free proof."
 featuredImage: "/images/insights/military-stainless-steel-dog-tags-vs-3d-zinc-alloy-pendant-tags-hero.webp"
 readTime: "10 min read"
 tags: ["Dog Tags","304 Stainless Steel","Military Tags","Pendants"]

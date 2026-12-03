@@ -7,7 +7,7 @@ author: "MedalPinSupply Engineering Team"
 category: "Materials & Manufacturing"
 summary: "Engineering rules for open inner cut-out windows in race medals, shield coins, and metal keychains: minimum bridge width, trim dies, and pricing."
 metaTitle: "Cut-Out Medal & Coin 3D Mold Fees Explained ($280+)"
-metaDescription: "Engineering rules for open inner cut-out windows in race medals, shield coins, and metal keychains: minimum bridge width, trim dies, and pricing."
+metaDescription: "Engineering rules for cut-out windows in race medals & coins ($1.65–$3.95/pc, MOQ 300): bridge widths, trim dies ($180–$380), 24h proof & DDP."
 featuredImage: "/images/insights/cut-out-hollow-design-and-inner-cut-mold-fees-for-medals-and-coins-hero.webp"
 readTime: "10 min read"
 tags: ["Cut-Out Design","Hollow Medals","Trimming Die","Tooling"]

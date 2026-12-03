@@ -7,7 +7,7 @@ author: "MedalPinSupply Engineering Team"
 category: "Materials & Manufacturing"
 summary: "How to design high-margin specialty enamel pins and night-run medals using metallic glitter, phosphorescent glow powder, and translucent resin."
 metaTitle: "Glitter, Glow & Stained-Glass Enamel Pin Guide"
-metaDescription: "How to design high-margin specialty enamel pins and night-run medals using metallic glitter, phosphorescent glow powder, and translucent resin."
+metaDescription: "Bulk specialty enamel pins & night-run medals with metallic glitter, glow powder & stained-glass fills ($0.95–$3.74/pc, MOQ 300), 24h proof & DDP."
 featuredImage: "/images/insights/specialty-enamel-effects-glitter-glow-in-the-dark-stained-glass-translucent-hero.webp"
 readTime: "10 min read"
 tags: ["Glitter Enamel","Glow-in-the-Dark","Stained Glass","Specialty Pins"]

@@ -7,7 +7,7 @@ author: "MedalPinSupply Engineering Team"
 category: "Coins & Military Insignia"
 summary: "Design progressive 5, 10, 15, and 25-year employee recognition programs combining stone-set gold brass service pins, anniversary coins, and velvet boxes."
 metaTitle: "Corporate Service Award Pins & Milestone Coins"
-metaDescription: "Design progressive 5, 10, 15, and 25-year employee recognition programs combining stone-set gold brass service pins, anniversary coins, and velvet boxes."
+metaDescription: "Corporate 5–25 year service pins & anniversary coins ($0.99–$4.20/pc, MOQ 300) with stone settings, velvet boxes, 24h free proof & 3-yr storage."
 featuredImage: "/images/insights/corporate-years-of-service-award-pins-and-anniversary-commemorative-coins-hero.webp"
 readTime: "10 min read"
 tags: ["Service Award Pins","Corporate Recognition","Anniversary Coins","HR Gifts"]

@@ -7,7 +7,7 @@ author: "MedalPinSupply Engineering Team"
 category: "Medals & Sports Events"
 summary: "Compare 25mm and 38mm full-color dye-sublimated polyester satin ribbons vs woven jacquard medal lanyards, V-stitching, jump rings, and safety breakaways."
 metaTitle: "Dye-Sublimated vs Woven Medal Neck Ribbons (Cost Guide)"
-metaDescription: "Compare 25mm and 38mm full-color dye-sublimated polyester satin ribbons vs woven jacquard medal lanyards, V-stitching, jump rings, and safety breakaways."
+metaDescription: "Compare 25mm & 38mm dye-sublimated satin vs woven jacquard medal ribbons ($0.47–$0.88/pc, MOQ 500), V-stitching, breakaways, 24h proof & DDP air."
 featuredImage: "/images/insights/dye-sublimated-vs-woven-neck-ribbons-for-custom-sports-medals-hero.webp"
 readTime: "10 min read"
 tags: ["Medal Ribbons","Dye Sublimation","Woven Lanyards","Hardware"]

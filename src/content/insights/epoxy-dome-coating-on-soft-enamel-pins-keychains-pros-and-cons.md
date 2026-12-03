@@ -7,7 +7,7 @@ author: "MedalPinSupply Engineering Team"
 category: "Materials & Manufacturing"
 summary: "Should you add clear optical epoxy domes to soft enamel pins, keychains, and trolley coins? Compare scratch protection, lens gloss, and unit cost."
 metaTitle: "Epoxy Dome Coating on Soft Enamel Pins: Pros & Cons"
-metaDescription: "Should you add clear optical epoxy domes to soft enamel pins, keychains, and trolley coins? Compare scratch protection, lens gloss, and unit cost."
+metaDescription: "Optical epoxy dome protection on soft enamel pins, keychains & trolley coins ($0.62–$1.25/pc, MOQ 300–500): scratch shield, UV resistance & 24h proof."
 featuredImage: "/images/insights/epoxy-dome-coating-on-soft-enamel-pins-keychains-pros-and-cons-hero.webp"
 readTime: "10 min read"
 tags: ["Epoxy Dome","Soft Enamel","Keychains","Surface Coating"]

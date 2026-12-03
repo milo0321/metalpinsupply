@@ -7,7 +7,7 @@ author: "MedalPinSupply Engineering Team"
 category: "Coins & Military Insignia"
 summary: "Protect expensive blazers and airline uniforms with 3-magnet neodymium name badge bars, reusable name-window frames, and beveled engraved brass bars."
 metaTitle: "Magnetic vs Pin-Back Metal Name Plates Guide"
-metaDescription: "Protect expensive blazers and airline uniforms with 3-magnet neodymium name badge bars, reusable name-window frames, and beveled engraved brass bars."
+metaDescription: "Protect uniforms with 3-magnet neodymium metal name plates, reusable windows & engraved brass bars ($1.25–$2.95/pc, MOQ 300), 24h proof & DDP air."
 featuredImage: "/images/insights/magnetic-vs-pin-back-metal-employee-name-plates-for-hotels-airlines-hero.webp"
 readTime: "10 min read"
 tags: ["Name Plates","Magnetic Name Badges","Hospitality","Uniforms"]

@@ -7,7 +7,7 @@ author: "MedalPinSupply Engineering Team"
 category: "Sourcing, Packaging & Compliance"
 summary: "Choose between 50%–100% embroidery, bullion wire crests, fine-thread woven labels, and waterproof 3D soft PVC patches with iron-on or Velcro backs."
 metaTitle: "Embroidered vs Woven & Soft PVC Patches Guide"
-metaDescription: "Choose between 50%–100% embroidery, bullion wire crests, fine-thread woven labels, and waterproof 3D soft PVC patches with iron-on or Velcro backs."
+metaDescription: "Compare 100% embroidered, bullion wire crests, woven & 3D PVC morale patches ($0.45–$3.20/pc, MOQ 300–500) with Velcro/iron-on & 24h free proof."
 featuredImage: "/images/insights/custom-embroidered-patches-vs-woven-and-3d-soft-pvc-morale-patches-hero.webp"
 readTime: "10 min read"
 tags: ["Embroidered Patches","Woven Patches","Soft PVC","Morale Patches"]

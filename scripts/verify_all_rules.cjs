@@ -243,6 +243,9 @@ for (const file of prodFiles) {
   if (/(?:\bdie\d{2}\b|\bmold\d{2}\b|  die\b|  mold\b)/i.test(md)) {
     fail(`Product ${file} metaDescription has corrupted regex tooling text: "${md}"`);
   }
+  if (/^Wholesale Custom .*\(.*\$/.test(md) || /^Custom .* \(\$\d/.test(md)) {
+    fail(`Product ${file} metaDescription still uses generic boilerplate pattern: "${md}"`);
+  }
   const moqN = Number(data.moqNum);
   if (!Number.isFinite(moqN) || moqN < 300 || moqN > 500) {
     fail(`Product ${file} moqNum is ${data.moqNum} (must be 300–500)`);
@@ -729,6 +732,7 @@ if (fs.existsSync(distDir)) {
     return s.replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>');
   }
   const seenBuiltTitles = new Map();
+  const seenBuiltDescs = new Map();
   for (const f of htmlFiles) {
     const relFile = '/' + path.relative(distDir, f).replace(/\\/g, '/');
     const html = fs.readFileSync(f, 'utf8');
@@ -757,6 +761,13 @@ if (fs.existsSync(distDir)) {
         if (decodedDesc.length > 160 || rawDesc.length > 160) {
           fail(`Page ${relFile} <meta name="description"> exceeds 160 chars (decoded=${decodedDesc.length}, raw=${rawDesc.length}): "${rawDesc}"`);
           seoGeoErrors++;
+        }
+        const prevDescFile = seenBuiltDescs.get(decodedDesc);
+        if (prevDescFile) {
+          fail(`Duplicate built <meta name="description"> "${decodedDesc}" between ${prevDescFile} and ${relFile}`);
+          seoGeoErrors++;
+        } else {
+          seenBuiltDescs.set(decodedDesc, relFile);
         }
       }
     }

@@ -7,7 +7,7 @@ author: "MedalPinSupply Engineering Team"
 category: "Materials & Manufacturing"
 summary: "Compare 18K shiny gold, rhodium silver, black nickel, antique bronze, dyed matte black, and rainbow PVD finishes for pins, medals, and coins."
 metaTitle: "12 Electroplating & PVD Finishes for Metal Pins"
-metaDescription: "Compare 18K shiny gold, rhodium silver, black nickel, antique bronze, dyed matte black, and rainbow PVD finishes for pins, medals, and coins."
+metaDescription: "Compare 12 metal finishes ($0.67–$4.85/pc, MOQ 300): 18K gold, rhodium, black nickel, antique bronze & rainbow PVD for pins/coins with 24h proof & DDP."
 featuredImage: "/images/insights/electroplating-finishes-guide-antique-brass-real-gold-black-nickel-pvd-hero.webp"
 readTime: "10 min read"
 tags: ["Electroplating","Black Nickel","Antique Bronze","PVD Rainbow"]

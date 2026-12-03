@@ -7,7 +7,7 @@ author: "MedalPinSupply Engineering Team"
 category: "Executive, Golf & Souvenirs"
 summary: "Design luxury corporate and alumni menswear sets featuring cloisonne hard enamel cufflinks, alligator/slide tie bars, money clips, and velvet boxes."
 metaTitle: "Custom Cufflinks, Tie Bars & Executive Gift Sets"
-metaDescription: "Design luxury corporate and alumni menswear sets featuring cloisonne hard enamel cufflinks, alligator/slide tie bars, money clips, and velvet boxes."
+metaDescription: "Wholesale cloisonne enamel cufflinks, tie bars & money clips ($2.10–$4.85/set, MOQ 300) with velvet boxes, $150 setup die, 24h free proof & DDP."
 featuredImage: "/images/insights/custom-enamel-and-3d-cufflinks-tie-bars-executive-menswear-gift-sets-hero.webp"
 readTime: "10 min read"
 tags: ["Cufflinks","Tie Bars","Money Clips","Executive Gifts"]

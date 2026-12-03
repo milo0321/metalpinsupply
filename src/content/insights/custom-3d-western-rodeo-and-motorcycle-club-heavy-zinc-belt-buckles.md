@@ -7,7 +7,7 @@ author: "MedalPinSupply Engineering Team"
 category: "Executive, Golf & Souvenirs"
 summary: "Manufacturing blueprint for 4x3-inch 165g 3D zinc alloy rodeo trophy buckles, biker club buckles, and utility bottle-opener belt buckles."
 metaTitle: "Custom 3D Western Rodeo + Club Belt Buckles (Bulk Guide)"
-metaDescription: "Manufacturing blueprint for 4x3-inch 165g 3D zinc alloy rodeo trophy buckles, biker club buckles, and utility bottle-opener belt buckles."
+metaDescription: "Wholesale 4x3-in 165g 3D zinc rodeo trophy & biker belt buckles ($3.95–$6.80/pc, MOQ 300). Includes $320–$420 3D mold, 24h free proof & DDP shipping."
 featuredImage: "/images/insights/custom-3d-western-rodeo-and-motorcycle-club-heavy-zinc-belt-buckles-hero.webp"
 readTime: "10 min read"
 tags: ["Belt Buckles","Western Rodeo","Motorcycle Clubs","3D Zinc Alloy"]

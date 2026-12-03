@@ -7,7 +7,7 @@ author: "MedalPinSupply Engineering Team"
 category: "Medals & Sports Events"
 summary: "Specify heirloom die-struck solid C26000 brass academic medallions, university crests, and striped grosgrain top-bar military drape medals."
 metaTitle: "Academic Brass & Military Drape Medals Guide"
-metaDescription: "Specify heirloom die-struck solid C26000 brass academic medallions, university crests, and striped grosgrain top-bar military drape medals."
+metaDescription: "Specify solid C26000 brass academic medallions & grosgrain military drape medals ($1.90–$3.80/pc, MOQ 300). Includes $180–$280 die, 24h proof & DDP."
 featuredImage: "/images/insights/academic-graduation-medallions-and-military-drape-ribbon-medals-guide-hero.webp"
 readTime: "10 min read"
 tags: ["Academic Medallions","Graduation Medals","Military Medals","Brass"]

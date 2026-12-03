@@ -489,6 +489,10 @@ const CONTACT_META_DESC_MAP: Record<string, string> = {
                   <span>{t('contact.waBtn')} ({waNumber})</span>
                 </button>
               </div>
+              <p class="submit-direct-email-note">
+                Prefer sending artwork or spreadsheets by email? Write directly to{' '}
+                <a href="mailto:sales@medalpinsupply.com">sales@medalpinsupply.com</a> (24h proof reply).
+              </p>
 
               <!-- Upload & Submission Progress Bar -->
               <div
@@ -872,8 +876,28 @@ const CONTACT_META_DESC_MAP: Record<string, string> = {
       });
     }
 
+    function nudgeIdentityFields() {
+      var nameEl = document.getElementById('fullName');
+      var emailEl = document.getElementById('workEmail');
+      if (!emailEl || (emailEl.value || '').trim()) return;
+      [nameEl, emailEl].forEach(function (el) {
+        if (!el) return;
+        el.classList.remove('field-nudge-ring');
+        void el.offsetWidth;
+        el.classList.add('field-nudge-ring');
+        setTimeout(function () { el.classList.remove('field-nudge-ring'); }, 1550);
+      });
+      var anchorEl = nameEl || emailEl;
+      if (anchorEl && anchorEl.getBoundingClientRect) {
+        var rect = anchorEl.getBoundingClientRect();
+        if (rect.top < 76) {
+          anchorEl.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        }
+      }
+    }
+
     pills.forEach(function (pill) {
-      pill.addEventListener('click', function () {
+      pill.addEventListener('click', function (e) {
         trackContactFormStart('quick_preset_or_pill');
         if (pill.classList.contains('rfq-preset-btn')) {
           var presetQty = pill.getAttribute('data-qty') || '';
@@ -890,6 +914,7 @@ const CONTACT_META_DESC_MAP: Record<string, string> = {
           if (typeof window.gtag === 'function') {
             window.gtag('event', 'rfq_preset_click', { preset_mode: presetMode, preset_qty: presetQty });
           }
+          if (e && e.isTrusted !== false) nudgeIdentityFields();
           return;
         }
         var name = pill.getAttribute('data-name') || '';
@@ -902,6 +927,7 @@ const CONTACT_META_DESC_MAP: Record<string, string> = {
         if (typeof window.gtag === 'function') {
           window.gtag('event', 'rfq_pill_select', { category_name: name });
         }
+        if (e && e.isTrusted !== false) nudgeIdentityFields();
       });
     });
 
@@ -1980,6 +2006,26 @@ const CONTACT_META_DESC_MAP: Record<string, string> = {
     flex-direction: column;
     gap: 0.75rem;
     margin-top: 0.35rem;
+  }
+
+  .submit-direct-email-note {
+    margin: 0.65rem 0 0;
+    font-size: 0.85rem;
+    line-height: 1.5;
+    color: #334155;
+    text-align: center;
+  }
+
+  .submit-direct-email-note a {
+    color: #0369a1;
+    font-weight: 700;
+    text-decoration: underline;
+  }
+
+  .field-nudge-ring {
+    border-color: #0284c7 !important;
+    box-shadow: 0 0 0 4px rgba(2, 132, 199, 0.22) !important;
+    transition: box-shadow 0.25s ease, border-color 0.25s ease;
   }
 
   .form-submit-btn {

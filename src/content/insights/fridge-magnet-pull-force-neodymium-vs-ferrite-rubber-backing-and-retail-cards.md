@@ -7,7 +7,7 @@ author: "MedalPinSupply Engineering Team"
 category: "Sourcing, Packaging & Compliance"
 summary: "Engineer metal fridge magnet hold strength comparing recessed N45 neodymium vs ceramic ferrite vs soft rubber backs, plus 400gsm retail card packaging."
 metaTitle: "Metal Fridge Magnet Backing Force & Retail Cards"
-metaDescription: "Engineer metal fridge magnet hold strength comparing recessed N45 neodymium vs ceramic ferrite vs soft rubber backs, plus 400gsm retail card packaging."
+metaDescription: "Engineer custom fridge magnet pull force comparing N45 neodymium vs ferrite vs rubber backs ($0.90–$3.39/pc, MOQ 300) + 400gsm cards & 24h proof."
 featuredImage: "/images/insights/fridge-magnet-pull-force-neodymium-vs-ferrite-rubber-backing-and-retail-cards-hero.webp"
 readTime: "10 min read"
 tags: ["N45 Neodymium","Pull Force","Ferrite Magnet","Retail Backing Cards"]
