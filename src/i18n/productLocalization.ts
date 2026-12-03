@@ -5272,9 +5272,9 @@ function buildLocalizedEditorialHtml(
             </tr>
           </thead>
           <tbody>
-            <tr><td><strong>${tier1Range} ${t('unit.pcs')}</strong></td><td>${p.moq ? p.moq.replace(/\bpcs\b/i, t('unit.pcs')) : `${prodMoq} ${t('unit.pcs')}`}</td><td>${toolingStr}</td><td><strong>$${p.tier100} / ${t('unit.pc')}</strong></td><td>${p.leadTime || '15–18 Days'}</td></tr>
-            <tr><td><strong>${tier2Range} ${t('unit.pcs')}</strong></td><td>${tier2Start.toLocaleString()} ${t('unit.pcs')}</td><td>${t('geo.metricToolingVal')}</td><td><strong>$${p.tier500} / ${t('unit.pc')}</strong></td><td>${p.leadTime || '15–18 Days'}</td></tr>
-            <tr><td><strong>2,000+ ${t('unit.pcs')}</strong></td><td>2,000 ${t('unit.pcs')}</td><td>${t('geo.metricToolingVal')}</td><td><strong>$${p.tier2000} / ${t('unit.pc')}</strong></td><td>${p.leadTime || '18–22 Days'}</td></tr>
+            <tr><td><strong>${tier1Range} ${t('unit.pcs')}</strong></td><td>${p.moq ? p.moq.replace(/\bpcs\b/i, t('unit.pcs')) : `${prodMoq} ${t('unit.pcs')}`}</td><td>${toolingStr}</td><td><strong>$${p.tier100} / ${t('unit.pc')}</strong></td><td>${applyPhraseTranslations(String(p.leadTime || '15–18 Days'), lang)}</td></tr>
+            <tr><td><strong>${tier2Range} ${t('unit.pcs')}</strong></td><td>${tier2Start.toLocaleString()} ${t('unit.pcs')}</td><td>${t('geo.metricToolingVal')}</td><td><strong>$${p.tier500} / ${t('unit.pc')}</strong></td><td>${applyPhraseTranslations(String(p.leadTime || '15–18 Days'), lang)}</td></tr>
+            <tr><td><strong>2,000+ ${t('unit.pcs')}</strong></td><td>2,000 ${t('unit.pcs')}</td><td>${t('geo.metricToolingVal')}</td><td><strong>$${p.tier2000} / ${t('unit.pc')}</strong></td><td>${applyPhraseTranslations(String(p.leadTime || '18–22 Days'), lang)}</td></tr>
           </tbody>
         </table>
       </div>
@@ -5429,10 +5429,16 @@ export function localizeProduct(p: any, lang: SupportedLanguage): LocalizedProdu
 
   const shortMat = locMat.split('(')[0].trim();
   const shortSize = String(p.size || '').replace(/\s*\([^)]*\)/g, '').trim();
+  const compactLocTitle =
+    lang !== 'en' && locTitle.length > 42
+      ? locTitle
+          .replace(/^(?:Spezial|Sur Mesure|Maatwerk|A Medida|Su Misura|Sob Medida|Specialtillverkad|Specialfremstillet|Spesialtilpasset|Mittatilaus|Na Zamówienie|Zakázkov[ýáé]|На заказ|カスタム|맞춤 제작|Kustom|مخصص)\s+/i, '')
+          .trim()
+      : locTitle;
   const metaTitle =
     lang === 'en'
       ? p.metaTitle
-      : `${locTitle} · $${p.tier2000}+ | MedalPinSupply`;
+      : `${compactLocTitle} · $${p.tier2000}+ | MedalPinSupply`;
 
   const metaDescription =
     lang === 'en'

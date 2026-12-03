@@ -728,6 +728,7 @@ if (fs.existsSync(distDir)) {
   function decodeHtmlEntities(s) {
     return s.replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>');
   }
+  const seenBuiltTitles = new Map();
   for (const f of htmlFiles) {
     const relFile = '/' + path.relative(distDir, f).replace(/\\/g, '/');
     const html = fs.readFileSync(f, 'utf8');
@@ -741,6 +742,13 @@ if (fs.existsSync(distDir)) {
         if (decodedTitle.length > 60 || rawTitle.length > 60) {
           fail(`Page ${relFile} <title> exceeds 60 chars (decoded=${decodedTitle.length}, raw=${rawTitle.length}): "${rawTitle}"`);
           seoGeoErrors++;
+        }
+        const prevTitleFile = seenBuiltTitles.get(decodedTitle);
+        if (prevTitleFile) {
+          fail(`Duplicate built <title> "${decodedTitle}" between ${prevTitleFile} and ${relFile}`);
+          seoGeoErrors++;
+        } else {
+          seenBuiltTitles.set(decodedTitle, relFile);
         }
       }
       if (dm) {
