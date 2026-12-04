@@ -12,6 +12,28 @@ const ux = getStaticUiExtras(currentLang);
 const waUrl =
   'https://wa.me/8618750126315?text=Hello%20MedalPinSupply%2C%20I%20would%20like%20to%20inquire%20about%20custom%20enamel%20pins%2C%20medals%2C%20coins%20and%20wholesale%20pricing.';
 
+const OPEN_DATA_ROW_I18N: Record<string, { rowLabel: string; githubLabel: string; desc: string }> = {
+  en: { rowLabel: 'Open Benchmarks & GitHub', githubLabel: 'GitHub Org (Verified)', desc: '158 custom styles (CC-BY-4.0) synced for open sourcing & engineering research' },
+  de: { rowLabel: 'Offene Benchmarks & GitHub', githubLabel: 'GitHub Org (Verifiziert)', desc: '158 Maßanfertigungs-Spezifikationen (CC-BY-4.0) offen abrufbar' },
+  fr: { rowLabel: 'Données ouvertes & GitHub', githubLabel: 'Org GitHub (Vérifiée)', desc: '158 références sur mesure (CC-BY-4.0) en libre accès technique' },
+  nl: { rowLabel: 'Open Benchmarks & GitHub', githubLabel: 'GitHub Org (Geverifieerd)', desc: '158 maatwerkspecificaties (CC-BY-4.0) open beschikbaar' },
+  es: { rowLabel: 'Datos abiertos y GitHub', githubLabel: 'Org GitHub (Verificada)', desc: '158 especificaciones a medida (CC-BY-4.0) para consulta técnica' },
+  it: { rowLabel: 'Dati aperti & GitHub', githubLabel: 'Org GitHub (Verificata)', desc: '158 specifiche su misura (CC-BY-4.0) consultabili apertamente' },
+  pt: { rowLabel: 'Dados abertos & GitHub', githubLabel: 'Org GitHub (Verificada)', desc: '158 especificações sob medida (CC-BY-4.0) abertas para engenharia' },
+  sv: { rowLabel: 'Öppna benchmarks & GitHub', githubLabel: 'GitHub Org (Verifierad)', desc: '158 specialspecifikationer (CC-BY-4.0) fritt tillgängliga' },
+  da: { rowLabel: 'Åbne benchmarks & GitHub', githubLabel: 'GitHub Org (Verificeret)', desc: '158 specialspecifikationer (CC-BY-4.0) frit tilgængelige' },
+  no: { rowLabel: 'Åpne benchmarks & GitHub', githubLabel: 'GitHub Org (Verifisert)', desc: '158 spesialspesifikasjoner (CC-BY-4.0) åpent tilgjengelig' },
+  fi: { rowLabel: 'Avoin data & GitHub', githubLabel: 'GitHub Org (Vahvistettu)', desc: '158 mittatilausteknistä erittelyä (CC-BY-4.0) vapaasti haettavissa' },
+  pl: { rowLabel: 'Otwarte dane i GitHub', githubLabel: 'Org GitHub (Zweryfikowana)', desc: '158 specyfikacji na zamówienie (CC-BY-4.0) w otwartym dostępie' },
+  cs: { rowLabel: 'Otevřená data & GitHub', githubLabel: 'GitHub Org (Ověřená)', desc: '158 zakázkových specifikací (CC-BY-4.0) otevřeně ke stažení' },
+  ru: { rowLabel: 'Открытые данные и GitHub', githubLabel: 'GitHub Org (Проверено)', desc: '158 заказных спецификаций (CC-BY-4.0) в открытом доступе' },
+  ja: { rowLabel: '公開ベンチマーク & GitHub', githubLabel: 'GitHub公式Org (認証済)', desc: '158種の特注仕様データ（CC-BY-4.0）を公開中' },
+  ko: { rowLabel: '공개 데이터 & GitHub', githubLabel: 'GitHub 공식 Org (인증)', desc: '158종 맞춤 사양 데이터(CC-BY-4.0) 공개 제공' },
+  id: { rowLabel: 'Data Terbuka & GitHub', githubLabel: 'Org GitHub (Terverifikasi)', desc: '158 spesifikasi kustom (CC-BY-4.0) tersedia terbuka' },
+  ar: { rowLabel: 'البيانات المفتوحة و GitHub', githubLabel: 'منظمة GitHub (موثقة)', desc: '158 مواصفة مخصصة (CC-BY-4.0) متاحة للبحث المفتوح' }
+};
+const aboutOpenData = OPEN_DATA_ROW_I18N[currentLang] || OPEN_DATA_ROW_I18N.en;
+
 const supplyChainFaqs = [
   {
     question: 'Where is MedalPinSupply.com manufactured and how does direct factory production work?',
@@ -270,6 +292,17 @@ const ABOUT_META_DESC_MAP: Record<string, string> = {
             <tr>
               <td><strong>📧 {t('contact.emailLabel')}</strong></td>
               <td><a href="mailto:sales@medalpinsupply.com" style="font-weight: 700; color: #0284c7;">sales@medalpinsupply.com</a></td>
+            </tr>
+            <tr>
+              <td><strong>📊 {aboutOpenData.rowLabel}</strong></td>
+              <td>
+                <div style="display: flex; flex-wrap: wrap; gap: 0.5rem 0.9rem; align-items: center;">
+                  <a href="https://medalpinsupply.com/data/medal-pin-benchmarks.json" target="_blank" rel="noopener" style="font-weight: 700; color: #0284c7;">JSON</a>
+                  <a href="https://medalpinsupply.com/data/medal-pin-benchmarks.csv" target="_blank" rel="noopener" style="font-weight: 700; color: #0284c7;">CSV</a>
+                  <a href="https://github.com/MedalPinSupply" target="_blank" rel="noopener noreferrer" style="font-weight: 700; color: #0284c7;">{aboutOpenData.githubLabel} ↗</a>
+                </div>
+                <div style="font-size: 0.82rem; color: #475569; margin-top: 0.2rem;">{aboutOpenData.desc}</div>
+              </td>
             </tr>
           </tbody>
         </table>

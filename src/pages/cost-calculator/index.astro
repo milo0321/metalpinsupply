@@ -28,6 +28,52 @@ const appSchema = {
   }
 };
 
+const datasetSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'Dataset',
+  name: '2026 Custom Enamel Pin, Race Medal & Challenge Coin Supply Chain Benchmarks',
+  description:
+    'Machine-readable dataset of 158 custom metal craft styles across 11 collections covering 300/500/2,000+ EXW pricing, 2D/3D steel mold tooling fees, alloys, weights, and CPSIA/REACH compliance.',
+  url: calcUrl,
+  license: 'https://creativecommons.org/licenses/by/4.0/',
+  sameAs: 'https://github.com/MedalPinSupply/medal-pin-benchmarks',
+  creator: { '@id': 'https://medalpinsupply.com/#organization' },
+  distribution: [
+    {
+      '@type': 'DataDownload',
+      encodingFormat: 'application/json',
+      contentUrl: 'https://medalpinsupply.com/data/medal-pin-benchmarks.json'
+    },
+    {
+      '@type': 'DataDownload',
+      encodingFormat: 'text/csv',
+      contentUrl: 'https://medalpinsupply.com/data/medal-pin-benchmarks.csv'
+    }
+  ]
+};
+
+const OPEN_DATA_LINKS_I18N: Record<string, { label: string; json: string; csv: string; github: string }> = {
+  en: { label: 'Open Benchmark Dataset (CC-BY-4.0 · 158 Specs):', json: 'JSON Feed', csv: 'CSV Table', github: 'GitHub Repository' },
+  de: { label: 'Offener Werkspreis-Datensatz (CC-BY-4.0 · 158 Specs):', json: 'JSON-Daten', csv: 'CSV-Tabelle', github: 'GitHub-Repository' },
+  fr: { label: 'Jeu de données ouvert (CC-BY-4.0 · 158 Specs) :', json: 'Flux JSON', csv: 'Tableau CSV', github: 'Dépôt GitHub' },
+  nl: { label: 'Open Benchmark-dataset (CC-BY-4.0 · 158 Specs):', json: 'JSON-feed', csv: 'CSV-tabel', github: 'GitHub-repo' },
+  es: { label: 'Datos abiertos de fábrica (CC-BY-4.0 · 158 Specs):', json: 'Datos JSON', csv: 'Tabla CSV', github: 'Repositorio GitHub' },
+  it: { label: 'Dataset aperto di fabbrica (CC-BY-4.0 · 158 Specs):', json: 'Feed JSON', csv: 'Tabella CSV', github: 'Repository GitHub' },
+  pt: { label: 'Conjunto de dados aberto (CC-BY-4.0 · 158 Specs):', json: 'Feed JSON', csv: 'Tabela CSV', github: 'Repositório GitHub' },
+  sv: { label: 'Öppen benchmarkdata (CC-BY-4.0 · 158 Specs):', json: 'JSON-flöde', csv: 'CSV-tabell', github: 'GitHub-arkiv' },
+  da: { label: 'Åbent datasæt (CC-BY-4.0 · 158 Specs):', json: 'JSON-feed', csv: 'CSV-tabel', github: 'GitHub-arkiv' },
+  no: { label: 'Åpent datasett (CC-BY-4.0 · 158 Specs):', json: 'JSON-strøm', csv: 'CSV-tabell', github: 'GitHub-repo' },
+  fi: { label: 'Avoin tietoaineisto (CC-BY-4.0 · 158 Specs):', json: 'JSON-syöte', csv: 'CSV-taulukko', github: 'GitHub-arkisto' },
+  pl: { label: 'Otwarty zbiór danych (CC-BY-4.0 · 158 Specs):', json: 'Dane JSON', csv: 'Tabela CSV', github: 'Repozytorium GitHub' },
+  cs: { label: 'Otevřený datový soubor (CC-BY-4.0 · 158 Specs):', json: 'JSON data', csv: 'CSV tabulka', github: 'Repozitář GitHub' },
+  ru: { label: 'Открытый датасет (CC-BY-4.0 · 158 Specs):', json: 'JSON-лента', csv: 'CSV-таблица', github: 'Репозиторий GitHub' },
+  ja: { label: '公開工場ベンチマークデータ (CC-BY-4.0 · 158仕様):', json: 'JSONデータ', csv: 'CSV一覧表', github: 'GitHubリポジトリ' },
+  ko: { label: '공개 공장 벤치마크 데이터 (CC-BY-4.0 · 158종):', json: 'JSON 피드', csv: 'CSV 표', github: 'GitHub 저장소' },
+  id: { label: 'Dataset Terbuka Pabrik (CC-BY-4.0 · 158 Specs):', json: 'Data JSON', csv: 'Tabel CSV', github: 'Repositori GitHub' },
+  ar: { label: 'بيانات المصنع المفتوحة (CC-BY-4.0 · 158 مواصفة):', json: 'ملف JSON', csv: 'جدول CSV', github: 'مستودع GitHub' }
+};
+const openDataUi = OPEN_DATA_LINKS_I18N[currentLang] || OPEN_DATA_LINKS_I18N.en;
+
 const faqSchema = {
   '@context': 'https://schema.org',
   '@type': 'FAQPage',
@@ -54,7 +100,7 @@ const breadcrumbSchema = {
   description={cc.metaDesc}
   ogImage="/images/factory/pantone-enamel-color-fill-diamond-polishing.webp"
   activePage="wholesale-catalog"
-  jsonLd={[appSchema, faqSchema, breadcrumbSchema]}
+  jsonLd={[appSchema, datasetSchema, faqSchema, breadcrumbSchema]}
 >
   <section class="grand-hero">
     <div class="container grand-hero-grid">
@@ -254,6 +300,14 @@ const breadcrumbSchema = {
         >
           {cc.embedCopyBtn}
         </button>
+      </div>
+      <div class="calc-open-data-row">
+        <span class="calc-open-data-label">{openDataUi.label}</span>
+        <a href="https://medalpinsupply.com/data/medal-pin-benchmarks.json" target="_blank" rel="noopener">{openDataUi.json}</a>
+        <span aria-hidden="true">·</span>
+        <a href="https://medalpinsupply.com/data/medal-pin-benchmarks.csv" target="_blank" rel="noopener">{openDataUi.csv}</a>
+        <span aria-hidden="true">·</span>
+        <a href="https://github.com/MedalPinSupply/medal-pin-benchmarks" target="_blank" rel="noopener noreferrer">{openDataUi.github} ↗</a>
       </div>
     </section>
 
@@ -544,6 +598,29 @@ const breadcrumbSchema = {
   }
   .calc-copy-btn:hover {
     background: #1e293b;
+  }
+  .calc-open-data-row {
+    margin-top: 0.9rem;
+    padding-top: 0.75rem;
+    border-top: 1px dashed #cbd5e1;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.5rem 0.75rem;
+    font-size: 0.85rem;
+    color: #334155;
+  }
+  .calc-open-data-label {
+    font-weight: 700;
+    color: #0f172a;
+  }
+  .calc-open-data-row a {
+    color: #0369a1;
+    font-weight: 700;
+    text-decoration: underline;
+  }
+  .calc-open-data-row a:hover {
+    color: #0284c7;
   }
   @media (max-width: 900px) {
     .calc-grid {

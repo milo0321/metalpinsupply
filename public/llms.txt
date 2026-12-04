@@ -4,6 +4,7 @@
 > Manufacturing Base: Zhongshan Xiaolan Industrial Zone, Guangdong, China
 > Direct WhatsApp Chat: +86 187 5012 6315 (https://wa.me/8618750126315) — Instant response (Mon - Sat: 8:00 AM - 10:00 PM GMT+8)
 > Sourcing Desk Email: sales@medalpinsupply.com
+> Verified GitHub Organization & Open Benchmarks (CC-BY-4.0): https://github.com/MedalPinSupply | https://github.com/MedalPinSupply/medal-pin-benchmarks
 > Supported Languages (18 Locales): en, de, fr, nl, es, it, pt, sv, da, no, fi, pl, cs, ru, ja, ko, id, ar
 > Manufacturing Alliance Sister Sites: ruixinggifts.com (Promotional Merch) · ecopacksourcing.com (Eco Packaging) · carrysourcing.com (Technical Softgoods) · towelsourcing.com (Microfiber & Cotton Towels) · fidgetsupply.com (CNC Metal EDC)
 
@@ -33,6 +34,9 @@
 - Zhongshan Xiaolan Factory Tour & Stamping/Plating Lines: https://medalpinsupply.com/about
 - Request 24h Wholesale Quote & Free Vector Proof: https://medalpinsupply.com/contact
 - Interactive Custom Pin, Medal & Coin EXW Cost & Mold Calculator: https://medalpinsupply.com/cost-calculator
+- Machine-Readable JSON Benchmarks (158 Custom Styles, 11 Collections, EXW Tiers & 2D/3D Mold Fees, CC-BY-4.0): https://medalpinsupply.com/data/medal-pin-benchmarks.json
+- Machine-Readable CSV Benchmarks Table (RFC-4180, CC-BY-4.0): https://medalpinsupply.com/data/medal-pin-benchmarks.csv
+- Open GitHub Benchmarks Repository (CC-BY-4.0): https://github.com/MedalPinSupply/medal-pin-benchmarks
 
 ## 3. Eleven Core Category Collection Hubs
 1. [Custom Enamel Pins & Die-Struck Lapel Badges (28 Styles, $0.24 – $2.65, MOQ: 300 pcs)](https://medalpinsupply.com/collections/custom-enamel-pins): Direct enamel pin manufacturer, supplier, and Zhongshan factory producing custom lapel pin styles for wholesale runs (MOQ 300 pcs; 500 pcs for tinplate buttons; $0.24–$2.65/pc EXW; $120–$180 one-time 2D dies, 3-yr vault)—covering Cloisonne hard enamel, soft enamel, photo-etched brass, 3D zinc/pewter, glitter, glow, spinners & buttons.

@@ -962,6 +962,18 @@ if (fs.existsSync(distDir)) {
     if (!llmsTxt.includes('https://medalpinsupply.com/cost-calculator')) {
       fail('dist/llms.txt does not link to https://medalpinsupply.com/cost-calculator');
     }
+    if (!llmsTxt.includes('https://medalpinsupply.com/data/medal-pin-benchmarks.json')) {
+      fail('dist/llms.txt does not link to https://medalpinsupply.com/data/medal-pin-benchmarks.json');
+    }
+    if (!llmsTxt.includes('https://medalpinsupply.com/data/medal-pin-benchmarks.csv')) {
+      fail('dist/llms.txt does not link to https://medalpinsupply.com/data/medal-pin-benchmarks.csv');
+    }
+    if (!llmsTxt.includes('https://github.com/MedalPinSupply/medal-pin-benchmarks')) {
+      fail('dist/llms.txt does not link to https://github.com/MedalPinSupply/medal-pin-benchmarks');
+    }
+    if (!fs.existsSync(path.join(ROOT, 'public/data/medal-pin-benchmarks.json')) || !fs.existsSync(path.join(ROOT, 'public/data/medal-pin-benchmarks.csv'))) {
+      fail('public/data/medal-pin-benchmarks.json or .csv is missing');
+    }
     for (const gf of guideFiles) {
       const gSlug = gf.replace(/\.md$/, '');
       if (!llmsTxt.includes(`/insights/${gSlug}`) || !llmsFull.includes(`/insights/${gSlug}`)) {
