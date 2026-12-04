@@ -6,12 +6,13 @@ import GeoDirectAnswer from '../components/GeoDirectAnswer.astro';
 import { COLLECTIONS } from '../data/collections';
 import { getLanguageFromURL, getLocalizedPath, useTranslations, getMicroHookLabels } from '../i18n/utils';
 import { localizeCollectionContent, localizeInsightMeta } from '../i18n/insightAndCollectionLocalization';
-import { getLocalizedPageFaqs } from '../i18n/pageContentLocalization';
+import { getLocalizedPageFaqs, getStaticUiExtras } from '../i18n/pageContentLocalization';
 import { localizeTitle } from '../i18n/productLocalization';
 
 const currentLang = getLanguageFromURL(Astro.url.pathname);
 const t = useTranslations(currentLang);
 const microHooks = getMicroHookLabels(currentLang);
+const ux = getStaticUiExtras(currentLang);
 const allProducts = await getCollection('products');
 const sortedProducts = allProducts.sort((a, b) => a.data.rowId - b.data.rowId);
 const allGuides = await getCollection('insights');
@@ -213,8 +214,8 @@ const HOME_META_DESC_MAP: Record<string, string> = {
             data-rfq-mode="Free 24h Digital Artwork Proof"
             data-rfq-qty="300"
           >
-            <span>🎨 24h Proof</span>
-            <strong>Free Art</strong>
+            <span>🎨 {ux.proof24h}</span>
+            <strong>{ux.freeLabel}</strong>
           </a>
           <a
             href={getLocalizedPath('/contact', currentLang)}

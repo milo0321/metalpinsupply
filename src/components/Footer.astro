@@ -13,6 +13,28 @@ const t = useTranslations(currentLang);
 const currentYear = new Date().getFullYear();
 const primaryCollections = COLLECTIONS.filter((c) => c.group === 'primary');
 const crossCollections = COLLECTIONS.filter((c) => c.group === 'cross');
+
+const FOOTER_EXTRA_I18N: Record<SupportedLanguage, { sampleKitLink: string; corpGiftsLink: string; homeAria: string }> = {
+  en: { sampleKitLink: '24h Proof & Sample Kit', corpGiftsLink: 'Corporate & Event Gifts', homeAria: 'MedalPinSupply.com Homepage' },
+  de: { sampleKitLink: '24h-Entwurf & Musterkoffer', corpGiftsLink: 'Firmengeschenke & Jubiläen', homeAria: 'MedalPinSupply.com Startseite' },
+  fr: { sampleKitLink: 'BAT 24h & Coffret Échantillons', corpGiftsLink: 'Cadeaux d’Entreprise & VIP', homeAria: 'Accueil MedalPinSupply.com' },
+  nl: { sampleKitLink: '24u Proef & Monsterdoos', corpGiftsLink: 'Relatiegeschenken & Jubilea', homeAria: 'MedalPinSupply.com Startpagina' },
+  es: { sampleKitLink: 'Boceto 24h y Muestras', corpGiftsLink: 'Regalos Corporativos y Eventos', homeAria: 'Inicio MedalPinSupply.com' },
+  it: { sampleKitLink: 'Bozza 24h e Kit Campioni', corpGiftsLink: 'Regali Aziendali ed Eventi', homeAria: 'Home MedalPinSupply.com' },
+  pt: { sampleKitLink: 'Arte 24h e Kit de Amostras', corpGiftsLink: 'Brindes Corporativos e Eventos', homeAria: 'Início MedalPinSupply.com' },
+  sv: { sampleKitLink: '24h Skiss & Provlåda', corpGiftsLink: 'Företagsgåvor & Jubileum', homeAria: 'MedalPinSupply.com Startsida' },
+  da: { sampleKitLink: '24t Skitse & Prøveæske', corpGiftsLink: 'Firmagaver & Jubilæum', homeAria: 'MedalPinSupply.com Forside' },
+  no: { sampleKitLink: '24t Skisse & Prøveboks', corpGiftsLink: 'Firmagaver & Jubileum', homeAria: 'MedalPinSupply.com Forside' },
+  fi: { sampleKitLink: '24h Vedos & Näytepakkaus', corpGiftsLink: 'Yrityslahjat & Tapahtumat', homeAria: 'MedalPinSupply.com Etusivu' },
+  pl: { sampleKitLink: 'Projekt 24h i Pudełko Próbek', corpGiftsLink: 'Upominki Firmowe i Eventowe', homeAria: 'Strona główna MedalPinSupply.com' },
+  cs: { sampleKitLink: '24h Náhled a Sada Vzorků', corpGiftsLink: 'Firemní Dárky a Ocenění', homeAria: 'Úvodní stránka MedalPinSupply.com' },
+  ru: { sampleKitLink: 'Макет 24ч и Набор образцов', corpGiftsLink: 'Корпоративные подарки', homeAria: 'Главная страница MedalPinSupply.com' },
+  ja: { sampleKitLink: '24時間無料校正＆サンプルキット', corpGiftsLink: '企業周年・VIP記念品', homeAria: 'MedalPinSupply.com トップページ' },
+  ko: { sampleKitLink: '24시간 무료 시안 & 샘플 키트', corpGiftsLink: '기업 기념품 & 근속 선물', homeAria: 'MedalPinSupply.com 홈' },
+  id: { sampleKitLink: 'Desain 24 Jam & Paket Sampel', corpGiftsLink: 'Suvenir Korporat & Acara', homeAria: 'Beranda MedalPinSupply.com' },
+  ar: { sampleKitLink: 'تصميم 24 ساعة وصندوق العينات', corpGiftsLink: 'هدايا الشركات والفعاليات', homeAria: 'الصفحة الرئيسية MedalPinSupply.com' }
+};
+const footerExtra = FOOTER_EXTRA_I18N[currentLang] || FOOTER_EXTRA_I18N.en;
 ---
 
 <footer class="footer">
@@ -62,7 +84,7 @@ const crossCollections = COLLECTIONS.filter((c) => c.group === 'cross');
   <div class="container footer-container">
     <!-- Col 1: Brand & Platform Profile -->
     <div class="footer-col brand-col">
-      <a href={getLocalizedPath('/', currentLang)} class="footer-logo" aria-label="MedalPinSupply.com Homepage">
+      <a href={getLocalizedPath('/', currentLang)} class="footer-logo" aria-label={footerExtra.homeAria}>
         <span class="footer-logo-mark" aria-hidden="true">
           <svg viewBox="6 6 88 88" width="34" height="34" fill="none" xmlns="http://www.w3.org/2000/svg">
             <defs>
@@ -118,8 +140,8 @@ const crossCollections = COLLECTIONS.filter((c) => c.group === 'cross');
         ))}
         <li><a href={getLocalizedPath('/products', currentLang)}>{t('nav.allCatalog')}</a></li>
         <li><a href={getLocalizedPath('/wholesale-catalog', currentLang)}>{t('footer.col1Title')} · $0.24+</a></li>
-        <li><a href={getLocalizedPath('/sample-kit', currentLang)}>24h Proof &amp; Sample Kit</a></li>
-        <li><a href={getLocalizedPath('/corporate-gifts', currentLang)}>Corporate &amp; Event Gifts</a></li>
+        <li><a href={getLocalizedPath('/sample-kit', currentLang)}>{footerExtra.sampleKitLink}</a></li>
+        <li><a href={getLocalizedPath('/corporate-gifts', currentLang)}>{footerExtra.corpGiftsLink}</a></li>
         <li><a href={getLocalizedPath('/custom-branding', currentLang)}>{t('nav.customLogo')}</a></li>
         <li><a href={getLocalizedPath('/custom-packaging', currentLang)}>{t('nav.customPackaging')}</a></li>
       </ul>

@@ -4,6 +4,7 @@ import Layout from '../../layouts/Layout.astro';
 import ProductCard from '../../components/ProductCard.astro';
 import GeoDirectAnswer from '../../components/GeoDirectAnswer.astro';
 import { getLanguageFromURL, getLocalizedPath, useTranslations, getMicroHookLabels } from '../../i18n/utils';
+import { getWholesaleCatalogContent } from '../../i18n/landingPagesLocalization';
 
 const currentLang = getLanguageFromURL(Astro.url);
 const t = useTranslations(currentLang);
@@ -64,6 +65,10 @@ const PAGE_DESCS: Record<string, string> = {
   ar: 'قائمة أسعار المصنع المباشرة للدبابيس والميداليات والعملات المخصصة: 158 خياراً ($0.24–$6.97 لـ 2,000+ قطعة)، شرائح MOQ/500/2,000 وحفظ القوالب 3 سنوات.'
 };
 
+const pageTitle = PAGE_TITLES[currentLang] || PAGE_TITLES.en;
+const pageDesc = PAGE_DESCS[currentLang] || PAGE_DESCS.en;
+const wc = getWholesaleCatalogContent(currentLang, pageDesc, pageTitle);
+
 const catalogFaqs = [
   {
     question: 'What is the full EXW factory wholesale price range across MedalPinSupply’s 158 custom craft specs?',
@@ -107,10 +112,13 @@ const catalogFaqs = [
   }
 ];
 
+const activeFaqs = wc.faqs.length > 0 ? wc.faqs : catalogFaqs;
+const tierCounts = [tierBudget.length, tierMid.length, tierPremium.length, tierExotic.length];
+
 const faqSchema = {
   '@context': 'https://schema.org',
   '@type': 'FAQPage',
-  mainEntity: catalogFaqs.map((f) => ({
+  mainEntity: activeFaqs.map((f) => ({
     '@type': 'Question',
     name: f.question,
     acceptedAnswer: { '@type': 'Answer', text: f.answer }
@@ -120,15 +128,15 @@ const faqSchema = {
 const catalogSchema = {
   '@context': 'https://schema.org',
   '@type': 'OfferCatalog',
-  name: 'MedalPinSupply Custom Pins, Medals & Coins Wholesale Price Guide',
+  name: wc.schemaName,
   numberOfItems: allProducts.length,
   url: `https://medalpinsupply.com${getLocalizedPath('/wholesale-catalog', currentLang)}`
 };
 ---
 
 <Layout
-  title={PAGE_TITLES[currentLang] || PAGE_TITLES.en}
-  description={PAGE_DESCS[currentLang] || PAGE_DESCS.en}
+  title={pageTitle}
+  description={pageDesc}
   ogImage="/images/factory/pantone-enamel-color-fill-diamond-polishing.webp"
   activePage="products"
   jsonLd={[catalogSchema, faqSchema]}
@@ -136,71 +144,71 @@ const catalogSchema = {
   <section class="grand-hero">
     <div class="container grand-hero-grid">
       <div class="grand-hero-info">
-        <nav class="hero-breadcrumb" aria-label="Breadcrumb">
+        <nav class="hero-breadcrumb" aria-label={t('breadcrumb.home')}>
           <a href={getLocalizedPath('/', currentLang)}>{t('breadcrumb.home')}</a>
           <span class="bc-sep">/</span>
           <a href={getLocalizedPath('/products', currentLang)}>{t('breadcrumb.allCatalog')}</a>
           <span class="bc-sep">/</span>
-          <span class="bc-current">Wholesale Price Guide</span>
+          <span class="bc-current">{wc.breadcrumb}</span>
         </nav>
 
         <div class="hero-badges-row">
-          <span class="badge badge-gold">FACTORY-DIRECT EXW MATRIX</span>
-          <span class="badge badge-emerald">158 Custom Craft Specs · 3-Yr Vault</span>
+          <span class="badge badge-gold">{wc.badge1}</span>
+          <span class="badge badge-emerald">{wc.badge2}</span>
         </div>
 
-        <h1 class="grand-hero-title">{PAGE_TITLES[currentLang] || PAGE_TITLES.en}</h1>
+        <h1 class="grand-hero-title">{pageTitle}</h1>
         <p class="grand-hero-lead">
-          {PAGE_DESCS[currentLang] || PAGE_DESCS.en}
+          {pageDesc}
         </p>
 
         <div class="hero-glass-grid">
           <div class="glass-kpi-card">
-            <span class="glass-kpi-label">Entry Tier (&le;$1.00)</span>
-            <strong class="glass-kpi-val">{tierBudget.length} Specs</strong>
+            <span class="glass-kpi-label">{wc.kpi1Label}</span>
+            <strong class="glass-kpi-val">{tierBudget.length} {wc.specsSuffix}</strong>
           </div>
           <div class="glass-kpi-card">
-            <span class="glass-kpi-label">Core Retail ($1.01–$2.00)</span>
-            <strong class="glass-kpi-val">{tierMid.length} Specs</strong>
+            <span class="glass-kpi-label">{wc.kpi2Label}</span>
+            <strong class="glass-kpi-val">{tierMid.length} {wc.specsSuffix}</strong>
           </div>
           <div class="glass-kpi-card">
-            <span class="glass-kpi-label">Medals &amp; Coins ($2.01–$4)</span>
-            <strong class="glass-kpi-val">{tierPremium.length} Specs</strong>
+            <span class="glass-kpi-label">{wc.kpi3Label}</span>
+            <strong class="glass-kpi-val">{tierPremium.length} {wc.specsSuffix}</strong>
           </div>
           <div class="glass-kpi-card">
-            <span class="glass-kpi-label">Heavy Badges ($4+)</span>
-            <strong class="glass-kpi-val">{tierExotic.length} Specs</strong>
+            <span class="glass-kpi-label">{wc.kpi4Label}</span>
+            <strong class="glass-kpi-val">{tierExotic.length} {wc.specsSuffix}</strong>
           </div>
         </div>
 
         <div class="hero-actions">
           <a href={getLocalizedPath('/products', currentLang)} class="btn btn-accent btn-hero">
-            Explore All {allProducts.length} Styles →
+            {wc.cta1Prefix}{allProducts.length}{wc.cta1Suffix}
           </a>
           <a href={getLocalizedPath('/sample-kit', currentLang)} class="btn btn-secondary-dark btn-hero">
-            Sample Box Program →
+            {wc.cta2}
           </a>
         </div>
       </div>
 
       <div class="hero-showcase-card">
         <div class="hero-showcase-top">
-          <span class="sku-pill">3-TIER VOLUME PRICING</span>
+          <span class="sku-pill">{wc.showcasePill}</span>
           <span class="hero-showcase-price">$0.24 – $6.97</span>
         </div>
         <div class="hero-showcase-img-wrap">
           <img
             src="/images/factory/pantone-enamel-color-fill-diamond-polishing.webp"
-            alt="MedalPinSupply custom pin, medal, and challenge coin wholesale price matrix"
+            alt={wc.showcaseImgAlt}
             width="480"
             height="360"
             loading="eager"
           />
         </div>
         <div class="hero-showcase-meta">
-          <span>MOQ / Mid / 2,000+ Tiers</span>
-          <span>2D $120–$180 · 3D $280–$420</span>
-          <span>24h Free Vector Proof</span>
+          <span>{wc.showcaseMeta[0]}</span>
+          <span>{wc.showcaseMeta[1]}</span>
+          <span>{wc.showcaseMeta[2]}</span>
         </div>
       </div>
     </div>
@@ -208,11 +216,11 @@ const catalogSchema = {
 
   <div class="container">
     <GeoDirectAnswer
-      title="Direct Answer: Wholesale Custom Pin, Medal & Coin Price Tiers"
-      answer="MedalPinSupply's wholesale pricing matrix spans 158 custom metal craft specifications (all custom-molded to client artwork—never stock items), grouped into four 500-pc EXW price bands: Budget & Packaging ($0.28–$1.00), Core Enamel Pins & Keychains ($1.01–$2.00), 3D Medals, Coins & Golf Gear ($2.01–$4.00), and Heavy Badges & Velvet Gift Sets ($4.05–$8.10). Direct factory 2D dies cost $120–$180 and 3D molds cost $280–$420 one-time, stored free for 3 years for $0 identical repeat reorders."
+      title={wc.geoTitle}
+      answer={wc.geoAnswer}
     />
 
-    <form class="inline-quick-sheet-form" data-inline-sku="Full Wholesale Custom Price Guide (Excel/PDF · MOQ/500/2000 Tiers)" novalidate>
+    <form class="inline-quick-sheet-form" data-inline-sku={wc.breadcrumb} novalidate>
       <div class="inline-qrfq-text">
         <strong>{microHooks.getFullSheetPdf}</strong>
         <span>{microHooks.mixMoqBadge}</span>
@@ -229,54 +237,33 @@ const catalogSchema = {
           ⚡ {microHooks.sheet140} →
         </button>
       </div>
-      <div class="inline-qrfq-status" hidden></div>
+      <div class="inline-qrfq-status" hidden>{microHooks.pdpSentConfirm}</div>
     </form>
 
     <section class="section">
       <div class="section-header-center">
-        <span class="badge">FACTORY PRICE BAND ARCHITECTURE</span>
-        <h2 class="section-title">158 Craft Specifications Grouped by 500-Pc EXW Price Band</h2>
+        <span class="badge">{wc.tableBadge}</span>
+        <h2 class="section-title">{wc.tableTitle}</h2>
       </div>
       <div class="geo-table-wrap">
         <table class="geo-table">
           <thead>
             <tr>
-              <th>Price Band (500-Pc EXW)</th>
-              <th>Active Specs</th>
-              <th>Primary Materials &amp; Process</th>
-              <th>Best-Fit Buyer Channels</th>
-              <th>2,000+ Tier Floor</th>
+              {wc.headers.map((h) => (
+                <th>{h}</th>
+              ))}
             </tr>
           </thead>
           <tbody>
-            <tr>
-              <td><strong>$0.28 – $1.00 / pc</strong></td>
-              <td>{tierBudget.length} Custom Styles</td>
-              <td>400gsm Cardstock, 0.25mm Tinplate, Stamped Iron, Aluminum Loops, Custom Die Trolley Coins</td>
-              <td>Mass event buttons, supermarket trolley coin promos, pin display cards, retail bag hardware</td>
-              <td>$0.24 – $0.86</td>
-            </tr>
-            <tr>
-              <td><strong>$1.01 – $2.00 / pc</strong></td>
-              <td>{tierMid.length} Custom Styles</td>
-              <td>Cloisonne Hard Enamel, Die-Struck Soft Enamel, Spin-Cast Keychains, Satin Medal Ribbons</td>
-              <td>Corporate service milestones, retail enamel pin lines, brewery openers, tourist fridge magnets</td>
-              <td>$0.87 – $1.72</td>
-            </tr>
-            <tr>
-              <td><strong>$2.01 – $4.00 / pc</strong></td>
-              <td>{tierPremium.length} Custom Styles</td>
-              <td>Hot-Chamber 3D Zamak #3 Zinc Alloy, Brass Divot Tools, Stamped Brass Coin Blanks</td>
-              <td>Marathon &amp; triathlon finisher medals, military &amp; fire department coins, country club golf events</td>
-              <td>$1.73 – $3.44</td>
-            </tr>
-            <tr>
-              <td><strong>$4.05 – $8.10 / pc</strong></td>
-              <td>{tierExotic.length} Custom Styles</td>
-              <td>Thick Dual-Plated Brass Coins, 3D Curved Shield Badges, Trophy Rings &amp; Bullion Patch Sets</td>
-              <td>Law enforcement uniform badges, championship rings, executive boxed cufflink &amp; tie-bar gifts</td>
-              <td>$3.48 – $6.97</td>
-            </tr>
+            {wc.rowsData.map((r, i) => (
+              <tr>
+                <td><strong>{r.band}</strong></td>
+                <td>{tierCounts[i]} {wc.rowSuffix}</td>
+                <td>{r.materials}</td>
+                <td>{r.channels}</td>
+                <td>{r.floor}</td>
+              </tr>
+            ))}
           </tbody>
         </table>
       </div>
@@ -291,8 +278,8 @@ const catalogSchema = {
 
     <section class="section section-light" style="padding: 2.5rem 1.75rem; border-radius: 1rem;">
       <div class="section-header-center">
-        <span class="badge badge-emerald">REPRESENTATIVE BENCHMARKS ACROSS ALL 4 TIERS</span>
-        <h2 class="section-title">Flagship Specifications From $0.24 Cards &amp; Pins to Heavy 3D Shields</h2>
+        <span class="badge badge-emerald">{wc.featuredBadge}</span>
+        <h2 class="section-title">{wc.featuredTitle}</h2>
       </div>
       <div class="grid-4">
         {showcaseMatrix.map((p) => (
@@ -303,11 +290,11 @@ const catalogSchema = {
 
     <section class="section">
       <div class="section-header-center">
-        <span class="badge">WHOLESALE CATALOG FAQ</span>
-        <h2 class="section-title">Pricing Tiers, MOQ &amp; Factory Sourcing Questions</h2>
+        <span class="badge">{wc.faqBadge}</span>
+        <h2 class="section-title">{wc.faqTitle}</h2>
       </div>
       <div class="faq-list">
-        {catalogFaqs.map((faq, idx) => (
+        {activeFaqs.map((faq, idx) => (
           <div class:list={['accordion-item', { active: idx === 0 }]}>
             <button type="button" class="accordion-header">
               <span>{faq.question}</span>

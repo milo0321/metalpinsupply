@@ -13,6 +13,27 @@ const { activePage = '', currentLang = getLanguageFromURL(Astro.url.pathname) } 
 const t = useTranslations(currentLang);
 const primaryCollections = COLLECTIONS.filter((c) => c.group === 'primary');
 const crossCollections = COLLECTIONS.filter((c) => c.group === 'cross');
+const HEADER_ARIA_I18N: Record<SupportedLanguage, { homeAria: string; mainNavAria: string; toggleMenuAria: string; mobileNavAria: string }> = {
+  en: { homeAria: 'MedalPinSupply.com Homepage', mainNavAria: 'Main Navigation', toggleMenuAria: 'Toggle Mobile Navigation Menu', mobileNavAria: 'Mobile Navigation' },
+  de: { homeAria: 'MedalPinSupply.com Startseite', mainNavAria: 'Hauptnavigation', toggleMenuAria: 'Mobiles Navigationsmenü öffnen', mobileNavAria: 'Mobile Navigation' },
+  fr: { homeAria: 'Accueil MedalPinSupply.com', mainNavAria: 'Navigation principale', toggleMenuAria: 'Ouvrir le menu mobile', mobileNavAria: 'Navigation mobile' },
+  nl: { homeAria: 'MedalPinSupply.com Startpagina', mainNavAria: 'Hoofdnavigatie', toggleMenuAria: 'Mobiel menu openen', mobileNavAria: 'Mobiele navigatie' },
+  es: { homeAria: 'Inicio MedalPinSupply.com', mainNavAria: 'Navegación principal', toggleMenuAria: 'Abrir menú móvil', mobileNavAria: 'Navegación móvil' },
+  it: { homeAria: 'Home MedalPinSupply.com', mainNavAria: 'Navigazione principale', toggleMenuAria: 'Apri menu mobile', mobileNavAria: 'Navigazione mobile' },
+  pt: { homeAria: 'Início MedalPinSupply.com', mainNavAria: 'Navegação principal', toggleMenuAria: 'Abrir menu móvel', mobileNavAria: 'Navegação móvel' },
+  sv: { homeAria: 'MedalPinSupply.com Startsida', mainNavAria: 'Huvudnavigering', toggleMenuAria: 'Öppna mobilmeny', mobileNavAria: 'Mobilnavigering' },
+  da: { homeAria: 'MedalPinSupply.com Forside', mainNavAria: 'Hovednavigation', toggleMenuAria: 'Åbn mobilmenu', mobileNavAria: 'Mobilnavigation' },
+  no: { homeAria: 'MedalPinSupply.com Forside', mainNavAria: 'Hovednavigasjon', toggleMenuAria: 'Åpne mobilmeny', mobileNavAria: 'Mobilnavigasjon' },
+  fi: { homeAria: 'MedalPinSupply.com Etusivu', mainNavAria: 'Päävalikko', toggleMenuAria: 'Avaa mobiilivalikko', mobileNavAria: 'Mobiilivalikko' },
+  pl: { homeAria: 'Strona główna MedalPinSupply.com', mainNavAria: 'Nawigacja główna', toggleMenuAria: 'Przełącz menu mobilne', mobileNavAria: 'Nawigacja mobilna' },
+  cs: { homeAria: 'Úvodní stránka MedalPinSupply.com', mainNavAria: 'Hlavní navigace', toggleMenuAria: 'Otevřít mobilní menu', mobileNavAria: 'Mobilní navigace' },
+  ru: { homeAria: 'Главная страница MedalPinSupply.com', mainNavAria: 'Главное меню', toggleMenuAria: 'Открыть мобильное меню', mobileNavAria: 'Мобильная навигация' },
+  ja: { homeAria: 'MedalPinSupply.com トップページ', mainNavAria: 'メインナビゲーション', toggleMenuAria: 'モバイルメニューを開く', mobileNavAria: 'モバイルナビゲーション' },
+  ko: { homeAria: 'MedalPinSupply.com 홈', mainNavAria: '주 메뉴', toggleMenuAria: '모바일 메뉴 열기', mobileNavAria: '모바일 내비게이션' },
+  id: { homeAria: 'Beranda MedalPinSupply.com', mainNavAria: 'Navigasi Utama', toggleMenuAria: 'Buka Menu Seluler', mobileNavAria: 'Navigasi Seluler' },
+  ar: { homeAria: 'الصفحة الرئيسية MedalPinSupply.com', mainNavAria: 'القائمة الرئيسية', toggleMenuAria: 'فتح قائمة الجوال', mobileNavAria: 'قائمة الجوال' }
+};
+const headerAria = HEADER_ARIA_I18N[currentLang] || HEADER_ARIA_I18N.en;
 ---
 
 <!-- 1. TOP ANNOUNCEMENT BAR (Scrolls Away When Scrolling Down — Language Picker on Right, No WhatsApp) -->
@@ -42,7 +63,7 @@ const crossCollections = COLLECTIONS.filter((c) => c.group === 'cross');
 <header class="header" id="siteHeader">
   <div class="container header-container">
     <!-- Brand Logo -->
-    <a href={getLocalizedPath('/', currentLang)} class="brand-logo" aria-label="MedalPinSupply.com Homepage">
+    <a href={getLocalizedPath('/', currentLang)} class="brand-logo" aria-label={headerAria.homeAria}>
       <span class="logo-mark" aria-hidden="true">
         <svg viewBox="6 6 88 88" width="38" height="38" fill="none" xmlns="http://www.w3.org/2000/svg">
           <defs>
@@ -64,7 +85,7 @@ const crossCollections = COLLECTIONS.filter((c) => c.group === 'cross');
     </a>
 
     <!-- Desktop Navigation -->
-    <nav class="nav-desktop" aria-label="Main Navigation">
+    <nav class="nav-desktop" aria-label={headerAria.mainNavAria}>
       <a
         href={getLocalizedPath('/', currentLang)}
         class:list={['nav-link', { active: activePage === 'home' }]}
@@ -167,7 +188,7 @@ const crossCollections = COLLECTIONS.filter((c) => c.group === 'cross');
         type="button"
         class="mobile-toggle"
         id="mobileMenuToggle"
-        aria-label="Toggle Mobile Navigation Menu"
+        aria-label={headerAria.toggleMenuAria}
         aria-expanded="false"
         aria-controls="mobileNavDrawer"
       >
@@ -181,7 +202,7 @@ const crossCollections = COLLECTIONS.filter((c) => c.group === 'cross');
   <!-- Mobile Navigation Drawer -->
   <div class="mobile-nav-drawer" id="mobileNavDrawer" aria-hidden="true">
     <div class="container mobile-nav-inner">
-      <nav class="mobile-nav-links" aria-label="Mobile Navigation">
+      <nav class="mobile-nav-links" aria-label={headerAria.mobileNavAria}>
         <a href={getLocalizedPath('/', currentLang)} class="mobile-nav-link">{t('nav.home')}</a>
         <a href={getLocalizedPath('/products', currentLang)} class="mobile-nav-link">{t('nav.allCatalog')}</a>
         <details class="mobile-nav-details">

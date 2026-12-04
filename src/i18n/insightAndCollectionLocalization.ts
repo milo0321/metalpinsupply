@@ -1,6 +1,6 @@
 import type { SupportedLanguage } from './config';
 import { useTranslations, getLocalizedPath } from './utils';
-import { localizeTitle, localizeMaterial, localizeHardwareOrMagnets, localizeColors, localizeToolingFee } from './productLocalization';
+import { localizeTitle, localizeMaterial, localizeHardwareOrMagnets, localizeColors, localizeToolingFee, localizeDays } from './productLocalization';
 
 const INSIGHT_CATEGORIES: Record<string, Record<SupportedLanguage, string>> = {
   "Materials & Manufacturing": {
@@ -3610,19 +3610,45 @@ export function localizeInsightHtml(rawHtml: string, guideData: any, lang: Suppo
   const t = useTranslations(lang);
   const meta = localizeInsightMeta(guideData, lang);
 
-  // Extract figures and internal mesh links from original HTML and localize every href via getLocalizedPath!
+  // Extract figures and internal mesh links from original HTML and localize every href & caption!
+  const localizeFigure = (figHtml: string, captionText: string): string => {
+    if (!figHtml) return '';
+    const safeCaption = captionText.replace(/"/g, '&quot;');
+    let out = figHtml.replace(/alt="[^"]*"/g, `alt="${safeCaption}"`);
+    if (/<figcaption[\s\S]*?<\/figcaption>/.test(out)) {
+      out = out.replace(/<figcaption[\s\S]*?<\/figcaption>/g, `<figcaption>${captionText}</figcaption>`);
+    }
+    return out;
+  };
+
   const figures = rawHtml.match(/<figure[\s\S]*?<\/figure>/g) || [];
-  const fig1 = figures[0] || '';
-  const fig2 = figures[1] || '';
+  const fig1 = localizeFigure(figures[0] || '', `${meta.title} — ${t('brand.compTitle')}`);
+  const fig2 = localizeFigure(figures[1] || '', `${meta.title} — ${t('home.section5.title')}`);
 
   const seenHrefs = new Set<string>();
   const meshLinks: string[] = [];
   for (const m of rawHtml.matchAll(/<a\s+href="(\/(?:products|collections|insights)\/[^"]+)"[^>]*>([\s\S]*?)<\/a>/g)) {
-    const locHref = getLocalizedPath(m[1], lang);
+    const rawHref = m[1];
+    const cleanPath = rawHref.split(/[?#]/)[0].replace(/\/+$/, '');
+    const locHref = getLocalizedPath(rawHref, lang);
     const label = m[2].replace(/<[^>]+>/g, '').replace(/\s*→\s*$/, '').trim();
     if (!seenHrefs.has(locHref) && label) {
       seenHrefs.add(locHref);
-      meshLinks.push(`<li><a href="${locHref}">${label}</a></li>`);
+      let locLabel = localizeTitle(label, lang);
+      if (cleanPath.startsWith('/insights/')) {
+        const insightSlug = cleanPath.slice('/insights/'.length);
+        locLabel = INSIGHT_META_ALL[insightSlug]?.[lang]?.title || locLabel;
+      } else if (cleanPath.startsWith('/collections/')) {
+        const colSlug = cleanPath.slice('/collections/'.length);
+        const colKey = `col.${colSlug}.short`;
+        const colShort = t(colKey as any);
+        if (colShort && colShort !== colKey) {
+          locLabel = colShort;
+        }
+      } else if (cleanPath.startsWith('/products/')) {
+        locLabel = localizeTitle(label, lang);
+      }
+      meshLinks.push(`<li><a href="${locHref}">${locLabel}</a></li>`);
     }
   }
   const meshLinksHtml = meshLinks.length > 0 ? `<ul class="localized-mesh-links">${meshLinks.slice(0, 18).join('')}</ul>` : '';
@@ -3719,7 +3745,7 @@ export function localizeInsightHtml(rawHtml: string, guideData: any, lang: Suppo
       const pMat = localizeMaterial(p.material, lang);
       const pAtt = localizeHardwareOrMagnets(p.attachmentEn, lang);
       const pPlating = localizeColors(p.platingEn, lang);
-      return `<li><a href="${pUrl}"><strong>${pTitle}</strong></a> (${p.sku}): ${pMat}, ${p.size}, ${p.weight} · ${pPlating} · ${pAtt} · ${p.leadTime} ($${p.tier2000}–$${p.tier100}/${pc})</li>`;
+      return `<li><a href="${pUrl}"><strong>${pTitle}</strong></a> (${p.sku}): ${pMat}, ${p.size}, ${p.weight} · ${pPlating} · ${pAtt} · ${localizeDays(p.leadTime, lang)} ($${p.tier2000}–$${p.tier100}/${pc})</li>`;
     })
     .join('\n  ')}
 </ul>`
@@ -3769,7 +3795,7 @@ ${skuCraftBulletsHtml}
       </tr>
       <tr>
         <td><strong>${t('pdp.opt4Title')}</strong></td>
-        <td>7–12d</td>
+        <td>${localizeDays('7–12d', lang)}</td>
         <td>${t('pdp.opt4Desc')}</td>
       </tr>
     </tbody>
@@ -3782,7 +3808,7 @@ ${skuCraftBulletsHtml}
   <li><strong>${t('catalog.matStainless')}</strong>: $0.60 – $3.74 / ${t('unit.pc')}</li>
   <li><strong>${t('catalog.matZinc')}</strong>: $0.78 – $7.94 / ${t('unit.pc')}</li>
   <li><strong>${t('catalog.matAluminum')}</strong>: $0.52 – $2.36 / ${t('unit.pc')}</li>
-  <li><strong>${t('catalog.matExotic')}</strong>: Pewter / Soft PVC / Leather / Fabric</li>
+  <li><strong>${t('catalog.matExotic')}</strong>: ${localizeMaterial('Pewter / Soft PVC / Leather / Fabric', lang)}</li>
 </ul>
 
 ${fig2}

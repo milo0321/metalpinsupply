@@ -4,12 +4,13 @@ import Layout from '../../layouts/Layout.astro';
 import ProductCard from '../../components/ProductCard.astro';
 import GeoDirectAnswer from '../../components/GeoDirectAnswer.astro';
 import { getLanguageFromURL, getLocalizedPath, useTranslations, getMicroHookLabels } from '../../i18n/utils';
-import { getBrandingTableData, getLocalizedPageFaqs } from '../../i18n/pageContentLocalization';
+import { getBrandingTableData, getLocalizedPageFaqs, getStaticUiExtras } from '../../i18n/pageContentLocalization';
 
 const currentLang = getLanguageFromURL(Astro.url);
 const t = useTranslations(currentLang);
 const microHooks = getMicroHookLabels(currentLang);
 const brandingTable = getBrandingTableData(currentLang);
+const ux = getStaticUiExtras(currentLang);
 const allProducts = await getCollection('products');
 const craftModels = allProducts
   .filter((p) => p.data.enamelCraft || p.data.primaryCollection === 'custom-enamel-pins')
@@ -141,20 +142,20 @@ const pageDescription = BRANDING_META_DESC_MAP[currentLang] || BRANDING_META_DES
 
         <div class="hero-glass-grid">
           <div class="glass-kpi-card">
-            <span class="glass-kpi-label">Hard &amp; Soft Enamel</span>
+            <span class="glass-kpi-label">{ux.brandKpi1}</span>
             <strong class="glass-kpi-val">$0.76–$1.32/{t('unit.pc')}</strong>
           </div>
           <div class="glass-kpi-card">
-            <span class="glass-kpi-label">3D Zinc Medals &amp; Coins</span>
+            <span class="glass-kpi-label">{ux.brandKpi2}</span>
             <strong class="glass-kpi-val">$1.68–$5.52/{t('unit.pc')}</strong>
           </div>
           <div class="glass-kpi-card">
-            <span class="glass-kpi-label">2D Stamping Die</span>
-            <strong class="glass-kpi-val">$120–$180 · 3-Yr Vault</strong>
+            <span class="glass-kpi-label">{ux.brandKpi3}</span>
+            <strong class="glass-kpi-val">$120–$180 · {ux.vault3yr}</strong>
           </div>
           <div class="glass-kpi-card">
-            <span class="glass-kpi-label">3D Zinc Mold</span>
-            <strong class="glass-kpi-val">$280–$420 · 3-Yr Vault</strong>
+            <span class="glass-kpi-label">{ux.brandKpi4}</span>
+            <strong class="glass-kpi-val">$280–$420 · {ux.vault3yr}</strong>
           </div>
         </div>
 
@@ -182,29 +183,29 @@ const pageDescription = BRANDING_META_DESC_MAP[currentLang] || BRANDING_META_DES
             class="badge badge-gold"
             style="text-decoration: none;"
           >
-            📦 Free 24h Vector Proof &amp; Direct Tooling →
+            📦 {ux.brandBadge1}
           </a>
           <a
             href={getLocalizedPath('/corporate-gifts', currentLang)}
             class="badge badge-dark"
             style="text-decoration: none;"
           >
-            🎁 Corporate Awards &amp; Gifts ($0.52+) →
+            🎁 {ux.brandBadge2}
           </a>
           <a
             href={getLocalizedPath('/insights/hard-enamel-vs-soft-enamel-pins-wholesale-cost-durability-guide', currentLang)}
             class="badge badge-dark"
             style="text-decoration: none;"
           >
-            📖 Hard vs. Soft Enamel Engineering Guide →
+            📖 {ux.brandBadge3}
           </a>
         </div>
       </div>
 
       <div class="hero-showcase-card">
         <div class="hero-showcase-top">
-          <span class="sku-pill">CLOISONNE · SOFT ENAMEL · 3D ZINC</span>
-          <span class="hero-showcase-price">158 Custom Metal Specs</span>
+          <span class="sku-pill">{ux.brandShowcasePill}</span>
+          <span class="hero-showcase-price">{ux.brandShowcaseSpecs}</span>
         </div>
         <div class="hero-showcase-img-wrap">
           <img
@@ -216,8 +217,8 @@ const pageDescription = BRANDING_META_DESC_MAP[currentLang] || BRANDING_META_DES
           />
         </div>
         <div class="hero-showcase-meta">
-          <span>2D Die ($120–$180 · 3-Yr Vault)</span>
-          <span>3D Mold ($280–$420 · 3-Yr Vault)</span>
+          <span>2D ($120–$180 · {ux.vault3yr})</span>
+          <span>3D ($280–$420 · {ux.vault3yr})</span>
         </div>
       </div>
     </div>

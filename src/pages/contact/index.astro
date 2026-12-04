@@ -20,6 +20,560 @@ const cleanWhatsApp = '8618750126315';
 const waBaseUrl =
   'https://wa.me/8618750126315?text=Hello%20MedalPinSupply%2C%20I%20would%20like%20to%20inquire%20about%20custom%20enamel%20pins%2C%20medals%2C%20challenge%20coins%20and%20wholesale%20pricing.';
 
+const CONTACT_EXTRA_I18N: Record<string, {
+  stylesCount: string;
+  under24h: string;
+  copyBtn: string;
+  copiedBtn: string;
+  copyAria: string;
+  fastTrackBadge: string;
+  fastTrackPre: string;
+  fastTrackPdf: string;
+  fastTrackOr: string;
+  fastTrackSample: string;
+  fastTrackPost: string;
+  prefillPriceBtn: string;
+  prefillSampleBtn: string;
+  waGuideBtn: string;
+  honeypotLabel: string;
+  optStdMoq: string;
+  optCardMoq: string;
+  pillCoins: string;
+  pillPinsMedals: string;
+  pillPin2d: string;
+  pill3dMedalCoin: string;
+  pillVelvetCard: string;
+  directEmailPrefix: string;
+  directEmailSuffix: string;
+  ariaBreadcrumb: string;
+  ariaPopularCats: string;
+  ariaQuickTemplates: string;
+}> = {
+  en: {
+    stylesCount: '158 Styles',
+    under24h: '< 24 Hours',
+    copyBtn: '📋 Copy',
+    copiedBtn: '✓ Copied',
+    copyAria: 'Copy sales@medalpinsupply.com',
+    fastTrackBadge: '⚡ 10-Second Fast Track',
+    fastTrackPre: 'Just need our',
+    fastTrackPdf: 'Custom Craft Price Guide PDF',
+    fastTrackOr: 'or a',
+    fastTrackSample: 'Sample Kit',
+    fastTrackPost: '? Click a preset below or grab it directly on WhatsApp:',
+    prefillPriceBtn: '📊 Prefill Price Guide Request',
+    prefillSampleBtn: '📦 Prefill Sample Kit Request',
+    waGuideBtn: '💬 Get Price Guide on WhatsApp →',
+    honeypotLabel: 'Do not fill this field',
+    optStdMoq: 'Standard Custom MOQ',
+    optCardMoq: 'Backing Card MOQ',
+    pillCoins: 'Challenge Coins & Badges',
+    pillPinsMedals: 'Pins & Medals MOQ',
+    pillPin2d: 'Custom Pin + 2D Die',
+    pill3dMedalCoin: '500–1,000+ · 3D Medal / Coin',
+    pillVelvetCard: '+ Velvet Box / Card',
+    directEmailPrefix: 'Prefer sending artwork or spreadsheets by email? Write directly to',
+    directEmailSuffix: '(24h proof reply).',
+    ariaBreadcrumb: 'Breadcrumb',
+    ariaPopularCats: 'Popular categories',
+    ariaQuickTemplates: 'Quick inquiry templates'
+  },
+  de: {
+    stylesCount: '158 Modelle',
+    under24h: '< 24 Stunden',
+    copyBtn: '📋 Kopieren',
+    copiedBtn: '✓ Kopiert',
+    copyAria: 'sales@medalpinsupply.com kopieren',
+    fastTrackBadge: '⚡ 10-Sekunden-Schnellstart',
+    fastTrackPre: 'Benötigen Sie nur die',
+    fastTrackPdf: 'Werkspreisliste als PDF',
+    fastTrackOr: 'oder ein',
+    fastTrackSample: 'Muster-Set',
+    fastTrackPost: '? Vorlage unten wählen oder direkt per WhatsApp anfordern:',
+    prefillPriceBtn: '📊 Preisliste vorausfüllen',
+    prefillSampleBtn: '📦 Muster-Set vorausfüllen',
+    waGuideBtn: '💬 Preisliste per WhatsApp →',
+    honeypotLabel: 'Dieses Feld nicht ausfüllen',
+    optStdMoq: 'Standard-Werks-MOQ',
+    optCardMoq: 'Trägerkarten-MOQ',
+    pillCoins: 'Challenge Coins & Abzeichen',
+    pillPinsMedals: 'Pins & Medaillen MOQ',
+    pillPin2d: 'Pin + 2D-Prägeform',
+    pill3dMedalCoin: '500–1.000+ · 3D Medaille / Coin',
+    pillVelvetCard: '+ Samtetui / Karte',
+    directEmailPrefix: 'Senden Sie Ihre Dateien lieber per E-Mail? Direkt an',
+    directEmailSuffix: '(Entwurf in 24h).',
+    ariaBreadcrumb: 'Brotkrumen-Navigation',
+    ariaPopularCats: 'Beliebte Kategorien',
+    ariaQuickTemplates: 'Schnellanfrage-Vorlagen'
+  },
+  fr: {
+    stylesCount: '158 Modèles',
+    under24h: '< 24 Heures',
+    copyBtn: '📋 Copier',
+    copiedBtn: '✓ Copié',
+    copyAria: 'Copier sales@medalpinsupply.com',
+    fastTrackBadge: '⚡ Voie Rapide 10s',
+    fastTrackPre: 'Besoin uniquement de notre',
+    fastTrackPdf: 'Guide Tarifaire Usine PDF',
+    fastTrackOr: 'ou d’un',
+    fastTrackSample: 'Coffret Échantillons',
+    fastTrackPost: ' ? Sélectionnez un modèle ci-dessous ou demandez sur WhatsApp :',
+    prefillPriceBtn: '📊 Pré-remplir Demande de Tarif',
+    prefillSampleBtn: '📦 Pré-remplir Demande d’Échantillons',
+    waGuideBtn: '💬 Recevoir le Tarif sur WhatsApp →',
+    honeypotLabel: 'Ne pas remplir ce champ',
+    optStdMoq: 'MOQ Standard Usine',
+    optCardMoq: 'MOQ Cartons',
+    pillCoins: 'Pièces Défi & Badges',
+    pillPinsMedals: 'MOQ Pins & Médailles',
+    pillPin2d: 'Pin + Matrice 2D',
+    pill3dMedalCoin: '500–1 000+ · Médaille / Pièce 3D',
+    pillVelvetCard: '+ Écrin Velours / Carte',
+    directEmailPrefix: 'Vous préférez envoyer vos fichiers par e-mail ? Écrivez à',
+    directEmailSuffix: '(maquette en 24h).',
+    ariaBreadcrumb: 'Fil d’Ariane',
+    ariaPopularCats: 'Catégories populaires',
+    ariaQuickTemplates: 'Modèles de demande rapide'
+  },
+  nl: {
+    stylesCount: '158 Modellen',
+    under24h: '< 24 Uur',
+    copyBtn: '📋 Kopieer',
+    copiedBtn: '✓ Gekopieerd',
+    copyAria: 'Kopieer sales@medalpinsupply.com',
+    fastTrackBadge: '⚡ 10-Seconden Snelstart',
+    fastTrackPre: 'Alleen onze',
+    fastTrackPdf: 'Fabrieksprijslijst PDF',
+    fastTrackOr: 'of een',
+    fastTrackSample: 'Monsterdoos',
+    fastTrackPost: ' nodig? Klik hieronder of vraag direct via WhatsApp:',
+    prefillPriceBtn: '📊 Prijslijst Invullen',
+    prefillSampleBtn: '📦 Monsterpakket Invullen',
+    waGuideBtn: '💬 Prijslijst via WhatsApp →',
+    honeypotLabel: 'Dit veld niet invullen',
+    optStdMoq: 'Standaard Fabrieks-MOQ',
+    optCardMoq: 'Achterkaart MOQ',
+    pillCoins: 'Challenge Coins & Emblemen',
+    pillPinsMedals: 'Pins & Medailles MOQ',
+    pillPin2d: 'Maatwerk Pin + 2D Stempel',
+    pill3dMedalCoin: '500–1.000+ · 3D Medaille / Munt',
+    pillVelvetCard: '+ Fluwelen Doos / Kaart',
+    directEmailPrefix: 'Bestanden liever direct mailen? Schrijf naar',
+    directEmailSuffix: '(proefdruk binnen 24u).',
+    ariaBreadcrumb: 'Kruimelpad',
+    ariaPopularCats: 'Populaire categorieën',
+    ariaQuickTemplates: 'Snelle aanvraagsjablonen'
+  },
+  es: {
+    stylesCount: '158 Estilos',
+    under24h: '< 24 Horas',
+    copyBtn: '📋 Copiar',
+    copiedBtn: '✓ Copiado',
+    copyAria: 'Copiar sales@medalpinsupply.com',
+    fastTrackBadge: '⚡ Vía Rápida 10s',
+    fastTrackPre: '¿Solo necesita la',
+    fastTrackPdf: 'Guía de Precios PDF',
+    fastTrackOr: 'o una',
+    fastTrackSample: 'Caja de Muestras',
+    fastTrackPost: '? Elija una plantilla abajo o solicítela por WhatsApp:',
+    prefillPriceBtn: '📊 Rellenar Solicitud de Precios',
+    prefillSampleBtn: '📦 Rellenar Solicitud de Muestras',
+    waGuideBtn: '💬 Pedir Precios en WhatsApp →',
+    honeypotLabel: 'No rellenar este campo',
+    optStdMoq: 'MOQ Estándar Fábrica',
+    optCardMoq: 'MOQ Cartones',
+    pillCoins: 'Monedas Reto e Insignias',
+    pillPinsMedals: 'MOQ Pines y Medallas',
+    pillPin2d: 'Pin + Troquel 2D',
+    pill3dMedalCoin: '500–1.000+ · Medalla / Moneda 3D',
+    pillVelvetCard: '+ Estuche Terciopelo / Tarjeta',
+    directEmailPrefix: '¿Prefiere enviar archivos por correo? Escriba directamente a',
+    directEmailSuffix: '(boceto en 24h).',
+    ariaBreadcrumb: 'Ruta de navegación',
+    ariaPopularCats: 'Categorías populares',
+    ariaQuickTemplates: 'Plantillas rápidas de consulta'
+  },
+  it: {
+    stylesCount: '158 Modelli',
+    under24h: '< 24 Ore',
+    copyBtn: '📋 Copia',
+    copiedBtn: '✓ Copiato',
+    copyAria: 'Copia sales@medalpinsupply.com',
+    fastTrackBadge: '⚡ Corsia Rapida 10s',
+    fastTrackPre: 'Ti serve solo il nostro',
+    fastTrackPdf: 'Listino Prezzi Fabbrica PDF',
+    fastTrackOr: 'o un',
+    fastTrackSample: 'Kit Campioni',
+    fastTrackPost: '? Scegli una preimpostazione o richiedilo su WhatsApp:',
+    prefillPriceBtn: '📊 Precompila Richiesta Listino',
+    prefillSampleBtn: '📦 Precompila Richiesta Campioni',
+    waGuideBtn: '💬 Ricevi Listino su WhatsApp →',
+    honeypotLabel: 'Non compilare questo campo',
+    optStdMoq: 'MOQ Standard Fabbrica',
+    optCardMoq: 'MOQ Cartoncini',
+    pillCoins: 'Monete Challenge e Distintivi',
+    pillPinsMedals: 'MOQ Spille e Medaglie',
+    pillPin2d: 'Spilla + Conio 2D',
+    pill3dMedalCoin: '500–1.000+ · Medaglia / Moneta 3D',
+    pillVelvetCard: '+ Cofanetto Velluto / Cartoncino',
+    directEmailPrefix: 'Preferisci inviare file via email? Scrivi direttamente a',
+    directEmailSuffix: '(bozza in 24h).',
+    ariaBreadcrumb: 'Percorso di navigazione',
+    ariaPopularCats: 'Categorie popolari',
+    ariaQuickTemplates: 'Modelli di richiesta rapida'
+  },
+  pt: {
+    stylesCount: '158 Modelos',
+    under24h: '< 24 Horas',
+    copyBtn: '📋 Copiar',
+    copiedBtn: '✓ Copiado',
+    copyAria: 'Copiar sales@medalpinsupply.com',
+    fastTrackBadge: '⚡ Via Rápida 10s',
+    fastTrackPre: 'Precisa apenas da',
+    fastTrackPdf: 'Tabela de Preços PDF',
+    fastTrackOr: 'ou de um',
+    fastTrackSample: 'Kit de Amostras',
+    fastTrackPost: '? Escolha um modelo abaixo ou peça pelo WhatsApp:',
+    prefillPriceBtn: '📊 Preencher Pedido de Tabela',
+    prefillSampleBtn: '📦 Preencher Pedido de Amostras',
+    waGuideBtn: '💬 Pedir Tabela no WhatsApp →',
+    honeypotLabel: 'Não preencha este campo',
+    optStdMoq: 'MOQ Padrão Fábrica',
+    optCardMoq: 'MOQ Cartelas',
+    pillCoins: 'Moedas Desafio e Brasões',
+    pillPinsMedals: 'MOQ Pins e Medalhas',
+    pillPin2d: 'Pin + Matriz 2D',
+    pill3dMedalCoin: '500–1.000+ · Medalha / Moeda 3D',
+    pillVelvetCard: '+ Estojo Veludo / Cartela',
+    directEmailPrefix: 'Prefere enviar arquivos por e-mail? Escreva direto para',
+    directEmailSuffix: '(arte em 24h).',
+    ariaBreadcrumb: 'Navegação estrutural',
+    ariaPopularCats: 'Categorias populares',
+    ariaQuickTemplates: 'Modelos rápidos de orçamento'
+  },
+  sv: {
+    stylesCount: '158 Modeller',
+    under24h: '< 24 Timmar',
+    copyBtn: '📋 Kopiera',
+    copiedBtn: '✓ Kopierad',
+    copyAria: 'Kopiera sales@medalpinsupply.com',
+    fastTrackBadge: '⚡ 10-Sekunders Snabbval',
+    fastTrackPre: 'Behöver du bara vår',
+    fastTrackPdf: 'Prislista PDF',
+    fastTrackOr: 'eller en',
+    fastTrackSample: 'Provlåda',
+    fastTrackPost: '? Välj en mall nedan eller hämta direkt på WhatsApp:',
+    prefillPriceBtn: '📊 Fyll i Prisförfrågan',
+    prefillSampleBtn: '📦 Fyll i Provbeställning',
+    waGuideBtn: '💬 Hämta Prislista på WhatsApp →',
+    honeypotLabel: 'Fyll inte i detta fält',
+    optStdMoq: 'Standard Fabriks-MOQ',
+    optCardMoq: 'Bakgrundskort MOQ',
+    pillCoins: 'Challenge Coins & Märken',
+    pillPinsMedals: 'Pins & Medaljer MOQ',
+    pillPin2d: 'Specialpin + 2D-verktyg',
+    pill3dMedalCoin: '500–1 000+ · 3D Medalj / Mynt',
+    pillVelvetCard: '+ Sammetsetui / Kort',
+    directEmailPrefix: 'Föredrar du att skicka filer via e-post? Skriv direkt till',
+    directEmailSuffix: '(skiss inom 24h).',
+    ariaBreadcrumb: 'Brödsmulor',
+    ariaPopularCats: 'Populära kategorier',
+    ariaQuickTemplates: 'Snabbförfrågningsmallar'
+  },
+  da: {
+    stylesCount: '158 Modeller',
+    under24h: '< 24 Timer',
+    copyBtn: '📋 Kopiér',
+    copiedBtn: '✓ Kopieret',
+    copyAria: 'Kopiér sales@medalpinsupply.com',
+    fastTrackBadge: '⚡ 10-Sekunders Genvej',
+    fastTrackPre: 'Skal du kun bruge vores',
+    fastTrackPdf: 'Prisliste PDF',
+    fastTrackOr: 'eller en',
+    fastTrackSample: 'Prøveæske',
+    fastTrackPost: '? Klik nedenfor eller hent den direkte på WhatsApp:',
+    prefillPriceBtn: '📊 Udfyld Prisforespørgsel',
+    prefillSampleBtn: '📦 Udfyld Prøveanmodning',
+    waGuideBtn: '💬 Få Prisliste på WhatsApp →',
+    honeypotLabel: 'Udfyld ikke dette felt',
+    optStdMoq: 'Standard Fabriks-MOQ',
+    optCardMoq: 'Bagsidekort MOQ',
+    pillCoins: 'Challenge Coins & Emblemer',
+    pillPinsMedals: 'Pins & Medaljer MOQ',
+    pillPin2d: 'Specialpin + 2D-værktøj',
+    pill3dMedalCoin: '500–1.000+ · 3D Medalje / Mønt',
+    pillVelvetCard: '+ Fløjlsæske / Kort',
+    directEmailPrefix: 'Foretrækker du at sende filer via e-mail? Skriv direkte til',
+    directEmailSuffix: '(udkast på 24t).',
+    ariaBreadcrumb: 'Brødkrummesti',
+    ariaPopularCats: 'Populære kategorier',
+    ariaQuickTemplates: 'Hurtige forespørgselsskabeloner'
+  },
+  no: {
+    stylesCount: '158 Modeller',
+    under24h: '< 24 Timer',
+    copyBtn: '📋 Kopier',
+    copiedBtn: '✓ Kopiert',
+    copyAria: 'Kopier sales@medalpinsupply.com',
+    fastTrackBadge: '⚡ 10-Sekunders Snarvei',
+    fastTrackPre: 'Trenger du bare vår',
+    fastTrackPdf: 'Prisliste PDF',
+    fastTrackOr: 'eller en',
+    fastTrackSample: 'Prøveboks',
+    fastTrackPost: '? Klikk under eller få den direkte på WhatsApp:',
+    prefillPriceBtn: '📊 Fyll ut Prisforespørsel',
+    prefillSampleBtn: '📦 Fyll ut Prøvebestilling',
+    waGuideBtn: '💬 Få Prisliste på WhatsApp →',
+    honeypotLabel: 'Ikke fyll ut dette feltet',
+    optStdMoq: 'Standard Fabrikk-MOQ',
+    optCardMoq: 'Bakgrunnskort MOQ',
+    pillCoins: 'Challenge Coins & Merker',
+    pillPinsMedals: 'Pins & Medaljer MOQ',
+    pillPin2d: 'Spesialpin + 2D-stempel',
+    pill3dMedalCoin: '500–1 000+ · 3D Medalje / Mynt',
+    pillVelvetCard: '+ Fløyelseske / Kort',
+    directEmailPrefix: 'Foretrekker du å sende filer på e-post? Skriv direkte til',
+    directEmailSuffix: '(skisse på 24t).',
+    ariaBreadcrumb: 'Brødsmulesti',
+    ariaPopularCats: 'Populære kategorier',
+    ariaQuickTemplates: 'Hurtigmaler for forespørsel'
+  },
+  fi: {
+    stylesCount: '158 Mallia',
+    under24h: '< 24 Tuntia',
+    copyBtn: '📋 Kopioi',
+    copiedBtn: '✓ Kopioitu',
+    copyAria: 'Kopioi sales@medalpinsupply.com',
+    fastTrackBadge: '⚡ 10 Sekunnin Pikaväylä',
+    fastTrackPre: 'Tarvitsetko vain',
+    fastTrackPdf: 'Tehdashinnaston PDF',
+    fastTrackOr: 'tai',
+    fastTrackSample: 'Näytepakkauksen',
+    fastTrackPost: '? Valitse malli alta tai tilaa heti WhatsAppissa:',
+    prefillPriceBtn: '📊 Esitäytä Hinnastopyyntö',
+    prefillSampleBtn: '📦 Esitäytä Näytepyyntö',
+    waGuideBtn: '💬 Pyydä Hinnasto WhatsAppissa →',
+    honeypotLabel: 'Älä täytä tätä kenttää',
+    optStdMoq: 'Tehtaan Perus-MOQ',
+    optCardMoq: 'Taustakortti MOQ',
+    pillCoins: 'Haastekolikot & Virkamerkit',
+    pillPinsMedals: 'Pinssit & Mitalit MOQ',
+    pillPin2d: 'Pinssi + 2D-meisti',
+    pill3dMedalCoin: '500–1 000+ · 3D Mitali / Kolikko',
+    pillVelvetCard: '+ Samettikotelo / Kortti',
+    directEmailPrefix: 'Lähetätkö mieluummin aineiston sähköpostilla? Kirjoita suoraan osoitteeseen',
+    directEmailSuffix: '(vedos 24 tunnissa).',
+    ariaBreadcrumb: 'Murupolku',
+    ariaPopularCats: 'Suositut kategoriat',
+    ariaQuickTemplates: 'Pikakyselypohjat'
+  },
+  pl: {
+    stylesCount: '158 Wzorów',
+    under24h: '< 24 Godziny',
+    copyBtn: '📋 Kopiuj',
+    copiedBtn: '✓ Skopiowano',
+    copyAria: 'Kopiuj sales@medalpinsupply.com',
+    fastTrackBadge: '⚡ Szybka Ścieżka 10s',
+    fastTrackPre: 'Potrzebujesz tylko',
+    fastTrackPdf: 'Cennika Produkcji PDF',
+    fastTrackOr: 'lub',
+    fastTrackSample: 'Zestawu Próbek',
+    fastTrackPost: '? Wybierz szablon poniżej lub odbierz na WhatsApp:',
+    prefillPriceBtn: '📊 Wypełnij Prośbę o Cennik',
+    prefillSampleBtn: '📦 Wypełnij Zamówienie Próbek',
+    waGuideBtn: '💬 Pobierz Cennik na WhatsApp →',
+    honeypotLabel: 'Nie wypełniaj tego pola',
+    optStdMoq: 'Standardowe MOQ Fabryki',
+    optCardMoq: 'MOQ Kartoników',
+    pillCoins: 'Monety Challenge i Odznaki',
+    pillPinsMedals: 'Piny i Medale MOQ',
+    pillPin2d: 'Pin + Matryca 2D',
+    pill3dMedalCoin: '500–1 000+ · Medal / Moneta 3D',
+    pillVelvetCard: '+ Pudełko Aksamitne / Kartonik',
+    directEmailPrefix: 'Wolisz wysłać pliki lub arkusze e-mailem? Napisz bezpośrednio na',
+    directEmailSuffix: '(projekt w 24h).',
+    ariaBreadcrumb: 'Ścieżka nawigacji',
+    ariaPopularCats: 'Popularne kategorie',
+    ariaQuickTemplates: 'Szybkie szablony zapytań'
+  },
+  cs: {
+    stylesCount: '158 Vzorů',
+    under24h: '< 24 Hodin',
+    copyBtn: '📋 Kopírovat',
+    copiedBtn: '✓ Zkopírováno',
+    copyAria: 'Kopírovat sales@medalpinsupply.com',
+    fastTrackBadge: '⚡ Rychlá Cesta 10s',
+    fastTrackPre: 'Potřebujete pouze náš',
+    fastTrackPdf: 'Tovární Ceník PDF',
+    fastTrackOr: 'nebo',
+    fastTrackSample: 'Sadu Vzorků',
+    fastTrackPost: '? Klikněte níže nebo napište rovnou přes WhatsApp:',
+    prefillPriceBtn: '📊 Předvyplnit Žádost o Ceník',
+    prefillSampleBtn: '📦 Předvyplnit Sadu Vzorků',
+    waGuideBtn: '💬 Získat Ceník na WhatsApp →',
+    honeypotLabel: 'Nevyplňujte toto pole',
+    optStdMoq: 'Standardní Tovární MOQ',
+    optCardMoq: 'MOQ Podkladových Karet',
+    pillCoins: 'Pamětní Mince a Odznaky',
+    pillPinsMedals: 'Odznaky a Medaile MOQ',
+    pillPin2d: 'Odznak + 2D Raznice',
+    pill3dMedalCoin: '500–1 000+ · 3D Medaile / Mince',
+    pillVelvetCard: '+ Sametová Krabička / Karta',
+    directEmailPrefix: 'Raději posíláte podklady e-mailem? Pište přímo na',
+    directEmailSuffix: '(náhled do 24h).',
+    ariaBreadcrumb: 'Drobečková navigace',
+    ariaPopularCats: 'Oblíbené kategorie',
+    ariaQuickTemplates: 'Šablony rychlé poptávky'
+  },
+  ru: {
+    stylesCount: '158 Моделей',
+    under24h: '< 24 Часов',
+    copyBtn: '📋 Копировать',
+    copiedBtn: '✓ Скопировано',
+    copyAria: 'Скопировать sales@medalpinsupply.com',
+    fastTrackBadge: '⚡ Быстрый Запрос 10с',
+    fastTrackPre: 'Нужен только наш',
+    fastTrackPdf: 'Прайс-лист фабрики PDF',
+    fastTrackOr: 'или',
+    fastTrackSample: 'Набор образцов',
+    fastTrackPost: '? Выберите шаблон ниже или напишите в WhatsApp:',
+    prefillPriceBtn: '📊 Подставить запрос прайса',
+    prefillSampleBtn: '📦 Подставить запрос образцов',
+    waGuideBtn: '💬 Получить прайс в WhatsApp →',
+    honeypotLabel: 'Не заполняйте это поле',
+    optStdMoq: 'Стандартный заводской MOQ',
+    optCardMoq: 'MOQ подложек',
+    pillCoins: 'Челлендж-монеты и Знаки',
+    pillPinsMedals: 'Значки и Медали MOQ',
+    pillPin2d: 'Значок + 2D Штамп',
+    pill3dMedalCoin: '500–1 000+ · 3D Медаль / Монета',
+    pillVelvetCard: '+ Бархатный футляр / Карта',
+    directEmailPrefix: 'Удобнее отправить макеты или таблицы по почте? Пишите на',
+    directEmailSuffix: '(макет за 24 ч).',
+    ariaBreadcrumb: 'Навигационная цепочка',
+    ariaPopularCats: 'Популярные категории',
+    ariaQuickTemplates: 'Шаблоны быстрого запроса'
+  },
+  ja: {
+    stylesCount: '全158仕様',
+    under24h: '24時間以内',
+    copyBtn: '📋 コピー',
+    copiedBtn: '✓ コピー済',
+    copyAria: 'sales@medalpinsupply.com をコピー',
+    fastTrackBadge: '⚡ 10秒クイック入力',
+    fastTrackPre: 'まずは',
+    fastTrackPdf: '工場直販価格表PDF',
+    fastTrackOr: 'または',
+    fastTrackSample: 'サンプルキット',
+    fastTrackPost: 'をご希望ですか？下の定型ボタンかWhatsAppから即取得できます：',
+    prefillPriceBtn: '📊 価格表依頼を自動入力',
+    prefillSampleBtn: '📦 サンプル依頼を自動入力',
+    waGuideBtn: '💬 WhatsAppで価格表を受取る →',
+    honeypotLabel: 'この欄は入力しないでください',
+    optStdMoq: '標準工場MOQ',
+    optCardMoq: '台紙カードMOQ',
+    pillCoins: 'チャレンジコイン・徽章',
+    pillPinsMedals: 'ピンバッジ・メダル MOQ',
+    pillPin2d: 'ピン＋2D金型セット',
+    pill3dMedalCoin: '500〜1,000+ · 3Dメダル／コイン',
+    pillVelvetCard: '+ ベルベット箱・台紙',
+    directEmailPrefix: 'データやエクセル表をメールで送りたい場合は直接',
+    directEmailSuffix: 'までお送りください（24時間無料校正）。',
+    ariaBreadcrumb: 'パンくずリスト',
+    ariaPopularCats: '主要カテゴリー',
+    ariaQuickTemplates: 'クイック見積りテンプレート'
+  },
+  ko: {
+    stylesCount: '전 158종 사양',
+    under24h: '24시간 이내',
+    copyBtn: '📋 복사',
+    copiedBtn: '✓ 복사됨',
+    copyAria: 'sales@medalpinsupply.com 복사',
+    fastTrackBadge: '⚡ 10초 빠른 견적 입력',
+    fastTrackPre: '우선',
+    fastTrackPdf: '맞춤 제작 단가표 PDF',
+    fastTrackOr: '또는',
+    fastTrackSample: '실물 샘플 키트',
+    fastTrackPost: '만 필요하신가요? 아래 프리셋을 클릭하거나 WhatsApp으로 바로 받아보세요:',
+    prefillPriceBtn: '📊 단가표 요청 자동 입력',
+    prefillSampleBtn: '📦 샘플 키트 요청 자동 입력',
+    waGuideBtn: '💬 WhatsApp으로 단가표 받기 →',
+    honeypotLabel: '이 필드는 입력하지 마세요',
+    optStdMoq: '표준 공장 최소 주문량',
+    optCardMoq: '인쇄 배경지 최소 주문량',
+    pillCoins: '챌린지 코인 · 휘장',
+    pillPinsMedals: '핀 · 메달 MOQ',
+    pillPin2d: '맞춤 핀 + 2D 금형',
+    pill3dMedalCoin: '500–1,000+ · 3D 메달 / 코인',
+    pillVelvetCard: '+ 벨벳 케이스 / 배경지',
+    directEmailPrefix: '도안 파일이나 엑셀 사양서를 이메일로 바로 보내시려면',
+    directEmailSuffix: '로 발송해 주세요 (24시간 무료 시안 회신).',
+    ariaBreadcrumb: '현재 위치',
+    ariaPopularCats: '인기 품목 선택',
+    ariaQuickTemplates: '빠른 문의 프리셋'
+  },
+  id: {
+    stylesCount: '158 Model',
+    under24h: '< 24 Jam',
+    copyBtn: '📋 Salin',
+    copiedBtn: '✓ Disalin',
+    copyAria: 'Salin sales@medalpinsupply.com',
+    fastTrackBadge: '⚡ Jalur Cepat 10 Detik',
+    fastTrackPre: 'Hanya butuh',
+    fastTrackPdf: 'Panduan Harga Pabrik PDF',
+    fastTrackOr: 'atau',
+    fastTrackSample: 'Paket Sampel',
+    fastTrackPost: '? Klik templat di bawah atau minta langsung via WhatsApp:',
+    prefillPriceBtn: '📊 Isi Otomatis Daftar Harga',
+    prefillSampleBtn: '📦 Isi Otomatis Paket Sampel',
+    waGuideBtn: '💬 Minta Daftar Harga di WhatsApp →',
+    honeypotLabel: 'Jangan isi kolom ini',
+    optStdMoq: 'MOQ Kustom Standar',
+    optCardMoq: 'MOQ Kartu Pendukung',
+    pillCoins: 'Koin Tantangan & Lencana',
+    pillPinsMedals: 'Pin & Medali MOQ',
+    pillPin2d: 'Pin Kustom + Cetakan 2D',
+    pill3dMedalCoin: '500–1.000+ · Medali / Koin 3D',
+    pillVelvetCard: '+ Kotak Beludru / Kartu',
+    directEmailPrefix: 'Lebih suka mengirim desain atau spreadsheet via email? Tulis langsung ke',
+    directEmailSuffix: '(desain gratis 24 jam).',
+    ariaBreadcrumb: 'Jejak navigasi',
+    ariaPopularCats: 'Kategori populer',
+    ariaQuickTemplates: 'Templat pertanyaan cepat'
+  },
+  ar: {
+    stylesCount: '158 تصميماً',
+    under24h: 'أقل من 24 ساعة',
+    copyBtn: '📋 نسخ',
+    copiedBtn: '✓ تم النسخ',
+    copyAria: 'نسخ sales@medalpinsupply.com',
+    fastTrackBadge: '⚡ مسار سريع 10 ثوانٍ',
+    fastTrackPre: 'هل تحتاج فقط إلى',
+    fastTrackPdf: 'دليل أسعار المصنع PDF',
+    fastTrackOr: 'أو',
+    fastTrackSample: 'صندوق العينات',
+    fastTrackPost: '؟ اختر قالباً أدناه أو اطلبه مباشرة عبر واتساب:',
+    prefillPriceBtn: '📊 تعبئة طلب دليل الأسعار',
+    prefillSampleBtn: '📦 تعبئة طلب العينات',
+    waGuideBtn: '💬 اطلب الأسعار عبر واتساب ←',
+    honeypotLabel: 'لا تملأ هذا الحقل',
+    optStdMoq: 'الحد الأدنى القياسي للمصنع',
+    optCardMoq: 'الحد الأدنى لبطاقات العرض',
+    pillCoins: 'عملات التحدي والشارات',
+    pillPinsMedals: 'الدبابيس والميداليات MOQ',
+    pillPin2d: 'دبوس مخصص + قالب 2D',
+    pill3dMedalCoin: '500–1,000+ · ميدالية / عملة 3D',
+    pillVelvetCard: '+ علبة مخمل / بطاقة',
+    directEmailPrefix: 'هل تفضل إرسال التصاميم أو الجداول عبر البريد الإلكتروني؟ راسلنا مباشرة على',
+    directEmailSuffix: '(معاينة مجانية خلال 24 ساعة).',
+    ariaBreadcrumb: 'مسار التنقل',
+    ariaPopularCats: 'الفئات الشائعة',
+    ariaQuickTemplates: 'قوالب استفسار سريعة'
+  }
+};
+const ce = CONTACT_EXTRA_I18N[currentLang] || CONTACT_EXTRA_I18N.en;
+
 const contactFaqs = [
   {
     question: 'What is your Minimum Order Quantity (MOQ)?',
@@ -115,7 +669,7 @@ const CONTACT_META_DESC_MAP: Record<string, string> = {
 >
   <section class="grand-hero">
     <div class="container grand-hero-centered">
-      <nav class="hero-breadcrumb" aria-label="Breadcrumb">
+      <nav class="hero-breadcrumb" aria-label={ce.ariaBreadcrumb}>
         <a href={getLocalizedPath('/', currentLang)}>{t('breadcrumb.home')}</a>
         <span class="bc-sep">/</span>
         <span class="bc-current">{t('nav.contact')}</span>
@@ -134,7 +688,7 @@ const CONTACT_META_DESC_MAP: Record<string, string> = {
       <div class="hero-glass-grid cols-3" style="margin-bottom: 0;">
         <div class="glass-kpi-card">
           <span class="glass-kpi-label">{t('contact.stat1')}</span>
-          <strong class="glass-kpi-val">158 Styles</strong>
+          <strong class="glass-kpi-val">{ce.stylesCount}</strong>
         </div>
         <div class="glass-kpi-card">
           <span class="glass-kpi-label">{t('contact.stat2')}</span>
@@ -142,7 +696,7 @@ const CONTACT_META_DESC_MAP: Record<string, string> = {
         </div>
         <div class="glass-kpi-card">
           <span class="glass-kpi-label">{t('contact.stat3')}</span>
-          <strong class="glass-kpi-val">&lt; 24 Hours</strong>
+          <strong class="glass-kpi-val">{ce.under24h}</strong>
         </div>
       </div>
     </div>
@@ -174,9 +728,10 @@ const CONTACT_META_DESC_MAP: Record<string, string> = {
                     id="copyEmailBtn"
                     class="copy-email-btn"
                     data-email="sales@medalpinsupply.com"
-                    aria-label="Copy sales@medalpinsupply.com"
+                    data-copied-text={ce.copiedBtn}
+                    aria-label={ce.copyAria}
                   >
-                    📋 Copy
+                    {ce.copyBtn}
                   </button>
                 </div>
                 <span class="detail-sub">{t('contact.emailSub')}</span>
@@ -237,8 +792,8 @@ const CONTACT_META_DESC_MAP: Record<string, string> = {
             <!-- Zero-Friction Express Bar: 1-Click Price Sheet / Sample or Instant WhatsApp -->
             <div class="express-lead-banner">
               <div class="express-lead-left">
-                <span class="express-badge">⚡ 10-Second Fast Track</span>
-                <span class="express-text">Just need our <strong>Custom Craft Price Guide PDF</strong> or a <strong>Sample Kit</strong>? Click a preset below or grab it directly on WhatsApp:</span>
+                <span class="express-badge">{ce.fastTrackBadge}</span>
+                <span class="express-text">{ce.fastTrackPre} <strong>{ce.fastTrackPdf}</strong> {ce.fastTrackOr} <strong>{ce.fastTrackSample}</strong>{ce.fastTrackPost}</span>
               </div>
               <div class="express-lead-actions">
                 <button
@@ -248,7 +803,7 @@ const CONTACT_META_DESC_MAP: Record<string, string> = {
                   data-mode="Soft / Hard Enamel Custom Craft"
                   data-note="Please send the complete Custom Craft Wholesale Price Guide (PDF/Excel) with MOQ/500/2,000+ tier pricing (Pins, Medals, Coins & Badges MOQ 300; Trolley Coins & Cards MOQ 500) and direct 2D/3D tooling rates."
                 >
-                  📊 Prefill Price Guide Request
+                  {ce.prefillPriceBtn}
                 </button>
                 <button
                   type="button"
@@ -257,7 +812,7 @@ const CONTACT_META_DESC_MAP: Record<string, string> = {
                   data-mode="Soft / Hard Enamel Custom Craft"
                   data-note="I would like to order a physical craft evaluation sample kit and get a free 1:1 digital vector proof."
                 >
-                  📦 Prefill Sample Kit Request
+                  {ce.prefillSampleBtn}
                 </button>
                 <a
                   href="https://wa.me/8618750126315?text=Hi%20MedalPinSupply!%20Please%20send%20me%20your%20Custom%20Craft%20Wholesale%20Price%20Guide%20(PDF)%20and%20Sample%20Kit%20details."
@@ -265,7 +820,7 @@ const CONTACT_META_DESC_MAP: Record<string, string> = {
                   rel="noopener noreferrer"
                   class="express-wa-link"
                 >
-                  💬 Get Price Guide on WhatsApp →
+                  {ce.waGuideBtn}
                 </a>
               </div>
             </div>
@@ -273,7 +828,7 @@ const CONTACT_META_DESC_MAP: Record<string, string> = {
             <form id="rfqForm" class="rfq-form" action="/api/contact" method="POST" enctype="multipart/form-data" novalidate>
               <!-- Anti-bot Honeypot Field -->
               <div style="position: absolute; left: -9999px; top: -9999px; opacity: 0; height: 0; width: 0; overflow: hidden; pointer-events: none;" aria-hidden="true">
-                <label for="rx_bot_trap_hp9">Do not fill this field</label>
+                <label for="rx_bot_trap_hp9">{ce.honeypotLabel}</label>
                 <input type="text" id="rx_bot_trap_hp9" name="rx_bot_trap_hp9" tabindex="-1" autocomplete="new-password" data-lpignore="true" data-1p-ignore="true" data-form-type="other" value="" />
               </div>
               <!-- ROW 1: Identity (Required *) -->
@@ -353,7 +908,7 @@ const CONTACT_META_DESC_MAP: Record<string, string> = {
                   ))}
                 </datalist>
 
-                <div class="quick-product-pills" role="group" aria-label="Popular categories">
+                <div class="quick-product-pills" role="group" aria-label={ce.ariaPopularCats}>
                   <span class="pills-label">{t('contact.quickSelect')}</span>
                   <button type="button" class="prod-pill" data-name="All 158 Custom Craft Styles (Price Guide)">★ {t('top.moldsCount')}</button>
                   <button type="button" class="prod-pill" data-name="2D Die-Struck & Stamped Items">{t('card.logoReady')}</button>
@@ -375,8 +930,8 @@ const CONTACT_META_DESC_MAP: Record<string, string> = {
                   </div>
                   <select id="estimatedQuantity" name="estimatedQuantity" class="form-input form-select" required>
                     <option value="Sample / Prototype Evaluation">{t('pdp.orderSample')}</option>
-                    <option value="300 - 499 pcs" selected>{`300 – 499 ${t('unit.pcs')} (Standard Custom MOQ)`}</option>
-                    <option value="500 - 999 pcs">{`500 – 999 ${t('unit.pcs')} (${t('col.trolley-coin-keyrings.short')} / Backing Card MOQ)`}</option>
+                    <option value="300 - 499 pcs" selected>{`300 – 499 ${t('unit.pcs')} (${ce.optStdMoq})`}</option>
+                    <option value="500 - 999 pcs">{`500 – 999 ${t('unit.pcs')} (${t('col.trolley-coin-keyrings.short')} / ${ce.optCardMoq})`}</option>
                     <option value="1,000 - 1,999 pcs">{`1,000 – 1,999 ${t('unit.pcs')} (${t('pdp.customLogoStd')})`}</option>
                     <option value="2,000+ pcs">2,000+ {t('unit.pcs')}</option>
                   </select>
@@ -398,12 +953,12 @@ const CONTACT_META_DESC_MAP: Record<string, string> = {
                 <label class="form-label" for="inquiryDetails">
                   {t('contact.notes')} <span class="optional-badge">{t('contact.optional')}</span>
                 </label>
-                <div class="quick-product-pills" role="group" aria-label="Quick inquiry templates" style="margin-bottom: 0.5rem;">
-                  <button type="button" class="prod-pill rfq-preset-btn" data-qty="300 - 499 pcs" data-mode="Standard Stamping / Casting & Electroplating" data-note="Please quote 300 pcs custom Challenge Coins or Badges (1.75&quot;–2.0&quot;, 2D/3D) with 3-year mold storage, 24h free proof, and DDP air shipping.">300 {t('unit.pcs')} · Challenge Coins &amp; Badges</button>
-                  <button type="button" class="prod-pill rfq-preset-btn" data-qty="300 - 499 pcs" data-mode="Standard Stamping / Casting & Electroplating" data-note="Please quote 300 pcs custom Pins or Race Medals (MOQ 300) with DDP shipping and 24h vector proof.">300 {t('unit.pcs')} · Pins &amp; Medals MOQ</button>
-                  <button type="button" class="prod-pill rfq-preset-btn" data-qty="500 - 999 pcs" data-mode="Dual-Tone Plating / Glitter / Glow / Epoxy" data-note="We want to quote 500 pcs of custom Hard/Soft Enamel Pins or Trolley Coins with a one-time 2D stamping die ($120–$180, 3-yr storage) and free 24h vector proof.">500 {t('unit.pcs')} · Custom Pin + 2D Die</button>
-                  <button type="button" class="prod-pill rfq-preset-btn" data-qty="500 - 999 pcs" data-mode="Standard Stamping / Casting & Electroplating" data-note="We want to quote 500–1,000+ pcs of custom 3D Zinc Medals or Challenge Coins with custom plating and ribbons.">500–1,000+ · 3D Medal / Coin</button>
-                  <button type="button" class="prod-pill rfq-preset-btn" data-qty="500 - 999 pcs" data-mode="Retail Backing Cards, Velvet Boxes or Capsules" data-note="We need custom retail 400gsm backing cards, acrylic coin capsules, or foil-stamped velvet gift boxes alongside our metal order.">+ Velvet Box / Card</button>
+                <div class="quick-product-pills" role="group" aria-label={ce.ariaQuickTemplates} style="margin-bottom: 0.5rem;">
+                  <button type="button" class="prod-pill rfq-preset-btn" data-qty="300 - 499 pcs" data-mode="Standard Stamping / Casting & Electroplating" data-note="Please quote 300 pcs custom Challenge Coins or Badges (1.75&quot;–2.0&quot;, 2D/3D) with 3-year mold storage, 24h free proof, and DDP air shipping.">300 {t('unit.pcs')} · {ce.pillCoins}</button>
+                  <button type="button" class="prod-pill rfq-preset-btn" data-qty="300 - 499 pcs" data-mode="Standard Stamping / Casting & Electroplating" data-note="Please quote 300 pcs custom Pins or Race Medals (MOQ 300) with DDP shipping and 24h vector proof.">300 {t('unit.pcs')} · {ce.pillPinsMedals}</button>
+                  <button type="button" class="prod-pill rfq-preset-btn" data-qty="500 - 999 pcs" data-mode="Dual-Tone Plating / Glitter / Glow / Epoxy" data-note="We want to quote 500 pcs of custom Hard/Soft Enamel Pins or Trolley Coins with a one-time 2D stamping die ($120–$180, 3-yr storage) and free 24h vector proof.">500 {t('unit.pcs')} · {ce.pillPin2d}</button>
+                  <button type="button" class="prod-pill rfq-preset-btn" data-qty="500 - 999 pcs" data-mode="Standard Stamping / Casting & Electroplating" data-note="We want to quote 500–1,000+ pcs of custom 3D Zinc Medals or Challenge Coins with custom plating and ribbons.">{ce.pill3dMedalCoin}</button>
+                  <button type="button" class="prod-pill rfq-preset-btn" data-qty="500 - 999 pcs" data-mode="Retail Backing Cards, Velvet Boxes or Capsules" data-note="We need custom retail 400gsm backing cards, acrylic coin capsules, or foil-stamped velvet gift boxes alongside our metal order.">{ce.pillVelvetCard}</button>
                 </div>
                 <textarea
                   id="inquiryDetails"
@@ -490,8 +1045,8 @@ const CONTACT_META_DESC_MAP: Record<string, string> = {
                 </button>
               </div>
               <p class="submit-direct-email-note">
-                Prefer sending artwork or spreadsheets by email? Write directly to{' '}
-                <a href="mailto:sales@medalpinsupply.com">sales@medalpinsupply.com</a> (24h proof reply).
+                {ce.directEmailPrefix}{' '}
+                <a href="mailto:sales@medalpinsupply.com">sales@medalpinsupply.com</a> {ce.directEmailSuffix}
               </p>
 
               <!-- Upload & Submission Progress Bar -->
@@ -1234,7 +1789,7 @@ const CONTACT_META_DESC_MAP: Record<string, string> = {
           navigator.clipboard.writeText(emailToCopy).catch(function () {});
         }
         var origLabel = copyEmailBtn.textContent;
-        copyEmailBtn.textContent = '✓ Copied';
+        copyEmailBtn.textContent = copyEmailBtn.getAttribute('data-copied-text') || '✓ Copied';
         copyEmailBtn.classList.add('copied');
         setTimeout(function () {
           copyEmailBtn.textContent = origLabel;

@@ -2,7 +2,7 @@
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import WhatsAppWidget from '../components/WhatsAppWidget.astro';
-import { getLanguageFromURL, getDirection, getHreflangTags, getLocalizedPath, useTranslations, getMicroHookLabels } from '../i18n/utils';
+import { getLanguageFromURL, getDirection, getHreflangTags, useTranslations, getMicroHookLabels } from '../i18n/utils';
 import { languages, type SupportedLanguage } from '../i18n/config';
 import '../styles/global.css';
 import '../styles/rtl.css';
@@ -39,27 +39,141 @@ const currentLang = (lang || getLanguageFromURL(Astro.url.pathname) || 'en') as 
 const currentDir = dir || getDirection(currentLang);
 const t = useTranslations(currentLang);
 const microHooks = getMicroHookLabels(currentLang);
-const PROACTIVE_ALT_I18N: Record<SupportedLanguage, { waBtn: string; fullFormLink: string }> = {
-  en: { waBtn: 'Chat on WhatsApp', fullFormLink: 'Full Quote Form →' },
-  de: { waBtn: 'Per WhatsApp chatten', fullFormLink: 'Vollständiges Angebotsformular →' },
-  fr: { waBtn: 'Discuter sur WhatsApp', fullFormLink: 'Formulaire de devis complet →' },
-  nl: { waBtn: 'Chat via WhatsApp', fullFormLink: 'Volledig offerteformulier →' },
-  es: { waBtn: 'Chatear por WhatsApp', fullFormLink: 'Formulario completo de cotización →' },
-  it: { waBtn: 'Chatta su WhatsApp', fullFormLink: 'Modulo preventivo completo →' },
-  pt: { waBtn: 'Conversar no WhatsApp', fullFormLink: 'Formulário de orçamento completo →' },
-  sv: { waBtn: 'Chatta på WhatsApp', fullFormLink: 'Fullständigt offertformulär →' },
-  da: { waBtn: 'Chat på WhatsApp', fullFormLink: 'Fuld tilbudsformular →' },
-  no: { waBtn: 'Chat på WhatsApp', fullFormLink: 'Fullt pristilbudsskjema →' },
-  fi: { waBtn: 'Keskustele WhatsAppissa', fullFormLink: 'Täysi tarjouslomake →' },
-  pl: { waBtn: 'Czat na WhatsApp', fullFormLink: 'Pełny formularz wyceny →' },
-  cs: { waBtn: 'Chat přes WhatsApp', fullFormLink: 'Úplný poptávkový formulář →' },
-  ru: { waBtn: 'Чат в WhatsApp', fullFormLink: 'Полная форма расчёта →' },
-  ja: { waBtn: 'WhatsAppで今すぐ相談', fullFormLink: '詳細お見積りフォーム →' },
-  ko: { waBtn: 'WhatsApp 즉시 상담', fullFormLink: '상세 견적서 작성 →' },
-  id: { waBtn: 'Chat di WhatsApp', fullFormLink: 'Formulir Penawaran Lengkap →' },
-  ar: { waBtn: 'دردشة واتساب الفورية', fullFormLink: 'نموذج عرض الأسعار الكامل ←' }
+const INLINE_FORM_MSGS: Record<SupportedLanguage, {
+  invalidEmail: string;
+  securityTimeout: string;
+  securityFailed: string;
+  verifyFailed: string;
+  sentSuccess: string;
+}> = {
+  en: {
+    invalidEmail: 'Please enter a valid work email address (e.g. name@company.com).',
+    securityTimeout: 'Security check timed out. Please try again.',
+    securityFailed: 'Security check failed. Please retry or use /contact.',
+    verifyFailed: 'Verification failed. Please try again.',
+    sentSuccess: '✅ Received! Our Zhongshan export desk will email your quote & custom price guide shortly.'
+  },
+  de: {
+    invalidEmail: 'Bitte geben Sie eine gültige geschäftliche E-Mail-Adresse ein.',
+    securityTimeout: 'Sicherheitsprüfung abgelaufen. Bitte erneut versuchen.',
+    securityFailed: 'Sicherheitsprüfung fehlgeschlagen. Bitte erneut versuchen.',
+    verifyFailed: 'Verifizierung fehlgeschlagen. Bitte erneut versuchen.',
+    sentSuccess: '✅ Erhalten! Unser Export-Team in Zhongshan sendet Ihnen in Kürze Ihr Angebot & Preisliste.'
+  },
+  fr: {
+    invalidEmail: 'Veuillez saisir une adresse e-mail professionnelle valide.',
+    securityTimeout: 'Délai de vérification de sécurité dépassé. Veuillez réessayer.',
+    securityFailed: 'Échec de la vérification. Veuillez réessayer.',
+    verifyFailed: 'Échec de validation. Veuillez réessayer.',
+    sentSuccess: '✅ Reçu ! Notre équipe export à Zhongshan vous enverra le devis et tarif par e-mail.'
+  },
+  nl: {
+    invalidEmail: 'Vul een geldig zakelijk e-mailadres in.',
+    securityTimeout: 'Beveiligingscontrole verlopen. Probeer het opnieuw.',
+    securityFailed: 'Beveiligingscontrole mislukt. Probeer het opnieuw.',
+    verifyFailed: 'Verificatie mislukt. Probeer het opnieuw.',
+    sentSuccess: '✅ Ontvangen! Ons exportteam in Zhongshan mailt u spoedig de offerte en prijslijst.'
+  },
+  es: {
+    invalidEmail: 'Introduzca una dirección de correo laboral válida.',
+    securityTimeout: 'Se agotó el tiempo de verificación. Inténtelo de nuevo.',
+    securityFailed: 'Error en la verificación de seguridad. Inténtelo de nuevo.',
+    verifyFailed: 'Error de validación. Inténtelo de nuevo.',
+    sentSuccess: '✅ ¡Recibido! Nuestro equipo de exportación en Zhongshan le enviará su cotización pronto.'
+  },
+  it: {
+    invalidEmail: 'Inserisci un indirizzo email aziendale valido.',
+    securityTimeout: 'Controllo di sicurezza scaduto. Riprova.',
+    securityFailed: 'Verifica di sicurezza non riuscita. Riprova.',
+    verifyFailed: 'Verifica non riuscita. Riprova.',
+    sentSuccess: '✅ Ricevuto! Il nostro team di Zhongshan ti invierà presto preventivo e listino.'
+  },
+  pt: {
+    invalidEmail: 'Insira um endereço de e-mail comercial válido.',
+    securityTimeout: 'Tempo da verificação de segurança esgotado. Tente novamente.',
+    securityFailed: 'Falha na verificação de segurança. Tente novamente.',
+    verifyFailed: 'Falha na validação. Tente novamente.',
+    sentSuccess: '✅ Recebido! Nossa equipe em Zhongshan enviará seu orçamento e tabela por e-mail em breve.'
+  },
+  sv: {
+    invalidEmail: 'Ange en giltig företagsmejladress.',
+    securityTimeout: 'Säkerhetskontrollen tog för lång tid. Försök igen.',
+    securityFailed: 'Säkerhetskontrollen misslyckades. Försök igen.',
+    verifyFailed: 'Verifieringen misslyckades. Försök igen.',
+    sentSuccess: '✅ Mottaget! Vårt exportteam i Zhongshan skickar offert och prislista via e-post snart.'
+  },
+  da: {
+    invalidEmail: 'Indtast venligst en gyldig arbejds-e-mailadresse.',
+    securityTimeout: 'Sikkerhedstjekket fik timeout. Prøv igen.',
+    securityFailed: 'Sikkerhedstjekket mislykkedes. Prøv igen.',
+    verifyFailed: 'Validering mislykkedes. Prøv igen.',
+    sentSuccess: '✅ Modtaget! Vores eksportteam i Zhongshan sender tilbud og prisliste snarest.'
+  },
+  no: {
+    invalidEmail: 'Vennligst oppgi en gyldig jobb-e-postadresse.',
+    securityTimeout: 'Sikkerhetssjekken fikk tidsavbrudd. Prøv igjen.',
+    securityFailed: 'Sikkerhetssjekken mislyktes. Prøv igjen.',
+    verifyFailed: 'Validering mislyktes. Prøv igjen.',
+    sentSuccess: '✅ Mottatt! Vårt eksportteam i Zhongshan sender tilbud og prisliste på e-post snart.'
+  },
+  fi: {
+    invalidEmail: 'Syötä kelvollinen yrityssähköpostiosoite.',
+    securityTimeout: 'Turvatarkistus aikakatkaistiin. Yritä uudelleen.',
+    securityFailed: 'Turvatarkistus epäonnistui. Yritä uudelleen.',
+    verifyFailed: 'Vahvistus epäonnistui. Yritä uudelleen.',
+    sentSuccess: '✅ Vastaanotettu! Zhongshanin vientitiimimme lähettää tarjouksen ja hinnaston pian.'
+  },
+  pl: {
+    invalidEmail: 'Podaj prawidłowy firmowy adres e-mail.',
+    securityTimeout: 'Upłynął limit czasu weryfikacji. Spróbuj ponownie.',
+    securityFailed: 'Weryfikacja bezpieczeństwa nie powiodła się. Spróbuj ponownie.',
+    verifyFailed: 'Błąd walidacji. Spróbuj ponownie.',
+    sentSuccess: '✅ Otrzymano! Nasz zespół eksportu w Zhongshan wkrótce prześle wycenę i cennik.'
+  },
+  cs: {
+    invalidEmail: 'Zadejte prosím platný pracovní e-mail.',
+    securityTimeout: 'Časový limit ověření vypršel. Zkuste to znovu.',
+    securityFailed: 'Bezpečnostní ověření selhalo. Zkuste to znovu.',
+    verifyFailed: 'Ověření se nezdařilo. Zkuste to znovu.',
+    sentSuccess: '✅ Přijato! Náš exportní tým v Zhongshanu vám brzy zašle kalkulaci a ceník.'
+  },
+  ru: {
+    invalidEmail: 'Введите корректный рабочий e-mail.',
+    securityTimeout: 'Время проверки безопасности истекло. Повторите попытку.',
+    securityFailed: 'Ошибка проверки безопасности. Повторите попытку.',
+    verifyFailed: 'Ошибка проверки. Повторите попытку.',
+    sentSuccess: '✅ Получено! Наш экспортный отдел в Чжуншане скоро отправит расчёт и прайс.'
+  },
+  ja: {
+    invalidEmail: '有効な法人メールアドレスをご入力ください。',
+    securityTimeout: 'セキュリティ認証がタイムアウトしました。再度お試しください。',
+    securityFailed: 'セキュリティ認証に失敗しました。再度お試しください。',
+    verifyFailed: '確認に失敗しました。時間をおいて再度お試しください。',
+    sentSuccess: '✅ 受付完了！中山工場輸出担当より見積書と卸売価格表をメールでお送りします。'
+  },
+  ko: {
+    invalidEmail: '올바른 업무용 이메일 주소를 입력해 주세요.',
+    securityTimeout: '보안 확인 시간이 초과되었습니다. 다시 시도해 주세요.',
+    securityFailed: '보안 확인에 실패했습니다. 다시 시도해 주세요.',
+    verifyFailed: '확인에 실패했습니다. 다시 시도해 주세요.',
+    sentSuccess: '✅ 접수 완료! 중산 공장 수출팀이 곧 견적서와 도매 단가표를 이메일로 보내드립니다.'
+  },
+  id: {
+    invalidEmail: 'Harap masukkan alamat email kantor yang valid.',
+    securityTimeout: 'Pemeriksaan keamanan habis waktu. Silakan coba lagi.',
+    securityFailed: 'Pemeriksaan keamanan gagal. Silakan coba lagi.',
+    verifyFailed: 'Verifikasi gagal. Silakan coba lagi.',
+    sentSuccess: '✅ Diterima! Tim ekspor kami di Zhongshan akan segera mengirim penawaran & daftar harga.'
+  },
+  ar: {
+    invalidEmail: 'يرجى إدخال عنوان بريد إلكتروني مهني صحيح.',
+    securityTimeout: 'انتهت مهلة التحقق الأمني. يرجى المحاولة مرة أخرى.',
+    securityFailed: 'فشل التحقق الأمني. يرجى المحاولة مرة أخرى.',
+    verifyFailed: 'فشل التحقق. يرجى المحاولة مرة أخرى.',
+    sentSuccess: '✅ تم الاستلام! سيرسل لك فريق التصدير في تشونغشان عرض السعر وقائمة الأسعار قريباً.'
+  }
 };
-const proactiveAlt = PROACTIVE_ALT_I18N[currentLang] || PROACTIVE_ALT_I18N.en;
+const inlineMsgs = INLINE_FORM_MSGS[currentLang] || INLINE_FORM_MSGS.en;
 const langConfig = languages[currentLang];
 const gtmId = import.meta.env.PUBLIC_GTM_ID?.trim() || 'GTM-NX7XN5MK';
 const turnstileSiteKey = (
@@ -313,65 +427,18 @@ const allSchemas = [...defaultSchemas, ...extraSchemas];
     <meta name="twitter:description" content={localizedDescription} />
     <meta name="twitter:image" content={fullOgImageUrl} />
   </head>
-  <body>
+  <body
+    data-msg-invalid-email={inlineMsgs.invalidEmail}
+    data-msg-sec-timeout={inlineMsgs.securityTimeout}
+    data-msg-sec-failed={inlineMsgs.securityFailed}
+    data-msg-verify-failed={inlineMsgs.verifyFailed}
+    data-msg-sent-success={inlineMsgs.sentSuccess}
+  >
     <Header activePage={activePage} currentLang={currentLang} />
     <main id="main-content">
       <slot />
     </main>
     <Footer currentLang={currentLang} />
-
-    <!-- Session-Capped Engaged-Reader & Exit-Intent Proactive Quote Capture Modal -->
-    {activePage !== 'contact' && !noindex && (
-      <div
-        id="mps-proactive-rfq-modal"
-        class="proactive-rfq-backdrop"
-        hidden
-        role="dialog"
-        aria-modal="true"
-        aria-labelledby="proactive-rfq-heading"
-      >
-        <div class="proactive-rfq-card">
-          <button
-            type="button"
-            id="mps-proactive-close"
-            class="proactive-rfq-close"
-            aria-label="×"
-          >
-            ×
-          </button>
-          <p class="proactive-rfq-badge">{microHooks.sample1Pc}</p>
-          <h2 id="proactive-rfq-heading" class="proactive-rfq-title">{microHooks.getFullSheetPdf}</h2>
-          <p class="proactive-rfq-sub">{microHooks.mixMoqBadge}</p>
-          <form
-            class="inline-quick-sheet-form proactive-rfq-form"
-            data-inline-sku={localizedTitle}
-            novalidate
-          >
-            <div class="proactive-rfq-controls">
-              <input
-                type="email"
-                class="inline-qrfq-input proactive-rfq-input"
-                placeholder={microHooks.pdpInputPlaceholder}
-                required
-                aria-label={microHooks.pdpInputPlaceholder}
-              />
-              <button type="submit" class="inline-qrfq-btn proactive-rfq-submit">
-                {microHooks.pdpDirectSendBtn}
-              </button>
-            </div>
-            <span class="inline-qrfq-status" hidden>{microHooks.pdpSentConfirm}</span>
-          </form>
-          <div class="proactive-rfq-alt">
-            <button type="button" id="mps-proactive-wa-btn" class="proactive-rfq-wa-btn">
-              💬 {proactiveAlt.waBtn}
-            </button>
-            <a href={getLocalizedPath('/contact', currentLang)} class="proactive-rfq-contact-link">
-              {proactiveAlt.fullFormLink}
-            </a>
-          </div>
-        </div>
-      </div>
-    )}
 
     <!-- MedalPinSupply Interactive Floating WhatsApp Button & Chat Modal -->
     <WhatsAppWidget currentLang={currentLang} />
@@ -414,13 +481,12 @@ const allSchemas = [...defaultSchemas, ...extraSchemas];
           } catch (_) {}
         }
 
-        // Track rfq_form_start once per page on real user interaction in inline, modal, or contact RFQ forms
+        // Track rfq_form_start once per page on real user interaction in inline or contact RFQ forms
         var formStartSent = Boolean(window.__mpsRfqFormStartSent);
         document.addEventListener('focusin', function (e) {
           if (formStartSent || window.__mpsRfqFormStartSent || e.isTrusted === false) return;
           var el = e.target;
           if (!el || !el.matches) return;
-          if (el.matches('.proactive-rfq-input') || (el.closest && el.closest('#mps-proactive-rfq-modal'))) return;
           if (el.matches('.inline-qrfq-input') || (el.matches('input, textarea, select') && el.closest('form#rfqForm, form.rfq-form, form#contact-form, form.contact-form, form.inline-quick-sheet-form'))) {
             formStartSent = true;
             window.__mpsRfqFormStartSent = true;
@@ -431,20 +497,6 @@ const allSchemas = [...defaultSchemas, ...extraSchemas];
               field_name: el.getAttribute('name') || el.id || 'email'
             });
           }
-        }, { passive: true });
-        document.addEventListener('input', function (e) {
-          if (formStartSent || window.__mpsRfqFormStartSent || e.isTrusted === false) return;
-          var el = e.target;
-          if (!el || !el.matches || !el.matches('.proactive-rfq-input')) return;
-          if (!(el.value || '').trim().length) return;
-          formStartSent = true;
-          window.__mpsRfqFormStartSent = true;
-          emitGtagEvent('rfq_form_start', {
-            event_category: 'conversion_intent',
-            source_path: window.location.pathname,
-            form_type: 'proactive_rfq_modal',
-            field_name: el.getAttribute('name') || el.id || 'email'
-          });
         }, { passive: true });
 
         // Track scroll milestones (25% & 50%) and active reading dwell
@@ -780,6 +832,12 @@ const allSchemas = [...defaultSchemas, ...extraSchemas];
       // Strict email validation + On-demand Cloudflare Turnstile (interaction-only) -> /api/contact
       (function () {
         var pageEnterTs = Date.now();
+        var bodyDs = (document.body && document.body.dataset) || {};
+        var MSG_INVALID_EMAIL = bodyDs.msgInvalidEmail || 'Please enter a valid work email address.';
+        var MSG_SEC_TIMEOUT = bodyDs.msgSecTimeout || 'Security check timed out. Please try again.';
+        var MSG_SEC_FAILED = bodyDs.msgSecFailed || 'Security check failed. Please retry.';
+        var MSG_VERIFY_FAILED = bodyDs.msgVerifyFailed || 'Verification failed. Please try again.';
+        var MSG_SENT_SUCCESS = bodyDs.msgSentSuccess || '✅ Received!';
         var TURNSTILE_SITE_KEY = '0x4AAAAAAGQ7Ymi90f_zxDHO';
         var EMAIL_RE = /^[^\s@]+@[^\s@]+\.[a-zA-Z]{2,}$/;
         var turnstileLoaderPromise = null;
@@ -837,7 +895,7 @@ const allSchemas = [...defaultSchemas, ...extraSchemas];
               var timer = setTimeout(function () {
                 if (!settled) {
                   settled = true;
-                  reject(new Error('Security check timed out. Please try again.'));
+                  reject(new Error(MSG_SEC_TIMEOUT));
                 }
               }, 20000);
               try {
@@ -857,7 +915,7 @@ const allSchemas = [...defaultSchemas, ...extraSchemas];
                     if (!settled) {
                       settled = true;
                       clearTimeout(timer);
-                      reject(new Error('Security check failed. Please retry or use /contact.'));
+                      reject(new Error(MSG_SEC_FAILED));
                     }
                   }
                 });
@@ -887,7 +945,7 @@ const allSchemas = [...defaultSchemas, ...extraSchemas];
               if (!statusEl.getAttribute('data-orig-msg')) {
                 statusEl.setAttribute('data-orig-msg', statusEl.textContent || '');
               }
-              statusEl.textContent = '⚠ Please enter a valid work email address (e.g. name@company.com).';
+              statusEl.textContent = '⚠ ' + MSG_INVALID_EMAIL;
               statusEl.style.color = '#fca5a5';
               statusEl.hidden = false;
             }
@@ -950,7 +1008,7 @@ const allSchemas = [...defaultSchemas, ...extraSchemas];
             .then(function (res) {
               return res.json().catch(function () { return { success: false }; }).then(function (json) {
                 if (!res.ok || !json.success) {
-                  throw new Error(json.error || 'Verification failed. Please try again.');
+                  throw new Error(json.error || MSG_VERIFY_FAILED);
                 }
                 return json;
               });
@@ -962,7 +1020,7 @@ const allSchemas = [...defaultSchemas, ...extraSchemas];
               }
               if (statusEl) {
                 if (!statusEl.textContent || statusEl.textContent.indexOf('⚠') === 0) {
-                  statusEl.textContent = '✅ Received! Our Zhongshan export desk will email your quote & custom price guide shortly.';
+                  statusEl.textContent = MSG_SENT_SUCCESS;
                 }
                 statusEl.style.color = '#34d399';
                 statusEl.hidden = false;
@@ -989,137 +1047,11 @@ const allSchemas = [...defaultSchemas, ...extraSchemas];
                 if (!statusEl.getAttribute('data-orig-msg')) {
                   statusEl.setAttribute('data-orig-msg', statusEl.textContent || '');
                 }
-                statusEl.textContent = '⚠ ' + (err && err.message ? err.message : 'Security verification failed. Please retry.');
+                statusEl.textContent = '⚠ ' + (err && err.message ? err.message : MSG_SEC_FAILED);
                 statusEl.style.color = '#fca5a5';
                 statusEl.hidden = false;
               }
             });
-        });
-      })();
-
-      // Session-Capped 24s Engaged-Reader + Desktop Exit-Intent Proactive Modal Controller
-      (function () {
-        var modalEl = document.getElementById('mps-proactive-rfq-modal');
-        if (!modalEl) return;
-        if (/\/(?:contact|404)(?:\/|$)/i.test(window.location.pathname)) return;
-        var ua = navigator.userAgent || '';
-        if (navigator.webdriver === true || /HeadlessChrome|GPTBot|OAI-SearchBot|ChatGPT-User|ClaudeBot|Bytespider|AhrefsBot|SemrushBot|DotBot|MJ12bot|PetalBot|Bingbot|Googlebot/i.test(ua)) return;
-
-        var STORAGE_KEY = 'mps_proactive_rfq_shown';
-        var VISITS_KEY = 'mps_session_page_count';
-        var startTs = Date.now();
-        var maxScrollPct = 0;
-        var visitCount = 1;
-
-        try {
-          if (sessionStorage.getItem(STORAGE_KEY) === '1') return;
-          visitCount = (parseInt(sessionStorage.getItem(VISITS_KEY) || '0', 10) || 0) + 1;
-          sessionStorage.setItem(VISITS_KEY, String(visitCount));
-        } catch (_) {}
-
-        function suppressPrompt() {
-          try { sessionStorage.setItem(STORAGE_KEY, '1'); } catch (_) {}
-          clearInterval(dwellTimer);
-          document.removeEventListener('mouseout', onMouseOut);
-          window.removeEventListener('scroll', onScroll);
-        }
-
-        function openProactiveModal(triggerType) {
-          try {
-            if (sessionStorage.getItem(STORAGE_KEY) === '1') return;
-          } catch (_) {}
-          var waWrapper = document.getElementById('whatsappWidgetWrapper');
-          if (waWrapper && waWrapper.classList.contains('is-open')) return;
-          if (!modalEl.hidden) return;
-
-          suppressPrompt();
-          var waNudge = document.getElementById('whatsappSmartNudge');
-          if (waNudge) waNudge.classList.remove('is-visible');
-          modalEl.hidden = false;
-
-          try {
-            if (typeof window.gtag === 'function') {
-              window.gtag('event', 'proactive_rfq_prompt', {
-                event_category: 'conversion_intent',
-                trigger_type: triggerType,
-                page_path: window.location.pathname,
-                session_pages: visitCount
-              });
-            }
-          } catch (_) {}
-        }
-
-        function closeProactiveModal() {
-          modalEl.hidden = true;
-        }
-
-        function onScroll() {
-          var doc = document.documentElement;
-          var body = document.body;
-          var total = Math.max(doc.scrollHeight, body.scrollHeight) - window.innerHeight;
-          if (total <= 0) {
-            maxScrollPct = 100;
-            return;
-          }
-          var pct = Math.round(((window.scrollY || doc.scrollTop || 0) / total) * 100);
-          if (pct > maxScrollPct) maxScrollPct = pct;
-        }
-
-        function onMouseOut(e) {
-          if (window.innerWidth < 1024) return;
-          if (Date.now() - startTs < 10000) return;
-          if (!e.relatedTarget && typeof e.clientY === 'number' && e.clientY <= 4) {
-            openProactiveModal('desktop_exit_intent');
-          }
-        }
-
-        var dwellTimer = setInterval(function () {
-          if (document.visibilityState === 'hidden') return;
-          if (Date.now() - startTs >= 24000 && (maxScrollPct >= 35 || visitCount >= 2)) {
-            openProactiveModal('engaged_reader_24s');
-          }
-        }, 2000);
-
-        window.addEventListener('scroll', onScroll, { passive: true });
-        document.addEventListener('mouseout', onMouseOut);
-
-        document.addEventListener('focusin', function (e) {
-          var t = e.target;
-          if (t && t.matches && (t.matches('.inline-qrfq-input') || (t.closest && t.closest('#contact-form, .contact-form')))) {
-            if (!modalEl.contains(t)) suppressPrompt();
-          }
-        });
-        document.addEventListener('click', function (e) {
-          var t = e.target;
-          if (t && t.closest && t.closest('#whatsappFabBtn, #whatsappNudgeOpenBtn')) {
-            suppressPrompt();
-          }
-        });
-
-        var closeBtn = document.getElementById('mps-proactive-close');
-        if (closeBtn) closeBtn.addEventListener('click', closeProactiveModal);
-        var waAltBtn = document.getElementById('mps-proactive-wa-btn');
-        if (waAltBtn) {
-          waAltBtn.addEventListener('click', function () {
-            closeProactiveModal();
-            suppressPrompt();
-            var fab = document.getElementById('whatsappFabBtn');
-            if (fab) fab.click();
-            try {
-              if (typeof window.gtag === 'function') {
-                window.gtag('event', 'proactive_rfq_wa_click', {
-                  event_category: 'conversion_intent',
-                  page_path: window.location.pathname
-                });
-              }
-            } catch (_) {}
-          });
-        }
-        modalEl.addEventListener('click', function (e) {
-          if (e.target === modalEl) closeProactiveModal();
-        });
-        document.addEventListener('keydown', function (e) {
-          if (e.key === 'Escape' && !modalEl.hidden) closeProactiveModal();
         });
       })();
     </script>

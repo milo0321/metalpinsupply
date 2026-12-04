@@ -235,7 +235,7 @@ const faqSchema = {
     <!-- 3-COLUMN BACKLINKO PUBLICATION ARCHITECTURE -->
     <div class="container article-layout-grid">
       <!-- LEFT SIDEBAR: Sticky Table of Contents -->
-      <aside class="article-sidebar left-sidebar" aria-label="Table of Contents">
+      <aside class="article-sidebar left-sidebar" aria-label={t('guide.tocTitle')}>
         <div class="sticky-wrapper">
           <h4 class="sidebar-title">{t('guide.tocTitle')}</h4>
           <nav id="toc-container" class="toc-nav">
@@ -277,7 +277,7 @@ const faqSchema = {
             <span>📑 {t('guide.tocTitle')}</span>
             <span class="mobile-toc-chevron">▾</span>
           </summary>
-          <nav id="mobile-toc-container" class="mobile-toc-nav" aria-label="Mobile Table of Contents"></nav>
+          <nav id="mobile-toc-container" class="mobile-toc-nav" aria-label={t('guide.tocTitle')}></nav>
         </details>
 
         <!-- Main Editorial Content -->

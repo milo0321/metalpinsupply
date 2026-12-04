@@ -2,12 +2,13 @@
 import Layout from '../../layouts/Layout.astro';
 import GeoDirectAnswer from '../../components/GeoDirectAnswer.astro';
 import { getLanguageFromURL, getLocalizedPath, useTranslations, getMicroHookLabels } from '../../i18n/utils';
-import { getPackagingBullets, getLocalizedPageFaqs } from '../../i18n/pageContentLocalization';
+import { getPackagingBullets, getLocalizedPageFaqs, getStaticUiExtras } from '../../i18n/pageContentLocalization';
 
 const currentLang = getLanguageFromURL(Astro.url);
 const t = useTranslations(currentLang);
 const microHooks = getMicroHookLabels(currentLang);
 const pkgBullets = getPackagingBullets(currentLang);
+const ux = getStaticUiExtras(currentLang);
 
 const packagingFaqs = [
   {
@@ -136,19 +137,19 @@ const pageDescription = PACKAGING_META_DESC_MAP[currentLang] || PACKAGING_META_D
 
         <div class="hero-glass-grid">
           <div class="glass-kpi-card">
-            <span class="glass-kpi-label">OPP Polybag</span>
-            <strong class="glass-kpi-val">$0.00 Included</strong>
+            <span class="glass-kpi-label">{ux.pkgKpi1Label}</span>
+            <strong class="glass-kpi-val">{ux.pkgKpi1Val}</strong>
           </div>
           <div class="glass-kpi-card">
-            <span class="glass-kpi-label">400gsm Backing Card</span>
+            <span class="glass-kpi-label">{ux.pkgKpi2Label}</span>
             <strong class="glass-kpi-val">+$0.24+ / {t('unit.pc')}</strong>
           </div>
           <div class="glass-kpi-card">
-            <span class="glass-kpi-label">Acrylic Coin Capsule</span>
+            <span class="glass-kpi-label">{ux.pkgKpi3Label}</span>
             <strong class="glass-kpi-val">+$0.33+ / {t('unit.pc')}</strong>
           </div>
           <div class="glass-kpi-card">
-            <span class="glass-kpi-label">Velvet Award Box</span>
+            <span class="glass-kpi-label">{ux.pkgKpi4Label}</span>
             <strong class="glass-kpi-val">+$1.63+ / {t('unit.pc')}</strong>
           </div>
         </div>
@@ -171,7 +172,7 @@ const pageDescription = PACKAGING_META_DESC_MAP[currentLang] || PACKAGING_META_D
 
       <div class="hero-showcase-card">
         <div class="hero-showcase-top">
-          <span class="sku-pill">BACKING CARD · CAPSULE · VELVET BOX</span>
+          <span class="sku-pill">{ux.pkgShowcasePill}</span>
           <span class="hero-showcase-price">MOQ 300–500 {t('unit.pcs')}</span>
         </div>
         <div class="hero-showcase-img-wrap">
@@ -184,9 +185,9 @@ const pageDescription = PACKAGING_META_DESC_MAP[currentLang] || PACKAGING_META_D
           />
         </div>
         <div class="hero-showcase-meta">
-          <span>400gsm CMYK + Foil</span>
-          <span>Optical Coin Capsules</span>
-          <span>FNSKU &amp; CPSIA Labels</span>
+          <span>{ux.pkgMeta[0]}</span>
+          <span>{ux.pkgMeta[1]}</span>
+          <span>{ux.pkgMeta[2]}</span>
         </div>
       </div>
     </div>

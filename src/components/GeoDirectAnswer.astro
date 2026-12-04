@@ -44,9 +44,30 @@ if (answer && /\(1\)\s+/.test(answer) && /\(2\)\s+/.test(answer)) {
     listItems = parts.map((item) => item.replace(/[,;]\s*(and\s+)?$/i, '').replace(/\.$/, '').trim());
   }
 }
+const GEO_ARIA: Record<SupportedLanguage, string> = {
+  en: 'Engineering Summary',
+  de: 'Technische Zusammenfassung',
+  fr: 'Résumé technique',
+  nl: 'Technische samenvatting',
+  es: 'Resumen técnico',
+  it: 'Riepilogo tecnico',
+  pt: 'Resumo técnico',
+  sv: 'Teknisk sammanfattning',
+  da: 'Teknisk oversigt',
+  no: 'Teknisk sammendrag',
+  fi: 'Tekninen yhteenveto',
+  pl: 'Podsumowanie techniczne',
+  cs: 'Technický přehled',
+  ru: 'Техническая сводка',
+  ja: '技術・仕様サマリー',
+  ko: '공정 사양 요약',
+  id: 'Ringkasan Teknis',
+  ar: 'ملخص المواصفات الفنية'
+};
+const geoAriaLabel = GEO_ARIA[currentLang] || GEO_ARIA.en;
 ---
 
-<section class="geo-direct-answer" aria-label="Engineering Summary" itemscope itemtype="https://schema.org/WebPageElement">
+<section class="geo-direct-answer" aria-label={geoAriaLabel} itemscope itemtype="https://schema.org/WebPageElement">
   <div class="geo-header">
     <span class="geo-badge">{t('geo.badge')}</span>
     <h2 class="geo-title" itemprop="headline">{title}</h2>

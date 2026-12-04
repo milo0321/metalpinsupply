@@ -13,15 +13,50 @@ const t = useTranslations(currentLang);
 >
   <section class="section" style="text-align: center; padding: 6rem 0;">
     <div class="container">
-      <span class="badge">{t('err404.badge')}</span>
-      <h1 style="font-size: 2.5rem; margin: 1rem 0;">{t('err404.title')}</h1>
-      <p style="color: #475569; max-width: 600px; margin: 0 auto 2rem;">
+      <span class="badge" id="err404Badge">{t('err404.badge')}</span>
+      <h1 id="err404Title" style="font-size: 2.5rem; margin: 1rem 0;">{t('err404.title')}</h1>
+      <p id="err404Desc" style="color: #475569; max-width: 600px; margin: 0 auto 2rem;">
         {t('err404.desc')}
       </p>
       <div style="display: flex; justify-content: center; gap: 1rem; flex-wrap: wrap;">
-        <a href={getLocalizedPath('/products', currentLang)} class="btn btn-primary">{t('home.hero.ctaCatalog')} →</a>
-        <a href={getLocalizedPath('/collections/custom-enamel-pins', currentLang)} class="btn btn-accent">{t('home.hero.ctaLogo')}</a>
+        <a id="err404Cta1" href={getLocalizedPath('/products', currentLang)} class="btn btn-primary">{t('home.hero.ctaCatalog')} →</a>
+        <a id="err404Cta2" href={getLocalizedPath('/collections/custom-enamel-pins', currentLang)} class="btn btn-accent">{t('home.hero.ctaLogo')}</a>
       </div>
     </div>
   </section>
+
+  <script is:inline>
+    (function () {
+      var m = (window.location.pathname || '').match(/^\/(de|fr|nl|es|it|pt|sv|da|no|fi|pl|cs|ru|ja|ko|id|ar)(?:\/|$)/i);
+      if (!m) return;
+      var lc = m[1].toLowerCase();
+      var I18N_404 = {
+        de: { b: '404 Nicht gefunden', t: 'Seite nicht gefunden', d: 'Die angeforderte Seite wurde verschoben oder existiert nicht mehr. Entdecken Sie alle 158 Anfertigungsmodelle ab Werk.', c1: 'Alle 158 Modelle ansehen →', c2: 'Gratis 24h Entwurf' },
+        fr: { b: 'Erreur 404', t: 'Page introuvable', d: 'Cette page a été déplacée ou supprimée. Parcourez nos 158 modèles fabriqués sur mesure en direct usine.', c1: 'Voir les 158 modèles →', c2: 'Maquette gratuite 24h' },
+        nl: { b: '404 Niet gevonden', t: 'Pagina niet gevonden', d: 'De opgevraagde pagina bestaat niet meer. Bekijk al onze 158 maatwerk pins, medailles en munten.', c1: 'Alle 158 stijlen bekijken →', c2: 'Gratis 24u proef' },
+        es: { b: 'Error 404', t: 'Página no encontrada', d: 'Esta página ya no está disponible. Explore nuestros 158 estilos fabricados a medida directo de fábrica.', c1: 'Ver 158 estilos →', c2: 'Boceto gratis 24h' },
+        it: { b: '404 Pagina non trovata', t: 'Pagina non trovata', d: 'La pagina richiesta non è disponibile. Scopri tutti i 158 modelli personalizzati direttamente dalla fabbrica.', c1: 'Vedi 158 modelli →', c2: 'Bozza gratis 24h' },
+        pt: { b: 'Erro 404', t: 'Página não encontrada', d: 'A página solicitada foi movida. Explore nossos 158 modelos sob medida direto da fábrica.', c1: 'Ver 158 modelos →', c2: 'Arte grátis 24h' },
+        sv: { b: '404 Hittades inte', t: 'Sidan kunde inte hittas', d: 'Sidan har flyttats eller tagits bort. Utforska alla 158 skräddarsydda fabriksmodeller.', c1: 'Se alla 158 modeller →', c2: 'Gratis 24h skiss' },
+        da: { b: '404 Ikke fundet', t: 'Siden blev ikke fundet', d: 'Den ønskede side findes ikke længere. Se alle 158 specialfremstillede modeller fra fabrikken.', c1: 'Se alle 158 modeller →', c2: 'Gratis 24t udkast' },
+        no: { b: '404 Ikke funnet', t: 'Siden ble ikke funnet', d: 'Den forespurte siden finnes ikke lenger. Utforsk alle 158 skreddersydde modeller fra fabrikken.', c1: 'Se alle 158 modeller →', c2: 'Gratis 24t skisse' },
+        fi: { b: '404 Ei löytynyt', t: 'Sivua ei löytynyt', d: 'Etsimääsi sivua ei löytynyt. Tutustu kaikkiin 158 tehdasvalmisteiseen räätälöintityyliin.', c1: 'Katso kaikki 158 mallia →', c2: 'Ilmainen 24h vedos' },
+        pl: { b: '404 Nie znaleziono', t: 'Nie znaleziono strony', d: 'Szukana strona została przeniesiona. Sprawdź wszystkie 158 modeli pinów, medali i monet na zamówienie.', c1: 'Zobacz 158 modeli →', c2: 'Darmowy projekt 24h' },
+        cs: { b: '404 Nenalezeno', t: 'Stránka nenalezena', d: 'Požadovaná stránka nebyla nalezena. Prohlédněte si všech 158 zakázkových modelů přímo z výroby.', c1: 'Zobrazit 158 modelů →', c2: 'Náhled 24h zdarma' },
+        ru: { b: 'Ошибка 404', t: 'Страница не найдена', d: 'Запрашиваемая страница перемещена. Изучите все 158 моделей значков, медалей и монет на заказ.', c1: 'Все 158 моделей →', c2: 'Бесплатный макет 24ч' },
+        ja: { b: '404 ページ未検出', t: 'ページが見つかりません', d: 'お探しのページは移動または削除されました。全158種類の工場直販オーダーメイド一覧をご覧ください。', c1: '全158仕様を見る →', c2: '24時間無料デザイン校正' },
+        ko: { b: '404 페이지를 찾을 수 없음', t: '요청하신 페이지를 찾을 수 없습니다', d: '페이지가 이동되었거나 삭제되었습니다. 공장 직판 158종 맞춤 제작 전체 카탈로그를 확인하세요.', c1: '전체 158종 카탈로그 →', c2: '24시간 무료 시안 요청' },
+        id: { b: '404 Tidak Ditemukan', t: 'Halaman Tidak Ditemukan', d: 'Halaman yang Anda cari telah dipindahkan. Jelajahi 158 spesifikasi kerajinan logam kustom pabrik kami.', c1: 'Lihat 158 Model →', c2: 'Desain Gratis 24 Jam' },
+        ar: { b: 'خطأ 404', t: 'الصفحة غير موجودة', d: 'الصفحة المطلوبة غير متوفرة. تصفح جميع التصاميم المخصصة البالغ عددها 158 مباشرة من المصنع.', c1: 'تصفح 158 تصميماً ←', c2: 'تصميم مجاني 24 ساعة' }
+      };
+      var loc = I18N_404[lc];
+      if (!loc) return;
+      var el;
+      if ((el = document.getElementById('err404Badge'))) el.textContent = loc.b;
+      if ((el = document.getElementById('err404Title'))) el.textContent = loc.t;
+      if ((el = document.getElementById('err404Desc'))) el.textContent = loc.d;
+      if ((el = document.getElementById('err404Cta1'))) { el.textContent = loc.c1; el.setAttribute('href', '/' + lc + '/products'); }
+      if ((el = document.getElementById('err404Cta2'))) { el.textContent = loc.c2; el.setAttribute('href', '/' + lc + '/collections/custom-enamel-pins'); }
+    })();
+  </script>
 </Layout>

@@ -22,25 +22,329 @@ const t = useTranslations(currentLang);
 const cleanDigits = (phoneNumber || '').replace(/[^0-9]/g, '');
 const isEnabled = cleanDigits.length >= 7;
 
-const WA_EXTRA_I18N: Record<SupportedLanguage, { backupPlaceholder: string; fallbackLink: string; nudgePrefix: string; nudgePrice: string; nudgeOr: string; nudgeProof: string }> = {
-  en: { backupPlaceholder: 'Optional: Work email for backup PDF quote', fallbackLink: 'No WhatsApp on this device? Send via Email Quote Form →', nudgePrefix: '📊 Get', nudgePrice: 'Custom Price Guide', nudgeOr: 'or', nudgeProof: 'Free 24h Proof' },
-  de: { backupPlaceholder: 'Optional: Geschäfts-E-Mail für PDF-Angebot', fallbackLink: 'Kein WhatsApp auf diesem Gerät? Per E-Mail-Formular anfragen →', nudgePrefix: '📊 Jetzt erhalten:', nudgePrice: 'Preisliste PDF', nudgeOr: 'oder', nudgeProof: '24h Gratis-Entwurf' },
-  fr: { backupPlaceholder: 'Optionnel : E-mail pro pour devis PDF', fallbackLink: 'Pas de WhatsApp sur cet appareil ? Envoyer via formulaire e-mail →', nudgePrefix: '📊 Obtenir :', nudgePrice: 'Tarifs PDF', nudgeOr: 'ou', nudgeProof: 'BAT Gratuit 24h' },
-  nl: { backupPlaceholder: 'Optioneel: Zakelijk e-mailadres voor PDF-offerte', fallbackLink: 'Geen WhatsApp op dit apparaat? Verstuur via e-mailformulier →', nudgePrefix: '📊 Ontvang', nudgePrice: 'Prijslijst PDF', nudgeOr: 'of', nudgeProof: 'Gratis 24u Proefdruk' },
-  es: { backupPlaceholder: 'Opcional: Correo laboral para cotización PDF', fallbackLink: '¿Sin WhatsApp en este dispositivo? Enviar por formulario de correo →', nudgePrefix: '📊 Recibir', nudgePrice: 'Guía de Precios', nudgeOr: 'o', nudgeProof: 'Boceto Gratis 24h' },
-  it: { backupPlaceholder: 'Opzionale: Email aziendale per preventivo PDF', fallbackLink: 'Niente WhatsApp su questo dispositivo? Invia tramite modulo email →', nudgePrefix: '📊 Ricevi', nudgePrice: 'Listino Prezzi PDF', nudgeOr: 'o', nudgeProof: 'Bozza Gratuita 24h' },
-  pt: { backupPlaceholder: 'Opcional: E-mail comercial para cotação em PDF', fallbackLink: 'Sem WhatsApp neste dispositivo? Enviar pelo formulário de e-mail →', nudgePrefix: '📊 Receba', nudgePrice: 'Tabela de Preços', nudgeOr: 'ou', nudgeProof: 'Arte Grátis 24h' },
-  sv: { backupPlaceholder: 'Valfritt: Arbetsmejl för PDF-offert som backup', fallbackLink: 'Ingen WhatsApp på enheten? Skicka via e-postformulär →', nudgePrefix: '📊 Få', nudgePrice: 'Prislista PDF', nudgeOr: 'eller', nudgeProof: 'Fri Skiss 24h' },
-  da: { backupPlaceholder: 'Valgfrit: Arbejds-e-mail til backup PDF-tilbud', fallbackLink: 'Ingen WhatsApp på enheden? Send via e-mailformular →', nudgePrefix: '📊 Få', nudgePrice: 'Prisliste PDF', nudgeOr: 'eller', nudgeProof: 'Gratis 24t Udkast' },
-  no: { backupPlaceholder: 'Valgfritt: Jobb-e-post for backup PDF-tilbud', fallbackLink: 'Ingen WhatsApp på denne enheten? Send via e-postskjema →', nudgePrefix: '📊 Få', nudgePrice: 'Prisliste PDF', nudgeOr: 'eller', nudgeProof: 'Gratis 24t Skisse' },
-  fi: { backupPlaceholder: 'Valinnainen: Työsähköposti PDF-tarjoukselle', fallbackLink: 'Ei WhatsAppia laitteella? Lähetä sähköpostilomakkeella →', nudgePrefix: '📊 Pyydä', nudgePrice: 'Hintaopas PDF', nudgeOr: 'tai', nudgeProof: 'Ilmainen 24h Vedos' },
-  pl: { backupPlaceholder: 'Opcjonalnie: E-mail firmowy na wycenę PDF', fallbackLink: 'Brak WhatsApp na tym urządzeniu? Wyślij przez formularz e-mail →', nudgePrefix: '📊 Pobierz', nudgePrice: 'Cennik PDF', nudgeOr: 'lub', nudgeProof: 'Projekt 24h Gratis' },
-  cs: { backupPlaceholder: 'Volitelně: Pracovní e-mail pro PDF nabídku', fallbackLink: 'Nemáte WhatsApp? Odeslat přes e-mailový formulář →', nudgePrefix: '📊 Získat', nudgePrice: 'Ceník PDF', nudgeOr: 'nebo', nudgeProof: '24h Náhled Zdarma' },
-  ru: { backupPlaceholder: 'Доп.: Рабочий e-mail для дубля PDF-расчёта', fallbackLink: 'Нет WhatsApp на устройстве? Отправить через форму e-mail →', nudgePrefix: '📊 Получить', nudgePrice: 'Прайс-лист PDF', nudgeOr: 'или', nudgeProof: 'Макет за 24ч' },
-  ja: { backupPlaceholder: '任意：PDF見積書控え用の法人メールアドレス', fallbackLink: 'WhatsApp未対応端末の場合はメール見積フォームへ →', nudgePrefix: '📊 取得：', nudgePrice: '卸売価格表PDF', nudgeOr: '・', nudgeProof: '24時間無料校正' },
-  ko: { backupPlaceholder: '선택: 백업 PDF 견적서용 업무 이메일', fallbackLink: '기기에 WhatsApp이 없나요? 이메일 견적 폼으로 보내기 →', nudgePrefix: '📊 받기:', nudgePrice: '도매 단가표 PDF', nudgeOr: '또는', nudgeProof: '24시간 무료 시안' },
-  id: { backupPlaceholder: 'Opsional: Email kantor untuk salinan PDF penawaran', fallbackLink: 'Tidak ada WhatsApp di perangkat ini? Kirim lewat Form Email →', nudgePrefix: '📊 Dapatkan', nudgePrice: 'Daftar Harga PDF', nudgeOr: 'atau', nudgeProof: 'Desain Gratis 24 Jam' },
-  ar: { backupPlaceholder: 'اختياري: بريد العمل لإرسال نسخة PDF من عرض السعر', fallbackLink: 'لا يوجد واتساب على هذا الجهاز؟ أرسل عبر نموذج البريد →', nudgePrefix: '📊 احصل على', nudgePrice: 'دليل الأسعار PDF', nudgeOr: 'أو', nudgeProof: 'تصميم مجاني 24 ساعة' }
+const WA_EXTRA_I18N: Record<SupportedLanguage, {
+  backupPlaceholder: string;
+  fallbackLink: string;
+  nudgePrefix: string;
+  nudgePrice: string;
+  nudgeOr: string;
+  nudgeProof: string;
+  chipCatalog: string;
+  chipSample: string;
+  chipQuote: string;
+  ariaActiveOnline: string;
+  ariaCloseChat: string;
+  ariaQuickTemplates: string;
+  ariaMessageInput: string;
+  ariaDismiss: string;
+  ariaOpenFab: string;
+}> = {
+  en: {
+    backupPlaceholder: 'Optional: Work email for backup PDF quote',
+    fallbackLink: 'No WhatsApp on this device? Send via Email Quote Form →',
+    nudgePrefix: '📊 Get',
+    nudgePrice: 'Custom Price Guide',
+    nudgeOr: 'or',
+    nudgeProof: 'Free 24h Proof',
+    chipCatalog: '📊 Custom Craft Price Guide PDF',
+    chipSample: '📦 Free 24h Artwork Proof',
+    chipQuote: '⚡ 300–500 Pcs Custom Quote',
+    ariaActiveOnline: 'Active Online',
+    ariaCloseChat: 'Close WhatsApp Chat',
+    ariaQuickTemplates: 'Quick Inquiry Templates',
+    ariaMessageInput: 'Customizable WhatsApp Inquiry Message',
+    ariaDismiss: 'Dismiss prompt',
+    ariaOpenFab: 'Open Live WhatsApp Sourcing Chat'
+  },
+  de: {
+    backupPlaceholder: 'Optional: Geschäfts-E-Mail für PDF-Angebot',
+    fallbackLink: 'Kein WhatsApp auf diesem Gerät? Per E-Mail-Formular anfragen →',
+    nudgePrefix: '📊 Jetzt erhalten:',
+    nudgePrice: 'Preisliste PDF',
+    nudgeOr: 'oder',
+    nudgeProof: '24h Gratis-Entwurf',
+    chipCatalog: '📊 Werkspreisliste PDF',
+    chipSample: '📦 24h Gratis-Korrekturabzug',
+    chipQuote: '⚡ Angebot ab 300–500 Stk.',
+    ariaActiveOnline: 'Online aktiv',
+    ariaCloseChat: 'WhatsApp-Chat schließen',
+    ariaQuickTemplates: 'Schnellanfrage-Vorlagen',
+    ariaMessageInput: 'Anpassbare WhatsApp-Anfrage',
+    ariaDismiss: 'Hinweis schließen',
+    ariaOpenFab: 'Live-WhatsApp-Chat öffnen'
+  },
+  fr: {
+    backupPlaceholder: 'Optionnel : E-mail pro pour devis PDF',
+    fallbackLink: 'Pas de WhatsApp sur cet appareil ? Envoyer via formulaire e-mail →',
+    nudgePrefix: '📊 Obtenir :',
+    nudgePrice: 'Tarifs PDF',
+    nudgeOr: 'ou',
+    nudgeProof: 'BAT Gratuit 24h',
+    chipCatalog: '📊 Grille Tarifaire Usine PDF',
+    chipSample: '📦 Maquette 24h Gratuite',
+    chipQuote: '⚡ Devis 300–500 Pcs',
+    ariaActiveOnline: 'En ligne',
+    ariaCloseChat: 'Fermer le chat WhatsApp',
+    ariaQuickTemplates: 'Modèles de demande rapide',
+    ariaMessageInput: 'Message WhatsApp personnalisable',
+    ariaDismiss: 'Fermer l’info-bulle',
+    ariaOpenFab: 'Ouvrir le chat WhatsApp usine'
+  },
+  nl: {
+    backupPlaceholder: 'Optioneel: Zakelijk e-mailadres voor PDF-offerte',
+    fallbackLink: 'Geen WhatsApp op dit apparaat? Verstuur via e-mailformulier →',
+    nudgePrefix: '📊 Ontvang',
+    nudgePrice: 'Prijslijst PDF',
+    nudgeOr: 'of',
+    nudgeProof: 'Gratis 24u Proefdruk',
+    chipCatalog: '📊 Fabrieksprijslijst PDF',
+    chipSample: '📦 Gratis 24u Proefdruk',
+    chipQuote: '⚡ Offerte 300–500 Stuks',
+    ariaActiveOnline: 'Online actief',
+    ariaCloseChat: 'WhatsApp-chat sluiten',
+    ariaQuickTemplates: 'Snelle aanvraagsjablonen',
+    ariaMessageInput: 'Aanpasbaar WhatsApp-bericht',
+    ariaDismiss: 'Melding sluiten',
+    ariaOpenFab: 'Live WhatsApp-chat openen'
+  },
+  es: {
+    backupPlaceholder: 'Opcional: Correo laboral para cotización PDF',
+    fallbackLink: '¿Sin WhatsApp en este dispositivo? Enviar por formulario de correo →',
+    nudgePrefix: '📊 Recibir',
+    nudgePrice: 'Guía de Precios',
+    nudgeOr: 'o',
+    nudgeProof: 'Boceto Gratis 24h',
+    chipCatalog: '📊 Lista de Precios Fábrica PDF',
+    chipSample: '📦 Boceto Gratis en 24h',
+    chipQuote: '⚡ Cotización 300–500 Pzs',
+    ariaActiveOnline: 'En línea ahora',
+    ariaCloseChat: 'Cerrar chat de WhatsApp',
+    ariaQuickTemplates: 'Plantillas de consulta rápida',
+    ariaMessageInput: 'Mensaje de WhatsApp personalizable',
+    ariaDismiss: 'Descartar aviso',
+    ariaOpenFab: 'Abrir chat en vivo de WhatsApp'
+  },
+  it: {
+    backupPlaceholder: 'Opzionale: Email aziendale per preventivo PDF',
+    fallbackLink: 'Niente WhatsApp su questo dispositivo? Invia tramite modulo email →',
+    nudgePrefix: '📊 Ricevi',
+    nudgePrice: 'Listino Prezzi PDF',
+    nudgeOr: 'o',
+    nudgeProof: 'Bozza Gratuita 24h',
+    chipCatalog: '📊 Listino Fabbrica PDF',
+    chipSample: '📦 Bozza Gratuita 24h',
+    chipQuote: '⚡ Preventivo 300–500 Pz',
+    ariaActiveOnline: 'Attivo online',
+    ariaCloseChat: 'Chiudi chat WhatsApp',
+    ariaQuickTemplates: 'Modelli di richiesta rapida',
+    ariaMessageInput: 'Messaggio WhatsApp personalizzabile',
+    ariaDismiss: 'Chiudi avviso',
+    ariaOpenFab: 'Apri chat WhatsApp in diretta'
+  },
+  pt: {
+    backupPlaceholder: 'Opcional: E-mail comercial para cotação em PDF',
+    fallbackLink: 'Sem WhatsApp neste dispositivo? Enviar pelo formulário de e-mail →',
+    nudgePrefix: '📊 Receba',
+    nudgePrice: 'Tabela de Preços',
+    nudgeOr: 'ou',
+    nudgeProof: 'Arte Grátis 24h',
+    chipCatalog: '📊 Tabela de Preços Fábrica PDF',
+    chipSample: '📦 Arte Grátis em 24h',
+    chipQuote: '⚡ Orçamento 300–500 Un.',
+    ariaActiveOnline: 'Online agora',
+    ariaCloseChat: 'Fechar chat do WhatsApp',
+    ariaQuickTemplates: 'Modelos de consulta rápida',
+    ariaMessageInput: 'Mensagem de WhatsApp personalizável',
+    ariaDismiss: 'Dispensar aviso',
+    ariaOpenFab: 'Abrir chat ao vivo no WhatsApp'
+  },
+  sv: {
+    backupPlaceholder: 'Valfritt: Arbetsmejl för PDF-offert som backup',
+    fallbackLink: 'Ingen WhatsApp på enheten? Skicka via e-postformulär →',
+    nudgePrefix: '📊 Få',
+    nudgePrice: 'Prislista PDF',
+    nudgeOr: 'eller',
+    nudgeProof: 'Fri Skiss 24h',
+    chipCatalog: '📊 Fabriksprislista PDF',
+    chipSample: '📦 Gratis Skiss inom 24h',
+    chipQuote: '⚡ Offert 300–500 St',
+    ariaActiveOnline: 'Aktiv online',
+    ariaCloseChat: 'Stäng WhatsApp-chatt',
+    ariaQuickTemplates: 'Snabba förfrågningsmallar',
+    ariaMessageInput: 'Anpassningsbart WhatsApp-meddelande',
+    ariaDismiss: 'Stäng tips',
+    ariaOpenFab: 'Öppna WhatsApp-chatt med fabrik'
+  },
+  da: {
+    backupPlaceholder: 'Valgfrit: Arbejds-e-mail til backup PDF-tilbud',
+    fallbackLink: 'Ingen WhatsApp på enheden? Send via e-mailformular →',
+    nudgePrefix: '📊 Få',
+    nudgePrice: 'Prisliste PDF',
+    nudgeOr: 'eller',
+    nudgeProof: 'Gratis 24t Udkast',
+    chipCatalog: '📊 Fabriksprisliste PDF',
+    chipSample: '📦 Gratis 24t Skitse',
+    chipQuote: '⚡ Tilbud 300–500 Stk.',
+    ariaActiveOnline: 'Aktiv online',
+    ariaCloseChat: 'Luk WhatsApp-chat',
+    ariaQuickTemplates: 'Hurtige forespørgselsskabeloner',
+    ariaMessageInput: 'Tilpasselig WhatsApp-besked',
+    ariaDismiss: 'Luk besked',
+    ariaOpenFab: 'Åbn live WhatsApp-chat'
+  },
+  no: {
+    backupPlaceholder: 'Valgfritt: Jobb-e-post for backup PDF-tilbud',
+    fallbackLink: 'Ingen WhatsApp på denne enheten? Send via e-postskjema →',
+    nudgePrefix: '📊 Få',
+    nudgePrice: 'Prisliste PDF',
+    nudgeOr: 'eller',
+    nudgeProof: 'Gratis 24t Skisse',
+    chipCatalog: '📊 Fabrikkprisliste PDF',
+    chipSample: '📦 Gratis 24t Skisse',
+    chipQuote: '⚡ Pristilbud 300–500 Stk.',
+    ariaActiveOnline: 'Aktiv på nett',
+    ariaCloseChat: 'Lukk WhatsApp-chat',
+    ariaQuickTemplates: 'Raske forespørselsmaler',
+    ariaMessageInput: 'Tilpassbar WhatsApp-melding',
+    ariaDismiss: 'Lukk varsel',
+    ariaOpenFab: 'Åpne direkte WhatsApp-chat'
+  },
+  fi: {
+    backupPlaceholder: 'Valinnainen: Työsähköposti PDF-tarjoukselle',
+    fallbackLink: 'Ei WhatsAppia laitteella? Lähetä sähköpostilomakkeella →',
+    nudgePrefix: '📊 Pyydä',
+    nudgePrice: 'Hintaopas PDF',
+    nudgeOr: 'tai',
+    nudgeProof: 'Ilmainen 24h Vedos',
+    chipCatalog: '📊 Tehdashinnasto PDF',
+    chipSample: '📦 Ilmainen 24h Digivedos',
+    chipQuote: '⚡ Tarjous 300–500 Kpl',
+    ariaActiveOnline: 'Paikalla verkossa',
+    ariaCloseChat: 'Sulje WhatsApp-keskustelu',
+    ariaQuickTemplates: 'Pikakyselypohjat',
+    ariaMessageInput: 'Muokattava WhatsApp-viesti',
+    ariaDismiss: 'Sulje kehote',
+    ariaOpenFab: 'Avaa suora WhatsApp-yhteys'
+  },
+  pl: {
+    backupPlaceholder: 'Opcjonalnie: E-mail firmowy na wycenę PDF',
+    fallbackLink: 'Brak WhatsApp na tym urządzeniu? Wyślij przez formularz e-mail →',
+    nudgePrefix: '📊 Pobierz',
+    nudgePrice: 'Cennik PDF',
+    nudgeOr: 'lub',
+    nudgeProof: 'Projekt 24h Gratis',
+    chipCatalog: '📊 Cennik Fabryczny PDF',
+    chipSample: '📦 Projekt 24h Gratis',
+    chipQuote: '⚡ Wycena 300–500 Szt.',
+    ariaActiveOnline: 'Dostępny online',
+    ariaCloseChat: 'Zamknij czat WhatsApp',
+    ariaQuickTemplates: 'Szybkie szablony zapytań',
+    ariaMessageInput: 'Edytowalna wiadomość WhatsApp',
+    ariaDismiss: 'Zamknij podpowiedź',
+    ariaOpenFab: 'Otwórz czat WhatsApp na żywo'
+  },
+  cs: {
+    backupPlaceholder: 'Volitelně: Pracovní e-mail pro PDF nabídku',
+    fallbackLink: 'Nemáte WhatsApp? Odeslat přes e-mailový formulář →',
+    nudgePrefix: '📊 Získat',
+    nudgePrice: 'Ceník PDF',
+    nudgeOr: 'nebo',
+    nudgeProof: '24h Náhled Zdarma',
+    chipCatalog: '📊 Tovární Ceník PDF',
+    chipSample: '📦 24h Náhled Zdarma',
+    chipQuote: '⚡ Poptávka 300–500 Ks',
+    ariaActiveOnline: 'Online k dispozici',
+    ariaCloseChat: 'Zavřít WhatsApp chat',
+    ariaQuickTemplates: 'Šablony rychlé poptávky',
+    ariaMessageInput: 'Upravitelná zpráva WhatsApp',
+    ariaDismiss: 'Skrýt výzvu',
+    ariaOpenFab: 'Otevřít živý WhatsApp chat'
+  },
+  ru: {
+    backupPlaceholder: 'Доп.: Рабочий e-mail для дубля PDF-расчёта',
+    fallbackLink: 'Нет WhatsApp на устройстве? Отправить через форму e-mail →',
+    nudgePrefix: '📊 Получить',
+    nudgePrice: 'Прайс-лист PDF',
+    nudgeOr: 'или',
+    nudgeProof: 'Макет за 24ч',
+    chipCatalog: '📊 Прайс-лист фабрики PDF',
+    chipSample: '📦 Бесплатный макет 24ч',
+    chipQuote: '⚡ Расчёт 300–500 шт.',
+    ariaActiveOnline: 'В сети сейчас',
+    ariaCloseChat: 'Закрыть чат WhatsApp',
+    ariaQuickTemplates: 'Шаблоны быстрого запроса',
+    ariaMessageInput: 'Текст запроса в WhatsApp',
+    ariaDismiss: 'Скрыть подсказку',
+    ariaOpenFab: 'Открыть чат WhatsApp с фабрикой'
+  },
+  ja: {
+    backupPlaceholder: '任意：PDF見積書控え用の法人メールアドレス',
+    fallbackLink: 'WhatsApp未対応端末の場合はメール見積フォームへ →',
+    nudgePrefix: '📊 取得：',
+    nudgePrice: '卸売価格表PDF',
+    nudgeOr: '・',
+    nudgeProof: '24時間無料校正',
+    chipCatalog: '📊 工場直販価格表PDF',
+    chipSample: '📦 24時間無料デザイン校正',
+    chipQuote: '⚡ 300〜500個 特注お見積り',
+    ariaActiveOnline: 'オンライン対応中',
+    ariaCloseChat: 'WhatsAppチャットを閉じる',
+    ariaQuickTemplates: 'クイック見積りテンプレート',
+    ariaMessageInput: '送信メッセージ編集欄',
+    ariaDismiss: '通知を閉じる',
+    ariaOpenFab: 'WhatsApp工場窓口を開く'
+  },
+  ko: {
+    backupPlaceholder: '선택: 백업 PDF 견적서용 업무 이메일',
+    fallbackLink: '기기에 WhatsApp이 없나요? 이메일 견적 폼으로 보내기 →',
+    nudgePrefix: '📊 받기:',
+    nudgePrice: '도매 단가표 PDF',
+    nudgeOr: '또는',
+    nudgeProof: '24시간 무료 시안',
+    chipCatalog: '📊 공장 직판 단가표 PDF',
+    chipSample: '📦 24시간 무료 시안 요청',
+    chipQuote: '⚡ 300–500개 맞춤 견적',
+    ariaActiveOnline: '실시간 상담 중',
+    ariaCloseChat: 'WhatsApp 창 닫기',
+    ariaQuickTemplates: '빠른 문의 템플릿',
+    ariaMessageInput: 'WhatsApp 문의 내용 입력란',
+    ariaDismiss: '알림 닫기',
+    ariaOpenFab: '실시간 WhatsApp 상담 열기'
+  },
+  id: {
+    backupPlaceholder: 'Opsional: Email kantor untuk salinan PDF penawaran',
+    fallbackLink: 'Tidak ada WhatsApp di perangkat ini? Kirim lewat Form Email →',
+    nudgePrefix: '📊 Dapatkan',
+    nudgePrice: 'Daftar Harga PDF',
+    nudgeOr: 'atau',
+    nudgeProof: 'Desain Gratis 24 Jam',
+    chipCatalog: '📊 Daftar Harga Pabrik PDF',
+    chipSample: '📦 Desain Gratis 24 Jam',
+    chipQuote: '⚡ Penawaran 300–500 Pcs',
+    ariaActiveOnline: 'Aktif Online',
+    ariaCloseChat: 'Tutup Obrolan WhatsApp',
+    ariaQuickTemplates: 'Templat Pertanyaan Cepat',
+    ariaMessageInput: 'Pesan Pertanyaan WhatsApp',
+    ariaDismiss: 'Tutup pengingat',
+    ariaOpenFab: 'Buka Obrolan Langsung WhatsApp'
+  },
+  ar: {
+    backupPlaceholder: 'اختياري: بريد العمل لإرسال نسخة PDF من عرض السعر',
+    fallbackLink: 'لا يوجد واتساب على هذا الجهاز؟ أرسل عبر نموذج البريد →',
+    nudgePrefix: '📊 احصل على',
+    nudgePrice: 'دليل الأسعار PDF',
+    nudgeOr: 'أو',
+    nudgeProof: 'تصميم مجاني 24 ساعة',
+    chipCatalog: '📊 دليل أسعار المصنع PDF',
+    chipSample: '📦 تصميم مجاني خلال 24 ساعة',
+    chipQuote: '⚡ تسعير 300–500 قطعة',
+    ariaActiveOnline: 'متاح الآن عبر الإنترنت',
+    ariaCloseChat: 'إغلاق محادثة واتساب',
+    ariaQuickTemplates: 'قوالب استفسار سريعة',
+    ariaMessageInput: 'رسالة استفسار واتساب القابلة للتعديل',
+    ariaDismiss: 'إغلاق التنبيه',
+    ariaOpenFab: 'فتح محادثة واتساب المباشرة'
+  }
 };
 const waExtra = WA_EXTRA_I18N[currentLang] || WA_EXTRA_I18N.en;
 ---
@@ -64,7 +368,7 @@ const waExtra = WA_EXTRA_I18N[currentLang] || WA_EXTRA_I18N.en;
             <div class="avatar-icon-wrap">
               <span style="font-weight: 900; font-size: 0.9rem; letter-spacing: -0.03em;">MPS</span>
             </div>
-            <span class="status-dot" aria-label="Active Online"></span>
+            <span class="status-dot" aria-label={waExtra.ariaActiveOnline}></span>
           </div>
           <div class="profile-text">
             <h3 id="chatModalTitle" class="profile-name">{t('whatsapp.desk')}</h3>
@@ -75,7 +379,7 @@ const waExtra = WA_EXTRA_I18N[currentLang] || WA_EXTRA_I18N.en;
             </p>
           </div>
         </div>
-        <button type="button" class="chat-close-btn" id="whatsappCloseBtn" aria-label="Close WhatsApp Chat">
+        <button type="button" class="chat-close-btn" id="whatsappCloseBtn" aria-label={waExtra.ariaCloseChat}>
           &times;
         </button>
       </div>
@@ -93,15 +397,15 @@ const waExtra = WA_EXTRA_I18N[currentLang] || WA_EXTRA_I18N.en;
         </div>
 
         <!-- 1-CLICK QUICK INQUIRY CHIPS (LOW-FRICTION MICRO-CONVERSIONS) -->
-        <div class="wa-quick-chips" role="group" aria-label="Quick Inquiry Templates">
+        <div class="wa-quick-chips" role="group" aria-label={waExtra.ariaQuickTemplates}>
           <button type="button" class="wa-quick-chip active" data-wa-preset="catalog">
-            📊 Custom Craft Price Guide PDF
+            {waExtra.chipCatalog}
           </button>
           <button type="button" class="wa-quick-chip" data-wa-preset="sample">
-            📦 Free 24h Artwork Proof
+            {waExtra.chipSample}
           </button>
           <button type="button" class="wa-quick-chip" data-wa-preset="logo">
-            ⚡ 300–500 Pcs Custom Quote
+            {waExtra.chipQuote}
           </button>
         </div>
 
@@ -112,7 +416,7 @@ const waExtra = WA_EXTRA_I18N[currentLang] || WA_EXTRA_I18N.en;
             class="inquiry-textarea"
             rows="5"
             spellcheck="false"
-            aria-label="Customizable WhatsApp Inquiry Message"
+            aria-label={waExtra.ariaMessageInput}
           >{t('whatsapp.defaultMessage')}</textarea>
         </div>
 
@@ -157,11 +461,11 @@ const waExtra = WA_EXTRA_I18N[currentLang] || WA_EXTRA_I18N.en;
         <span class="nudge-dot"></span>
         <span>{waExtra.nudgePrefix} <strong>{waExtra.nudgePrice}</strong> {waExtra.nudgeOr} <strong>{waExtra.nudgeProof}</strong></span>
       </button>
-      <button type="button" class="nudge-dismiss-btn" id="whatsappNudgeDismissBtn" aria-label="Dismiss prompt">&times;</button>
+      <button type="button" class="nudge-dismiss-btn" id="whatsappNudgeDismissBtn" aria-label={waExtra.ariaDismiss}>&times;</button>
     </div>
 
     <!-- 3. FLOATING ACTION BUTTON (FAB) — EXACT RUIXING GIFTS CIRCULAR GREEN BUTTON -->
-    <button type="button" class="whatsapp-fab-btn" id="whatsappFabBtn" aria-label="Open Live WhatsApp Sourcing Chat" aria-expanded="false">
+    <button type="button" class="whatsapp-fab-btn" id="whatsappFabBtn" aria-label={waExtra.ariaOpenFab} aria-expanded="false">
       <!-- Animated Radar Ripple Pulse -->
       <span class="fab-pulse-ring"></span>
       <!-- WhatsApp Logo SVG -->
@@ -752,8 +1056,6 @@ const waExtra = WA_EXTRA_I18N[currentLang] || WA_EXTRA_I18N.en;
           try {
             if (sessionStorage.getItem('mps_wa_nudge_dismissed') === '1') return;
           } catch (_) {}
-          var proactiveModal = document.getElementById('mps-proactive-rfq-modal');
-          if (proactiveModal && !proactiveModal.hidden) return;
           if (!wrapper.classList.contains('is-open') && document.visibilityState !== 'hidden') {
             smartNudge.classList.add('is-visible');
             smartNudge.setAttribute('aria-hidden', 'false');

@@ -4,6 +4,7 @@ import Layout from '../../layouts/Layout.astro';
 import ProductCard from '../../components/ProductCard.astro';
 import GeoDirectAnswer from '../../components/GeoDirectAnswer.astro';
 import { getLanguageFromURL, getLocalizedPath, useTranslations, getMicroHookLabels } from '../../i18n/utils';
+import { getSampleKitContent } from '../../i18n/landingPagesLocalization';
 
 const currentLang = getLanguageFromURL(Astro.url);
 const t = useTranslations(currentLang);
@@ -57,6 +58,10 @@ const PAGE_DESCS: Record<string, string> = {
   ar: 'اطلب صندوق عينات مرجعية فعلية أو نماذج أولية مخصصة (7–10 أيام) عبر 158 مواصفة من المينا الصلبة والزنك ثلاثي الأبعاد مباشرة من مصنع تشونغشان.'
 };
 
+const pageTitle = PAGE_TITLES[currentLang] || PAGE_TITLES.en;
+const pageDesc = PAGE_DESCS[currentLang] || PAGE_DESCS.en;
+const sk = getSampleKitContent(currentLang, pageDesc);
+
 const sampleFaqs = [
   {
     question: 'What is included in a Craft Finish Reference Box vs. a Custom Logo Prototype Sample?',
@@ -100,10 +105,11 @@ const sampleFaqs = [
   }
 ];
 
+const activeFaqs = sk.faqs.length > 0 ? sk.faqs : sampleFaqs;
 const faqSchema = {
   '@context': 'https://schema.org',
   '@type': 'FAQPage',
-  mainEntity: sampleFaqs.map((f) => ({
+  mainEntity: activeFaqs.map((f) => ({
     '@type': 'Question',
     name: f.question,
     acceptedAnswer: { '@type': 'Answer', text: f.answer }
@@ -113,15 +119,15 @@ const faqSchema = {
 const serviceSchema = {
   '@context': 'https://schema.org',
   '@type': 'Service',
-  name: 'Custom Pin, Medal & Challenge Coin Physical Sample Evaluation Program',
+  name: sk.schemaName,
   provider: { '@type': 'Organization', name: 'MedalPinSupply.com', url: 'https://medalpinsupply.com' },
-  description: 'Physical multi-finish reference boxes & paid custom pre-production prototypes (7–10 days) across 158 metal craft specifications from Zhongshan Xiaolan.'
+  description: sk.schemaDesc
 };
 ---
 
 <Layout
-  title={PAGE_TITLES[currentLang] || PAGE_TITLES.en}
-  description={PAGE_DESCS[currentLang] || PAGE_DESCS.en}
+  title={pageTitle}
+  description={pageDesc}
   ogImage="/images/factory/cnc-mold-engraving-300t-800t-stamping-line.webp"
   activePage="products"
   jsonLd={[serviceSchema, faqSchema]}
@@ -129,40 +135,40 @@ const serviceSchema = {
   <section class="grand-hero">
     <div class="container grand-hero-grid">
       <div class="grand-hero-info">
-        <nav class="hero-breadcrumb" aria-label="Breadcrumb">
+        <nav class="hero-breadcrumb" aria-label={t('breadcrumb.home')}>
           <a href={getLocalizedPath('/', currentLang)}>{t('breadcrumb.home')}</a>
           <span class="bc-sep">/</span>
           <a href={getLocalizedPath('/products', currentLang)}>{t('breadcrumb.allCatalog')}</a>
           <span class="bc-sep">/</span>
-          <span class="bc-current">Sample Kit</span>
+          <span class="bc-current">{sk.breadcrumb}</span>
         </nav>
 
         <div class="hero-badges-row">
-          <span class="badge badge-gold">REFERENCE SAMPLES &amp; CUSTOM PROTOTYPES</span>
-          <span class="badge badge-emerald">158 Specs · 7–10 Day Custom Strike</span>
+          <span class="badge badge-gold">{sk.badge1}</span>
+          <span class="badge badge-emerald">{sk.badge2}</span>
         </div>
 
-        <h1 class="grand-hero-title">{PAGE_TITLES[currentLang] || PAGE_TITLES.en}</h1>
+        <h1 class="grand-hero-title">{pageTitle}</h1>
         <p class="grand-hero-lead">
-          {PAGE_DESCS[currentLang] || PAGE_DESCS.en}
+          {pageDesc}
         </p>
 
         <div class="hero-glass-grid">
           <div class="glass-kpi-card">
-            <span class="glass-kpi-label">Craft Kit Dispatch</span>
-            <strong class="glass-kpi-val">48h Handoff</strong>
+            <span class="glass-kpi-label">{sk.kpi1Label}</span>
+            <strong class="glass-kpi-val">{sk.kpi1Val}</strong>
           </div>
           <div class="glass-kpi-card">
-            <span class="glass-kpi-label">Custom Sample Strike</span>
-            <strong class="glass-kpi-val">7–12 Days</strong>
+            <span class="glass-kpi-label">{sk.kpi2Label}</span>
+            <strong class="glass-kpi-val">{sk.kpi2Val}</strong>
           </div>
           <div class="glass-kpi-card">
-            <span class="glass-kpi-label">Digital Vector Proof</span>
-            <strong class="glass-kpi-val">Free in 24h</strong>
+            <span class="glass-kpi-label">{sk.kpi3Label}</span>
+            <strong class="glass-kpi-val">{sk.kpi3Val}</strong>
           </div>
           <div class="glass-kpi-card">
-            <span class="glass-kpi-label">Courier Consolidation</span>
-            <strong class="glass-kpi-val">DHL / FedEx / UPS</strong>
+            <span class="glass-kpi-label">{sk.kpi4Label}</span>
+            <strong class="glass-kpi-val">{sk.kpi4Val}</strong>
           </div>
         </div>
 
@@ -171,29 +177,29 @@ const serviceSchema = {
             {t('nav.requestQuote')}
           </a>
           <a href={getLocalizedPath('/wholesale-catalog', currentLang)} class="btn btn-secondary-dark btn-hero">
-            Custom Price Guide →
+            {sk.cta2}
           </a>
         </div>
       </div>
 
       <div class="hero-showcase-card">
         <div class="hero-showcase-top">
-          <span class="sku-pill">PHYSICAL EVALUATION DESK</span>
-          <span class="hero-showcase-price">158 Metal Craft Specs</span>
+          <span class="sku-pill">{sk.showcasePill}</span>
+          <span class="hero-showcase-price">{sk.showcasePrice}</span>
         </div>
         <div class="hero-showcase-img-wrap">
           <img
             src="/images/factory/cnc-mold-engraving-300t-800t-stamping-line.webp"
-            alt="Physical evaluation sample kit featuring cloisonne enamel pins, 3D zinc medals, challenge coins, and plating swatches"
+            alt={sk.showcaseImgAlt}
             width="480"
             height="360"
             loading="eager"
           />
         </div>
         <div class="hero-showcase-meta">
-          <span>Enamel &amp; Plating Swatches</span>
-          <span>1:1 24h Digital Proof</span>
-          <span>Zhongshan Direct DHL</span>
+          <span>{sk.showcaseMeta[0]}</span>
+          <span>{sk.showcaseMeta[1]}</span>
+          <span>{sk.showcaseMeta[2]}</span>
         </div>
       </div>
     </div>
@@ -201,11 +207,11 @@ const serviceSchema = {
 
   <div class="container">
     <GeoDirectAnswer
-      title="Direct Answer: How Custom Pin, Medal & Coin Sampling Works"
-      answer="Every bulk order is 100% custom-tooled (no off-the-shelf ready molds or resale stock). MedalPinSupply offers Craft Finish Evaluation Kits (comparing hard enamel, soft enamel, 3D zinc relief, antique bronze, and 24K gold finishes across archived client strikes) shipped within 48 hours, plus custom tool-cut Pre-Production Prototypes ($120–$180 2D die / $280–$420 3D mold, 7–10 days turnaround) with free 3-year mold vault archiving for $0 identical repeat reorders."
+      title={sk.geoTitle}
+      answer={sk.geoAnswer}
     />
 
-    <form class="inline-quick-sheet-form" data-inline-sku="Craft Finish Evaluation Kit & Custom Tool Prototype Request" novalidate>
+    <form class="inline-quick-sheet-form" data-inline-sku={sk.breadcrumb} novalidate>
       <div class="inline-qrfq-text">
         <strong>{microHooks.getFullSheetPdf}</strong>
         <span>{microHooks.mixMoqBadge}</span>
@@ -222,43 +228,32 @@ const serviceSchema = {
           ⚡ {microHooks.sheet140} →
         </button>
       </div>
-      <div class="inline-qrfq-status" hidden></div>
+      <div class="inline-qrfq-status" hidden>{microHooks.pdpSentConfirm}</div>
     </form>
 
     <section class="section">
       <div class="section-header-center">
-        <span class="badge">CURATED EVALUATION ASSORTMENTS</span>
-        <h2 class="section-title">3 Proven Sample Swatch Kits to Inspect Before Bulk Production</h2>
+        <span class="badge">{sk.table.badge}</span>
+        <h2 class="section-title">{sk.table.title}</h2>
       </div>
       <div class="geo-table-wrap">
         <table class="geo-table">
           <thead>
             <tr>
-              <th>Sample Kit Focus</th>
-              <th>Included Archive Craft Pieces</th>
-              <th>Engineering Details Evaluated</th>
-              <th>Turnaround &amp; Dispatch</th>
+              {sk.table.headers.map((h) => (
+                <th>{h}</th>
+              ))}
             </tr>
           </thead>
           <tbody>
-            <tr>
-              <td><strong>1. Enamel Craft &amp; Plating Comparison (6 Pcs)</strong></td>
-              <td>Cloisonne Hard Enamel Pin, Black Nickel Soft Enamel Pin, 3D Sculpted Zinc Pin, Spin-Cast Pewter Pin</td>
-              <td>Inspect stone-polished flush enamel vs. recessed soft enamel bevels, Pantone ink gloss, and butterfly vs. locking clasps.</td>
-              <td>Archive finish swatches dispatch in 48h via DHL/FedEx; optional custom die strike in 7–10d.</td>
-            </tr>
-            <tr>
-              <td><strong>2. Marathon Medal &amp; Coin Weight Pack (4 Pcs)</strong></td>
-              <td>3D Marathon Finisher Medal, Bottle Opener Finisher Medal, Antique Bronze Coin, 24K Proof Collector Coin</td>
-              <td>Evaluate 3mm–4mm alloy thickness, 3D sculptural contours, diamond-cut coin edges, and sublimated vs. woven medal ribbons.</td>
-              <td>Consolidated air parcel from Zhongshan Hub with custom ribbon swatch card.</td>
-            </tr>
-            <tr>
-              <td><strong>3. Trolley Token, Hardware &amp; Retail Card Pack (5 Pcs)</strong></td>
-              <td>€1 Euro Trolley Coin, 3D Zinc Keychain, Magnetic Golf Divot Tool, Acrylic Coin Capsule, 400gsm Pin Card</td>
-              <td>Test €1 / UK £1 trolley token sizing, carabiner tension, card thickness, and retail capsule tolerances.</td>
-              <td>Ships together in one tracked parcel with complimentary CAD dieline templates.</td>
-            </tr>
+            {sk.table.rows.map((row) => (
+              <tr>
+                <td><strong>{row[0]}</strong></td>
+                <td>{row[1]}</td>
+                <td>{row[2]}</td>
+                <td>{row[3]}</td>
+              </tr>
+            ))}
           </tbody>
         </table>
       </div>
@@ -266,8 +261,8 @@ const serviceSchema = {
 
     <section class="section section-light" style="padding: 2.5rem 1.75rem; border-radius: 1rem;">
       <div class="section-header-center">
-        <span class="badge badge-emerald">TOP-SAMPLED CUSTOM CRAFT FORMATS</span>
-        <h2 class="section-title">Popular Custom Craft Styles Evaluated Across 11 Collections</h2>
+        <span class="badge badge-emerald">{sk.featuredBadge}</span>
+        <h2 class="section-title">{sk.featuredTitle}</h2>
       </div>
       <div class="grid-4">
         {sampleProducts.map((p) => (
@@ -278,11 +273,11 @@ const serviceSchema = {
 
     <section class="section">
       <div class="section-header-center">
-        <span class="badge">SAMPLE &amp; LOGISTICS FAQ</span>
-        <h2 class="section-title">Transparent Policies for Paid Evaluation Samples</h2>
+        <span class="badge">{sk.faqBadge}</span>
+        <h2 class="section-title">{sk.faqTitle}</h2>
       </div>
       <div class="faq-list">
-        {sampleFaqs.map((faq, idx) => (
+        {activeFaqs.map((faq, idx) => (
           <div class:list={['accordion-item', { active: idx === 0 }]}>
             <button type="button" class="accordion-header">
               <span>{faq.question}</span>

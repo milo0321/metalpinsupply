@@ -2,12 +2,13 @@
 import Layout from '../../layouts/Layout.astro';
 import GeoDirectAnswer from '../../components/GeoDirectAnswer.astro';
 import { getLanguageFromURL, getLocalizedPath, useTranslations, getMicroHookLabels } from '../../i18n/utils';
-import { getAboutTableData, getLocalizedPageFaqs } from '../../i18n/pageContentLocalization';
+import { getAboutTableData, getLocalizedPageFaqs, getStaticUiExtras } from '../../i18n/pageContentLocalization';
 
 const currentLang = getLanguageFromURL(Astro.url.pathname);
 const t = useTranslations(currentLang);
 const microHooks = getMicroHookLabels(currentLang);
 const aboutTable = getAboutTableData(currentLang);
+const ux = getStaticUiExtras(currentLang);
 const waUrl =
   'https://wa.me/8618750126315?text=Hello%20MedalPinSupply%2C%20I%20would%20like%20to%20inquire%20about%20custom%20enamel%20pins%2C%20medals%2C%20coins%20and%20wholesale%20pricing.';
 
@@ -160,8 +161,8 @@ const ABOUT_META_DESC_MAP: Record<string, string> = {
 
       <div class="hero-showcase-card">
         <div class="hero-showcase-top">
-          <span class="sku-pill">DIE CARVING · STAMPING · ENAMEL · PLATING</span>
-          <span class="hero-showcase-price">100% Pre-Shipment QC</span>
+          <span class="sku-pill">{ux.aboutPill}</span>
+          <span class="hero-showcase-price">{ux.aboutQcBadge}</span>
         </div>
         <div class="hero-showcase-img-wrap">
           <img
@@ -173,9 +174,9 @@ const ABOUT_META_DESC_MAP: Record<string, string> = {
           />
         </div>
         <div class="hero-showcase-meta">
-          <span>Zamak #3 Die-Casting</span>
-          <span>Die-Struck Brass &amp; Iron</span>
-          <span>Zhongshan Xiaolan</span>
+          <span>{ux.aboutMeta[0]}</span>
+          <span>{ux.aboutMeta[1]}</span>
+          <span>{ux.aboutMeta[2]}</span>
         </div>
       </div>
     </div>
@@ -210,7 +211,7 @@ const ABOUT_META_DESC_MAP: Record<string, string> = {
     <section class="section">
       <div class="grid-3">
         <div class="workshop-card">
-          <img src="/images/factory/cnc-mold-engraving-300t-800t-stamping-line.webp" alt="CNC Mold Engraving & 300T-800T Stamping Line" width="450" height="338" />
+          <img src="/images/factory/cnc-mold-engraving-300t-800t-stamping-line.webp" alt={t('about.card1Title')} width="450" height="338" />
           <h3>{t('about.card1Title')}</h3>
           <p>
             {t('about.card1Desc')}
@@ -218,7 +219,7 @@ const ABOUT_META_DESC_MAP: Record<string, string> = {
         </div>
 
         <div class="workshop-card">
-          <img src="/images/factory/pantone-enamel-color-fill-diamond-polishing.webp" alt="Pantone Enamel Color-Fill & Diamond Polishing" width="450" height="338" />
+          <img src="/images/factory/pantone-enamel-color-fill-diamond-polishing.webp" alt={t('about.card2Title')} width="450" height="338" />
           <h3>{t('about.card2Title')}</h3>
           <p>
             {t('about.card2Desc')}
@@ -226,7 +227,7 @@ const ABOUT_META_DESC_MAP: Record<string, string> = {
         </div>
 
         <div class="workshop-card">
-          <img src="/images/factory/electroplating-card-mounting-export-consolidation.webp" alt="Electroplating, Card Mounting & Export Consolidation" width="450" height="338" />
+          <img src="/images/factory/electroplating-card-mounting-export-consolidation.webp" alt={t('about.card3Title')} width="450" height="338" />
           <h3>{t('about.card3Title')}</h3>
           <p>
             {t('about.card3Desc')}

@@ -2,12 +2,13 @@
 import Layout from '../../layouts/Layout.astro';
 import GeoDirectAnswer from '../../components/GeoDirectAnswer.astro';
 import { getLanguageFromURL, getLocalizedPath, useTranslations, getMicroHookLabels } from '../../i18n/utils';
-import { getComplianceTableData, getLocalizedPageFaqs } from '../../i18n/pageContentLocalization';
+import { getComplianceTableData, getLocalizedPageFaqs, getStaticUiExtras } from '../../i18n/pageContentLocalization';
 
 const currentLang = getLanguageFromURL(Astro.url);
 const t = useTranslations(currentLang);
 const microHooks = getMicroHookLabels(currentLang);
 const compTable = getComplianceTableData(currentLang);
+const ux = getStaticUiExtras(currentLang);
 
 const complianceFaqs = [
   {
@@ -121,20 +122,20 @@ const pageDescription = COMPLIANCE_META_DESC_MAP[currentLang] || COMPLIANCE_META
 
         <div class="hero-glass-grid">
           <div class="glass-kpi-card">
-            <span class="glass-kpi-label">US CPSIA / Prop 65</span>
+            <span class="glass-kpi-label">{ux.compKpi1Label}</span>
             <strong class="glass-kpi-val">Pb &lt; 90 ppm</strong>
           </div>
           <div class="glass-kpi-card">
-            <span class="glass-kpi-label">EU EN 1811 Nickel</span>
+            <span class="glass-kpi-label">{ux.compKpi2Label}</span>
             <strong class="glass-kpi-val">&lt; 0.5 µg/cm²/wk</strong>
           </div>
           <div class="glass-kpi-card">
-            <span class="glass-kpi-label">Soft PVC Compound</span>
-            <strong class="glass-kpi-val">6P/7P Phthalate-Free</strong>
+            <span class="glass-kpi-label">{ux.compKpi3Label}</span>
+            <strong class="glass-kpi-val">{ux.compKpi3Val}</strong>
           </div>
           <div class="glass-kpi-card">
-            <span class="glass-kpi-label">Solder Pull-Force</span>
-            <strong class="glass-kpi-val">&gt; 4.5 kg Tensile</strong>
+            <span class="glass-kpi-label">{ux.compKpi4Label}</span>
+            <strong class="glass-kpi-val">{ux.compKpi4Val}</strong>
           </div>
         </div>
 
@@ -150,8 +151,8 @@ const pageDescription = COMPLIANCE_META_DESC_MAP[currentLang] || COMPLIANCE_META
 
       <div class="hero-showcase-card">
         <div class="hero-showcase-top">
-          <span class="sku-pill">CPSIA · EN71-3 · REACH NICKEL-FREE</span>
-          <span class="hero-showcase-price">100% Export Compliant</span>
+          <span class="sku-pill">{ux.compPill}</span>
+          <span class="hero-showcase-price">{ux.compExportBadge}</span>
         </div>
         <div class="hero-showcase-img-wrap">
           <img
@@ -163,9 +164,9 @@ const pageDescription = COMPLIANCE_META_DESC_MAP[currentLang] || COMPLIANCE_META
           />
         </div>
         <div class="hero-showcase-meta">
-          <span>Lead-Free Brass &amp; Zinc</span>
-          <span>Zero-Phthalate Enamel</span>
-          <span>SGS / Intertek Ready</span>
+          <span>{ux.compMeta[0]}</span>
+          <span>{ux.compMeta[1]}</span>
+          <span>{ux.compMeta[2]}</span>
         </div>
       </div>
     </div>

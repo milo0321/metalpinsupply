@@ -819,15 +819,39 @@ if (fs.existsSync(distDir)) {
   let strayCjkPages = 0;
   let internalNofollowOrQueryCount = 0;
   let localizedLeakCount = 0;
+  let proactiveModalCount = 0;
+  const BANNED_NON_EN_STRINGS = [
+    'Sent! Check your inbox shortly.',
+    'Hard vs. Soft Enamel Pin Guide',
+    'CORPORATE RECOGNITION BUDGET MATRIX',
+    'CURATED EVALUATION ASSORTMENTS',
+    'FACTORY PRICE BAND ARCHITECTURE',
+    '10-Second Fast Track',
+    'Prefill Price Guide Request',
+    'Prefer sending artwork or spreadsheets by email',
+    'Custom Craft Price Guide PDF',
+    'Free 24h Artwork Proof',
+    '300–500 Pcs Custom Quote',
+    '24h Proof &amp; Sample Kit',
+    'Corporate &amp; Event Gifts',
+    '(All Rights Reserved)',
+    '⚠ Please enter a valid work email address'
+  ];
   const nonEnPrefixRe = /^\/(?:de|fr|nl|es|it|pt|sv|da|no|fi|pl|cs|ru|ja|ko|id|ar)\//;
   const nonEnCollectionRe = /^\/(?:de|fr|nl|es|it|pt|sv|da|no|fi|pl|cs|ru|ja|ko|id|ar)\/collections\//;
   for (const f of htmlFiles) {
     const relFile = '/' + path.relative(distDir, f).replace(/\\/g, '/');
     const fullHtml = fs.readFileSync(f, 'utf8');
+    if (fullHtml.includes('mps-proactive-rfq-modal')) {
+      fail(`Blocking proactive quote modal (mps-proactive-rfq-modal) found in ${relFile}`);
+      proactiveModalCount++;
+    }
     if (nonEnPrefixRe.test(relFile)) {
-      if (fullHtml.includes('Sent! Check your inbox shortly.') || fullHtml.includes('Hard vs. Soft Enamel Pin Guide')) {
-        fail(`Hardcoded English inline UI leak found in localized page ${relFile}`);
-        localizedLeakCount++;
+      for (const banned of BANNED_NON_EN_STRINGS) {
+        if (fullHtml.includes(banned)) {
+          fail(`Hardcoded English inline UI leak ("${banned}") found in localized page ${relFile}`);
+          localizedLeakCount++;
+        }
       }
       if (nonEnCollectionRe.test(relFile) && /(?:One-Time Heavy 3D Mold|One-Time 3D Mold|One-Time 2D Stamping Die|One-Time 2D Setup Die)/.test(fullHtml)) {
         fail(`Raw untranslated English toolingFee leak found in localized collection ${relFile}`);
@@ -866,7 +890,8 @@ if (fs.existsSync(distDir)) {
       }
     }
     if (relFile === '/ja/index.html' || relFile.startsWith('/ja/')) continue;
-    const htmlNoJaLabel = fullHtml.replace(/日本語/g, '');
+    const targetCjkHtml = relFile === '/404.html' ? fullHtml.replace(/<script\b[\s\S]*?<\/script>/gi, '') : fullHtml;
+    const htmlNoJaLabel = targetCjkHtml.replace(/日本語/g, '');
     const cjkMatch = htmlNoJaLabel.match(/[\u4e00-\u9fff]+/g);
     if (cjkMatch) {
       fail(`Stray Chinese/CJK characters [${[...new Set(cjkMatch)].join(', ')}] found in ${relFile}`);
@@ -892,8 +917,8 @@ if (fs.existsSync(distDir)) {
   scanB2bDir(path.join(ROOT, 'src'));
   scanB2bDir(path.join(ROOT, 'public'));
 
-  if (seoGeoErrors === 0 && strayCjkPages === 0 && internalNofollowOrQueryCount === 0 && localizedLeakCount === 0 && b2bLeaks === 0) {
-    pass(`All ${checkedProdInsightPages} built Product, Collection & Insight pages verified for Canonical, 19 Hreflang tags, GeoDirectAnswer block, JSON-LD, 0 internal nofollow/query links, 0 stray CJK chars, 0 localized UI/tooling leaks, and 0 "B2B" terms.`);
+  if (seoGeoErrors === 0 && strayCjkPages === 0 && internalNofollowOrQueryCount === 0 && localizedLeakCount === 0 && proactiveModalCount === 0 && b2bLeaks === 0) {
+    pass(`All ${checkedProdInsightPages} built Product, Collection & Insight pages verified for Canonical, 19 Hreflang tags, GeoDirectAnswer block, JSON-LD, 0 internal nofollow/query links, 0 stray CJK chars, 0 localized UI/tooling leaks, 0 blocking proactive modals, and 0 "B2B" terms.`);
   }
 
   // ---------------------------------------------------------------------------
