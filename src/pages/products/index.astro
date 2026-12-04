@@ -15,6 +15,28 @@ const allProducts = await getCollection('products');
 const sortedProducts = allProducts.sort((a, b) => a.data.rowId - b.data.rowId);
 const primaryCollections = COLLECTIONS.filter((c) => c.group === 'primary');
 
+const ENAMEL_GUIDE_LABEL: Record<string, string> = {
+  en: 'Hard vs. Soft Enamel Pin Guide →',
+  de: 'Hart- vs. Weichemaille Ratgeber →',
+  fr: 'Guide Émail Dur vs Souple →',
+  nl: 'Harde vs. Zachte Emaille Gids →',
+  es: 'Guía Esmalte Duro vs Blando →',
+  it: 'Guida Smalto Duro vs Morbido →',
+  pt: 'Guia Esmalte Duro vs Macio →',
+  sv: 'Guide Hård vs Mjuk Emalj →',
+  da: 'Guide Hård vs Blød Emalje →',
+  no: 'Guide Hard vs Myk Emalje →',
+  fi: 'Kova vs. Pehmeä Emaliopas →',
+  pl: 'Poradnik Emalia Twarda vs Miękka →',
+  cs: 'Průvodce Tvrdý vs. Měkký Smalt →',
+  ru: 'Гид: Твёрдая vs Мягкая эмаль →',
+  ja: '七宝（ハード）vs ソフトエナメル解説 →',
+  ko: '하드 vs 소프트 에나멜 공법 가이드 →',
+  id: 'Panduan Enamel Keras vs Lunak →',
+  ar: 'دليل المينا الصلب مقابل اللين ←'
+};
+const enamelGuideText = ENAMEL_GUIDE_LABEL[currentLang] || ENAMEL_GUIDE_LABEL.en;
+
 const catalogFaqs = [
   {
     question: 'Are these stock items, or is every order custom-molded to client artwork?',
@@ -201,7 +223,7 @@ const CATALOG_META_DESC_MAP: Record<string, string> = {
           class="badge badge-dark"
           style="text-decoration: none;"
         >
-          📖 Hard vs. Soft Enamel Pin Guide →
+          📖 {enamelGuideText}
         </a>
       </div>
     </div>
@@ -222,7 +244,7 @@ const CATALOG_META_DESC_MAP: Record<string, string> = {
         <input
           type="email"
           class="inline-qrfq-input"
-          placeholder={`${t('contact.workEmail')} (name@company.com)`}
+          placeholder={microHooks.pdpInputPlaceholder}
           aria-label={t('contact.workEmail')}
           required
         />
@@ -230,7 +252,7 @@ const CATALOG_META_DESC_MAP: Record<string, string> = {
           ⚡ {microHooks.sheet140} →
         </button>
       </div>
-      <div class="inline-qrfq-status" hidden>✓ Sent! Check your inbox shortly.</div>
+      <div class="inline-qrfq-status" hidden>{microHooks.pdpSentConfirm}</div>
     </form>
 
     <!-- Instant Filter Toolbar -->

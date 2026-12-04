@@ -1267,6 +1267,46 @@ img {
   background: #0369a1 !important;
   color: #ffffff !important;
 }
+.proactive-rfq-alt {
+  margin-top: 0.9rem;
+  padding-top: 0.85rem;
+  border-top: 1px solid rgba(148, 163, 184, 0.25);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+.proactive-rfq-wa-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+  padding: 0.55rem 0.95rem;
+  border-radius: 0.5rem;
+  border: 1px solid #22c55e;
+  background: #16a34a;
+  color: #ffffff !important;
+  font-size: 0.84rem;
+  font-weight: 800;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background-color 0.16s ease;
+}
+.proactive-rfq-wa-btn:hover {
+  background: #15803d;
+  color: #ffffff !important;
+}
+.proactive-rfq-contact-link {
+  color: #7dd3fc !important;
+  font-size: 0.84rem;
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.proactive-rfq-contact-link:hover {
+  color: #ffffff !important;
+}
 @media (max-width: 640px) {
   .proactive-rfq-card {
     padding: 1.5rem 1.25rem 1.25rem;
@@ -1276,6 +1316,15 @@ img {
   }
   .proactive-rfq-input,
   .proactive-rfq-submit {
+    width: 100%;
+    text-align: center;
+  }
+  .proactive-rfq-alt {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .proactive-rfq-wa-btn,
+  .proactive-rfq-contact-link {
     width: 100%;
     text-align: center;
   }

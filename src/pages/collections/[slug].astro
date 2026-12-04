@@ -5,7 +5,7 @@ import ProductCard from '../../components/ProductCard.astro';
 import GeoDirectAnswer from '../../components/GeoDirectAnswer.astro';
 import { COLLECTIONS, type CollectionMeta } from '../../data/collections';
 import { getLanguageFromURL, useTranslations, getLocalizedPath, getMicroHookLabels } from '../../i18n/utils';
-import { localizeTitle, localizeMaterial, localizeHardwareOrMagnets } from '../../i18n/productLocalization';
+import { localizeTitle, localizeMaterial, localizeHardwareOrMagnets, localizeToolingFee } from '../../i18n/productLocalization';
 import { localizeCollectionContent, localizeInsightMeta } from '../../i18n/insightAndCollectionLocalization';
 
 export async function getStaticPaths() {
@@ -492,7 +492,7 @@ const COLLECTION_META_DESC_MAP: Record<string, string> = {
           <input
             type="email"
             class="inline-qrfq-input"
-            placeholder={`${t('contact.workEmail')} (name@company.com)`}
+            placeholder={microHooks.pdpInputPlaceholder}
             aria-label={t('contact.workEmail')}
             required
           />
@@ -500,7 +500,7 @@ const COLLECTION_META_DESC_MAP: Record<string, string> = {
             ⚡ {microHooks.sheet140} →
           </button>
         </div>
-        <div class="inline-qrfq-status" hidden>✓ Sent! Check your inbox shortly.</div>
+        <div class="inline-qrfq-status" hidden>{microHooks.pdpSentConfirm}</div>
       </form>
 
       <div class="grid-4">
@@ -560,7 +560,7 @@ const COLLECTION_META_DESC_MAP: Record<string, string> = {
                 <td>{localizeMaterial(p.data.material.split('/')[0].trim(), currentLang)}</td>
                 <td>{p.data.size} · {p.data.weight}</td>
                 <td>{localizeHardwareOrMagnets(p.data.attachmentEn, currentLang)}</td>
-                <td>{p.data.toolingFee.split('(')[0].trim()}</td>
+                <td>{localizeToolingFee(p.data.toolingFee, currentLang)}</td>
                 <td><strong>${p.data.tier2000}</strong></td>
               </tr>
             ))}

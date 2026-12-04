@@ -818,9 +818,22 @@ if (fs.existsSync(distDir)) {
 
   let strayCjkPages = 0;
   let internalNofollowOrQueryCount = 0;
+  let localizedLeakCount = 0;
+  const nonEnPrefixRe = /^\/(?:de|fr|nl|es|it|pt|sv|da|no|fi|pl|cs|ru|ja|ko|id|ar)\//;
+  const nonEnCollectionRe = /^\/(?:de|fr|nl|es|it|pt|sv|da|no|fi|pl|cs|ru|ja|ko|id|ar)\/collections\//;
   for (const f of htmlFiles) {
     const relFile = '/' + path.relative(distDir, f).replace(/\\/g, '/');
     const fullHtml = fs.readFileSync(f, 'utf8');
+    if (nonEnPrefixRe.test(relFile)) {
+      if (fullHtml.includes('Sent! Check your inbox shortly.') || fullHtml.includes('Hard vs. Soft Enamel Pin Guide')) {
+        fail(`Hardcoded English inline UI leak found in localized page ${relFile}`);
+        localizedLeakCount++;
+      }
+      if (nonEnCollectionRe.test(relFile) && /(?:One-Time Heavy 3D Mold|One-Time 3D Mold|One-Time 2D Stamping Die|One-Time 2D Setup Die)/.test(fullHtml)) {
+        fail(`Raw untranslated English toolingFee leak found in localized collection ${relFile}`);
+        localizedLeakCount++;
+      }
+    }
     const aTagRegex = /<a\b[^>]*>/gi;
     let am;
     while ((am = aTagRegex.exec(fullHtml)) !== null) {
@@ -860,8 +873,27 @@ if (fs.existsSync(distDir)) {
       strayCjkPages++;
     }
   }
-  if (seoGeoErrors === 0 && strayCjkPages === 0 && internalNofollowOrQueryCount === 0) {
-    pass(`All ${checkedProdInsightPages} built Product, Collection & Insight pages verified for Canonical, 19 Hreflang tags, GeoDirectAnswer block, JSON-LD, 0 internal nofollow/query links, and 0 stray Chinese characters.`);
+  // Guard: 0 occurrences of "B2B" in src/ or public/
+  let b2bLeaks = 0;
+  function scanB2bDir(dirPath) {
+    if (!fs.existsSync(dirPath)) return;
+    for (const ent of fs.readdirSync(dirPath, { withFileTypes: true })) {
+      const fullP = path.join(dirPath, ent.name);
+      if (ent.isDirectory()) scanB2bDir(fullP);
+      else if (/\.(astro|ts|js|mjs|cjs|json|md|txt|xml|css)$/.test(ent.name)) {
+        const txt = fs.readFileSync(fullP, 'utf8');
+        if (/\bB2B\b/.test(txt)) {
+          fail(`Prohibited term "B2B" found in ${path.relative(ROOT, fullP)}`);
+          b2bLeaks++;
+        }
+      }
+    }
+  }
+  scanB2bDir(path.join(ROOT, 'src'));
+  scanB2bDir(path.join(ROOT, 'public'));
+
+  if (seoGeoErrors === 0 && strayCjkPages === 0 && internalNofollowOrQueryCount === 0 && localizedLeakCount === 0 && b2bLeaks === 0) {
+    pass(`All ${checkedProdInsightPages} built Product, Collection & Insight pages verified for Canonical, 19 Hreflang tags, GeoDirectAnswer block, JSON-LD, 0 internal nofollow/query links, 0 stray CJK chars, 0 localized UI/tooling leaks, and 0 "B2B" terms.`);
   }
 
   // ---------------------------------------------------------------------------

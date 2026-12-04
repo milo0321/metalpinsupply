@@ -201,6 +201,16 @@ relatedSkus: ["MPS-114","MPS-115","MPS-116","MPS-117","MPS-118","MPS-049","MPS-0
   <li><strong>Matched Gift Tin &amp; Velvet Insertion:</strong> Factory kitting places matched sets neatly inside custom-cut velvet trays for immediate gifting.</li>
 </ul>
 
+<h3>Custom Belt Buckles Factory Pricing, 3D Mold Fees &amp; EOD / Club Loop Specs</h3>
+
+<p>Ordering <strong>custom belt buckles</strong> directly from our Zhongshan casting foundry (MOQ 300 pcs per design) eliminates domestic jobber markups across rodeo trophies, motorcycle clubs, and tactical <a href="/products/military-unit-enamel-belt-buckles">EOD belt buckle</a> runs on our <a href="/collections/executive-cufflinks-tie-bars">Executive Cufflinks &amp; Custom Belt Buckles</a> hub:</p>
+
+<ul>
+  <li><strong>Unit Pricing (300–2,000+ pcs EXW):</strong> $4.21–$6.61/pc for solid 120g–180g Zamak #3 zinc alloy castings (<a href="/products/biker-club-heavy-belt-buckles">Custom Biker &amp; Motorcycle Club Heavy Belt Buckles</a> &amp; Western trophy plates).</li>
+  <li><strong>One-Time 3D Mold Tooling:</strong> $280–$420 USD depending on outer plate width (3.5&quot;×2.5&quot; up to 4.25&quot;×3.25&quot; deep relief), stored free for 3 years for $0 tooling repeat editions.</li>
+  <li><strong>Rear Belt Hardware Standard:</strong> Reinforced 1.50&quot; (38mm) or 1.75&quot; (45mm) zinc swivel bail loops + brazed steel prong hooks rated for thick bridle leather snap belts.</li>
+</ul>
+
 <p><strong>Ready to finalize your custom brief or cross-check sibling tolerances?</strong></p>
 
 <p>Review matched craft specs across <a href="/collections/executive-cufflinks-tie-bars">Executive Cufflinks & Belt Buckles</a> and <a href="/collections/police-badges-insignia">Police, Security & Military Insignia</a>, or read the related engineering field guides below before approving tooling:</p>

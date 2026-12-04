@@ -1,6 +1,6 @@
 import type { SupportedLanguage } from './config';
 import { useTranslations, getLocalizedPath } from './utils';
-import { localizeTitle, localizeMaterial, localizeHardwareOrMagnets, localizeColors } from './productLocalization';
+import { localizeTitle, localizeMaterial, localizeHardwareOrMagnets, localizeColors, localizeToolingFee } from './productLocalization';
 
 const INSIGHT_CATEGORIES: Record<string, Record<SupportedLanguage, string>> = {
   "Materials & Manufacturing": {
@@ -3653,7 +3653,7 @@ export function localizeInsightHtml(rawHtml: string, guideData: any, lang: Suppo
           return `<tr>
         <td><a href="${pUrl}"><strong>${pTitle}</strong></a></td>
         <td>${pMat} · ${p.size} (${p.weight})</td>
-        <td>${p.moqNum || 300} ${pcs} · ${p.toolingFee}</td>
+        <td>${p.moqNum || 300} ${pcs} · ${localizeToolingFee(p.toolingFee, lang)}</td>
         <td>$${p.tier100} / $${p.tier500} / <strong>$${p.tier2000}</strong></td>
       </tr>`;
         })

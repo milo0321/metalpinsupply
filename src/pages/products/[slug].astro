@@ -136,7 +136,7 @@ const productSchema = {
       shippingDetails: {
         '@type': 'OfferShippingDetails',
         shippingRate: { '@type': 'MonetaryAmount', value: '0', currency: 'USD' },
-        shippingDestination: { '@type': 'DefinedRegion', addressCountry: ['US', 'GB', 'DE', 'FR', 'CA', 'AU', 'AE'] },
+        shippingDestination: { '@type': 'DefinedRegion', addressCountry: ['US', 'GB', 'DE', 'FR', 'CA', 'AU', 'AE', 'NL', 'BE', 'FI', 'SE', 'DK', 'NO', 'ES', 'IT', 'PL', 'CZ', 'KR', 'JP', 'SG'] },
         deliveryTime: {
           '@type': 'ShippingDeliveryTime',
           handlingTime: { '@type': 'QuantitativeValue', minValue: 12, maxValue: 22, unitCode: 'DAY' },
@@ -145,7 +145,7 @@ const productSchema = {
       },
       hasMerchantReturnPolicy: {
         '@type': 'MerchantReturnPolicy',
-        applicableCountry: ['US', 'GB', 'DE', 'FR', 'CA', 'AU', 'AE'],
+        applicableCountry: ['US', 'GB', 'DE', 'FR', 'CA', 'AU', 'AE', 'NL', 'BE', 'FI', 'SE', 'DK', 'NO', 'ES', 'IT', 'PL', 'CZ', 'KR', 'JP', 'SG'],
         returnPolicyCategory: 'https://schema.org/MerchantReturnNotPermitted',
         merchantReturnDays: 0
       }

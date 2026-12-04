@@ -210,6 +210,17 @@ relatedSkus: ["MPS-045","MPS-046","MPS-048","MPS-049","MPS-050","MPS-055","MPS-0
   <li><strong>Pre-Order Capsulated Kits Direct from Factory:</strong> Pairing coins directly with <a href="/products/acrylic-coin-capsules-stands">acrylic capsules</a> at the Zhongshan packing line saves downstream fulfillment assembly labor and protects mirror surfaces in transit.</li>
 </ul>
 
+<h3>2026 Challenge Coin Cost, Mold Fee &amp; DDP Air Breakdown</h3>
+
+<p>To benchmark exact <strong>challenge coin cost</strong> and factory <strong>challenge coins price</strong> tiers without broker markups (MOQ 300 pcs on our <a href="/collections/custom-challenge-coins">Custom Challenge Coins</a> hub), review the complete landed cost structure below:</p>
+
+<ul>
+  <li><strong>2D Soft / Hard Enamel Coin Unit Cost:</strong> $1.68–$2.95/pc EXW (500–2,000+ pcs at 1.75&quot;–2.0&quot;), including free individual PVC pouches and Pantone color matching.</li>
+  <li><strong>3D Sculpted Brass or Zinc Coin Unit Cost:</strong> $2.15–$5.52/pc EXW depending on diameter (1.75&quot;–2.50&quot;), dual-plating masking, diamond-cut oblique/rope edges, and epoxy domes.</li>
+  <li><strong>One-Time 2-Sided Mold Fee:</strong> $280–$400 USD per custom artwork (stored free for 3 years in our mold vault for $0 identical repeat reorders).</li>
+  <li><strong>Door-to-Door DDP Air Freight (US / EU / UK):</strong> Typically +$0.28–$0.55/pc including export clearance and import duties (5–8 business days air transit after 18–25 days bulk production).</li>
+</ul>
+
 <p><strong>Ready to benchmark specs or cross-check coin sizing and finish engineering?</strong></p>
 
 <p>Explore the full catalog across <a href="/collections/custom-challenge-coins">Custom Challenge Coins</a> and <a href="/collections/police-badges-insignia">Police &amp; Security Insignia</a>, or inspect our related technical sourcing playbooks below:</p>

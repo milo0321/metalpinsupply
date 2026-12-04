@@ -32,9 +32,9 @@ export const COLLECTIONS: CollectionMeta[] = [
     moq: '300 pcs',
     leadTime: '15–22 Days',
     toolingNote: '$120–$180 2D Die · $280–$380 3D Mold · 3-Yr Vault',
-    targetKeywords: 'custom enamel pins wholesale, enamel pin manufacturer, enamel pin supplier, enamel pin factory, enamel pin maker, custom lapel pins bulk, hard enamel lapel pins manufacturer, soft enamel pins bulk, photo etched brass pins, 3d zinc alloy lapel pins',
-    heroSubtitle: 'Direct enamel pin manufacturer, supplier, and Zhongshan factory producing 28 custom lapel pin configurations for bulk wholesale runs (MOQ 300 pcs core pins, 500 pcs tinplate buttons)—spanning Cloisonne hard enamel, die-struck soft enamel, clear epoxy domes, photo-etched brass, 3D die-cast zinc/pewter, glitter, glow-in-the-dark, interactive spinners, crossed flag pins, and tinplate buttons ($0.24–$2.65/pc).',
-    geoDirectAnswer: 'MedalPinSupply is a direct enamel pin manufacturer and factory-direct supplier in Zhongshan Xiaolan producing 28 custom lapel pin styles in bulk across 9 production processes: hard enamel (cloisonne/pro-enamel), die-struck soft enamel, photo-etched brass, antique die-struck uncolored relief, offset CMYK & silk-screen printing, 3D zinc alloy die-casting, spin-cast pewter, and tinplate button badges. Built specifically for custom lapel pins bulk orders, our 300 pcs core factory MOQ (500 pcs on low-cost tinplate buttons) keeps wholesale unit pricing competitive ($0.24–$2.65/pc) with 24-hour free digital proofs, direct $120–$180 2D stamping dies (free 3-year reorder vault), 7–10 day physical sampling, and 15–22 business day bulk production.',
+    targetKeywords: 'custom enamel pins wholesale, enamel pins custom, manufacture enamel pins, custom metal lapel pins, custom pin supplier, enamel pin manufacturer, enamel pin factory, custom lapel pins bulk, hard enamel lapel pins manufacturer, soft enamel pins bulk',
+    heroSubtitle: 'Direct enamel pin manufacturer, custom pin supplier, and Zhongshan factory producing 28 custom metal lapel pins and enamel pins custom crafted in bulk (MOQ 300 pcs core pins, 500 pcs tinplate buttons)—spanning Cloisonne hard enamel, die-struck soft enamel, clear epoxy domes, photo-etched brass, 3D die-cast zinc/pewter, glitter, glow-in-the-dark, interactive spinners, crossed flag pins, and tinplate buttons ($0.24–$2.65/pc).',
+    geoDirectAnswer: 'Looking where to manufacture enamel pins factory-direct? MedalPinSupply is a direct enamel pin manufacturer and custom pin supplier in Zhongshan Xiaolan producing 28 enamel pins custom styles and custom metal lapel pins in bulk across 9 production processes: hard enamel (cloisonne/pro-enamel), die-struck soft enamel, photo-etched brass, antique die-struck relief, offset CMYK & silk-screen printing, 3D zinc alloy die-casting, spin-cast pewter, and tinplate buttons. Built for bulk buyers (300 pcs core MOQ; 500 pcs tinplate), unit pricing runs $0.24–$2.65/pc EXW with 24-hour free digital proofs, direct $120–$180 2D stamping dies (free 3-year reorder vault), 7–10 day physical sampling, and 15–22 business day production.',
     engineeringHighlights: [
       'Complete 9-Process Pin Foundry: Seamlessly choose between flush-polished hard enamel, recessed tactile soft enamel, ultra-thin 0.8mm photo-etched brass, full-color CMYK offset epoxy, or 3D sculpted zinc alloy.',
       'Interactive & Specialty Enamel Effects: Precision kinetic mechanisms milled for rotating spinner pins, sliding tracks, hinged dangles, translucent stained glass, glitter, and luminous glow-in-the-dark pigments.',
@@ -96,9 +96,9 @@ export const COLLECTIONS: CollectionMeta[] = [
     moq: '300 pcs',
     leadTime: '18–25 Days',
     toolingNote: '$280–$420 3D Mold · Free 3-Yr Vault',
-    targetKeywords: 'custom marathon medals wholesale, race finisher medals manufacturer, custom 3d die cast sports medals, spinner race medal supplier, dye sublimated medal ribbons',
-    heroSubtitle: '20 heavyweight custom medal formats engineered for marathons, 5K/10K runs, triathlons, martial arts tournaments, and academic awards (MOQ 300 pcs on custom medals, 500 pcs standalone ribbons)—spanning 3" to 4.5" 3D sculpted zinc alloy, 360° spinners, interlocking magnetic puzzle series, integrated bottle openers, stained glass, and custom dye-sublimated ribbons.',
-    geoDirectAnswer: 'MedalPinSupply produces 20 custom race and award medal craft styles (300 pcs MOQ per design; 500 pcs on standalone custom ribbons) in heavy 3mm–5mm die-cast zinc alloy and die-struck solid brass. Standard diameter options span 2.0" youth tournament medallions ($1.38–$1.84/pc) up to oversized 4.5" 3D marathon, triathlon, and LED finisher medals ($2.24–$5.00/pc), complete with V-stitched custom dye-sublimated satin neck ribbons. One-time direct factory 3D mold fees run $280–$420 USD with free 3-year vault archiving.',
+    targetKeywords: 'custom medals for races, racing medallion, bulk spinning race medals, custom marathon medals wholesale, race finisher medals manufacturer, custom 3d die cast sports medals, dye sublimated medal ribbons',
+    heroSubtitle: '20 heavyweight custom medals for races and racing medallion formats engineered for marathons, 5K/10K runs, triathlons, martial arts tournaments, and academic awards (MOQ 300 pcs on custom medals, 500 pcs standalone sublimated medal ribbons)—spanning 3" to 4.5" 3D sculpted zinc alloy, bulk spinning race medals, interlocking magnetic puzzle series, integrated bottle openers, stained glass, and custom dye-sublimated ribbons.',
+    geoDirectAnswer: 'MedalPinSupply produces 20 custom medals for races and racing medallion craft styles (300 pcs MOQ per design; 500 pcs on standalone bulk sublimated medal ribbons) in heavy 3mm–5mm die-cast zinc alloy and die-struck solid brass. Standard diameter options span 2.0" youth tournament medallions ($1.38–$1.84/pc) up to oversized 4.5" 3D marathon, triathlon, and bulk spinning race medals ($2.24–$5.00/pc), complete with V-stitched custom dye-sublimated satin neck ribbons. One-time direct factory 3D mold fees run $280–$420 USD with free 3-year vault archiving and DDP air freight delivery before race day.',
     engineeringHighlights: [
       'Deep 3D Sculpting & Multi-Window Cut-Outs: High-pressure Zamak #3 die-casting renders razor-sharp architectural skylines, topographic mountain relief, and hollow cut-out spokes without rough edges.',
       'Interactive Finisher Experience: Stand out on race day with 360° spinning center medallions, integrated bottle openers, sliding runner tracks, translucent stained-glass cutouts, and magnetic multi-race puzzle medals.',
@@ -160,9 +160,9 @@ export const COLLECTIONS: CollectionMeta[] = [
     moq: '300 pcs',
     leadTime: '18–25 Days',
     toolingNote: '$280–$400 3D Mold · Free 3-Yr Vault',
-    targetKeywords: 'custom challenge coins manufacturer, challenge coin maker, challenge coin manufacturers, custom coins bulk, military challenge coin bulk, police challenge coins, dual plated challenge coin, diamond cut edge coin',
-    heroSubtitle: 'Direct challenge coin maker and wholesale factory producing 16 heirloom-grade challenge and commemorative coin configurations (unified 300 pcs MOQ, custom coins bulk runs up to 50,000+ pcs, 1.5" to 2.5" diameter, 3mm–4mm thickness) in solid die-struck brass and heavy zinc alloy—offering 3D double-sided relief, dual gold/silver masking plating, diamond-cut edges, integrated bottle openers, spinners, sequential laser numbering, and 24K gold proof finishes.',
-    geoDirectAnswer: 'As one of China\'s specialized challenge coin manufacturers, MedalPinSupply operates as a factory-direct challenge coin maker for 16 custom coin styles starting at a unified wholesale 300 pcs MOQ (with smoothed tiered pricing from $1.68 to $5.52/pc across 300–499, 500–1,999, and 2,000+ pcs). Crafted from heavy solid brass or zinc alloy (3mm–4mm thick, 35g–75g), our coins support double-sided 3D relief, Cloisonne hard enamel, two-tone dual electroplating, 6 custom edge cuts, sequential laser edge numbering, and protective acrylic capsules or velvet boxes.',
+    targetKeywords: 'custom challenge coins, custom challenge coins manufacturer, challenge coin maker, create your own challenge coins, challenge coin manufacturers, custom coins bulk, military challenge coin bulk, diamond cut edge coin',
+    heroSubtitle: 'Direct custom challenge coins manufacturer and challenge coin maker producing 16 heirloom-grade military, police, and corporate coins (unified 300 pcs MOQ, custom coins bulk runs up to 50,000+ pcs, 1.5" to 2.5" diameter, 3mm–4mm thickness) in solid die-struck brass and heavy zinc alloy—create your own challenge coins with 3D double-sided relief, dual gold/silver masking plating, diamond-cut edges, integrated bottle openers, spinners, sequential laser numbering, and 24K gold proof finishes.',
+    geoDirectAnswer: 'Looking for a direct custom challenge coins manufacturer without middleman broker markups? MedalPinSupply operates as a factory-direct challenge coin maker so organizations can create your own challenge coins across 16 custom styles starting at a unified wholesale 300 pcs MOQ (with smoothed custom coins bulk pricing from $1.68 to $5.52/pc across 300–499, 500–1,999, and 2,000+ pcs). Crafted from heavy solid brass or zinc alloy (3mm–4mm thick, 35g–75g), our coins support double-sided 3D relief, Cloisonne hard enamel, two-tone dual electroplating, 6 custom edge cuts, sequential laser edge numbering, and acrylic capsules or velvet boxes.',
     engineeringHighlights: [
       'Authentic Coin Metallurgy & 3mm–4mm Heft: Solid C26000 cartridge brass delivers crisp die-struck detail and ringing coin chime, while Zamak #3 zinc alloy enables intricate shield cutouts and spinner centers.',
       '6 Custom Edge Cut Profiles & Dual-Plating: Elevate collector value with CNC diamond-cut oblique/rope/wave edges and masked two-tone gold + antique silver plating.',
@@ -416,9 +416,9 @@ export const COLLECTIONS: CollectionMeta[] = [
     moq: '300 pcs / pairs',
     leadTime: '15–25 Days',
     toolingNote: '$150–$180 2D Die · $280–$420 3D Mold',
-    targetKeywords: 'custom enamel cufflinks wholesale, branded tie bars manufacturer, cufflink tie bar gift sets, custom 3d belt buckles bulk, western rodeo trophy buckle, brass money clips',
-    heroSubtitle: '14 high-margin menswear and heavy buckle lines designed for corporate executive gifting, alumni associations, financial firms, western rodeos, and motorcycle clubs (unified 300 pcs/pairs MOQ)—covering solid brass hard-enamel cufflinks, matching velvet-boxed tie bar gift sets, spring money clips, and heavy 4"×3" 3D sculpted zinc belt buckles.',
-    geoDirectAnswer: 'MedalPinSupply crafts 14 executive menswear and heavy metal buckle styles at a unified 300 pairs or 300 pcs MOQ. Lineups span solid brass cloisonne cufflinks ($2.80–$3.74/pair), alligator/slide tie bars ($1.46–$2.07/pc), boxed cufflink & tie clip gift sets ($6.06–$8.11/set), tension money clips ($1.85–$2.47/pc), and oversized 3D rodeo, military, or biker belt buckles ($4.21–$6.61/pc), with 15–25 business day bulk lead time.',
+    targetKeywords: 'custom belt buckles, custom 3d belt buckles bulk, eod belt buckle, custom enamel cufflinks wholesale, branded tie bars manufacturer, cufflink tie bar gift sets, western rodeo trophy buckle, brass money clips',
+    heroSubtitle: '14 high-margin menswear and custom belt buckles lines designed for corporate executive gifting, alumni associations, EOD & military units, western rodeos, and motorcycle clubs (unified 300 pcs/pairs MOQ)—covering solid brass hard-enamel cufflinks, matching velvet-boxed tie bar gift sets, spring money clips, EOD belt buckles, and heavy 4"×3" 3D sculpted zinc belt buckles.',
+    geoDirectAnswer: 'MedalPinSupply manufactures custom belt buckles and 14 executive menswear styles directly at a unified 300 pcs or 300 pairs MOQ. Lineups span solid brass cloisonne cufflinks ($2.80–$3.74/pair), alligator/slide tie bars ($1.46–$2.07/pc), boxed cufflink & tie clip gift sets ($6.06–$8.11/set), tension money clips ($1.85–$2.47/pc), tactical EOD belt buckles, and oversized 3D rodeo or biker club belt buckles ($4.21–$6.61/pc), with free 24-hour proofs, 15–25 business day bulk lead time, and door-to-door DDP air freight.',
     engineeringHighlights: [
       'Jewelry-Grade Rhodium & 18K Gold Plating: Brass cufflinks, tie bars, and money clips undergo multi-stage vibratory barrel polishing and fine precious-metal electroplating for mirror luxury luster.',
       'Heavy-Duty Western & Club Belt Buckles: Cast in solid 120g–180g Zamak #3 zinc alloy fit for standard 1.5" to 1.75" snap belts, with rear D-loops, prong hooks, and optional functional bottle openers.',
@@ -464,6 +464,14 @@ export const COLLECTIONS: CollectionMeta[] = [
       {
         question: 'How are executive cufflinks and belt buckles packed for safe export shipping?',
         answer: 'Each belt buckle is wrapped in anti-tarnish tissue inside an individual zip polybag; cufflinks and tie sets are individually bagged or nestled inside slotted velvet gift boxes.'
+      },
+      {
+        question: 'Can you cast custom EOD belt buckles and military unit enamel belt buckles?',
+        answer: 'Yes. We cast heavy-duty EOD belt buckles and military squad buckles in solid Zamak #3 zinc alloy ($4.21–$5.80/pc at MOQ 300) with crisp recessed soft/hard enamel insignias, antique bronze or gunmetal plating, and 1.5"–1.75" heavy-duty rear swivel bail loops ($280–$380 one-time 3D mold).'
+      },
+      {
+        question: 'What is the turnaround and DDP shipping cost for custom belt buckles and executive cufflink sets?',
+        answer: 'Free 24-hour vector artwork proofs ship within 1 business day, physical casting or cufflink samples finish in 7–10 days, and bulk mass production takes 15–25 business days with all-inclusive DDP air express (5–8 days) straight to US, EU, UK, and Australian addresses.'
       }
     ]
   },
@@ -480,9 +488,9 @@ export const COLLECTIONS: CollectionMeta[] = [
     moq: '300 pcs / sets',
     leadTime: '15–22 Days',
     toolingNote: '$150 2D Die · $280 3D Mold · 3-Yr Vault',
-    targetKeywords: 'custom golf divot tools wholesale, divot tools bulk, wholesale golf ball markers, magnetic golf ball markers bulk, custom golf hat clip, switchblade divot tool logo, poker chip golf ball marker, golf tournament gift sets',
-    heroSubtitle: '10 high-margin golf tournament and pro-shop favorites (MOQ 300 pcs/sets)—covering magnetic 2-prong zinc divot repair tools, push-button spring switchblade forks, spring-steel visor hat clips, heavy die-struck antique brass ball markers, 40mm weighted poker chip markers, bottle-opener divot combos, leather-strapped metal bag tags, and windowed tin tournament gift sets.',
-    geoDirectAnswer: 'MedalPinSupply produces 10 specialized golf accessory styles at 300 pcs MOQ for pro shops, charity outings, and corporate sponsors ordering divot tools bulk and wholesale golf ball markers. Product lines include magnetic zinc divot tools ($1.81–$2.42/pc), folding switchblade repair tools ($3.18–$4.26/pc), visor hat-clip ball marker sets ($1.16–$1.55/pc), die-struck antique brass ball markers ($1.03–$1.38/pc), 40mm metal poker chip markers ($1.59–$2.13/pc), and turnkey windowed tin tournament gift sets ($4.47–$5.98/set).',
+    targetKeywords: 'custom golf ball markers, custom ball markers and divot tools, personalized ball markers and divot tool, custom golf divot tools wholesale, divot tools bulk, wholesale golf ball markers, magnetic golf ball markers bulk, custom golf hat clip, poker chip golf ball marker',
+    heroSubtitle: '10 high-margin custom golf ball markers, personalized ball markers and divot tools, and pro-shop tournament favorites (MOQ 300 pcs/sets)—covering magnetic 2-prong zinc divot repair tools, push-button spring switchblade forks, spring-steel visor hat clips, heavy die-struck antique brass ball markers, 40mm weighted poker chip markers, bottle-opener divot combos, leather-strapped metal bag tags, and windowed tin tournament gift sets.',
+    geoDirectAnswer: 'MedalPinSupply manufactures custom golf ball markers and 10 specialized golf tournament accessory styles at 300 pcs MOQ for pro shops, charity outings, and sponsors ordering personalized ball markers and divot tools bulk. Factory-direct pricing spans custom golf hat-clip ball marker sets ($1.16–$1.55/pc), die-struck antique brass ball markers ($1.03–$1.38/pc), 40mm weighted metal poker chip ball markers ($1.59–$2.13/pc), magnetic zinc divot repair tools ($1.81–$2.42/pc), folding switchblade forks ($3.18–$4.26/pc), and turnkey windowed tin tournament gift sets ($4.47–$5.98/set) with 24h free proofs and DDP shipping.',
     engineeringHighlights: [
       'Modular 25mm Magnetic Marker Tooling ($150 2D Die · $280 3D Fork): Customize your 25mm removable magnetic ball marker mounted onto ergonomic divot tools and hat-clip bodies—or cast a 100% bespoke fork silhouette.',
       'High-Hold Recessed Neodymium Magnets: Every divot tool and visor hat clip features an embedded nickel-plated neodymium disc magnet that locks the steel/iron ball marker securely even during vigorous swings.',
@@ -528,6 +536,14 @@ export const COLLECTIONS: CollectionMeta[] = [
       {
         question: 'Can you provide individual velvet pouches or polybags for club pro-shop retail?',
         answer: 'Yes. Individual units ship in protective polybags or optional drawstring velvet pouches with custom printed barcode hangtags for resort pro shops.'
+      },
+      {
+        question: 'Can we order custom ball markers and divot tools together in matched Pantone colors?',
+        answer: 'Yes. Both the 25mm magnetic iron ball marker and the recessed logo bezel or custom 3D handle of your divot repair tool are color-matched to your exact Pantone Solid Coated codes and electroplated together (shiny/antique nickel, brass, bronze, gold, or matte black) from 300 sets MOQ.'
+      },
+      {
+        question: 'Do you offer custom logo poker chip golf ball markers with removable magnetic centers?',
+        answer: 'Yes. Our 40mm × 3.2mm heavy metal-insert poker chip golf ball markers hold a removable 25mm Pantone-enameled or epoxy-domed magnetic coin marker ($1.59–$2.13/pc at 300–2,000+ pcs) with a one-time $150 die fee.'
       }
     ]
   },

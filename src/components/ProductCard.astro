@@ -1,7 +1,7 @@
 ---
 import { getLanguageFromURL, getLocalizedPath, useTranslations, getMicroHookLabels } from '../i18n/utils';
 import type { SupportedLanguage } from '../i18n/config';
-import { localizeTitle, localizeMaterial } from '../i18n/productLocalization';
+import { localizeTitle, localizeMaterial, localizeHardwareOrMagnets } from '../i18n/productLocalization';
 
 interface Props {
   product: any;
@@ -15,6 +15,7 @@ const microHooks = getMicroHookLabels(currentLang);
 const p = product.data || product;
 const locTitle = localizeTitle(p.title, currentLang);
 const locMaterial = localizeMaterial(p.material.split('/')[0].trim(), currentLang);
+const locAttachment = localizeHardwareOrMagnets(p.attachmentEn, currentLang);
 const pdpUrl = getLocalizedPath(`/products/${p.slug}`, currentLang);
 const rfqUrl = getLocalizedPath('/contact', currentLang);
 const lowPrice = p.tier2000 || p.tier500;
@@ -67,7 +68,7 @@ const isTwoD = Boolean(p.readyMold);
 
     <div class="card-specs-mini">
       <div><strong>{t('card.material')}</strong> {locMaterial}</div>
-      <div><strong>{t('card.magnets')}</strong> {p.attachmentEn.slice(0, 44)}{p.attachmentEn.length > 44 ? '…' : ''}</div>
+      <div><strong>{t('card.magnets')}</strong> {locAttachment.slice(0, 44)}{locAttachment.length > 44 ? '…' : ''}</div>
     </div>
 
     <div class="card-price-box">

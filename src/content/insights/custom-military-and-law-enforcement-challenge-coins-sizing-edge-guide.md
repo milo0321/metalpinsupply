@@ -201,6 +201,17 @@ relatedSkus: ["MPS-045","MPS-046","MPS-047","MPS-052","MPS-051","MPS-054","MPS-0
   <li><strong>Capsule &amp; Velvet Box Sizing:</strong> Precision EVA foam rings cushion 40mm–50mm coins tightly inside acrylic presentation shells.</li>
 </ul>
 
+<h3>Challenge Coins Size &amp; Thickness Quick Reference (1.50&quot;–2.50&quot; Factory Specs)</h3>
+
+<p>When buyers search for <strong>challenge coins size</strong> benchmarks across military commands, fire departments, and police units, four standard diameters cover over 92% of custom orders (all produced at MOQ 300 pcs with free 24-hour proofs in our <a href="/collections/custom-challenge-coins">Custom Challenge Coins</a> foundry):</p>
+
+<ul>
+  <li><strong>1.50&quot; (38.1mm) × 3.0mm (~28g):</strong> Compact pocket carry and unit recognition runs ($1.68–$2.18/pc EXW).</li>
+  <li><strong>1.75&quot; (44.5mm) × 3.0–3.5mm (~38g):</strong> Classic US military standard challenge coin size balancing crisp rim lettering and air-freight weight ($1.92–$2.85/pc EXW).</li>
+  <li><strong>2.00&quot; (50.8mm) × 3.5mm (~48g–54g):</strong> Most popular police, firefighter, and command coin format—ideal canvas for 3D relief and diamond-cut rope edges ($2.15–$3.40/pc EXW).</li>
+  <li><strong>2.25&quot;–2.50&quot; (57–63.5mm) × 4.0mm (~65g–78g):</strong> Oversized collector, bottle-opener, or dual-plated presentation coins paired with protective acrylic capsules ($2.85–$5.52/pc EXW).</li>
+</ul>
+
 <p><strong>Ready to finalize your custom brief or cross-check sibling tolerances?</strong></p>
 
 <p>Review matched craft specs across <a href="/collections/custom-challenge-coins">Custom Challenge Coins</a> and <a href="/collections/police-badges-insignia">Police, Security & Military Insignia</a>, or read the related engineering field guides below before approving tooling:</p>

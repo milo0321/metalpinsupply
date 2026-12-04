@@ -2,7 +2,7 @@
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import WhatsAppWidget from '../components/WhatsAppWidget.astro';
-import { getLanguageFromURL, getDirection, getHreflangTags, useTranslations, getMicroHookLabels } from '../i18n/utils';
+import { getLanguageFromURL, getDirection, getHreflangTags, getLocalizedPath, useTranslations, getMicroHookLabels } from '../i18n/utils';
 import { languages, type SupportedLanguage } from '../i18n/config';
 import '../styles/global.css';
 import '../styles/rtl.css';
@@ -39,6 +39,27 @@ const currentLang = (lang || getLanguageFromURL(Astro.url.pathname) || 'en') as 
 const currentDir = dir || getDirection(currentLang);
 const t = useTranslations(currentLang);
 const microHooks = getMicroHookLabels(currentLang);
+const PROACTIVE_ALT_I18N: Record<SupportedLanguage, { waBtn: string; fullFormLink: string }> = {
+  en: { waBtn: 'Chat on WhatsApp', fullFormLink: 'Full Quote Form →' },
+  de: { waBtn: 'Per WhatsApp chatten', fullFormLink: 'Vollständiges Angebotsformular →' },
+  fr: { waBtn: 'Discuter sur WhatsApp', fullFormLink: 'Formulaire de devis complet →' },
+  nl: { waBtn: 'Chat via WhatsApp', fullFormLink: 'Volledig offerteformulier →' },
+  es: { waBtn: 'Chatear por WhatsApp', fullFormLink: 'Formulario completo de cotización →' },
+  it: { waBtn: 'Chatta su WhatsApp', fullFormLink: 'Modulo preventivo completo →' },
+  pt: { waBtn: 'Conversar no WhatsApp', fullFormLink: 'Formulário de orçamento completo →' },
+  sv: { waBtn: 'Chatta på WhatsApp', fullFormLink: 'Fullständigt offertformulär →' },
+  da: { waBtn: 'Chat på WhatsApp', fullFormLink: 'Fuld tilbudsformular →' },
+  no: { waBtn: 'Chat på WhatsApp', fullFormLink: 'Fullt pristilbudsskjema →' },
+  fi: { waBtn: 'Keskustele WhatsAppissa', fullFormLink: 'Täysi tarjouslomake →' },
+  pl: { waBtn: 'Czat na WhatsApp', fullFormLink: 'Pełny formularz wyceny →' },
+  cs: { waBtn: 'Chat přes WhatsApp', fullFormLink: 'Úplný poptávkový formulář →' },
+  ru: { waBtn: 'Чат в WhatsApp', fullFormLink: 'Полная форма расчёта →' },
+  ja: { waBtn: 'WhatsAppで今すぐ相談', fullFormLink: '詳細お見積りフォーム →' },
+  ko: { waBtn: 'WhatsApp 즉시 상담', fullFormLink: '상세 견적서 작성 →' },
+  id: { waBtn: 'Chat di WhatsApp', fullFormLink: 'Formulir Penawaran Lengkap →' },
+  ar: { waBtn: 'دردشة واتساب الفورية', fullFormLink: 'نموذج عرض الأسعار الكامل ←' }
+};
+const proactiveAlt = PROACTIVE_ALT_I18N[currentLang] || PROACTIVE_ALT_I18N.en;
 const langConfig = languages[currentLang];
 const gtmId = import.meta.env.PUBLIC_GTM_ID?.trim() || 'GTM-NX7XN5MK';
 const turnstileSiteKey = (
@@ -340,6 +361,14 @@ const allSchemas = [...defaultSchemas, ...extraSchemas];
             </div>
             <span class="inline-qrfq-status" hidden>{microHooks.pdpSentConfirm}</span>
           </form>
+          <div class="proactive-rfq-alt">
+            <button type="button" id="mps-proactive-wa-btn" class="proactive-rfq-wa-btn">
+              💬 {proactiveAlt.waBtn}
+            </button>
+            <a href={getLocalizedPath('/contact', currentLang)} class="proactive-rfq-contact-link">
+              {proactiveAlt.fullFormLink}
+            </a>
+          </div>
         </div>
       </div>
     )}
@@ -1069,6 +1098,23 @@ const allSchemas = [...defaultSchemas, ...extraSchemas];
 
         var closeBtn = document.getElementById('mps-proactive-close');
         if (closeBtn) closeBtn.addEventListener('click', closeProactiveModal);
+        var waAltBtn = document.getElementById('mps-proactive-wa-btn');
+        if (waAltBtn) {
+          waAltBtn.addEventListener('click', function () {
+            closeProactiveModal();
+            suppressPrompt();
+            var fab = document.getElementById('whatsappFabBtn');
+            if (fab) fab.click();
+            try {
+              if (typeof window.gtag === 'function') {
+                window.gtag('event', 'proactive_rfq_wa_click', {
+                  event_category: 'conversion_intent',
+                  page_path: window.location.pathname
+                });
+              }
+            } catch (_) {}
+          });
+        }
         modalEl.addEventListener('click', function (e) {
           if (e.target === modalEl) closeProactiveModal();
         });

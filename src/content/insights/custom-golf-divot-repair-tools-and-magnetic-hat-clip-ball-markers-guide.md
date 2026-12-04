@@ -203,6 +203,16 @@ relatedSkus: ["MPS-119","MPS-120","MPS-121","MPS-122","MPS-123","MPS-124","MPS-1
   <li><strong>Matched Gift Tin &amp; Velvet Insertion:</strong> Factory kitting places matched sets neatly inside custom-cut velvet trays for immediate gifting.</li>
 </ul>
 
+<h3>Custom Golf Ball Markers &amp; Personalized Divot Tool Factory Spec Matrix</h3>
+
+<p>For pro shops and charity tournament sponsors ordering <strong>custom golf ball markers</strong> and <strong>personalized ball markers and divot tool</strong> kits at 300 pcs MOQ via our <a href="/collections/custom-golf-accessories">Custom Golf Divot Tools &amp; Ball Markers</a> catalog:</p>
+
+<ul>
+  <li><strong>25mm Magnetic Enamel Ball Markers &amp; Hat Clips:</strong> $1.03–$1.55/pc EXW ($150 one-time 2D stamping die, stamped in ferromagnetic iron so antique brass/nickel markers snap tightly to recessed neodymium magnets).</li>
+  <li><strong>40mm Heavy Metal Poker Chip Golf Ball Markers:</strong> $1.59–$2.13/pc EXW on our <a href="/products/poker-chip-golf-ball-markers">Custom Heavy Metal Poker Chip Golf Ball Markers</a> with removable 25mm dual-sided magnetic center coins.</li>
+  <li><strong>Magnetic Zinc &amp; Switchblade Divot Repair Tools:</strong> $1.81–$4.26/pc EXW ($150 2D marker die or $280 custom 3D fork mold), with optional windowed tournament gift tins ($4.47–$5.98/set) and 24-hour free proofs.</li>
+</ul>
+
 <p><strong>Ready to finalize your custom brief or cross-check sibling tolerances?</strong></p>
 
 <p>Review matched craft specs across <a href="/collections/custom-golf-accessories">Custom Golf Divot Tools & Markers</a> and <a href="/collections/patches-pvc-packaging">Custom Patches, PVC & Packaging</a>, or read the related engineering field guides below before approving tooling:</p>
