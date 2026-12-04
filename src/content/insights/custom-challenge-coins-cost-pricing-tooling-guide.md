@@ -221,8 +221,6 @@ relatedSkus: ["MPS-045","MPS-046","MPS-048","MPS-049","MPS-050","MPS-055","MPS-0
   <li><strong>Door-to-Door DDP Air Freight (US / EU / UK):</strong> Typically +$0.28–$0.55/pc including export clearance and import duties (5–8 business days air transit after 18–25 days bulk production).</li>
 </ul>
 
-<p>Ready to benchmark interactive desktop variants? Compare commemorative die-struck medallions with our Fuzhou precision metal division's <a href="https://fidgetsupply.com/collections/haptic-fidget-coins" target="_blank" rel="noopener noreferrer">wholesale metal haptic fidget coins</a> and review <a href="https://fidgetsupply.com/compliance-safety" target="_blank" rel="noopener noreferrer">US CPSC 16 CFR 1262 &amp; IATA PI953 export compliance</a> for neodymium magnetic editions.</p>
-
 <p><strong>Ready to benchmark specs or cross-check coin sizing and finish engineering?</strong></p>
 
 <p>Explore the full catalog across <a href="/collections/custom-challenge-coins">Custom Challenge Coins</a> and <a href="/collections/police-badges-insignia">Police &amp; Security Insignia</a>, or inspect our related technical sourcing playbooks below:</p>

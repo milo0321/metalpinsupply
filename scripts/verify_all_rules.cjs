@@ -820,6 +820,8 @@ if (fs.existsSync(distDir)) {
   let internalNofollowOrQueryCount = 0;
   let localizedLeakCount = 0;
   let proactiveModalCount = 0;
+  let footerSisterDofollow = 0;
+  const sisterDomainRe = /href=["']https:\/\/(?:ruixinggifts|ecopacksourcing|carrysourcing|fidgetsupply|towelsourcing|cafesupplychain)\.com[^"']*["']/i;
   const BANNED_NON_EN_STRINGS = [
     'Sent! Check your inbox shortly.',
     'Hard vs. Soft Enamel Pin Guide',
@@ -845,6 +847,16 @@ if (fs.existsSync(distDir)) {
     if (fullHtml.includes('mps-proactive-rfq-modal')) {
       fail(`Blocking proactive quote modal (mps-proactive-rfq-modal) found in ${relFile}`);
       proactiveModalCount++;
+    }
+    const footerMatch = fullHtml.match(/<footer\b[\s\S]*?<\/footer>/i);
+    if (footerMatch) {
+      const fAnchors = footerMatch[0].match(/<a\b[^>]*>/gi) || [];
+      for (const aTag of fAnchors) {
+        if (sisterDomainRe.test(aTag) && !/rel=["'][^"']*nofollow/i.test(aTag)) {
+          fail(`Footer cross-domain sister link missing rel="nofollow" in ${relFile}: ${aTag}`);
+          footerSisterDofollow++;
+        }
+      }
     }
     if (nonEnPrefixRe.test(relFile)) {
       for (const banned of BANNED_NON_EN_STRINGS) {
@@ -917,8 +929,8 @@ if (fs.existsSync(distDir)) {
   scanB2bDir(path.join(ROOT, 'src'));
   scanB2bDir(path.join(ROOT, 'public'));
 
-  if (seoGeoErrors === 0 && strayCjkPages === 0 && internalNofollowOrQueryCount === 0 && localizedLeakCount === 0 && proactiveModalCount === 0 && b2bLeaks === 0) {
-    pass(`All ${checkedProdInsightPages} built Product, Collection & Insight pages verified for Canonical, 19 Hreflang tags, GeoDirectAnswer block, JSON-LD, 0 internal nofollow/query links, 0 stray CJK chars, 0 localized UI/tooling leaks, 0 blocking proactive modals, and 0 "B2B" terms.`);
+  if (seoGeoErrors === 0 && strayCjkPages === 0 && internalNofollowOrQueryCount === 0 && localizedLeakCount === 0 && proactiveModalCount === 0 && footerSisterDofollow === 0 && b2bLeaks === 0) {
+    pass(`All ${checkedProdInsightPages} built Product, Collection & Insight pages verified for Canonical, 19 Hreflang tags, GeoDirectAnswer block, JSON-LD, 0 internal nofollow/query links, 0 stray CJK chars, 0 localized UI/tooling leaks, 0 blocking proactive modals, 0 footer sister-site dofollow links, and 0 "B2B" terms.`);
   }
 
   // ---------------------------------------------------------------------------

@@ -14,25 +14,25 @@ const currentYear = new Date().getFullYear();
 const primaryCollections = COLLECTIONS.filter((c) => c.group === 'primary');
 const crossCollections = COLLECTIONS.filter((c) => c.group === 'cross');
 
-const FOOTER_EXTRA_I18N: Record<SupportedLanguage, { sampleKitLink: string; corpGiftsLink: string; homeAria: string }> = {
-  en: { sampleKitLink: '24h Proof & Sample Kit', corpGiftsLink: 'Corporate & Event Gifts', homeAria: 'MedalPinSupply.com Homepage' },
-  de: { sampleKitLink: '24h-Entwurf & Musterkoffer', corpGiftsLink: 'Firmengeschenke & Jubiläen', homeAria: 'MedalPinSupply.com Startseite' },
-  fr: { sampleKitLink: 'BAT 24h & Coffret Échantillons', corpGiftsLink: 'Cadeaux d’Entreprise & VIP', homeAria: 'Accueil MedalPinSupply.com' },
-  nl: { sampleKitLink: '24u Proef & Monsterdoos', corpGiftsLink: 'Relatiegeschenken & Jubilea', homeAria: 'MedalPinSupply.com Startpagina' },
-  es: { sampleKitLink: 'Boceto 24h y Muestras', corpGiftsLink: 'Regalos Corporativos y Eventos', homeAria: 'Inicio MedalPinSupply.com' },
-  it: { sampleKitLink: 'Bozza 24h e Kit Campioni', corpGiftsLink: 'Regali Aziendali ed Eventi', homeAria: 'Home MedalPinSupply.com' },
-  pt: { sampleKitLink: 'Arte 24h e Kit de Amostras', corpGiftsLink: 'Brindes Corporativos e Eventos', homeAria: 'Início MedalPinSupply.com' },
-  sv: { sampleKitLink: '24h Skiss & Provlåda', corpGiftsLink: 'Företagsgåvor & Jubileum', homeAria: 'MedalPinSupply.com Startsida' },
-  da: { sampleKitLink: '24t Skitse & Prøveæske', corpGiftsLink: 'Firmagaver & Jubilæum', homeAria: 'MedalPinSupply.com Forside' },
-  no: { sampleKitLink: '24t Skisse & Prøveboks', corpGiftsLink: 'Firmagaver & Jubileum', homeAria: 'MedalPinSupply.com Forside' },
-  fi: { sampleKitLink: '24h Vedos & Näytepakkaus', corpGiftsLink: 'Yrityslahjat & Tapahtumat', homeAria: 'MedalPinSupply.com Etusivu' },
-  pl: { sampleKitLink: 'Projekt 24h i Pudełko Próbek', corpGiftsLink: 'Upominki Firmowe i Eventowe', homeAria: 'Strona główna MedalPinSupply.com' },
-  cs: { sampleKitLink: '24h Náhled a Sada Vzorků', corpGiftsLink: 'Firemní Dárky a Ocenění', homeAria: 'Úvodní stránka MedalPinSupply.com' },
-  ru: { sampleKitLink: 'Макет 24ч и Набор образцов', corpGiftsLink: 'Корпоративные подарки', homeAria: 'Главная страница MedalPinSupply.com' },
-  ja: { sampleKitLink: '24時間無料校正＆サンプルキット', corpGiftsLink: '企業周年・VIP記念品', homeAria: 'MedalPinSupply.com トップページ' },
-  ko: { sampleKitLink: '24시간 무료 시안 & 샘플 키트', corpGiftsLink: '기업 기념품 & 근속 선물', homeAria: 'MedalPinSupply.com 홈' },
-  id: { sampleKitLink: 'Desain 24 Jam & Paket Sampel', corpGiftsLink: 'Suvenir Korporat & Acara', homeAria: 'Beranda MedalPinSupply.com' },
-  ar: { sampleKitLink: 'تصميم 24 ساعة وصندوق العينات', corpGiftsLink: 'هدايا الشركات والفعاليات', homeAria: 'الصفحة الرئيسية MedalPinSupply.com' }
+const FOOTER_EXTRA_I18N: Record<SupportedLanguage, { sampleKitLink: string; corpGiftsLink: string; costCalcLink: string; homeAria: string }> = {
+  en: { sampleKitLink: '24h Proof & Sample Kit', corpGiftsLink: 'Corporate & Event Gifts', costCalcLink: 'Cost & Mold Calculator', homeAria: 'MedalPinSupply.com Homepage' },
+  de: { sampleKitLink: '24h-Entwurf & Musterkoffer', corpGiftsLink: 'Firmengeschenke & Jubiläen', costCalcLink: 'Kosten- & Formenrechner', homeAria: 'MedalPinSupply.com Startseite' },
+  fr: { sampleKitLink: 'BAT 24h & Coffret Échantillons', corpGiftsLink: 'Cadeaux d’Entreprise & VIP', costCalcLink: 'Calculateur de Coût & Moules', homeAria: 'Accueil MedalPinSupply.com' },
+  nl: { sampleKitLink: '24u Proef & Monsterdoos', corpGiftsLink: 'Relatiegeschenken & Jubilea', costCalcLink: 'Kosten- & Matrijscalculator', homeAria: 'MedalPinSupply.com Startpagina' },
+  es: { sampleKitLink: 'Boceto 24h y Muestras', corpGiftsLink: 'Regalos Corporativos y Eventos', costCalcLink: 'Calculadora de Costos y Moldes', homeAria: 'Inicio MedalPinSupply.com' },
+  it: { sampleKitLink: 'Bozza 24h e Kit Campioni', corpGiftsLink: 'Regali Aziendali ed Eventi', costCalcLink: 'Calcolatore Costi e Stampi', homeAria: 'Home MedalPinSupply.com' },
+  pt: { sampleKitLink: 'Arte 24h e Kit de Amostras', corpGiftsLink: 'Brindes Corporativos e Eventos', costCalcLink: 'Calculadora de Custos e Moldes', homeAria: 'Início MedalPinSupply.com' },
+  sv: { sampleKitLink: '24h Skiss & Provlåda', corpGiftsLink: 'Företagsgåvor & Jubileum', costCalcLink: 'Kostnads- & Formkalkylator', homeAria: 'MedalPinSupply.com Startsida' },
+  da: { sampleKitLink: '24t Skitse & Prøveæske', corpGiftsLink: 'Firmagaver & Jubilæum', costCalcLink: 'Pris- & Værktøjsberegner', homeAria: 'MedalPinSupply.com Forside' },
+  no: { sampleKitLink: '24t Skisse & Prøveboks', corpGiftsLink: 'Firmagaver & Jubileum', costCalcLink: 'Kostnads- & Verktøykalkulator', homeAria: 'MedalPinSupply.com Forside' },
+  fi: { sampleKitLink: '24h Vedos & Näytepakkaus', corpGiftsLink: 'Yrityslahjat & Tapahtumat', costCalcLink: 'Hinta- & Muottilaskuri', homeAria: 'MedalPinSupply.com Etusivu' },
+  pl: { sampleKitLink: 'Projekt 24h i Pudełko Próbek', corpGiftsLink: 'Upominki Firmowe i Eventowe', costCalcLink: 'Kalkulator Kosztów i Matryc', homeAria: 'Strona główna MedalPinSupply.com' },
+  cs: { sampleKitLink: '24h Náhled a Sada Vzorků', corpGiftsLink: 'Firemní Dárky a Ocenění', costCalcLink: 'Kalkulačka Nákladů a Forem', homeAria: 'Úvodní stránka MedalPinSupply.com' },
+  ru: { sampleKitLink: 'Макет 24ч и Набор образцов', corpGiftsLink: 'Корпоративные подарки', costCalcLink: 'Калькулятор цен и штампов', homeAria: 'Главная страница MedalPinSupply.com' },
+  ja: { sampleKitLink: '24時間無料校正＆サンプルキット', corpGiftsLink: '企業周年・VIP記念品', costCalcLink: '原価＆金型費シミュレーター', homeAria: 'MedalPinSupply.com トップページ' },
+  ko: { sampleKitLink: '24시간 무료 시안 & 샘플 키트', corpGiftsLink: '기업 기념품 & 근속 선물', costCalcLink: '원가 및 금형비 계산기', homeAria: 'MedalPinSupply.com 홈' },
+  id: { sampleKitLink: 'Desain 24 Jam & Paket Sampel', corpGiftsLink: 'Suvenir Korporat & Acara', costCalcLink: 'Kalkulator Biaya & Cetakan', homeAria: 'Beranda MedalPinSupply.com' },
+  ar: { sampleKitLink: 'تصميم 24 ساعة وصندوق العينات', corpGiftsLink: 'هدايا الشركات والفعاليات', costCalcLink: 'حاسبة التكلفة والقوالب', homeAria: 'الصفحة الرئيسية MedalPinSupply.com' }
 };
 const footerExtra = FOOTER_EXTRA_I18N[currentLang] || FOOTER_EXTRA_I18N.en;
 ---
@@ -155,6 +155,7 @@ const footerExtra = FOOTER_EXTRA_I18N[currentLang] || FOOTER_EXTRA_I18N.en;
         <li><a href={getLocalizedPath('/insights/custom-marathon-and-5k-10k-finisher-medals-race-director-sourcing-guide', currentLang)}>{t('footer.guide2')}</a></li>
         <li><a href={getLocalizedPath('/insights/custom-military-and-law-enforcement-challenge-coins-sizing-edge-guide', currentLang)}>{t('footer.guide3')}</a></li>
         <li><a href={getLocalizedPath('/insights/european-trolley-coin-keyrings-1-euro-vs-12-sided-uk-pound-specs', currentLang)}>{t('footer.guide4')}</a></li>
+        <li><a href={getLocalizedPath('/cost-calculator', currentLang)}>{footerExtra.costCalcLink}</a></li>
         <li><a href={getLocalizedPath('/compliance-safety', currentLang)}>{t('nav.complianceSafety')}</a></li>
         <li><a href={getLocalizedPath('/about', currentLang)}>{t('nav.about')}</a></li>
       </ul>
@@ -197,7 +198,7 @@ const footerExtra = FOOTER_EXTRA_I18N[currentLang] || FOOTER_EXTRA_I18N.en;
 
       <div class="network-cards-grid">
         <!-- Sister Site 1: Ruixing Gifts -->
-        <a href="https://ruixinggifts.com" target="_blank" rel="noopener noreferrer" class="network-link network-card network-card-ruixing">
+        <a href="https://ruixinggifts.com" target="_blank" rel="nofollow noopener noreferrer" class="network-link network-card network-card-ruixing">
           <div class="network-card-icon icon-ruixing" aria-hidden="true">
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 12 20 22 4 22 4 12"/><rect x="2" y="7" width="20" height="5"/><line x1="12" y1="22" x2="12" y2="7"/><path d="M12 7H7.5a2.5 2.5 0 0 1 0-5C11 2 12 7 12 7z"/><path d="M12 7h4.5a2.5 2.5 0 0 0 0-5C13 2 12 7 12 7z"/></svg>
           </div>
@@ -214,7 +215,7 @@ const footerExtra = FOOTER_EXTRA_I18N[currentLang] || FOOTER_EXTRA_I18N.en;
         </a>
 
         <!-- Sister Site 2: EcoPack Sourcing -->
-        <a href="https://ecopacksourcing.com" target="_blank" rel="noopener noreferrer" class="network-link network-card network-card-ecopack">
+        <a href="https://ecopacksourcing.com" target="_blank" rel="nofollow noopener noreferrer" class="network-link network-card network-card-ecopack">
           <div class="network-card-icon icon-ecopack" aria-hidden="true">
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/></svg>
           </div>
@@ -231,7 +232,7 @@ const footerExtra = FOOTER_EXTRA_I18N[currentLang] || FOOTER_EXTRA_I18N.en;
         </a>
 
         <!-- Sister Site 3: CarrySourcing -->
-        <a href="https://carrysourcing.com" target="_blank" rel="noopener noreferrer" class="network-link network-card network-card-carry">
+        <a href="https://carrysourcing.com" target="_blank" rel="nofollow noopener noreferrer" class="network-link network-card network-card-carry">
           <div class="network-card-icon icon-carry" aria-hidden="true">
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
           </div>
@@ -248,7 +249,7 @@ const footerExtra = FOOTER_EXTRA_I18N[currentLang] || FOOTER_EXTRA_I18N.en;
         </a>
 
         <!-- Sister Site 4: FidgetSupply -->
-        <a href="https://fidgetsupply.com" target="_blank" rel="noopener noreferrer" class="network-link network-card network-card-fidget">
+        <a href="https://fidgetsupply.com" target="_blank" rel="nofollow noopener noreferrer" class="network-link network-card network-card-fidget">
           <div class="network-card-icon icon-fidget" aria-hidden="true">
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 20.66 7 20.66 17 12 22 3.34 17 3.34 7 12 2"/><circle cx="12" cy="12" r="3"/></svg>
           </div>
@@ -265,7 +266,7 @@ const footerExtra = FOOTER_EXTRA_I18N[currentLang] || FOOTER_EXTRA_I18N.en;
         </a>
 
         <!-- Sister Site 5: TowelSourcing -->
-        <a href="https://towelsourcing.com" target="_blank" rel="noopener noreferrer" class="network-link network-card network-card-towel">
+        <a href="https://towelsourcing.com" target="_blank" rel="nofollow noopener noreferrer" class="network-link network-card network-card-towel">
           <div class="network-card-icon icon-towel" aria-hidden="true">
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v14l-3-2-3 2-3-2-3 2V6z"/><path d="M18 8h2a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2h-2"/></svg>
           </div>
