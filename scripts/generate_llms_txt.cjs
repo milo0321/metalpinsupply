@@ -230,6 +230,7 @@ function main() {
     '- US CPSIA, EU EN71-3, REACH & Nickel-Free Compliance: https://medalpinsupply.com/compliance-safety',
     '- Zhongshan Xiaolan Factory Tour & Stamping/Plating Lines: https://medalpinsupply.com/about',
     '- Request 24h Wholesale Quote & Free Vector Proof: https://medalpinsupply.com/contact',
+    '- Interactive Custom Pin, Medal & Coin EXW Cost & Mold Calculator: https://medalpinsupply.com/cost-calculator',
     '',
     '## 3. Eleven Core Category Collection Hubs',
     ...collections.map(

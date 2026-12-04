@@ -7,10 +7,13 @@ import { COLLECTIONS } from '../../data/collections';
 import { getLanguageFromURL, getLocalizedPath, useTranslations, getMicroHookLabels } from '../../i18n/utils';
 import { getLocalizedPageFaqs } from '../../i18n/pageContentLocalization';
 import { localizeTitle } from '../../i18n/productLocalization';
+import { getCostCalculatorContent } from '../../i18n/costCalculatorLocalization';
 
 const currentLang = getLanguageFromURL(Astro.url.pathname);
 const t = useTranslations(currentLang);
 const microHooks = getMicroHookLabels(currentLang);
+const calcPath = getLocalizedPath('/cost-calculator', currentLang);
+const calcBreadcrumb = getCostCalculatorContent(currentLang).breadcrumb;
 const allProducts = await getCollection('products');
 const sortedProducts = allProducts.sort((a, b) => a.data.rowId - b.data.rowId);
 const primaryCollections = COLLECTIONS.filter((c) => c.group === 'primary');
@@ -147,7 +150,7 @@ const CATALOG_META_DESC_MAP: Record<string, string> = {
 >
   <section class="grand-hero">
     <div class="container grand-hero-centered">
-      <nav class="hero-breadcrumb" aria-label="Breadcrumb">
+      <nav class="hero-breadcrumb" aria-label={t('breadcrumb.home')}>
         <a href={getLocalizedPath('/', currentLang)}>{t('breadcrumb.home')}</a>
         <span class="bc-sep">/</span>
         <span class="bc-current">{t('breadcrumb.allCatalog')}</span>
@@ -224,6 +227,13 @@ const CATALOG_META_DESC_MAP: Record<string, string> = {
           style="text-decoration: none;"
         >
           📖 {enamelGuideText}
+        </a>
+        <a
+          href={calcPath}
+          class="badge badge-dark"
+          style="text-decoration: none;"
+        >
+          🧮 {calcBreadcrumb} →
         </a>
       </div>
     </div>

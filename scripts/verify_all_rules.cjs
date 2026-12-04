@@ -231,6 +231,10 @@ for (const file of prodFiles) {
   if (!mt || mt.length >= 60) {
     fail(`Product ${file} metaTitle length is ${mt.length} (must be < 60 chars): "${mt}"`);
   }
+  const titlePriceMatch = mt.match(/\$(\d+\.\d{2})/);
+  if (titlePriceMatch && data.tier2000 && titlePriceMatch[1] !== String(data.tier2000)) {
+    fail(`Product ${file} metaTitle price $${titlePriceMatch[1]} mismatches tier2000 ($${data.tier2000})`);
+  }
   if (/[\s&\-\/|]$/.test(mt)) {
     fail(`Product ${file} metaTitle ends with trailing symbol/truncation: "${mt}"`);
   }
@@ -954,6 +958,9 @@ if (fs.existsSync(distDir)) {
     }
     if (!llmsTxt.includes('https://medalpinsupply.com/llms-full.txt')) {
       fail('dist/llms.txt does not link to https://medalpinsupply.com/llms-full.txt');
+    }
+    if (!llmsTxt.includes('https://medalpinsupply.com/cost-calculator')) {
+      fail('dist/llms.txt does not link to https://medalpinsupply.com/cost-calculator');
     }
     for (const gf of guideFiles) {
       const gSlug = gf.replace(/\.md$/, '');

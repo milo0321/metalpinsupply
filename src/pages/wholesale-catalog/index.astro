@@ -5,10 +5,13 @@ import ProductCard from '../../components/ProductCard.astro';
 import GeoDirectAnswer from '../../components/GeoDirectAnswer.astro';
 import { getLanguageFromURL, getLocalizedPath, useTranslations, getMicroHookLabels } from '../../i18n/utils';
 import { getWholesaleCatalogContent } from '../../i18n/landingPagesLocalization';
+import { getCostCalculatorContent } from '../../i18n/costCalculatorLocalization';
 
 const currentLang = getLanguageFromURL(Astro.url);
 const t = useTranslations(currentLang);
 const microHooks = getMicroHookLabels(currentLang);
+const calcPath = getLocalizedPath('/cost-calculator', currentLang);
+const calcBreadcrumb = getCostCalculatorContent(currentLang).breadcrumb;
 const allProducts = (await getCollection('products')).sort((a, b) => a.data.rowId - b.data.rowId);
 
 const tierBudget = allProducts.filter((p) => parseFloat(p.data.tier500) <= 1.00);
@@ -187,6 +190,9 @@ const catalogSchema = {
           </a>
           <a href={getLocalizedPath('/sample-kit', currentLang)} class="btn btn-secondary-dark btn-hero">
             {wc.cta2}
+          </a>
+          <a href={calcPath} class="btn btn-secondary-dark btn-hero">
+            {calcBreadcrumb} →
           </a>
         </div>
       </div>

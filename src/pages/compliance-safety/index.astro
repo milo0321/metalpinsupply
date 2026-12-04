@@ -104,7 +104,7 @@ const pageDescription = COMPLIANCE_META_DESC_MAP[currentLang] || COMPLIANCE_META
   <section class="grand-hero">
     <div class="container grand-hero-grid">
       <div class="grand-hero-info">
-        <nav class="hero-breadcrumb" aria-label="Breadcrumb">
+        <nav class="hero-breadcrumb" aria-label={t('breadcrumb.home')}>
           <a href={getLocalizedPath('/', currentLang)}>{t('breadcrumb.home')}</a>
           <span class="bc-sep">/</span>
           <span class="bc-current">{t('nav.complianceSafety')}</span>

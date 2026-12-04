@@ -237,7 +237,36 @@ const locColName = t(`col.${collection.slug}.name` as any);
 const locColShort = t(`col.${collection.slug}.short` as any);
 const locFullTitle = `${locColName} — $${minColPrice}+ · ${products.length} ${t('nav.modelsCount')}`;
 const locShortTitle = `${locColShort} — $${minColPrice}+ · ${products.length} ${t('nav.modelsCount')}`;
-const localizedColTitle = locFullTitle.length <= 54 ? locFullTitle : locShortTitle;
+const COL_PROOF_SUFFIX: Partial<Record<string, string>> = {
+  de: '24h Entwurf',
+  fr: 'BAT 24h',
+  nl: '24u Proef',
+  es: 'Diseño 24h',
+  it: 'Bozza 24h',
+  pt: 'Arte 24h',
+  sv: '24h Skiss',
+  da: '24t Udkast',
+  no: '24t Skisse',
+  fi: '24h Vedos',
+  pl: 'Projekt 24h',
+  cs: 'Náhled 24h',
+  ru: 'Макет 24ч',
+  ja: '24h無料校正',
+  ko: '24h 무료시안',
+  id: 'Desain 24j',
+  ar: 'تصميم 24س'
+};
+const locProofHook = COL_PROOF_SUFFIX[currentLang] || '';
+const locWithProofTitle = locProofHook ? `${locColName} — $${minColPrice}+ · ${locProofHook}` : locFullTitle;
+const locShortWithProof = locProofHook ? `${locColShort} — $${minColPrice}+ · ${locProofHook}` : locShortTitle;
+const localizedColTitle =
+  locWithProofTitle.length <= 54
+    ? locWithProofTitle
+    : locFullTitle.length <= 54
+      ? locFullTitle
+      : locShortWithProof.length <= 54
+        ? locShortWithProof
+        : locShortTitle;
 const COL_LOCALE_FOCUS: Record<string, Partial<Record<string, string>>> = {
   'custom-enamel-pins': {
     de: ' — Hersteller (Hart- & Weichemaille)',
@@ -250,9 +279,10 @@ const COL_LOCALE_FOCUS: Record<string, Partial<Record<string, string>>> = {
     sv: ' — Tillverkare direkt från fabrik',
     fi: ' — Emaloidut Pinssit',
     pl: ' — Pinsy i Odznaki',
-    cs: ' — Smaltované Odznaky',
+    cs: ' — Smaltované Odznaky & Piny',
     ja: '（七宝・ソフトエナメル直販）',
-    ko: ' (하드/소프트 에나멜 직영)'
+    ko: ' (하드/소프트 에나멜 직영)',
+    ar: ' — دبابيس مينا مخصصة'
   },
   'custom-medals': {
     de: ' — Laufmedaillen 3D',
@@ -261,10 +291,12 @@ const COL_LOCALE_FOCUS: Record<string, Partial<Record<string, string>>> = {
     es: ' — Medallas Deportivas 3D',
     it: ' — Medaglie Sportive',
     da: ' — Guld, Sølv & Bronzemedaljer',
-    fi: ' — Mitalit',
+    fi: ' — Mitalit & Juoksumitalit',
     pl: ' — Medale Sportowe 3D',
+    cs: ' — Sportovní & 3D Medaile',
     ja: '（3Dマラソン完走メダル）',
-    ko: ' (3D 마라톤 완주 메달)'
+    ko: ' (3D 마라톤 완주 메달)',
+    ar: ' — ميداليات رياضية 3D'
   },
   'custom-challenge-coins': {
     de: ' — Challenge Coins 3D',
@@ -273,21 +305,30 @@ const COL_LOCALE_FOCUS: Record<string, Partial<Record<string, string>>> = {
     es: ' — Challenge Coins 3D',
     it: ' — Monete Personalizzate',
     da: ' — Militærmønter',
-    fi: ' — Haastekolikot',
+    fi: ' — Haastekolikot & Juhlakolikot',
+    cs: ' — Zakázkové Výzvové Mince 3D',
     ja: '（ミリタリー・記念コイン）',
-    ko: ' (군/기업 챌린지 코인)'
+    ko: ' (군/기업 챌린지 코인)',
+    ar: ' — عملات تحدي 3D مخصصة'
   },
   'police-badges-insignia': {
     de: ' — Polizei- & Sicherheitsabzeichen',
-    nl: ' — Security Badges'
+    nl: ' — Security Badges',
+    fi: ' — Poliisi- & Virkamerkit',
+    cs: ' — Policejní & Služební Odznaky',
+    ar: ' — شارات الشرطة والأمن'
   },
   'executive-cufflinks-tie-bars': {
     it: ' — Cufflinks & Gemelli'
   },
   'custom-golf-accessories': {
+    de: ' — Ballmarker & Pitchgabeln',
     nl: ' — Golf Accessoires',
     sv: ' — Golfaccessoarer',
-    pl: ' — Akcesoria dla Golfistów'
+    fi: ' — Golf-merkit & Greengaffelit',
+    pl: ' — Akcesoria dla Golfistów',
+    cs: ' — Golfové Markery & Doplňky',
+    ar: ' — إكسسوارات جولف مخصصة'
   },
   'patches-pvc-packaging': {
     it: ' — Patch Economiche'
@@ -331,7 +372,7 @@ const COLLECTION_META_DESC_MAP: Record<string, string> = {
   ja: `${locColName}${focusTag('ja')}：${products.length}種類の特注仕様（$${minColPrice}〜$${maxColPrice}、MOQ ${jaShortMoq}個）。24h無料校正。`,
   ko: `${locColName}${focusTag('ko')}: ${products.length}종 맞춤 사양 ($${minColPrice}–$${maxColPrice}, MOQ ${shortMoq}개). 24시간 무료 시안.`,
   id: `${locColName}: ${products.length} opsi kustom ($${minColPrice}–$${maxColPrice}, MOQ ${shortMoq} pcs). Desain gratis 24 jam.`,
-  ar: `${locColName}: ${products.length} نمطاً مخصصاً ($${minColPrice}–$${maxColPrice}، الحد الأدنى ${shortMoq} قطعة). تصميم مجاني خلال 24 ساعة.`
+  ar: `${locColName}${focusTag('ar')}: ${products.length} نمطاً مخصصاً ($${minColPrice}–$${maxColPrice}، الحد الأدنى ${shortMoq} قطعة). تصميم مجاني خلال 24 ساعة.`
 };
 ---
 
@@ -345,7 +386,7 @@ const COLLECTION_META_DESC_MAP: Record<string, string> = {
   <section class="grand-hero">
     <div class="container grand-hero-grid">
       <div class="grand-hero-info">
-        <nav class="hero-breadcrumb" aria-label="Breadcrumb">
+        <nav class="hero-breadcrumb" aria-label={t('breadcrumb.home')}>
           <a href={getLocalizedPath('/', currentLang)}>{t('breadcrumb.home')}</a>
           <span class="bc-sep">/</span>
           <a href={getLocalizedPath('/products', currentLang)}>{t('breadcrumb.allCatalog')}</a>

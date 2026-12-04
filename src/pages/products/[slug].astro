@@ -6,6 +6,7 @@ import GeoDirectAnswer from '../../components/GeoDirectAnswer.astro';
 import { getLanguageFromURL, useTranslations, getLocalizedPath, getMicroHookLabels } from '../../i18n/utils';
 import { localizeProduct, localizeTitle, getRelatedInsightSlugsForProduct } from '../../i18n/productLocalization';
 import { localizeInsightMeta } from '../../i18n/insightAndCollectionLocalization';
+import { getCostCalculatorContent } from '../../i18n/costCalculatorLocalization';
 
 export async function getStaticPaths() {
   const products = await getCollection('products');
@@ -52,6 +53,8 @@ const t = useTranslations(currentLang);
 const microHooks = getMicroHookLabels(currentLang);
 const lp = localizeProduct(p, currentLang);
 const rfqBaseUrl = getLocalizedPath('/contact', currentLang);
+const calcPath = getLocalizedPath('/cost-calculator', currentLang);
+const calcBreadcrumb = getCostCalculatorContent(currentLang).breadcrumb;
 
 const prodMoq = p.moqNum || 300;
 const tier2Threshold = prodMoq >= 500 ? 1000 : 500;
@@ -194,7 +197,7 @@ const breadcrumbSchema = {
   <!-- Breadcrumb Bar -->
   <div class="pdp-breadcrumb-bar">
     <div class="container breadcrumb-inner">
-      <nav class="pdp-breadcrumb" aria-label="Breadcrumb">
+      <nav class="pdp-breadcrumb" aria-label={t('breadcrumb.home')}>
         <a href={getLocalizedPath('/', currentLang)}>{t('breadcrumb.home')}</a>
         <span>/</span>
         <a href={getLocalizedPath('/products', currentLang)}>{t('breadcrumb.allCatalog')}</a>
@@ -431,7 +434,7 @@ const breadcrumbSchema = {
               </div>
             </div>
             <div class="calc-tooling-note">
-              + {p.toolingFee.match(/\$\d+/)?.[0] || '$150'} ({p.dieCast3d ? '3D' : '2D'}) · {t('pdp.noMoldFee')}
+              + {p.toolingFee.match(/\$\d+/)?.[0] || '$150'} ({p.dieCast3d ? '3D' : '2D'}) · {t('pdp.noMoldFee')} · <a href={calcPath} class="calc-inline-link">{calcBreadcrumb} →</a>
             </div>
           </div>
         </div>
@@ -671,7 +674,7 @@ const breadcrumbSchema = {
         target="_blank"
         rel="noopener noreferrer"
         class="btn-sticky-wa"
-        aria-label="WhatsApp"
+        aria-label={t('pdp.whatsappInquiry')}
       >
         WhatsApp
       </a>
@@ -1395,6 +1398,15 @@ const breadcrumbSchema = {
     border-top: 1px dashed #e2e8f0;
     padding-top: 0.45rem;
     text-align: right;
+  }
+  .calc-inline-link {
+    color: #0369a1;
+    font-weight: 700;
+    text-decoration: underline;
+    white-space: nowrap;
+  }
+  .calc-inline-link:hover {
+    color: #0284c7;
   }
   .pdp-direct-lead-box {
     display: flex !important;
