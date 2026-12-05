@@ -155,7 +155,7 @@ const FACTORY_SHOWCASES = [
   '/images/factory/cnc-mold-engraving-300t-800t-stamping-line.webp',
   '/images/factory/pantone-enamel-color-fill-diamond-polishing.webp',
   '/images/factory/electroplating-card-mounting-export-consolidation.webp',
-  '/images/factory/zhongshan-metal-craft-factory-die-casting-qc-workshop.webp'
+  '/images/factory/fuzhou-metal-craft-factory-die-casting-qc-workshop.webp'
 ];
 for (let i = 0; i < FACTORY_SHOWCASES.length; i++) {
   const sc = FACTORY_SHOWCASES[i];
@@ -404,7 +404,8 @@ const bannedRegexes = [
   { re: /topbadge\.com/i, label: 'topbadge.com leak' },
   { re: /\bF&T\b/, label: 'F&T supplier name leak' },
   { re: /fidgetsupply\.com/i, label: 'Legacy fidgetsupply.com ref', allowFiles: ['src/components/Footer.astro', 'src/pages/about/index.astro'] },
-  { re: /\bFuzhou\b/i, label: 'Legacy Fuzhou ref' },
+  { re: /Zhongshan/i, label: 'Legacy Zhongshan ref', allowFiles: ['src/data/legacyImageRedirects.ts'] },
+  { re: /\bXiaolan\b/i, label: 'Legacy Xiaolan ref' },
   { re: /\$0\s+Ready\s+Molds/i, label: 'Inaccurate $0 Ready Molds claim' },
   { re: /\$0\s+Stock\s+Mold/i, label: 'Inaccurate $0 Stock Mold claim' },
   { re: /Ready\s+Tooling\s+·\s+\$0\s+Mold/i, label: 'Inaccurate Ready Tooling $0 Mold claim' },

@@ -115,7 +115,7 @@ const MICRO_HOOK_MAP: Record<SupportedLanguage, MicroHookLabels> = {
     estTotalLabel: 'Est. Batch Subtotal',
     pdpInputPlaceholder: 'Work Email (name@company.com) for Quote & 24h Proof...',
     pdpDirectSendBtn: '⚡ Get Quote & Proof →',
-    pdpSentConfirm: '✅ Received! Our Zhongshan export desk will email your quote & artwork proof within 4–24h.'
+    pdpSentConfirm: '✅ Received! Our Fuzhou export desk will email your quote & artwork proof within 4–24h.'
   },
   de: {
     sample1Pc: '📦 24h Gratis-Entwurf',

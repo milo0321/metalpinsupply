@@ -8405,7 +8405,7 @@ const INSIGHT_DEFAULT_TITLES: Record<string, string> = {
   "academic-graduation-medallions-and-military-drape-ribbon-medals-guide": "Solid Brass Academic Graduation Medallions & Military Drape Ribbon Medals: Stamping & Presentation",
   "anodized-aluminum-carabiner-climb-loops-vs-laser-stainless-keyrings": "Low-Cost Trade Show Keychains: Anodized Aluminum Carabiners vs. Laser-Engraved 304 Stainless Rings",
   "boutique-hotel-vintage-stamped-brass-room-key-tags-and-fobs-guide": "Boutique Hotel Vintage Stamped Brass Room Key Tags: Patina Aging, Room Numbering & Ring Hardware",
-  "china-direct-custom-pins-and-medals-manufacturing-lead-times-ddp-air-shipping": "China Direct Custom Pins & Medals Sourcing: Zhongshan Foundry Lead Times, HS Codes & DDP Air Freight",
+  "china-direct-custom-pins-and-medals-manufacturing-lead-times-ddp-air-shipping": "China Direct Custom Pins & Medals Sourcing: Fuzhou Foundry Lead Times, HS Codes & DDP Air Freight",
   "corporate-years-of-service-award-pins-and-anniversary-commemorative-coins": "Corporate Years-of-Service Award Pins & Milestone Anniversary Coins: Tiered Recognition Playbook",
   "cpsia-lead-free-en71-reach-nickel-free-electroplating-metal-craft-compliance": "Global Metal Craft Compliance: US CPSIA Lead Limits, CA Prop 65, EU REACH & Nickel-Free Plating",
   "craft-brewery-heavy-zinc-bottle-openers-and-3d-souvenir-fridge-magnets": "Craft Brewery Metal Bottle Openers & 3D Landmark Souvenir Fridge Magnets: Structural Strength & Magnet Force",
@@ -8677,7 +8677,7 @@ export function getRelatedInsightSlugsForProduct(p: any): string[] {
 const EDITORIAL_TEMPLATES: Record<string, any> = {
   de: {
     secTitle: (_s, t) => `${t} — Fertigung, Veredelung & Staffelpreise`,
-    p1: (_s, t, m, sz, w) => `Im eigenen Werk in Zhongshan Xiaolan maßgefertigt: ${t} aus ${m} mit den Maßen ${sz} und einem Gewicht von ${w}.`,
+    p1: (_s, t, m, sz, w) => `Im eigenen Werk in Fuzhou, China maßgefertigt: ${t} aus ${m} mit den Maßen ${sz} und einem Gewicht von ${w}.`,
     h3Mech: "1. Werkstoff, Prägetechnik & Befestigung",
     pMech: (att, proc, col) => `Fertigungsmethode: ${proc}. Befestigung/Ausstattung: ${att}. Standardgalvanik: ${col}. Erfüllt US CPSIA (<90 ppm Blei) & EU REACH.`,
     h3Logo: "2. Werkzeugkosten, Entwurf & Verpackung",
@@ -8696,7 +8696,7 @@ const EDITORIAL_TEMPLATES: Record<string, any> = {
   },
   fr: {
     secTitle: (_s, t) => `${t} — Fabrication, Émaillage & Tarifs Usine`,
-    p1: (_s, t, m, sz, w) => `Fabriqué sur mesure dans notre fonderie de Zhongshan Xiaolan : ${t} en ${m}, dimensions ${sz} pour ${w}.`,
+    p1: (_s, t, m, sz, w) => `Fabriqué sur mesure dans notre fonderie de Fuzhou : ${t} en ${m}, dimensions ${sz} pour ${w}.`,
     h3Mech: "1. Alliage, Procédé & Fixations",
     pMech: (att, proc, col) => `Procédé : ${proc}. Fixation incluse : ${att}. Placages : ${col}. Conforme CPSIA (<90 ppm plomb) et EU REACH.`,
     h3Logo: "2. Outillage, BAT Numérique & Conditionnement",
@@ -8715,7 +8715,7 @@ const EDITORIAL_TEMPLATES: Record<string, any> = {
   },
   nl: {
     secTitle: (_s, t) => `${t} — Productie, Afwerking & Prijzen`,
-    p1: (_s, t, m, sz, w) => `Op maat geproduceerd in Zhongshan Xiaolan: ${t} in ${m}, formaat ${sz} en netto gewicht ${w}.`,
+    p1: (_s, t, m, sz, w) => `Op maat geproduceerd in Fuzhou, China: ${t} in ${m}, formaat ${sz} en netto gewicht ${w}.`,
     h3Mech: "1. Materiaal, Techniek & Bevestiging",
     pMech: (att, proc, col) => `Techniek: ${proc}. Bevestiging: ${att}. Afwerkingen: ${col}. Voldoet aan VS CPSIA & EU REACH.`,
     h3Logo: "2. Matrijskosten, Proef & Verpakking",
@@ -8734,7 +8734,7 @@ const EDITORIAL_TEMPLATES: Record<string, any> = {
   },
   es: {
     secTitle: (_s, t) => `${t} — Fabricación, Acabados y Precios de Fábrica`,
-    p1: (_s, t, m, sz, w) => `Fabricado a medida en nuestra planta de Zhongshan Xiaolan: ${t} en ${m}, medidas ${sz} y peso neto de ${w}.`,
+    p1: (_s, t, m, sz, w) => `Fabricado a medida en nuestra planta de Fuzhou: ${t} en ${m}, medidas ${sz} y peso neto de ${w}.`,
     h3Mech: "1. Aleación, Proceso y Herrajes",
     pMech: (att, proc, col) => `Proceso: ${proc}. Enganche incluido: ${att}. Baños disponibles: ${col}. Certificado US CPSIA y EU REACH.`,
     h3Logo: "2. Política de Troqueles, Pruebas y Empaque",
@@ -8753,7 +8753,7 @@ const EDITORIAL_TEMPLATES: Record<string, any> = {
   },
   it: {
     secTitle: (_s, t) => `${t} — Produzione, Finiture e Listino Fabbrica`,
-    p1: (_s, t, m, sz, w) => `Prodotto su misura nella nostra fonderia di Zhongshan Xiaolan: ${t} in ${m}, dimensioni ${sz} con peso di ${w}.`,
+    p1: (_s, t, m, sz, w) => `Prodotto su misura nella nostra fonderia di Fuzhou: ${t} in ${m}, dimensioni ${sz} con peso di ${w}.`,
     h3Mech: "1. Lega, Lavorazione e Fissaggio",
     pMech: (att, proc, col) => `Processo: ${proc}. Attacco: ${att}. Finiture galvaniche: ${col}. Conforme US CPSIA e EU REACH.`,
     h3Logo: "2. Stampi, Bozza Gratuita e Packaging",
@@ -8772,7 +8772,7 @@ const EDITORIAL_TEMPLATES: Record<string, any> = {
   },
   pt: {
     secTitle: (_s, t) => `${t} — Fabricação, Banho Metálico e Preços`,
-    p1: (_s, t, m, sz, w) => `Produzido sob medida em Zhongshan Xiaolan: ${t} em ${m} com dimensões de ${sz} e peso de ${w}.`,
+    p1: (_s, t, m, sz, w) => `Produzido sob medida em Fuzhou: ${t} em ${m} com dimensões de ${sz} e peso de ${w}.`,
     h3Mech: "1. Material, Processo e Fixação",
     pMech: (att, proc, col) => `Processo: ${proc}. Fecho/acessório: ${att}. Acabamentos: ${col}. Conformidade US CPSIA e EU REACH.`,
     h3Logo: "2. Política de Moldes, Prova Digital e Embalagem",
@@ -8791,7 +8791,7 @@ const EDITORIAL_TEMPLATES: Record<string, any> = {
   },
   ja: {
     secTitle: (_s, t) => `${t} — 製造プロセス・メッキ仕様・卸売単価表`,
-    p1: (_s, t, m, sz, w) => `広東省中山市小欖鎮の直営工場でオーダー生産する「${t}」は、${m}素材・寸法 ${sz}・重量 ${w} の精密仕様です。`,
+    p1: (_s, t, m, sz, w) => `福建省福州市鎮の直営工場でオーダー生産する「${t}」は、${m}素材・寸法 ${sz}・重量 ${w} の精密仕様です。`,
     h3Mech: "1. 基材・製造工法・付属留め具仕様",
     pMech: (att, proc, col) => `製法：${proc}。留め具/付属品：${att}。対応メッキ：${col}。米国CPSIA(鉛90ppm未満)・EU REACH準拠。`,
     h3Logo: "2. 工場直請求の金型費・無料校正・パッケージ",
@@ -8810,7 +8810,7 @@ const EDITORIAL_TEMPLATES: Record<string, any> = {
   },
   ko: {
     secTitle: (_s, t) => `${t} — 제조 공법 · 도금 마감 · 도매 단가표`,
-    p1: (_s, t, m, sz, w) => `중국 중산 샤오란 직영 공장에서 맞춤 제작하는 ${t} 사양은 ${m} 소재, ${sz} 규격, 순중량 ${w}으로 생산됩니다.`,
+    p1: (_s, t, m, sz, w) => `중국 푸저우 직영 공장에서 맞춤 제작하는 ${t} 사양은 ${m} 소재, ${sz} 규격, 순중량 ${w}으로 생산됩니다.`,
     h3Mech: "1. 소재, 공법 및 부자재 사양",
     pMech: (att, proc, col) => `제조 공법: ${proc}. 기본 부자재: ${att}. 지원 도금: ${col}. 미국 CPSIA 및 EU REACH 무납 기준 충족.`,
     h3Logo: "2. 공장 직접 금형비, 무료 시안 및 패키징",
@@ -8829,7 +8829,7 @@ const EDITORIAL_TEMPLATES: Record<string, any> = {
   },
   ar: {
     secTitle: (_s, t) => `${t} — التصنيع والطلاء المعدني وأسعار الجملة`,
-    p1: (_s, t, m, sz, w) => `يُصنع ${t} حسب الطلب في مصنعنا بتشونغشان شياولان من ${m} بمقاس ${sz} ووزن صافي ${w}.`,
+    p1: (_s, t, m, sz, w) => `يُصنع ${t} حسب الطلب في مصنعنا بفوتشو من ${m} بمقاس ${sz} ووزن صافي ${w}.`,
     h3Mech: "1. السبيكة، الحرفة والمرفقات",
     pMech: (att, proc, col) => `تقنية التصنيع: ${proc}. التثبيت والمرفق: ${att}. الطلاءات المتاحة: ${col}. مطابق لمعايير CPSIA و REACH.`,
     h3Logo: "2. سياسة القوالب والتصميم المجاني والتغليف",
@@ -8848,7 +8848,7 @@ const EDITORIAL_TEMPLATES: Record<string, any> = {
   },
   en: {
     secTitle: (_s, t) => `${t} — Craft Engineering & Wholesale Pricing`,
-    p1: (_s, t, m, sz, w) => `Manufactured in Zhongshan Xiaolan, ${t} features ${m} construction sized at ${sz} (${w} net weight).`,
+    p1: (_s, t, m, sz, w) => `Manufactured in Fuzhou, China, ${t} features ${m} construction sized at ${sz} (${w} net weight).`,
     h3Mech: "1. Alloy Substrate, Craft & Hardware",
     pMech: (att, proc, col) => `Production craft: ${proc}. Attachment hardware: ${att}. Electroplating options: ${col}. Meets US CPSIA & EU REACH.`,
     h3Logo: "2. Direct Factory Tooling, 24h Proofs & Packaging",

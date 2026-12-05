@@ -20,7 +20,7 @@ relatedSkus: ["MPS-154","MPS-155","MPS-156","MPS-136","MPS-157","MPS-158","MPS-1
 
 <p>Wholesale buyers access factory-direct pricing from <strong>$2.32 to $3.11/pc</strong> on custom options like <a href="/products/interactive-spinner-slider-fridge-magnets">Custom Interactive Spinner & Slider Kinetic Fridge Magnets</a>. Every custom production run includes complimentary 24-hour vector proofs.</p>
 
-<p>At our Zhongshan Xiaolan metalworking foundry, production begins with 1:1 Pantone die-line layouts before steel cutting starts. Pre-production samples ship in 10–12 business days so procurement teams confirm weight and finish luster early.</p>
+<p>At our Fuzhou, Fujian metalworking foundry, production begins with 1:1 Pantone die-line layouts before steel cutting starts. Pre-production samples ship in 10–12 business days so procurement teams confirm weight and finish luster early.</p>
 
 <p>When teams evaluate crafts across <a href="/collections/custom-metal-fridge-magnets">Custom Metal Fridge Magnets</a>, <a href="/collections/metal-bookmarks-openers-souvenirs">Metal Bookmarks, Openers & Souvenirs</a>, and <a href="/collections/patches-pvc-packaging">Custom Patches, PVC & Packaging</a>, subtle shifts in alloy thickness and plating adhesion affect land-cost efficiency.</p>
 
@@ -131,7 +131,7 @@ relatedSkus: ["MPS-154","MPS-155","MPS-156","MPS-136","MPS-157","MPS-158","MPS-1
 
 <h2 id="procurement-timeline-packaging-42">4. Tooling Economics, Retail Packaging &amp; Pre-Shipment Milestones (Museum & Tourism Kinetic & 3D Metal Fridge Magnets)</h2>
 
-<p>Experienced buyers look beyond ex-works unit pricing to cut downstream kitting labor and boost retail margins. Pre-mounted factory packaging arrives shelf-ready straight from Guangdong.</p>
+<p>Experienced buyers look beyond ex-works unit pricing to cut downstream kitting labor and boost retail margins. Pre-mounted factory packaging arrives shelf-ready straight from Fuzhou, Fujian.</p>
 
 <p>Mounting finished pieces on <a href="/products/custom-pin-backing-cards">Custom Printed Retail Backing Cards for Enamel Pins</a> prepares retail hooks cleanly before air courier dispatch.</p>
 
@@ -184,13 +184,13 @@ relatedSkus: ["MPS-154","MPS-155","MPS-156","MPS-136","MPS-157","MPS-158","MPS-1
 
 <p><strong>What happens to your custom steel die after the first production batch?</strong></p>
 
-<p>Every paid custom stamping die or 3D brass master stays archived inside our Zhongshan tool vault for three years at zero fee. Future restocks skip engraving completely and enter production within 24 hours.</p>
+<p>Every paid custom stamping die or 3D brass master stays archived inside our Fuzhou tool vault for three years at zero fee. Future restocks skip engraving completely and enter production within 24 hours.</p>
 
 <h2 id="field-failure-prevention-42">5. Field Failure Prevention &amp; Pre-Shipment Inspection Protocol (Museum & Tourism Kinetic & 3D Metal Fridge Magnets)</h2>
 
 <p>Oversized metal fridge magnets often slide down low-ferritic brushed stainless appliances when thin glued magnets lose shear grip. Exposed sharp metal burrs also scratch luxury door coatings.</p>
 
-<p>Our Zhongshan line tests vertical slip load on brushed steel and verifies epoxy seat cure strength before packing. Every alloy lot passes XRF screening for US CPSIA and EU EN71-3 safety.</p>
+<p>Our Fuzhou line tests vertical slip load on brushed steel and verifies epoxy seat cure strength before packing. Every alloy lot passes XRF screening for US CPSIA and EU EN71-3 safety.</p>
 
 <h3>Mandatory Foundry QC Checkpoints Before Bulk Release</h3>
 
@@ -213,6 +213,6 @@ relatedSkus: ["MPS-154","MPS-155","MPS-156","MPS-136","MPS-157","MPS-158","MPS-1
 
 <div class="sourcing-cta-box">
   <h3>Request Your Free 24-hour Artwork Proof &amp; Factory Quote (Museum & Tourism Kinetic & 3D Metal Fridge Magnets)</h3>
-  <p>Send your artwork and target quantity to our Zhongshan desk. Compare <a href="/products/interactive-spinner-slider-fridge-magnets">Custom Interactive Spinner & Slider Kinetic Fridge Magnets</a>, <a href="/products/stained-glass-cutout-metal-fridge-magnets">Custom Stained-Glass Translucent Cut-Out Fridge Magnets</a>, and <a href="/products/multi-layer-3d-stacked-fridge-magnets">Custom Multi-Layer 3D Stacked Architectural Fridge Magnets</a> with itemized one-time die pricing and DDP estimates.</p>
+  <p>Send your artwork and target quantity to our Fuzhou desk. Compare <a href="/products/interactive-spinner-slider-fridge-magnets">Custom Interactive Spinner & Slider Kinetic Fridge Magnets</a>, <a href="/products/stained-glass-cutout-metal-fridge-magnets">Custom Stained-Glass Translucent Cut-Out Fridge Magnets</a>, and <a href="/products/multi-layer-3d-stacked-fridge-magnets">Custom Multi-Layer 3D Stacked Architectural Fridge Magnets</a> with itemized one-time die pricing and DDP estimates.</p>
   <a href="/contact" data-rfq-sku="Custom Interactive Spinner & Slider Kinetic Fridge Magnets, Custom Stained-Glass Translucent Cut-Out Fridge Magnets" data-rfq-qty="500" class="btn btn-primary">Request Wholesale Quote &amp; Proof →</a>
 </div>

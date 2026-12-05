@@ -20,7 +20,7 @@ relatedSkus: ["MPS-147","MPS-148","MPS-149","MPS-150","MPS-151","MPS-109","MPS-1
 
 <p>Wholesale buyers access factory-direct pricing from <strong>$1.63 to $2.19/pc</strong> on custom options like <a href="/products/velvet-presentation-boxes">Custom Velvet Presentation Boxes (Medals, Coins & Cufflinks)</a>. Every custom production run includes complimentary 24-hour vector proofs.</p>
 
-<p>At our Zhongshan Xiaolan metalworking foundry, production begins with 1:1 Pantone die-line layouts before steel cutting starts. Pre-production samples ship in 7–10 business days so procurement teams confirm weight and finish luster early.</p>
+<p>At our Fuzhou, Fujian metalworking foundry, production begins with 1:1 Pantone die-line layouts before steel cutting starts. Pre-production samples ship in 7–10 business days so procurement teams confirm weight and finish luster early.</p>
 
 <p>When teams evaluate crafts across <a href="/collections/patches-pvc-packaging">Custom Patches, PVC & Packaging</a>, <a href="/collections/custom-metal-fridge-magnets">Custom Metal Fridge Magnets</a>, and <a href="/collections/custom-challenge-coins">Custom Challenge Coins</a>, subtle shifts in alloy thickness and plating adhesion affect land-cost efficiency.</p>
 
@@ -122,7 +122,7 @@ relatedSkus: ["MPS-147","MPS-148","MPS-149","MPS-150","MPS-151","MPS-109","MPS-1
 
 <p><strong>Why match specific crafts instead of defaulting to one base alloy?</strong></p>
 
-<p>Pre-mounting finished hardware onto printed backing cards or inside coin capsules at our Zhongshan packing floor eliminates third-party domestic kitting fees. Inspecting physical strikes across textures ensures balanced pocket heft and clean visual borders before full production stamping starts.</p>
+<p>Pre-mounting finished hardware onto printed backing cards or inside coin capsules at our Fuzhou packing floor eliminates third-party domestic kitting fees. Inspecting physical strikes across textures ensures balanced pocket heft and clean visual borders before full production stamping starts.</p>
 
 <figure class="article-figure">
   <img src="/images/insights/custom-retail-backing-cards-velvet-boxes-and-acrylic-display-packaging-fig2.webp" alt="Three-panel custom manufacturing comparison featuring Custom Golf Tournament Tin Gift Sets (Divot + 2 Markers), Custom Corporate Milestone & Anniversary Coins, and Custom Embroidered Uniform & Club Patches" width="1170" height="305" loading="lazy" />
@@ -131,7 +131,7 @@ relatedSkus: ["MPS-147","MPS-148","MPS-149","MPS-150","MPS-151","MPS-109","MPS-1
 
 <h2 id="procurement-timeline-packaging-38">4. Tooling Economics, Retail Packaging &amp; Pre-Shipment Milestones (Pin Backing Cards, Velvet Boxes & Coin Capsules)</h2>
 
-<p>Experienced buyers look beyond ex-works unit pricing to cut downstream kitting labor and boost retail margins. Pre-mounted factory packaging arrives shelf-ready straight from Guangdong.</p>
+<p>Experienced buyers look beyond ex-works unit pricing to cut downstream kitting labor and boost retail margins. Pre-mounted factory packaging arrives shelf-ready straight from Fuzhou, Fujian.</p>
 
 <p>Mounting finished pieces on <a href="/products/custom-pin-backing-cards">Custom Printed Retail Backing Cards for Enamel Pins</a> prepares retail hooks cleanly before air courier dispatch.</p>
 
@@ -184,7 +184,7 @@ relatedSkus: ["MPS-147","MPS-148","MPS-149","MPS-150","MPS-151","MPS-109","MPS-1
 
 <p><strong>What happens to your custom steel die after the first production batch?</strong></p>
 
-<p>Every paid custom stamping die or 3D brass master stays archived inside our Zhongshan tool vault for three years at zero fee. Future restocks skip engraving completely and enter production within 24 hours.</p>
+<p>Every paid custom stamping die or 3D brass master stays archived inside our Fuzhou tool vault for three years at zero fee. Future restocks skip engraving completely and enter production within 24 hours.</p>
 
 <h2 id="field-failure-prevention-38">5. Field Failure Prevention &amp; Pre-Shipment Inspection Protocol (Pin Backing Cards, Velvet Boxes & Coin Capsules)</h2>
 
@@ -213,6 +213,6 @@ relatedSkus: ["MPS-147","MPS-148","MPS-149","MPS-150","MPS-151","MPS-109","MPS-1
 
 <div class="sourcing-cta-box">
   <h3>Request Your Free 24-hour Artwork Proof &amp; Factory Quote (Pin Backing Cards, Velvet Boxes & Coin Capsules)</h3>
-  <p>Send your artwork and target quantity to our Zhongshan desk. Compare <a href="/products/velvet-presentation-boxes">Custom Velvet Presentation Boxes (Medals, Coins & Cufflinks)</a>, <a href="/products/acrylic-coin-capsules-stands">Clear Acrylic Challenge Coin Capsules & Display Stands</a>, and <a href="/products/custom-pin-backing-cards">Custom Printed Retail Backing Cards for Enamel Pins</a> with itemized one-time die pricing and DDP estimates.</p>
+  <p>Send your artwork and target quantity to our Fuzhou desk. Compare <a href="/products/velvet-presentation-boxes">Custom Velvet Presentation Boxes (Medals, Coins & Cufflinks)</a>, <a href="/products/acrylic-coin-capsules-stands">Clear Acrylic Challenge Coin Capsules & Display Stands</a>, and <a href="/products/custom-pin-backing-cards">Custom Printed Retail Backing Cards for Enamel Pins</a> with itemized one-time die pricing and DDP estimates.</p>
   <a href="/contact" data-rfq-sku="Custom Velvet Presentation Boxes (Medals, Coins & Cufflinks), Clear Acrylic Challenge Coin Capsules & Display Stands" data-rfq-qty="500" class="btn btn-primary">Request Wholesale Quote &amp; Proof →</a>
 </div>

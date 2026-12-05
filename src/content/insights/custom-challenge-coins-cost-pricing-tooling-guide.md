@@ -32,7 +32,7 @@ relatedSkus: ["MPS-045","MPS-046","MPS-048","MPS-049","MPS-050","MPS-055","MPS-0
 
 <p>Tooling structure and base metal dictate 70% of your final invoice. Solid C26000 brass coining delivers razor-sharp 2D details, whereas Zamak #3 zinc alloy reduces mold resistance for oversized 3D reliefs and interior cut-outs.</p>
 
-<p>The benchmark matrix below compiles live factory pricing across eight core formats from our Zhongshan Xiaolan production floor, covering starter MOQ runs through 2,000-piece wholesale production.</p>
+<p>The benchmark matrix below compiles live factory pricing across eight core formats from our Fuzhou production floor, covering starter MOQ runs through 2,000-piece wholesale production.</p>
 
 <div class="geo-table-wrap">
   <table class="geo-table">
@@ -195,7 +195,7 @@ relatedSkus: ["MPS-045","MPS-046","MPS-048","MPS-049","MPS-050","MPS-055","MPS-0
 
 <p><strong>What should procurement teams budget for international express air shipping?</strong></p>
 
-<p>A 500-piece run of 1.75" brass coins packs roughly 23 kg into two foam-lined export cartons. Turnkey DDP air courier directly from Guangdong typically adds $0.28–$0.48/pc depending on North American or European destination zone, clearing customs with zero hidden brokerage surprises.</p>
+<p>A 500-piece run of 1.75" brass coins packs roughly 23 kg into two foam-lined export cartons. Turnkey DDP air courier directly from Fujian typically adds $0.28–$0.48/pc depending on North American or European destination zone, clearing customs with zero hidden brokerage surprises.</p>
 
 <h2 id="cost-saving-procurement-checklist">5. How Procurement Teams Cut Custom Challenge Coin Cost by 18%–35% Without Losing Heft</h2>
 
@@ -207,7 +207,7 @@ relatedSkus: ["MPS-045","MPS-046","MPS-048","MPS-049","MPS-050","MPS-055","MPS-0
   <li><strong>Batch Multi-Color Editions onto One Die:</strong> Strike 500 antique silver coins and 500 antique bronze coins from one shared $350 3D mold—spreading a single factory tooling fee across 1,000 units while paying $0.00 setup on identical repeat runs for 3 years.</li>
   <li><strong>Default to 1.75" (44.5mm) Instead of 2.0" When Appropriate:</strong> Stepping down 6mm in diameter saves up to 30% on brass alloy weight and international air freight per shipment without compromising legibility.</li>
   <li><strong>Choose Antiqued Relief Over Selective Dual-Plating:</strong> Hand-relieved antique bronze or silver creates rich metallic depth on <a href="/products/antique-bronze-commemorative-coins">antique commemorative coins</a> at $0.40–$0.55/pc less than double masking.</li>
-  <li><strong>Pre-Order Capsulated Kits Direct from Factory:</strong> Pairing coins directly with <a href="/products/acrylic-coin-capsules-stands">acrylic capsules</a> at the Zhongshan packing line saves downstream fulfillment assembly labor and protects mirror surfaces in transit.</li>
+  <li><strong>Pre-Order Capsulated Kits Direct from Factory:</strong> Pairing coins directly with <a href="/products/acrylic-coin-capsules-stands">acrylic capsules</a> at the Fuzhou packing line saves downstream fulfillment assembly labor and protects mirror surfaces in transit.</li>
 </ul>
 
 <h3>2026 Challenge Coin Cost, Mold Fee &amp; DDP Air Breakdown</h3>

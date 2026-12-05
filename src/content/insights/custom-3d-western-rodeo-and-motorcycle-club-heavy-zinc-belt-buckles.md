@@ -20,7 +20,7 @@ relatedSkus: ["MPS-114","MPS-115","MPS-116","MPS-117","MPS-118","MPS-049","MPS-0
 
 <p>Wholesale buyers access factory-direct pricing from <strong>$4.95 to $6.61/pc</strong> on custom options like <a href="/products/western-rodeo-trophy-belt-buckles">Custom 3D Western & Rodeo Trophy Belt Buckles</a>. Every custom production run includes complimentary 24-hour vector proofs.</p>
 
-<p>At our Zhongshan Xiaolan metalworking foundry, production begins with 1:1 Pantone die-line layouts before steel cutting starts. Pre-production samples ship in 10–12 business days so procurement teams confirm weight and finish luster early.</p>
+<p>At our Fuzhou, Fujian metalworking foundry, production begins with 1:1 Pantone die-line layouts before steel cutting starts. Pre-production samples ship in 10–12 business days so procurement teams confirm weight and finish luster early.</p>
 
 <p>When teams evaluate crafts across <a href="/collections/executive-cufflinks-tie-bars">Executive Cufflinks & Belt Buckles</a> and <a href="/collections/police-badges-insignia">Police, Security & Military Insignia</a>, subtle shifts in alloy thickness and plating adhesion affect land-cost efficiency.</p>
 
@@ -131,7 +131,7 @@ relatedSkus: ["MPS-114","MPS-115","MPS-116","MPS-117","MPS-118","MPS-049","MPS-0
 
 <h2 id="procurement-timeline-packaging-32">4. Tooling Economics, Retail Packaging &amp; Pre-Shipment Milestones (3D Western Rodeo & Club Belt Buckles)</h2>
 
-<p>Experienced buyers look beyond ex-works unit pricing to cut downstream kitting labor and boost retail margins. Pre-mounted factory packaging arrives shelf-ready straight from Guangdong.</p>
+<p>Experienced buyers look beyond ex-works unit pricing to cut downstream kitting labor and boost retail margins. Pre-mounted factory packaging arrives shelf-ready straight from Fuzhou, Fujian.</p>
 
 <p>Mounting finished pieces on <a href="/products/custom-pin-backing-cards">Custom Printed Retail Backing Cards for Enamel Pins</a> prepares retail hooks cleanly before air courier dispatch.</p>
 
@@ -184,7 +184,7 @@ relatedSkus: ["MPS-114","MPS-115","MPS-116","MPS-117","MPS-118","MPS-049","MPS-0
 
 <p><strong>What happens to your custom steel die after the first production batch?</strong></p>
 
-<p>Every paid custom stamping die or 3D brass master stays archived inside our Zhongshan tool vault for three years at zero fee. Future restocks skip engraving completely and enter production within 24 hours.</p>
+<p>Every paid custom stamping die or 3D brass master stays archived inside our Fuzhou tool vault for three years at zero fee. Future restocks skip engraving completely and enter production within 24 hours.</p>
 
 <h2 id="field-failure-prevention-32">5. Field Failure Prevention &amp; Pre-Shipment Inspection Protocol (3D Western Rodeo & Club Belt Buckles)</h2>
 
@@ -203,7 +203,7 @@ relatedSkus: ["MPS-114","MPS-115","MPS-116","MPS-117","MPS-118","MPS-049","MPS-0
 
 <h3>Custom Belt Buckles Factory Pricing, 3D Mold Fees &amp; EOD / Club Loop Specs</h3>
 
-<p>Ordering <strong>custom belt buckles</strong> directly from our Zhongshan casting foundry (MOQ 300 pcs per design) eliminates domestic jobber markups across rodeo trophies, motorcycle clubs, and tactical <a href="/products/military-unit-enamel-belt-buckles">EOD belt buckle</a> runs on our <a href="/collections/executive-cufflinks-tie-bars">Executive Cufflinks &amp; Custom Belt Buckles</a> hub:</p>
+<p>Ordering <strong>custom belt buckles</strong> directly from our Fuzhou casting foundry (MOQ 300 pcs per design) eliminates domestic jobber markups across rodeo trophies, motorcycle clubs, and tactical <a href="/products/military-unit-enamel-belt-buckles">EOD belt buckle</a> runs on our <a href="/collections/executive-cufflinks-tie-bars">Executive Cufflinks &amp; Custom Belt Buckles</a> hub:</p>
 
 <ul>
   <li><strong>Unit Pricing (300–2,000+ pcs EXW):</strong> $4.21–$6.61/pc for solid 120g–180g Zamak #3 zinc alloy castings (<a href="/products/biker-club-heavy-belt-buckles">Custom Biker &amp; Motorcycle Club Heavy Belt Buckles</a> &amp; Western trophy plates).</li>
@@ -223,6 +223,6 @@ relatedSkus: ["MPS-114","MPS-115","MPS-116","MPS-117","MPS-118","MPS-049","MPS-0
 
 <div class="sourcing-cta-box">
   <h3>Request Your Free 24-hour Artwork Proof &amp; Factory Quote (3D Western Rodeo & Club Belt Buckles)</h3>
-  <p>Send your artwork and target quantity to our Zhongshan desk. Compare <a href="/products/western-rodeo-trophy-belt-buckles">Custom 3D Western & Rodeo Trophy Belt Buckles</a>, <a href="/products/biker-club-heavy-belt-buckles">Custom Biker & Motorcycle Club Heavy Belt Buckles</a>, and <a href="/products/military-unit-enamel-belt-buckles">Custom Military & Police Unit Enamel Belt Buckles</a> with itemized one-time die pricing and DDP estimates.</p>
+  <p>Send your artwork and target quantity to our Fuzhou desk. Compare <a href="/products/western-rodeo-trophy-belt-buckles">Custom 3D Western & Rodeo Trophy Belt Buckles</a>, <a href="/products/biker-club-heavy-belt-buckles">Custom Biker & Motorcycle Club Heavy Belt Buckles</a>, and <a href="/products/military-unit-enamel-belt-buckles">Custom Military & Police Unit Enamel Belt Buckles</a> with itemized one-time die pricing and DDP estimates.</p>
   <a href="/contact" data-rfq-sku="Custom 3D Western & Rodeo Trophy Belt Buckles, Custom Biker & Motorcycle Club Heavy Belt Buckles" data-rfq-qty="500" class="btn btn-primary">Request Wholesale Quote &amp; Proof →</a>
 </div>

@@ -20,7 +20,7 @@ relatedSkus: ["MPS-119","MPS-120","MPS-121","MPS-122","MPS-123","MPS-124","MPS-1
 
 <p>Wholesale buyers access factory-direct pricing from <strong>$1.81 to $2.42/pc</strong> on custom options like <a href="/products/magnetic-golf-divot-tools">Custom Magnetic Golf Divot Repair Tools</a>. Every custom production run includes complimentary 24-hour vector proofs.</p>
 
-<p>At our Zhongshan Xiaolan metalworking foundry, production begins with 1:1 Pantone die-line layouts before steel cutting starts. Pre-production samples ship in 10–12 business days so procurement teams confirm weight and finish luster early.</p>
+<p>At our Fuzhou, Fujian metalworking foundry, production begins with 1:1 Pantone die-line layouts before steel cutting starts. Pre-production samples ship in 10–12 business days so procurement teams confirm weight and finish luster early.</p>
 
 <p>When teams evaluate crafts across <a href="/collections/custom-golf-accessories">Custom Golf Divot Tools & Markers</a> and <a href="/collections/patches-pvc-packaging">Custom Patches, PVC & Packaging</a>, subtle shifts in alloy thickness and plating adhesion affect land-cost efficiency.</p>
 
@@ -131,7 +131,7 @@ relatedSkus: ["MPS-119","MPS-120","MPS-121","MPS-122","MPS-123","MPS-124","MPS-1
 
 <h2 id="procurement-timeline-packaging-33">4. Tooling Economics, Retail Packaging &amp; Pre-Shipment Milestones (Custom Golf Divot Tools & Ball Markers)</h2>
 
-<p>Experienced buyers look beyond ex-works unit pricing to cut downstream kitting labor and boost retail margins. Pre-mounted factory packaging arrives shelf-ready straight from Guangdong.</p>
+<p>Experienced buyers look beyond ex-works unit pricing to cut downstream kitting labor and boost retail margins. Pre-mounted factory packaging arrives shelf-ready straight from Fuzhou, Fujian.</p>
 
 <p>Mounting finished pieces on <a href="/products/custom-pin-backing-cards">Custom Printed Retail Backing Cards for Enamel Pins</a> prepares retail hooks cleanly before air courier dispatch.</p>
 
@@ -186,7 +186,7 @@ relatedSkus: ["MPS-119","MPS-120","MPS-121","MPS-122","MPS-123","MPS-124","MPS-1
 
 <p><strong>What happens to your custom steel die after the first production batch?</strong></p>
 
-<p>Every paid custom stamping die or 3D brass master stays archived inside our Zhongshan tool vault for three years at zero fee. Future restocks skip engraving completely and enter production within 24 hours.</p>
+<p>Every paid custom stamping die or 3D brass master stays archived inside our Fuzhou tool vault for three years at zero fee. Future restocks skip engraving completely and enter production within 24 hours.</p>
 
 <h2 id="field-failure-prevention-33">5. Field Failure Prevention &amp; Pre-Shipment Inspection Protocol (Custom Golf Divot Tools & Ball Markers)</h2>
 
@@ -219,12 +219,12 @@ relatedSkus: ["MPS-119","MPS-120","MPS-121","MPS-122","MPS-123","MPS-124","MPS-1
 
 <ul class="editorial-guide-links">
   <li><a href="/insights/photo-etched-hollow-brass-bookmarks-for-museums-universities-publishers"><span class="guide-link-text">Photo-Etched Hollow Brass Bookmarks for Museums, Publishers & Universities: Filigree & Packaging</span><span class="guide-link-arrow" aria-hidden="true">→</span></a></li>
-  <li><a href="/insights/china-direct-custom-pins-and-medals-manufacturing-lead-times-ddp-air-shipping"><span class="guide-link-text">China Direct Custom Pins & Medals Sourcing: Zhongshan Foundry Lead Times, HS Codes & DDP Air Freight</span><span class="guide-link-arrow" aria-hidden="true">→</span></a></li>
+  <li><a href="/insights/china-direct-custom-pins-and-medals-manufacturing-lead-times-ddp-air-shipping"><span class="guide-link-text">China Direct Custom Pins & Medals Sourcing: Fuzhou Foundry Lead Times, HS Codes & DDP Air Freight</span><span class="guide-link-arrow" aria-hidden="true">→</span></a></li>
   <li><a href="/insights/epoxy-dome-coating-on-soft-enamel-pins-keychains-pros-and-cons"><span class="guide-link-text">Epoxy Dome Coatings on Soft Enamel Pins & Keychains: Optical Depth, UV Yellowing & Cost Analysis</span><span class="guide-link-arrow" aria-hidden="true">→</span></a></li>
 </ul>
 
 <div class="sourcing-cta-box">
   <h3>Request Your Free 24-hour Artwork Proof &amp; Factory Quote (Custom Golf Divot Tools & Ball Markers)</h3>
-  <p>Send your artwork and target quantity to our Zhongshan desk. Compare <a href="/products/magnetic-golf-divot-tools">Custom Magnetic Golf Divot Repair Tools</a>, <a href="/products/switchblade-golf-divot-tools">Custom Switchblade Folding Golf Divot Tools</a>, and <a href="/products/golf-hat-clip-ball-markers">Custom Golf Hat Clip & Magnetic Ball Marker Sets</a> with itemized one-time die pricing and DDP estimates.</p>
+  <p>Send your artwork and target quantity to our Fuzhou desk. Compare <a href="/products/magnetic-golf-divot-tools">Custom Magnetic Golf Divot Repair Tools</a>, <a href="/products/switchblade-golf-divot-tools">Custom Switchblade Folding Golf Divot Tools</a>, and <a href="/products/golf-hat-clip-ball-markers">Custom Golf Hat Clip & Magnetic Ball Marker Sets</a> with itemized one-time die pricing and DDP estimates.</p>
   <a href="/contact" data-rfq-sku="Custom Magnetic Golf Divot Repair Tools, Custom Switchblade Folding Golf Divot Tools" data-rfq-qty="500" class="btn btn-primary">Request Wholesale Quote &amp; Proof →</a>
 </div>

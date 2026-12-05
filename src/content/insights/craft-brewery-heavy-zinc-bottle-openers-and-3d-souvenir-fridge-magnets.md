@@ -20,7 +20,7 @@ relatedSkus: ["MPS-132","MPS-133","MPS-134","MPS-135","MPS-136","MPS-154","MPS-1
 
 <p>Wholesale buyers access factory-direct pricing from <strong>$1.81 to $2.42/pc</strong> on custom options like <a href="/products/brewery-zinc-bottle-openers">Custom Heavy-Duty Zinc Alloy Brewery Bottle Openers</a>. Every custom production run includes complimentary 24-hour vector proofs.</p>
 
-<p>At our Zhongshan Xiaolan metalworking foundry, production begins with 1:1 Pantone die-line layouts before steel cutting starts. Pre-production samples ship in 10–12 business days so procurement teams confirm weight and finish luster early.</p>
+<p>At our Fuzhou, Fujian metalworking foundry, production begins with 1:1 Pantone die-line layouts before steel cutting starts. Pre-production samples ship in 10–12 business days so procurement teams confirm weight and finish luster early.</p>
 
 <p>When teams evaluate crafts across <a href="/collections/metal-bookmarks-openers-souvenirs">Metal Bookmarks, Openers & Souvenirs</a>, <a href="/collections/custom-metal-fridge-magnets">Custom Metal Fridge Magnets</a>, and <a href="/collections/custom-metal-keychains">Custom Metal Keychains</a>, subtle shifts in alloy thickness and plating adhesion affect land-cost efficiency.</p>
 
@@ -131,7 +131,7 @@ relatedSkus: ["MPS-132","MPS-133","MPS-134","MPS-135","MPS-136","MPS-154","MPS-1
 
 <h2 id="procurement-timeline-packaging-35">4. Tooling Economics, Retail Packaging &amp; Pre-Shipment Milestones (Brewery Bottle Openers & 3D Metal Magnets)</h2>
 
-<p>Experienced buyers look beyond ex-works unit pricing to cut downstream kitting labor and boost retail margins. Pre-mounted factory packaging arrives shelf-ready straight from Guangdong.</p>
+<p>Experienced buyers look beyond ex-works unit pricing to cut downstream kitting labor and boost retail margins. Pre-mounted factory packaging arrives shelf-ready straight from Fuzhou, Fujian.</p>
 
 <p>Mounting finished pieces on <a href="/products/custom-pin-backing-cards">Custom Printed Retail Backing Cards for Enamel Pins</a> prepares retail hooks cleanly before air courier dispatch.</p>
 
@@ -184,7 +184,7 @@ relatedSkus: ["MPS-132","MPS-133","MPS-134","MPS-135","MPS-136","MPS-154","MPS-1
 
 <p><strong>What happens to your custom steel die after the first production batch?</strong></p>
 
-<p>Every paid custom stamping die or 3D brass master stays archived inside our Zhongshan tool vault for three years at zero fee. Future restocks skip engraving completely and enter production within 24 hours.</p>
+<p>Every paid custom stamping die or 3D brass master stays archived inside our Fuzhou tool vault for three years at zero fee. Future restocks skip engraving completely and enter production within 24 hours.</p>
 
 <h2 id="field-failure-prevention-35">5. Field Failure Prevention &amp; Pre-Shipment Inspection Protocol (Brewery Bottle Openers & 3D Metal Magnets)</h2>
 
@@ -213,6 +213,6 @@ relatedSkus: ["MPS-132","MPS-133","MPS-134","MPS-135","MPS-136","MPS-154","MPS-1
 
 <div class="sourcing-cta-box">
   <h3>Request Your Free 24-hour Artwork Proof &amp; Factory Quote (Brewery Bottle Openers & 3D Metal Magnets)</h3>
-  <p>Send your artwork and target quantity to our Zhongshan desk. Compare <a href="/products/brewery-zinc-bottle-openers">Custom Heavy-Duty Zinc Alloy Brewery Bottle Openers</a>, <a href="/products/credit-card-bottle-openers">Custom Stainless Steel Credit-Card Bottle Openers</a>, and <a href="/products/magnetic-fridge-bottle-openers">Custom Magnetic Fridge-Back Metal Bottle Openers</a> with itemized one-time die pricing and DDP estimates.</p>
+  <p>Send your artwork and target quantity to our Fuzhou desk. Compare <a href="/products/brewery-zinc-bottle-openers">Custom Heavy-Duty Zinc Alloy Brewery Bottle Openers</a>, <a href="/products/credit-card-bottle-openers">Custom Stainless Steel Credit-Card Bottle Openers</a>, and <a href="/products/magnetic-fridge-bottle-openers">Custom Magnetic Fridge-Back Metal Bottle Openers</a> with itemized one-time die pricing and DDP estimates.</p>
   <a href="/contact" data-rfq-sku="Custom Heavy-Duty Zinc Alloy Brewery Bottle Openers, Custom Stainless Steel Credit-Card Bottle Openers" data-rfq-qty="500" class="btn btn-primary">Request Wholesale Quote &amp; Proof →</a>
 </div>

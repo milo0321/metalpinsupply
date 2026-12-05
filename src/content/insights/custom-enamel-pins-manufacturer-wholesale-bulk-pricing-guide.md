@@ -18,7 +18,7 @@ relatedSkus: ["MPS-001","MPS-002","MPS-004","MPS-005","MPS-007","MPS-008","MPS-0
 
 <p><strong>Direct Answer:</strong> Custom lapel pins bulk orders from a direct enamel pin manufacturer cost $0.90–$2.07/pc at 300 pcs MOQ, $0.78–$1.80/pc at 500 pcs, and $0.67–$1.55/pc at 2,000+ pcs EXW, plus a one-time $120–$180 2D stamping die ($280 for 3D molds) archived free for 3 years.</p>
 
-<p>Many promotional brokers roll steel die charges into inflated small-batch unit prices without showing where the raw factory floor ends and middleman margin begins. Operating as a direct <strong>enamel pin factory</strong> and <strong>enamel pin maker</strong> in Zhongshan Xiaolan, we quote transparent EXW production tiers across stamped brass, iron, photo-etched brass, zinc alloy, and spin-cast pewter.</p>
+<p>Many promotional brokers roll steel die charges into inflated small-batch unit prices without showing where the raw factory floor ends and middleman margin begins. Operating as a direct <strong>enamel pin factory</strong> and <strong>enamel pin maker</strong> in Fuzhou, China, we quote transparent EXW production tiers across stamped brass, iron, photo-etched brass, zinc alloy, and spin-cast pewter.</p>
 
 <p>Standardizing our wholesale entry threshold at <strong>300 pcs per design</strong> lets electroplating racks, hydraulic presses, and 180°C baking ovens amortize fixed setup labor cleanly.</p>
 
@@ -114,7 +114,7 @@ relatedSkus: ["MPS-001","MPS-002","MPS-004","MPS-005","MPS-007","MPS-008","MPS-0
 
 <figure class="article-figure">
   <img src="/images/insights/custom-enamel-pins-manufacturer-wholesale-bulk-pricing-guide-fig1.webp" alt="Factory craft comparison between Custom Hard Enamel Lapel Pins (Cloisonne Finish) and Custom Die-Struck Soft Enamel Lapel Pins" width="800" height="310" loading="lazy" />
-  <figcaption>Figure 1: Side-by-side enamel surface benchmark comparing flush-polished Cloisonne Hard Enamel (MPS-001, left) and recessed tactile Soft Enamel (MPS-002, right) from our Zhongshan production floor.</figcaption>
+  <figcaption>Figure 1: Side-by-side enamel surface benchmark comparing flush-polished Cloisonne Hard Enamel (MPS-001, left) and recessed tactile Soft Enamel (MPS-002, right) from our Fuzhou production floor.</figcaption>
 </figure>
 
 <h2 id="enamel-pin-foundry-workflow">3. Inside the Enamel Pin Factory: Tooling, Plating Baths &amp; QC Checkpoints</h2>
@@ -210,6 +210,6 @@ relatedSkus: ["MPS-001","MPS-002","MPS-004","MPS-005","MPS-007","MPS-008","MPS-0
 
 <div class="sourcing-cta-box">
   <h3>Request an Itemized Bulk Pin Quote &amp; Free 24-hour Vector Proof</h3>
-  <p>Send your artwork, target size, and quantity to our Zhongshan engineering team for exact EXW &amp; DDP pricing across <a href="/products/custom-hard-enamel-lapel-pins">Hard Enamel Pins</a>, <a href="/products/custom-soft-enamel-lapel-pins">Soft Enamel Pins</a>, and <a href="/products/3d-zinc-alloy-die-cast-pins">3D Zinc Pins</a> with itemized 2D/3D tooling quotes.</p>
+  <p>Send your artwork, target size, and quantity to our Fuzhou engineering team for exact EXW &amp; DDP pricing across <a href="/products/custom-hard-enamel-lapel-pins">Hard Enamel Pins</a>, <a href="/products/custom-soft-enamel-lapel-pins">Soft Enamel Pins</a>, and <a href="/products/3d-zinc-alloy-die-cast-pins">3D Zinc Pins</a> with itemized 2D/3D tooling quotes.</p>
   <a href="/contact" data-rfq-sku="Custom Hard Enamel Lapel Pins, Custom Die-Struck Soft Enamel Lapel Pins" data-rfq-qty="500" class="btn btn-primary">Request Bulk Pin Quote &amp; Proof →</a>
 </div>

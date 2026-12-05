@@ -20,7 +20,7 @@ relatedSkus: ["MPS-008","MPS-005","MPS-025","MPS-035","MPS-045","MPS-061","MPS-0
 
 <p>Wholesale buyers access factory-direct pricing from <strong>$1.08 to $1.44/pc</strong> on custom options like <a href="/products/3d-zinc-alloy-die-cast-pins">Custom 3D Zinc Alloy Die-Cast Lapel Pins</a>. Every custom production run includes complimentary 24-hour vector proofs.</p>
 
-<p>At our Zhongshan Xiaolan metalworking foundry, production begins with 1:1 Pantone die-line layouts before steel cutting starts. Pre-production samples ship in 10–12 business days so procurement teams confirm weight and finish luster early.</p>
+<p>At our Fuzhou, Fujian metalworking foundry, production begins with 1:1 Pantone die-line layouts before steel cutting starts. Pre-production samples ship in 10–12 business days so procurement teams confirm weight and finish luster early.</p>
 
 <p>When teams evaluate crafts across <a href="/collections/custom-enamel-pins">Custom Enamel & Lapel Pins</a>, <a href="/collections/custom-medals">Custom Race Medals & Medallions</a>, and <a href="/collections/custom-challenge-coins">Custom Challenge Coins</a>, subtle shifts in alloy thickness and plating adhesion affect land-cost efficiency.</p>
 
@@ -131,7 +131,7 @@ relatedSkus: ["MPS-008","MPS-005","MPS-025","MPS-035","MPS-045","MPS-061","MPS-0
 
 <h2 id="procurement-timeline-packaging-2">4. Tooling Economics, Retail Packaging &amp; Pre-Shipment Milestones (Zinc Alloy vs Die-Struck Brass & Iron Craft Cost)</h2>
 
-<p>Experienced buyers look beyond ex-works unit pricing to cut downstream kitting labor and boost retail margins. Pre-mounted factory packaging arrives shelf-ready straight from Guangdong.</p>
+<p>Experienced buyers look beyond ex-works unit pricing to cut downstream kitting labor and boost retail margins. Pre-mounted factory packaging arrives shelf-ready straight from Fuzhou, Fujian.</p>
 
 <p>Mounting finished pieces on <a href="/products/custom-pin-backing-cards">Custom Printed Retail Backing Cards for Enamel Pins</a> prepares retail hooks cleanly before air courier dispatch.</p>
 
@@ -184,7 +184,7 @@ relatedSkus: ["MPS-008","MPS-005","MPS-025","MPS-035","MPS-045","MPS-061","MPS-0
 
 <p><strong>What happens to your custom steel die after the first production batch?</strong></p>
 
-<p>Every paid custom stamping die or 3D brass master stays archived inside our Zhongshan tool vault for three years at zero fee. Future restocks skip engraving completely and enter production within 24 hours.</p>
+<p>Every paid custom stamping die or 3D brass master stays archived inside our Fuzhou tool vault for three years at zero fee. Future restocks skip engraving completely and enter production within 24 hours.</p>
 
 <h2 id="field-failure-prevention-2">5. Field Failure Prevention &amp; Pre-Shipment Inspection Protocol (Zinc Alloy vs Die-Struck Brass & Iron Craft Cost)</h2>
 
@@ -213,6 +213,6 @@ relatedSkus: ["MPS-008","MPS-005","MPS-025","MPS-035","MPS-045","MPS-061","MPS-0
 
 <div class="sourcing-cta-box">
   <h3>Request Your Free 24-hour Artwork Proof &amp; Factory Quote (Zinc Alloy vs Die-Struck Brass & Iron Craft Cost)</h3>
-  <p>Send your artwork and target quantity to our Zhongshan desk. Compare <a href="/products/3d-zinc-alloy-die-cast-pins">Custom 3D Zinc Alloy Die-Cast Lapel Pins</a>, <a href="/products/die-struck-antique-brass-pins">Custom Die-Struck Antique Brass Lapel Pins (No Color)</a>, and <a href="/products/custom-3d-marathon-finisher-medals">Custom 3D Die-Cast Marathon Finisher Medals</a> with itemized one-time die pricing and DDP estimates.</p>
+  <p>Send your artwork and target quantity to our Fuzhou desk. Compare <a href="/products/3d-zinc-alloy-die-cast-pins">Custom 3D Zinc Alloy Die-Cast Lapel Pins</a>, <a href="/products/die-struck-antique-brass-pins">Custom Die-Struck Antique Brass Lapel Pins (No Color)</a>, and <a href="/products/custom-3d-marathon-finisher-medals">Custom 3D Die-Cast Marathon Finisher Medals</a> with itemized one-time die pricing and DDP estimates.</p>
   <a href="/contact" data-rfq-sku="Custom 3D Zinc Alloy Die-Cast Lapel Pins, Custom Die-Struck Antique Brass Lapel Pins (No Color)" data-rfq-qty="500" class="btn btn-primary">Request Wholesale Quote &amp; Proof →</a>
 </div>
