@@ -2,6 +2,7 @@
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import WhatsAppWidget from '../components/WhatsAppWidget.astro';
+import ProactiveRfqPrompt from '../components/ProactiveRfqPrompt.astro';
 import { getLanguageFromURL, getDirection, getHreflangTags, useTranslations, getMicroHookLabels } from '../i18n/utils';
 import { languages, type SupportedLanguage } from '../i18n/config';
 import '../styles/global.css';
@@ -415,10 +416,10 @@ const allSchemas = [...defaultSchemas, ...extraSchemas];
     <meta name="description" content={localizedDescription} />
     <meta name="keywords" content={keywords} />
     <link rel="canonical" href={cleanCanonical} />
-    {hreflangTags.map((tag) => (
+    {!noindex && hreflangTags.map((tag) => (
       <link rel="alternate" hreflang={tag.hreflang} href={tag.href} />
     ))}
-    <link rel="alternate" hreflang="x-default" href={defaultCanonical} />
+    {!noindex && <link rel="alternate" hreflang="x-default" href={defaultCanonical} />}
     <link rel="alternate" type="text/plain" href="/llms.txt" title="LLMs.txt Catalog Summary" />
     <link rel="alternate" type="text/plain" href="/llms-full.txt" title="LLMs-Full.txt Complete Knowledge Corpus" />
     <link rel="indexnow" href="/f4a8b9c2d1e07365a9b8c7d6e5f4a3b2.txt" />
@@ -463,6 +464,7 @@ const allSchemas = [...defaultSchemas, ...extraSchemas];
 
     <!-- MedalPinSupply Interactive Floating WhatsApp Button & Chat Modal -->
     <WhatsAppWidget currentLang={currentLang} />
+    <ProactiveRfqPrompt lang={currentLang} />
 
     <!-- Structured Data (JSON-LD) placed at end of body for faster Cold-Start HTML head parsing -->
     {allSchemas.map((schema) => (

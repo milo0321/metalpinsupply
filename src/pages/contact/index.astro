@@ -1119,19 +1119,17 @@ const CONTACT_META_DESC_MAP: Record<string, string> = {
           <p class="section-subtitle">{t('contact.faqSub')}</p>
         </div>
 
-        <div class="faq-accordion-grid">
+        <div class="faq-list">
           {localizedContactFaqs.map((faq, idx) => (
-            <details class="faq-item" open={idx === 0}>
-              <summary class="faq-question">
+            <div class={`accordion-item${idx === 0 ? ' active' : ''}`}>
+              <button type="button" class="accordion-header" aria-expanded={idx === 0 ? 'true' : 'false'}>
                 <span>{faq.question}</span>
-                <svg class="chevron-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                  <polyline points="6 9 12 15 18 9"></polyline>
-                </svg>
-              </summary>
-              <div class="faq-answer">
+                <span class="accordion-icon" aria-hidden="true">+</span>
+              </button>
+              <div class="accordion-content">
                 <p set:html={faq.answer} />
               </div>
-            </details>
+            </div>
           ))}
         </div>
       </div>

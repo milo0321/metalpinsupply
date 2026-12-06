@@ -213,7 +213,17 @@ const ABOUT_META_DESC_MAP: Record<string, string> = {
     <form class="inline-quick-sheet-form" data-inline-sku="MedalPinSupply Custom Craft Capabilities · Wholesale Price Guide & Sample Kit" novalidate>
       <div class="inline-qrfq-text">
         <strong>{microHooks.getFullSheetPdf}</strong>
-        <span>{microHooks.mixMoqBadge}</span>
+        <span>
+          {microHooks.mixMoqBadge} ·{' '}
+          <a
+            class="inline-qrfq-wa-link"
+            href="https://wa.me/8618750126315?text=Hello%20MedalPinSupply%2C%20I%20am%20reviewing%20your%20Fuzhou%20foundry%20capabilities%20and%20need%20wholesale%20EXW%20pricing."
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            WhatsApp {t('nav.requestQuote')} →
+          </a>
+        </span>
       </div>
       <div class="inline-qrfq-controls">
         <input

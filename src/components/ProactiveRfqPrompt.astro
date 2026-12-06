@@ -1,0 +1,265 @@
+---
+import { defaultLang, type SupportedLanguage } from '../i18n/config';
+import { useTranslations, getMicroHookLabels } from '../i18n/utils';
+import { PROACTIVE_PROMPT_COPY } from '../i18n/proactivePrompt';
+
+interface Props {
+  lang?: SupportedLanguage;
+}
+
+const { lang = defaultLang } = Astro.props;
+const currentLang = (lang as SupportedLanguage) || defaultLang;
+const t = useTranslations(currentLang);
+const microHooks = getMicroHookLabels(currentLang);
+const copy = PROACTIVE_PROMPT_COPY[currentLang] || PROACTIVE_PROMPT_COPY.en;
+---
+
+<aside
+  id="mpsProactivePrompt"
+  class="mps-proactive-prompt"
+  dir={currentLang === 'ar' ? 'rtl' : 'ltr'}
+  aria-label={copy.badge}
+  style="display: none;"
+>
+  <div class="mps-proactive-head">
+    <span class="mps-proactive-badge">{copy.badge}<span id="mpsProactiveTopic"></span></span>
+    <button type="button" id="mpsProactiveClose" class="mps-proactive-close" aria-label={copy.closeLabel}>&times;</button>
+  </div>
+  <p class="mps-proactive-title">{copy.title}</p>
+  <p class="mps-proactive-desc">{copy.desc}</p>
+  <a
+    id="mpsProactiveWaLink"
+    class="mps-proactive-wa"
+    href="https://wa.me/8618750126315"
+    target="_blank"
+    rel="noopener noreferrer"
+  >
+    {copy.waLabel}
+  </a>
+  <form
+    class="inline-quick-sheet-form mps-proactive-form"
+    data-inline-sku="24h Wholesale Price Guide & Free Vector Proof"
+    novalidate
+  >
+    <div class="inline-qrfq-controls">
+      <input
+        type="email"
+        class="inline-qrfq-input"
+        placeholder={microHooks.pdpInputPlaceholder}
+        aria-label={t('contact.workEmail')}
+        autocomplete="email"
+        required
+      />
+      <button type="submit" class="inline-qrfq-btn">
+        {microHooks.pdpDirectSendBtn}
+      </button>
+    </div>
+    <div class="inline-qrfq-status" hidden></div>
+  </form>
+</aside>
+
+<script is:inline>
+  (function () {
+    var box = document.getElementById('mpsProactivePrompt');
+    var closeBtn = document.getElementById('mpsProactiveClose');
+    var waLink = document.getElementById('mpsProactiveWaLink');
+    if (!box) return;
+
+    var p = window.location.pathname || '/';
+    if (/\/contact\/?$/i.test(p)) return;
+    if (/bot|crawl|spider|headless|lighthouse|gtmetrix|pagespeed/i.test(navigator.userAgent || '')) return;
+    try {
+      if (sessionStorage.getItem('mps_proactive_shown') === '1') return;
+    } catch (_) {}
+
+    var startTs = Date.now();
+    var interacted = false;
+    var shown = false;
+    var maxScrollPct = 0;
+    var timerElapsed = false;
+
+    function markInteracted() {
+      interacted = true;
+    }
+
+    document.addEventListener('focusin', function (e) {
+      var t = e && e.target;
+      if (t && !box.contains(t) && (t.tagName === 'INPUT' || t.tagName === 'TEXTAREA' || t.tagName === 'SELECT')) {
+        markInteracted();
+      }
+    }, { passive: true });
+
+    document.querySelectorAll('a[href*="/contact"], .wa-float-btn').forEach(function (el) {
+      el.addEventListener('click', markInteracted, { passive: true });
+    });
+
+    function showPrompt(reason) {
+      if (shown || interacted) return;
+      try {
+        if (sessionStorage.getItem('mps_proactive_shown') === '1') return;
+        sessionStorage.setItem('mps_proactive_shown', '1');
+      } catch (_) {}
+      shown = true;
+
+      var h1El = document.querySelector('h1');
+      var rawTopic = (h1El && h1El.textContent) ? h1El.textContent.trim() : (document.title || 'Custom Metal Craft');
+      var cleanTitle = rawTopic.replace(/\s*[|\-].*$/, '').replace(/\s+/g, ' ').trim() || 'Custom Metal Craft';
+      var shortTopic = cleanTitle.length > 34 ? cleanTitle.slice(0, 31).trim() + '...' : cleanTitle;
+      var topicEl = document.getElementById('mpsProactiveTopic');
+      if (topicEl && shortTopic) {
+        topicEl.textContent = ' · ' + shortTopic;
+      }
+      var innerForm = box.querySelector('.inline-quick-sheet-form');
+      if (innerForm) {
+        innerForm.setAttribute('data-inline-sku', cleanTitle + ' (' + p + ')');
+      }
+      if (waLink) {
+        var msg = 'Hello MedalPinSupply, I need factory pricing & a 24h proof for: ' + cleanTitle + ' (' + window.location.href + ')';
+        waLink.setAttribute('href', 'https://wa.me/8618750126315?text=' + encodeURIComponent(msg));
+      }
+
+      box.style.display = 'block';
+      if (typeof window.gtag === 'function') {
+        window.gtag('event', 'proactive_rfq_prompt', {
+          event_category: 'Proactive CRO',
+          trigger_type: reason,
+          page_path: p
+        });
+      }
+    }
+
+    if (closeBtn) {
+      closeBtn.addEventListener('click', function () {
+        box.style.display = 'none';
+        shown = true;
+        if (typeof window.gtag === 'function') {
+          window.gtag('event', 'proactive_rfq_dismiss', {
+            event_category: 'Proactive CRO',
+            page_path: p
+          });
+        }
+      });
+    }
+
+    function updateScroll() {
+      var docEl = document.documentElement;
+      var bodyEl = document.body;
+      var st = window.pageYOffset || docEl.scrollTop || (bodyEl ? bodyEl.scrollTop : 0) || 0;
+      var maxH = Math.max(docEl.scrollHeight, bodyEl ? bodyEl.scrollHeight : 0) - window.innerHeight;
+      if (maxH > 0) {
+        var pct = Math.round((st / maxH) * 100);
+        if (pct > maxScrollPct) maxScrollPct = pct;
+      }
+      if (timerElapsed && maxScrollPct >= 25) {
+        showPrompt('engaged_24s_scroll');
+      }
+    }
+
+    window.addEventListener('scroll', updateScroll, { passive: true });
+    setTimeout(function () {
+      timerElapsed = true;
+      updateScroll();
+    }, 24000);
+
+    setTimeout(function () {
+      if (!shown && !interacted && maxScrollPct >= 10) {
+        showPrompt('engaged_36s_dwell');
+      }
+    }, 36000);
+
+    document.addEventListener('mouseout', function (e) {
+      if (shown || interacted) return;
+      if (!e || e.relatedTarget || e.toElement) return;
+      if (e.clientY <= 4 && (Date.now() - startTs) >= 12000 && window.innerWidth >= 900) {
+        showPrompt('desktop_exit_intent');
+      }
+    });
+  })();
+</script>
+
+<style>
+  .mps-proactive-prompt {
+    position: fixed;
+    right: 1.25rem;
+    bottom: 5.5rem;
+    z-index: 950;
+    width: min(410px, calc(100vw - 2rem));
+    background: #ffffff;
+    border: 1px solid #cbd5e1;
+    border-top: 4px solid #0284c7;
+    border-radius: 14px;
+    padding: 1.05rem 1.15rem;
+    box-shadow: 0 20px 45px rgba(15, 23, 42, 0.22);
+    color: #0f172a;
+  }
+
+  .mps-proactive-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.5rem;
+    margin-bottom: 0.4rem;
+  }
+
+  .mps-proactive-badge {
+    font-size: 0.72rem;
+    font-weight: 800;
+    letter-spacing: 0.04em;
+    color: #0369a1;
+  }
+
+  .mps-proactive-close {
+    background: transparent;
+    border: none;
+    font-size: 1.35rem;
+    line-height: 1;
+    color: #64748b;
+    cursor: pointer;
+    padding: 0 0.2rem;
+  }
+
+  .mps-proactive-title {
+    margin: 0 0 0.3rem 0;
+    font-size: 0.98rem;
+    font-weight: 800;
+    line-height: 1.3;
+    color: #0f172a;
+  }
+
+  .mps-proactive-desc {
+    margin: 0 0 0.65rem 0;
+    font-size: 0.82rem;
+    line-height: 1.45;
+    color: #475569;
+  }
+
+  .mps-proactive-wa {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    padding: 0.55rem 0.85rem;
+    margin-bottom: 0.65rem;
+    border-radius: 8px;
+    background: #16a34a;
+    color: #ffffff;
+    font-size: 0.82rem;
+    font-weight: 700;
+    text-decoration: none;
+    text-align: center;
+    box-sizing: border-box;
+  }
+
+  .mps-proactive-wa:hover {
+    background: #15803d;
+    color: #ffffff;
+  }
+
+  .mps-proactive-form {
+    margin: 0 !important;
+    padding: 0 !important;
+    background: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+  }
+</style>

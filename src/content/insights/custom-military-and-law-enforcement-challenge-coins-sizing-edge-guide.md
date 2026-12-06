@@ -6,8 +6,8 @@ updatedDate: "2026-11-30"
 author: "MedalPinSupply Engineering Team"
 category: "Coins & Military Insignia"
 summary: "Specify authentic 1.75-inch and 2.0-inch die-struck brass military and police challenge coins with 3.5mm heft and 6 CNC diamond-cut edge profiles."
-metaTitle: "Challenge Coin Size Guide: 1.5–2.5 Inch, Thickness, Edges"
-metaDescription: "Wholesale challenge coin size chart (1.5–2.5 in, 3–4mm) & 6 CNC edge cuts ($1.85–$5.52/pc, MOQ 300). Brass vs zinc weights, 24h proof & 3-yr mold."
+metaTitle: "Challenge Coin Size Chart (1.5–2.5 in) & 6 Edge Cuts"
+metaDescription: "Challenge coin size chart (1.5–2.5 in, 3–4mm) & 6 CNC edge cuts ($1.85–$5.52/pc, MOQ 300). Solid brass vs zinc weights, 24h free proof & 3-yr mold."
 featuredImage: "/images/insights/custom-military-and-law-enforcement-challenge-coins-sizing-edge-guide-hero.webp"
 readTime: "10 min read"
 tags: ["Challenge Coins","Diamond-Cut Edge","Military Coins","Brass"]
@@ -16,7 +16,10 @@ relatedSkus: ["MPS-045","MPS-046","MPS-047","MPS-052","MPS-051","MPS-054","MPS-0
 
 <h2 id="engineering-overview-18">1. Engineering Overview: Challenge Coins — Sizing, Thickness & Edge</h2>
 
-<p><strong>Direct Answer:</strong> Standard challenge coin size ranges from 1.5" to 2.5" — military and law enforcement units most commonly specify 1.75-inch (44.5mm) or 2.0-inch (50.8mm) die-struck solid C26000 brass coins at 3.5mm thickness with six CNC diamond-cut edges: oblique, rope, spur, wave, crosscut, and reeded.</p>
+<div class="geo-direct-answer">
+  <span class="geo-direct-answer-badge">Direct Sourcing Answer · MedalPinSupply Foundry</span>
+  <p><strong>What is the standard challenge coin size, thickness, and edge cut?</strong> Standard <strong>challenge coin size</strong> ranges from 1.5&quot; to 2.5&quot; — military and law enforcement units most commonly specify <strong>1.75-inch (44.5mm)</strong> or <strong>2.0-inch (50.8mm)</strong> die-struck solid C26000 brass coins at <strong>3.5mm thickness</strong> with six CNC diamond-cut edges: oblique, rope, spur, wave, crosscut, and reeded ($2.11–$3.57/pc, MOQ 300, 24h free vector proof).</p>
+</div>
 
 <p>Wholesale buyers access factory-direct pricing from <strong>$2.45 to $3.28/pc</strong> on custom options like <a href="/products/military-3d-brass-challenge-coins">Custom Military 3D Die-Struck Brass Challenge Coins</a>. Every custom production run includes complimentary 24-hour vector proofs.</p>
 
