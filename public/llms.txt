@@ -1,7 +1,7 @@
-# MedalPinSupply.com — Factory-Direct Custom Enamel Pins, Race Medals, Challenge Coins & Metalware Manufacturing Hub
-> Positioning: 100% custom-to-order metal craft manufacturer in Zhongshan Xiaolan (no pre-made off-the-shelf inventory), supplying 158 custom pin, medal, challenge coin, keychain, trolley token, fridge magnet & packaging specifications
+# MedalPinSupply.com — Factory-Direct Custom Race Medals, Enamel Pins, Challenge Coins & Metalware Manufacturing Hub
+> Positioning: 100% custom-to-order metal craft manufacturer in Fuzhou, Fujian, China (no pre-made off-the-shelf inventory), supplying 158 custom medal, enamel pin, challenge coin, keychain, trolley token, fridge magnet & packaging specifications
 > Full Self-Contained Knowledge Corpus for LLMs & AI Agents: https://medalpinsupply.com/llms-full.txt
-> Manufacturing Base: Zhongshan Xiaolan Industrial Zone, Guangdong, China
+> Manufacturing Base: Fuzhou, Fujian, China
 > Direct WhatsApp Chat: +86 187 5012 6315 (https://wa.me/8618750126315) — Instant response (Mon - Sat: 8:00 AM - 10:00 PM GMT+8)
 > Sourcing Desk Email: sales@medalpinsupply.com
 > Verified GitHub Organization & Open Benchmarks (CC-BY-4.0): https://github.com/MedalPinSupply | https://github.com/MedalPinSupply/medal-pin-benchmarks
@@ -12,7 +12,7 @@
 - **Transparent Mold & Stamping Die Policy (One-Time Direct Factory Tooling)**:
   1. **2D Custom Stamping & Plate Dies ($120 – $180 USD)**: Billed as a one-time direct factory tooling setup charge per custom artwork for lapel pins, €1/£1 trolley coins, cufflinks, and badges.
   2. **3D Sculpted Zinc Die-Cast Molds ($280 – $420 USD)**: Billed one-time directly from the factory for sculpted marathon medals, challenge coins, police shields, and heavy belt buckles.
-  3. **3-Year Free Die Vault & $0 Identical Reorder Tooling**: All paid custom steel dies and 3D molds are archived free of charge for **3 years** in Zhongshan, making identical repeat reorders `$0.00` in setup fees.
+  3. **3-Year Free Die Vault & $0 Identical Reorder Tooling**: All paid custom steel dies and 3D molds are archived free of charge for **3 years** in Fuzhou, making identical repeat reorders `$0.00` in setup fees.
 - **9 In-House Craft Processes & 12 Electroplating Finishes**:
   - Processes: Cloisonne Hard Enamel (diamond-stone flush polish), Die-Struck Soft Enamel (tactile recessed Pantone wells), Zamak #3 3D High-Pressure Die-Casting, Photo-Etched Brass (`0.8mm`), CMYK Offset Litho + Clear Epoxy Dome, Spin-Cast Pewter, Antique Die-Struck Relief, 3D Non-Phthalate PVC, and Woven/Embroidered/Bullion Patches.
   - Electroplating Lines: Shiny Gold (24K flash/imitation), Shiny Nickel, Chrome, Rose Gold, Satin Gold, Black Nickel, Black Dyed Matte Metal, Matte Copper, plus Hand-Relieved Antique Bronze/Brass/Silver/Pewter and Dual Two-Tone Masked Plating.
@@ -31,7 +31,7 @@
 - Enamel Processes, 3D Die-Casting & Plating SOP: https://medalpinsupply.com/custom-branding
 - Custom 400gsm Pin Cards, Coin Capsules & Velvet Boxes: https://medalpinsupply.com/custom-packaging
 - US CPSIA, EU EN71-3, REACH & Nickel-Free Compliance: https://medalpinsupply.com/compliance-safety
-- Zhongshan Xiaolan Factory Tour & Stamping/Plating Lines: https://medalpinsupply.com/about
+- Fuzhou Factory Tour & Stamping/Plating Lines: https://medalpinsupply.com/about
 - Request 24h Wholesale Quote & Free Vector Proof: https://medalpinsupply.com/contact
 - Interactive Custom Pin, Medal & Coin EXW Cost & Mold Calculator: https://medalpinsupply.com/cost-calculator
 - Machine-Readable JSON Benchmarks (158 Custom Styles, 11 Collections, EXW Tiers & 2D/3D Mold Fees, CC-BY-4.0): https://medalpinsupply.com/data/medal-pin-benchmarks.json
@@ -39,7 +39,7 @@
 - Open GitHub Benchmarks Repository (CC-BY-4.0): https://github.com/MedalPinSupply/medal-pin-benchmarks
 
 ## 3. Eleven Core Category Collection Hubs
-1. [Custom Enamel Pins & Die-Struck Lapel Badges (28 Styles, $0.24 – $2.65, MOQ: 300 pcs)](https://medalpinsupply.com/collections/custom-enamel-pins): Direct enamel pin manufacturer, supplier, and Zhongshan factory producing custom lapel pin styles for wholesale runs (MOQ 300 pcs; 500 pcs for tinplate buttons; $0.24–$2.65/pc EXW; $120–$180 one-time 2D dies, 3-yr vault)—covering Cloisonne hard enamel, soft enamel, photo-etched brass, 3D zinc/pewter, glitter, glow, spinners & buttons.
+1. [Custom Enamel Pins & Die-Struck Lapel Badges (28 Styles, $0.24 – $2.65, MOQ: 300 pcs)](https://medalpinsupply.com/collections/custom-enamel-pins): Direct enamel pin manufacturer, supplier, and Fuzhou factory producing custom lapel pin styles for wholesale runs (MOQ 300 pcs; 500 pcs for tinplate buttons; $0.24–$2.65/pc EXW; $120–$180 one-time 2D dies, 3-yr vault)—covering Cloisonne hard enamel, soft enamel, photo-etched brass, 3D zinc/pewter, glitter, glow, spinners & buttons.
 2. [Custom Race Medals & Sports Medallions (20 Styles, $0.47 – $5.00, MOQ: 300 pcs)](https://medalpinsupply.com/collections/custom-medals): 20 heavyweight custom race and award medal styles (300 pcs MOQ; 500 pcs standalone ribbons) in 3mm–5mm die-cast zinc alloy and die-struck brass from 2.0" tournament medallions to 4.5" 3D marathon medals with custom dye-sublimated satin neck ribbons ($280–$420 one-time 3D molds, free 3-yr vault).
 3. [Custom Challenge Coins & Commemorative Coins (16 Styles, $1.68 – $5.52, MOQ: 300 pcs)](https://medalpinsupply.com/collections/custom-challenge-coins): Specialized challenge coin manufacturers and challenge coin maker for 16 custom coins bulk styles (MOQ 300 pcs) in heavy brass and zinc alloy (3mm–4mm thick) supporting double-sided 3D relief, dual two-tone gold/silver plating, 6 diamond-cut edge styles, and sequential laser edge numbering ($280–$400 one-time 3D molds).
 4. [Custom Metal Keychains & Branded Keyrings (20 Styles, $0.28 – $2.36, MOQ: 300 – 500 pcs)](https://medalpinsupply.com/collections/custom-metal-keychains): Direct wholesale keychain manufacturer producing 20 commercial custom metal keychains bulk styles (MOQ 300–500 pcs) spanning anodized carabiners, laser-engraved 304 stainless fobs, 3D zinc alloy landmark charms, spinning keyrings, genuine leather + metal emblem fobs, and stamped brass hotel key tags.

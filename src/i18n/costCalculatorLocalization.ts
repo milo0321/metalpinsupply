@@ -81,10 +81,10 @@ export interface CostCalculatorContent {
 
 const CONTENT: Record<SupportedLanguage, CostCalculatorContent> = {
   en: {
-    metaTitle: 'Pin, Medal & Challenge Coin Cost Calculator ($0.24+)',
+    metaTitle: 'Medal, Pin & Challenge Coin Cost Calculator ($0.24+)',
     metaDesc: 'Estimate custom enamel pin, 3D marathon medal & challenge coin EXW unit prices, 2D ($120–$180) vs 3D ($280–$420) mold fees, packaging & lead times.',
     breadcrumb: 'Cost & Mold Calculator',
-    heroTitle: 'Custom Pin, Medal & Coin Cost & Mold Calculator',
+    heroTitle: 'Custom Medal, Pin & Coin Cost & Mold Calculator',
     badge1: '158 Crafts Factory EXW Engine',
     badge2: '2D/3D Tooling & 3-Year Storage',
     kpi1Label: 'Bulk Unit Range',
@@ -149,7 +149,7 @@ const CONTENT: Record<SupportedLanguage, CostCalculatorContent> = {
     embedAttrText: '<p>Estimate factory-direct custom lapel pin, finisher medal &amp; mold fees with the <a href="https://medalpinsupply.com/cost-calculator" rel="noopener">MedalPinSupply Custom Craft Cost &amp; Mold Calculator</a>.</p>',
     faqBadge: 'Calculator & Tooling FAQs',
     faqTitle: '10 Questions Buyers Ask About Custom Tooling & Unit Costs',
-    appName: 'MedalPinSupply Custom Pin, Medal & Coin Cost Calculator',
+    appName: 'MedalPinSupply Custom Medal, Pin & Coin Cost Calculator',
     appDesc: 'Interactive factory EXW unit cost, 2D/3D mold tooling, packaging add-on, and production lead-time calculator for custom pins, race medals, and coins.',
     faqs: [
       { question: 'How accurate is this EXW cost & mold fee calculator?', answer: 'It uses verified Fuzhou foundry tier curves across 158 specs. Final quotes match within a tight band once our engineers review vector line thickness, cut-outs, and ribbon width.' },
@@ -165,10 +165,10 @@ const CONTENT: Record<SupportedLanguage, CostCalculatorContent> = {
     ]
   },
   de: {
-    metaTitle: 'Pin-, Medaillen- & Münz-Kostenrechner (ab $0,24)',
+    metaTitle: 'Medaillen-, Pin- & Münz-Kostenrechner (ab $0,24)',
     metaDesc: 'Berechnen Sie Werkspreise für Emaille-Pins, 3D-Laufmedaillen & Challenge Coins inkl. 2D/3D-Formkosten ($120–$420), Verpackung & Lieferzeit.',
     breadcrumb: 'Kosten- & Formenrechner',
-    heroTitle: 'Kosten- & Formenrechner für Pins, Medaillen & Coins',
+    heroTitle: 'Kosten- & Formenrechner für Medaillen, Pins & Coins',
     badge1: '158 Werksspezifikationen (EXW)',
     badge2: '2D/3D-Formen & 3 Jahre Depot',
     kpi1Label: 'Stückpreisspanne',
@@ -233,7 +233,7 @@ const CONTENT: Record<SupportedLanguage, CostCalculatorContent> = {
     embedAttrText: '<p>Werkspreise &amp; 2D/3D-Formkosten für individuelle Pins und Medaillen kalkulieren mit dem <a href="https://medalpinsupply.com/de/cost-calculator" rel="noopener">MedalPinSupply Kosten- &amp; Formenrechner</a>.</p>',
     faqBadge: 'Rechner- & Werkzeug-FAQ',
     faqTitle: '10 häufige Fragen zu Formkosten & Staffelpreisen ab Werk',
-    appName: 'MedalPinSupply Pin-, Medaillen- & Münz-Kostenrechner',
+    appName: 'MedalPinSupply Medaillen-, Pin- & Münz-Kostenrechner',
     appDesc: 'Interaktiver EXW-Stückpreis-, Formen-, Verpackungs- und Lieferzeitrechner direkt ab Werk.',
     faqs: [
       { question: 'Wie genau arbeitet dieser EXW-Werkspreisrechner?', answer: 'Er basiert auf unseren verifizierten Staffelkurven über 158 Werksspezifikationen. Nach Prüfung Ihrer Vektordatei erhalten Sie binnen 24 Stunden das verbindliche Endangebot.' },
@@ -249,10 +249,10 @@ const CONTENT: Record<SupportedLanguage, CostCalculatorContent> = {
     ]
   },
   fr: {
-    metaTitle: 'Calculateur Prix Pins, Médailles & Pièces ($0.24+)',
+    metaTitle: 'Calculateur Prix Médailles, Pins & Pièces ($0.24+)',
     metaDesc: 'Estimez le prix unitaire EXW usine pour pins émail, médailles 3D et pièces militaires : outillage 2D/3D ($120–$420), coffrets et délais.',
     breadcrumb: 'Calculateur de Coût',
-    heroTitle: 'Calculateur Prix Usine Pins, Médailles & Pièces',
+    heroTitle: 'Calculateur Prix Usine Médailles, Pins & Pièces',
     badge1: '158 Procédés Tarif Usine EXW',
     badge2: 'Moules 2D/3D Conservés 3 Ans',
     kpi1Label: 'Fourchette Unitaire',
@@ -333,10 +333,10 @@ const CONTENT: Record<SupportedLanguage, CostCalculatorContent> = {
     ]
   },
   nl: {
-    metaTitle: 'Pin-, Medaille- & Muntkostencalculator (v.a. $0,24)',
+    metaTitle: 'Medaille-, Pin- & Muntkostencalculator (v.a. $0,24)',
     metaDesc: 'Bereken directe fabrieksprijzen voor pins, 3D-medailles & munten inclusief 2D/3D-matrijskosten ($120–$420), verpakking en levertijd.',
     breadcrumb: 'Kostencalculator',
-    heroTitle: 'Kostencalculator voor Pins, Medailles & Munten',
+    heroTitle: 'Kostencalculator voor Medailles, Pins & Munten',
     badge1: '158 Fabrieksspecificaties (EXW)',
     badge2: '2D/3D Matrijzen 3 Jaar Bewaard',
     kpi1Label: 'Stukprijs Bereik',
@@ -401,7 +401,7 @@ const CONTENT: Record<SupportedLanguage, CostCalculatorContent> = {
     embedAttrText: '<p>Bereken direct fabrieksprijzen en matrijskosten met de <a href="https://medalpinsupply.com/nl/cost-calculator" rel="noopener">MedalPinSupply Kostencalculator</a>.</p>',
     faqBadge: 'Veelgestelde Vragen',
     faqTitle: '10 vragen over matrijzen en fabrieksprijzen',
-    appName: 'MedalPinSupply Pin-, Medaille- & Muntcalculator',
+    appName: 'MedalPinSupply Medaille-, Pin- & Muntcalculator',
     appDesc: 'Interactieve EXW-stukprijs-, matrijs- en levertijdcalculator.',
     faqs: [
       { question: 'Hoe nauwkeurig is deze calculator?', answer: 'De prijzen volgen onze 158 fabrieksspecificaties in Fuzhou. Na ontvangst van uw vectorbestand sturen wij binnen 24 uur de exacte prijs.' },
@@ -417,10 +417,10 @@ const CONTENT: Record<SupportedLanguage, CostCalculatorContent> = {
     ]
   },
   es: {
-    metaTitle: 'Calculadora Precios Pines, Medallas y Monedas ($0.24+)',
+    metaTitle: 'Calculadora Medallas, Pines y Monedas ($0.24+)',
     metaDesc: 'Estima precios EXW de fábrica para pines esmaltados, medallas 3D y monedas con molde 2D/3D ($120–$420), empaque y tiempo de entrega.',
     breadcrumb: 'Calculadora de Costos',
-    heroTitle: 'Calculadora de Costos y Moldes: Pines, Medallas y Monedas',
+    heroTitle: 'Calculadora de Costos y Moldes: Medallas, Pines y Monedas',
     badge1: '158 Especificaciones de Fábrica EXW',
     badge2: 'Moldes 2D/3D Guardados 3 Años',
     kpi1Label: 'Rango Unitario',
@@ -501,10 +501,10 @@ const CONTENT: Record<SupportedLanguage, CostCalculatorContent> = {
     ]
   },
   it: {
-    metaTitle: 'Calcolatore Costi Spille, Medaglie e Monete ($0.24+)',
+    metaTitle: 'Calcolatore Medaglie, Spille e Monete ($0.24+)',
     metaDesc: 'Stima prezzi EXW di fabbrica per spille smaltate, medaglie 3D e monete con costi stampo 2D/3D ($120–$420), astucci e tempi di consegna.',
     breadcrumb: 'Calcolatore Costi',
-    heroTitle: 'Calcolatore Costi e Stampi: Spille, Medaglie e Monete',
+    heroTitle: 'Calcolatore Costi e Stampi: Medaglie, Spille e Monete',
     badge1: '158 Specifiche di Fabbrica EXW',
     badge2: 'Stampi 2D/3D Custoditi 3 Anni',
     kpi1Label: 'Range Unitario',
@@ -585,10 +585,10 @@ const CONTENT: Record<SupportedLanguage, CostCalculatorContent> = {
     ]
   },
   pt: {
-    metaTitle: 'Calculadora Preço Pins, Medalhas e Moedas ($0.24+)',
+    metaTitle: 'Calculadora Medalhas, Pins e Moedas ($0.24+)',
     metaDesc: 'Estime preços EXW de fábrica para pins esmaltados, medalhas 3D e moedas com molde 2D/3D ($120–$420), embalagens e prazo.',
     breadcrumb: 'Calculadora de Custos',
-    heroTitle: 'Calculadora de Custos e Moldes: Pins, Medalhas e Moedas',
+    heroTitle: 'Calculadora de Custos e Moldes: Medalhas, Pins e Moedas',
     badge1: '158 Especificações de Fábrica EXW',
     badge2: 'Moldes 2D/3D Guardados 3 Anos',
     kpi1Label: 'Faixa Unitária',
@@ -669,10 +669,10 @@ const CONTENT: Record<SupportedLanguage, CostCalculatorContent> = {
     ]
   },
   sv: {
-    metaTitle: 'Kalkylator Pins, Medaljer & Mynt Fabrikspris ($0.24+)',
+    metaTitle: 'Kalkylator Medaljer, Pins & Mynt Fabrikspris ($0.24+)',
     metaDesc: 'Beräkna fabrikspris EXW för emaljpins, 3D-löparmedaljer & mynt inkl. 2D/3D-formkostnad ($120–$420), förpackning & ledtid.',
     breadcrumb: 'Kostnadskalkylator',
-    heroTitle: 'Kostnads- & Formkalkylator för Pins, Medaljer & Mynt',
+    heroTitle: 'Kostnads- & Formkalkylator för Medaljer, Pins & Mynt',
     badge1: '158 Fabriksstandarder (EXW)',
     badge2: '2D/3D-Formar Sparas 3 År',
     kpi1Label: 'Styckprisintervall',
@@ -753,10 +753,10 @@ const CONTENT: Record<SupportedLanguage, CostCalculatorContent> = {
     ]
   },
   da: {
-    metaTitle: 'Prisberegner for Pins, Medaljer & Mønter ($0.24+)',
+    metaTitle: 'Prisberegner for Medaljer, Pins & Mønter ($0.24+)',
     metaDesc: 'Beregn fabrikspris EXW for emaljepins, 3D-løbemedaljer & mønter inkl. 2D/3D-form ($120–$420), emballage og leveringstid.',
     breadcrumb: 'Prisberegner',
-    heroTitle: 'Pris- & Værktøjsberegner for Pins, Medaljer & Mønter',
+    heroTitle: 'Pris- & Værktøjsberegner for Medaljer, Pins & Mønter',
     badge1: '158 Fabriksstandarder (EXW)',
     badge2: '2D/3D-Forme Gemmes Gratis 3 År',
     kpi1Label: 'Stykprisniveau',
@@ -821,7 +821,7 @@ const CONTENT: Record<SupportedLanguage, CostCalculatorContent> = {
     embedAttrText: '<p>Beregn fabrikspriser og formomkostninger for pins og medaljer med <a href="https://medalpinsupply.com/da/cost-calculator" rel="noopener">MedalPinSupply Prisberegner</a>.</p>',
     faqBadge: 'Ofte Stillede Spørgsmål',
     faqTitle: '10 spørgsmål om formgebyr og mængderabat',
-    appName: 'MedalPinSupply Pin-, Medalje- & Møntberegner',
+    appName: 'MedalPinSupply Medalje-, Pin- & Møntberegner',
     appDesc: 'Interaktiv EXW-beregner for stykpris, 2D/3D-værktøj og leveringstid.',
     faqs: [
       { question: 'Hvor præcis er prisberegneren?', answer: 'Den bygger på 158 verificerede fabriksspecifikationer i Fuzhou. Præcist tilbud sendes inden for 24t ved vektorfil.' },
@@ -837,10 +837,10 @@ const CONTENT: Record<SupportedLanguage, CostCalculatorContent> = {
     ]
   },
   no: {
-    metaTitle: 'Priskalkulator Pins, Medaljer & Mynter ($0.24+)',
+    metaTitle: 'Priskalkulator Medaljer, Pins & Mynter ($0.24+)',
     metaDesc: 'Beregn direkte fabrikkpris EXW for emaljepins, 3D-medaljer & mynter inkl. 2D/3D-verktøy ($120–$420), emballasje og leveringstid.',
     breadcrumb: 'Kostnadskalkulator',
-    heroTitle: 'Kostnads- & Verktøykalkulator: Pins, Medaljer & Mynter',
+    heroTitle: 'Kostnads- & Verktøykalkulator: Medaljer, Pins & Mynter',
     badge1: '158 Fabrikkspesifikasjoner (EXW)',
     badge2: '2D/3D-Former Lagres Gratis i 3 År',
     kpi1Label: 'Stykkprisintervall',
@@ -921,10 +921,10 @@ const CONTENT: Record<SupportedLanguage, CostCalculatorContent> = {
     ]
   },
   fi: {
-    metaTitle: 'Pinssi-, Mitali- & Kolikkolaskuri Tehdashinnoin ($0.24+)',
+    metaTitle: 'Mitali-, Pinssi- & Kolikkolaskuri Tehdashinnoin ($0.24+)',
     metaDesc: 'Laske emalipinssien, 3D-juoksumitalien ja kolikoiden EXW-yksikköhinnat, 2D/3D-muottimaksut ($120–$420), pakkaukset ja toimitusajat.',
     breadcrumb: 'Hintalaskuri',
-    heroTitle: 'Pinssi-, Mitali- & Kolikkotuotannon Hintalaskuri',
+    heroTitle: 'Mitali-, Pinssi- & Kolikkotuotannon Hintalaskuri',
     badge1: '158 Tehtaan EXW-erittelyä',
     badge2: '2D/3D-Muotit Säilytetään 3 Vuotta',
     kpi1Label: 'Yksikköhintaväli',
@@ -989,7 +989,7 @@ const CONTENT: Record<SupportedLanguage, CostCalculatorContent> = {
     embedAttrText: '<p>Arvioi pinssien ja mitalien tehdashinnat sekä muottikulut <a href="https://medalpinsupply.com/fi/cost-calculator" rel="noopener">MedalPinSupply Hintalaskurilla</a>.</p>',
     faqBadge: 'Usein Kysyttyä',
     faqTitle: '10 kysymystä muottikuluista ja volyymihinnoista',
-    appName: 'MedalPinSupply Pinssi-, Mitali- & Kolikkolaskuri',
+    appName: 'MedalPinSupply Mitali-, Pinssi- & Kolikkolaskuri',
     appDesc: 'Interaktiivinen EXW-hintalaskuri yksikköhinnoille, 2D/3D-muoteille ja toimitusajoille.',
     faqs: [
       { question: 'Kuinka tarkka laskuri on?', answer: 'Se käyttää 158 varmennetun tehtaan tuotantoerittelyn hintakäyriä. Vektoritiedoston perusteella tarkka tarjous lähetetään 24 tunnissa.' },
@@ -1005,10 +1005,10 @@ const CONTENT: Record<SupportedLanguage, CostCalculatorContent> = {
     ]
   },
   pl: {
-    metaTitle: 'Kalkulator Kosztów Pinów, Medali i Monet ($0.24+)',
+    metaTitle: 'Kalkulator Medali, Pinów i Monet ($0.24+)',
     metaDesc: 'Oszacuj fabryczne ceny EXW pinów emaliowanych, medali 3D i monet okolicznościowych z kosztem matrycy 2D/3D ($120–$420) i pakowaniem.',
     breadcrumb: 'Kalkulator Kosztów',
-    heroTitle: 'Kalkulator Cen i Matryc: Piny, Medale i Monety',
+    heroTitle: 'Kalkulator Cen i Matryc: Medale, Piny i Monety',
     badge1: '158 Specyfikacji Fabrycznych EXW',
     badge2: 'Matryce 2D/3D Przechowywane 3 Lata',
     kpi1Label: 'Zakres Ceny Jedn.',
@@ -1089,10 +1089,10 @@ const CONTENT: Record<SupportedLanguage, CostCalculatorContent> = {
     ]
   },
   cs: {
-    metaTitle: 'Kalkulačka Cen Odznaků, Medailí a Mincí ($0.24+)',
+    metaTitle: 'Kalkulačka Medailí, Odznaků a Mincí ($0.24+)',
     metaDesc: 'Spočítejte tovární ceny EXW pro smaltované odznaky, 3D medaile a pamětní mince vč. forem 2D/3D ($120–$420), balení a dodání.',
     breadcrumb: 'Kalkulačka Nákladů',
-    heroTitle: 'Kalkulačka Cen a Forem: Odznaky, Medaile a Mince',
+    heroTitle: 'Kalkulačka Cen a Forem: Medaile, Odznaky a Mince',
     badge1: '158 Továrních Specifikací EXW',
     badge2: '2D/3D Formy Uloženy 3 Roky Zdarma',
     kpi1Label: 'Jednotková Cena',
@@ -1173,10 +1173,10 @@ const CONTENT: Record<SupportedLanguage, CostCalculatorContent> = {
     ]
   },
   ru: {
-    metaTitle: 'Калькулятор цен значков, медалей и монет ($0.24+)',
+    metaTitle: 'Калькулятор цен медалей, значков и монет ($0.24+)',
     metaDesc: 'Рассчитайте заводские цены EXW на эмалевые значки, 3D-медали и монеты с учётом штампов 2D/3D ($120–$420), упаковки и сроков.',
     breadcrumb: 'Калькулятор стоимости',
-    heroTitle: 'Калькулятор стоимости и штампов: значки, медали и монеты',
+    heroTitle: 'Калькулятор стоимости и штампов: медали, значки и монеты',
     badge1: '158 заводских спецификаций EXW',
     badge2: 'Хранение штампов 2D/3D — 3 года',
     kpi1Label: 'Диапазон цены/шт.',
@@ -1257,10 +1257,10 @@ const CONTENT: Record<SupportedLanguage, CostCalculatorContent> = {
     ]
   },
   ja: {
-    metaTitle: 'ピンバッジ・メダル・コイン製造コスト計算機（$0.24〜）',
+    metaTitle: 'メダル・ピンバッジ・コイン製造コスト計算機（$0.24〜）',
     metaDesc: 'カスタム七宝ピンズ・3Dマラソンメダル・チャレンジコインの工場直販EXW単価、2D/3D金型費（$120〜$420）、包装・納期を即時試算。',
     breadcrumb: '製造コスト計算ツール',
-    heroTitle: '特注ピンバッジ・メダル・コイン 原価＆金型費シミュレーター',
+    heroTitle: '特注メダル・ピンバッジ・コイン 原価＆金型費シミュレーター',
     badge1: '全158仕様 福州工場EXW基準',
     badge2: '2D/3D金型 3年間無料保管対応',
     kpi1Label: '量産単価レンジ',
@@ -1341,10 +1341,10 @@ const CONTENT: Record<SupportedLanguage, CostCalculatorContent> = {
     ]
   },
   ko: {
-    metaTitle: '핀·메달·코인 공장 단가 및 금형비 계산기 ($0.24~)',
+    metaTitle: '메달·핀·코인 공장 단가 및 금형비 계산기 ($0.24~)',
     metaDesc: '맞춤 칠보 핀, 3D 마라톤 메달, 챌린지 코인의 공장 직판 EXW 단가, 2D/3D 금형비($120–$420), 패키징 및 납기를 즉시 산출하세요.',
     breadcrumb: '원가 및 금형 계산기',
-    heroTitle: '맞춤 핀·메달·코인 원가 및 금형비 시뮬레이터',
+    heroTitle: '맞춤 메달·핀·코인 원가 및 금형비 시뮬레이터',
     badge1: '158종 공장 EXW 표준 데이터',
     badge2: '2D/3D 금형 3년 무료 보관',
     kpi1Label: '대량 단가 범위',
@@ -1425,10 +1425,10 @@ const CONTENT: Record<SupportedLanguage, CostCalculatorContent> = {
     ]
   },
   id: {
-    metaTitle: 'Kalkulator Harga Pin, Medali & Koin Pabrik ($0.24+)',
+    metaTitle: 'Kalkulator Harga Medali, Pin & Koin ($0.24+)',
     metaDesc: 'Hitung harga satuan EXW pabrik untuk pin enamel, medali lari 3D & koin tantangan, biaya cetakan 2D/3D ($120–$420), kemasan & waktu produksi.',
     breadcrumb: 'Kalkulator Biaya',
-    heroTitle: 'Kalkulator Harga & Cetakan: Pin, Medali & Koin Kustom',
+    heroTitle: 'Kalkulator Harga & Cetakan: Medali, Pin & Koin Kustom',
     badge1: '158 Spesifikasi Pabrik EXW',
     badge2: 'Cetakan 2D/3D Disimpan 3 Tahun',
     kpi1Label: 'Rentang Harga/Pcs',
@@ -1509,10 +1509,10 @@ const CONTENT: Record<SupportedLanguage, CostCalculatorContent> = {
     ]
   },
   ar: {
-    metaTitle: 'حاسبة تكلفة الدبابيس والميداليات والعملات ($0.24+)',
+    metaTitle: 'حاسبة تكلفة الميداليات والدبابيس والعملات ($0.24+)',
     metaDesc: 'احسب سعر المصنع EXW للدبابيس والميداليات الرياضية ثلاثية الأبعاد والعملات مع رسوم القوالب 2D/3D ($120–$420) والتغليف ومدة التسليم.',
     breadcrumb: 'حاسبة التكلفة والقوالب',
-    heroTitle: 'حاسبة تكلفة وقوالب الدبابيس والميداليات والعملات',
+    heroTitle: 'حاسبة تكلفة وقوالب الميداليات والدبابيس والعملات',
     badge1: '158 مواصفة مصنعية بسعر EXW',
     badge2: 'حفظ القوالب مجاناً لمدة 3 سنوات',
     kpi1Label: 'نطاق سعر القطعة',

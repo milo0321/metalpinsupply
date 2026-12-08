@@ -975,6 +975,9 @@ if (fs.existsSync(distDir)) {
     if (!fs.existsSync(path.join(ROOT, 'public/data/medal-pin-benchmarks.json')) || !fs.existsSync(path.join(ROOT, 'public/data/medal-pin-benchmarks.csv'))) {
       fail('public/data/medal-pin-benchmarks.json or .csv is missing');
     }
+    if (/zhongshan|xiaolan|guangdong/i.test(llmsTxt) || /zhongshan|xiaolan|guangdong/i.test(llmsFull)) {
+      fail('Legacy Zhongshan/Xiaolan/Guangdong location reference found in dist/llms.txt or dist/llms-full.txt');
+    }
     for (const gf of guideFiles) {
       const gSlug = gf.replace(/\.md$/, '');
       if (!llmsTxt.includes(`/insights/${gSlug}`) || !llmsFull.includes(`/insights/${gSlug}`)) {
