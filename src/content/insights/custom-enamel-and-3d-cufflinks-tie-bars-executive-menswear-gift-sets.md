@@ -6,8 +6,8 @@ updatedDate: "2026-11-30"
 author: "MedalPinSupply Engineering Team"
 category: "Executive, Golf & Souvenirs"
 summary: "Design luxury corporate and alumni menswear sets featuring cloisonne hard enamel cufflinks, alligator/slide tie bars, money clips, and velvet boxes."
-metaTitle: "Custom Cufflinks, Tie Bars & Executive Gift Sets"
-metaDescription: "Wholesale cloisonne enamel cufflinks, tie bars & money clips ($2.10–$4.85/set, MOQ 300) with velvet boxes, $150 setup die, 24h free proof & DDP."
+metaTitle: "Bulk Cufflinks, Tie Clips & Brass Menswear Sets ($2.10+)"
+metaDescription: "Wholesale bulk cufflinks and tie clips in cloisonne brass ($2.10–$4.85/set, MOQ 300) with velvet boxes, $150 stamping die, 24h free proof."
 featuredImage: "/images/insights/custom-enamel-and-3d-cufflinks-tie-bars-executive-menswear-gift-sets-hero.webp"
 readTime: "10 min read"
 tags: ["Cufflinks","Tie Bars","Money Clips","Executive Gifts"]
@@ -16,7 +16,10 @@ relatedSkus: ["MPS-105","MPS-106","MPS-107","MPS-108","MPS-109","MPS-110","MPS-1
 
 <h2 id="engineering-overview-31">1. Engineering Overview: Custom Cufflinks, Tie Bars & Executive Gift Sets</h2>
 
-<p><strong>Direct Answer:</strong> Corporate and university menswear sets pair cloisonne hard enamel cufflinks on swivel bullet-back toggles with 55mm alligator or slide tie bars, engraved money clips, and two-piece velvet gift boxes.</p>
+<div class="geo-direct-answer">
+  <span class="geo-direct-answer-badge">Direct Engineering Answer · MedalPinSupply Executive Menswear</span>
+  <p><strong>Bulk cufflinks and tie clips OEM specifications ($2.10–$4.85/set EXW, MOQ 300):</strong> Corporate and university menswear sets pair solid C26000 brass cloisonne cufflinks on swivel bullet-back toggles with 55mm alligator/slide tie bars, engraved money clips, and velvet boxes ($150 one-time stamping die archived 3 years, 24h free vector proof).</p>
+</div>
 
 <p>Wholesale buyers access factory-direct pricing from <strong>$2.80 to $3.74/pc</strong> on custom options like <a href="/products/custom-hard-enamel-cufflinks">Custom Hard Enamel Brass Cufflinks (Pair)</a>. Every custom production run includes complimentary 24-hour vector proofs.</p>
 
