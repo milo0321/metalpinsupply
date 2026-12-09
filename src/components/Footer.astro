@@ -14,25 +14,25 @@ const currentYear = new Date().getFullYear();
 const primaryCollections = COLLECTIONS.filter((c) => c.group === 'primary');
 const crossCollections = COLLECTIONS.filter((c) => c.group === 'cross');
 
-const FOOTER_EXTRA_I18N: Record<SupportedLanguage, { sampleKitLink: string; corpGiftsLink: string; costCalcLink: string; sizeChartLink: string; coinGenLink: string; medalMakerLink: string; homeAria: string }> = {
-  en: { sampleKitLink: '24h Proof & Sample Kit', corpGiftsLink: 'Corporate & Event Gifts', costCalcLink: 'Cost & Mold Calculator', sizeChartLink: 'Challenge Coin Size Chart', coinGenLink: 'Custom Coin Generator', medalMakerLink: 'Custom Medal Maker', homeAria: 'MedalPinSupply.com Homepage' },
-  de: { sampleKitLink: '24h-Entwurf & Musterkoffer', corpGiftsLink: 'Firmengeschenke & Jubiläen', costCalcLink: 'Kosten- & Formenrechner', sizeChartLink: 'Coin Größentabelle (mm)', coinGenLink: 'Challenge Coin Konfigurator', medalMakerLink: 'Medaillen-Konfigurator', homeAria: 'MedalPinSupply.com Startseite' },
-  fr: { sampleKitLink: 'BAT 24h & Coffret Échantillons', corpGiftsLink: 'Cadeaux d’Entreprise & VIP', costCalcLink: 'Calculateur de Coût & Moules', sizeChartLink: 'Guide Tailles Coin (mm)', coinGenLink: 'Générateur Challenge Coin', medalMakerLink: 'Créateur de Médaille', homeAria: 'Accueil MedalPinSupply.com' },
-  nl: { sampleKitLink: '24u Proef & Monsterdoos', corpGiftsLink: 'Relatiegeschenken & Jubilea', costCalcLink: 'Kosten- & Matrijscalculator', sizeChartLink: 'Coin Maattabel (mm)', coinGenLink: 'Challenge Coin Ontwerper', medalMakerLink: 'Medaille Ontwerper', homeAria: 'MedalPinSupply.com Startpagina' },
-  es: { sampleKitLink: 'Boceto 24h y Muestras', corpGiftsLink: 'Regalos Corporativos y Eventos', costCalcLink: 'Calculadora de Costos y Moldes', sizeChartLink: 'Tabla de Tamaños Coin', coinGenLink: 'Generador de Monedas', medalMakerLink: 'Diseñador de Medallas', homeAria: 'Inicio MedalPinSupply.com' },
-  it: { sampleKitLink: 'Bozza 24h e Kit Campioni', corpGiftsLink: 'Regali Aziendali ed Eventi', costCalcLink: 'Calcolatore Costi e Stampi', sizeChartLink: 'Tabella Dimensioni Coin', coinGenLink: 'Configuratore Coin 3D', medalMakerLink: 'Creatore Medaglie Online', homeAria: 'Home MedalPinSupply.com' },
-  pt: { sampleKitLink: 'Arte 24h e Kit de Amostras', corpGiftsLink: 'Brindes Corporativos e Eventos', costCalcLink: 'Calculadora de Custos e Moldes', sizeChartLink: 'Tabela Tamanhos Coin', coinGenLink: 'Gerador de Moedas', medalMakerLink: 'Criador de Medalhas', homeAria: 'Início MedalPinSupply.com' },
-  sv: { sampleKitLink: '24h Skiss & Provlåda', corpGiftsLink: 'Företagsgåvor & Jubileum', costCalcLink: 'Kostnads- & Formkalkylator', sizeChartLink: 'Coin Storleksguide', coinGenLink: 'Challenge Coin Generator', medalMakerLink: 'Medaljdesigner Online', homeAria: 'MedalPinSupply.com Startsida' },
-  da: { sampleKitLink: '24t Skitse & Prøveæske', corpGiftsLink: 'Firmagaver & Jubilæum', costCalcLink: 'Pris- & Værktøjsberegner', sizeChartLink: 'Coin Størrelsesguide', coinGenLink: 'Challenge Coin Designer', medalMakerLink: 'Medaljedesigner', homeAria: 'MedalPinSupply.com Forside' },
-  no: { sampleKitLink: '24t Skisse & Prøveboks', corpGiftsLink: 'Firmagaver & Jubileum', costCalcLink: 'Kostnads- & Verktøykalkulator', sizeChartLink: 'Coin Størrelseskart', coinGenLink: 'Challenge Coin Generator', medalMakerLink: 'Medaljedesigner', homeAria: 'MedalPinSupply.com Forside' },
-  fi: { sampleKitLink: '24h Vedos & Näytepakkaus', corpGiftsLink: 'Yrityslahjat & Tapahtumat', costCalcLink: 'Hinta- & Muottilaskuri', sizeChartLink: 'Kolikon Kokotaulukko', coinGenLink: 'Kolikkosuunnittelutyökalu', medalMakerLink: 'Mitalisuunnittelija', homeAria: 'MedalPinSupply.com Etusivu' },
-  pl: { sampleKitLink: 'Projekt 24h i Pudełko Próbek', corpGiftsLink: 'Upominki Firmowe i Eventowe', costCalcLink: 'Kalkulator Kosztów i Matryc', sizeChartLink: 'Tabela Rozmiarów Coin', coinGenLink: 'Kreator Monet 3D', medalMakerLink: 'Kreator Medali 3D', homeAria: 'Strona główna MedalPinSupply.com' },
-  cs: { sampleKitLink: '24h Náhled a Sada Vzorků', corpGiftsLink: 'Firemní Dárky a Ocenění', costCalcLink: 'Kalkulačka Nákladů a Forem', sizeChartLink: 'Tabulka Velikostí Mincí', coinGenLink: 'Generátor Mincí Online', medalMakerLink: 'Návrhář Medailí Online', homeAria: 'Úvodní stránka MedalPinSupply.com' },
-  ru: { sampleKitLink: 'Макет 24ч и Набор образцов', corpGiftsLink: 'Корпоративные подарки', costCalcLink: 'Калькулятор цен и штампов', sizeChartLink: 'Размеры монет и значков', coinGenLink: 'Конструктор монет', medalMakerLink: 'Конструктор медалей', homeAria: 'Главная страница MedalPinSupply.com' },
-  ja: { sampleKitLink: '24時間無料校正＆サンプルキット', corpGiftsLink: '企業周年・VIP記念品', costCalcLink: '原価＆金型費シミュレーター', sizeChartLink: 'コイン実寸サイズ表', coinGenLink: 'コイン仕様ジェネレーター', medalMakerLink: 'オリジナルメダル作成', homeAria: 'MedalPinSupply.com トップページ' },
-  ko: { sampleKitLink: '24시간 무료 시안 & 샘플 키트', corpGiftsLink: '기업 기념품 & 근속 선물', costCalcLink: '원가 및 금형비 계산기', sizeChartLink: '코인 규격 사이즈표', coinGenLink: '코인 시안 생성기', medalMakerLink: '커스텀 메달 제작기', homeAria: 'MedalPinSupply.com 홈' },
-  id: { sampleKitLink: 'Desain 24 Jam & Paket Sampel', corpGiftsLink: 'Suvenir Korporat & Acara', costCalcLink: 'Kalkulator Biaya & Cetakan', sizeChartLink: 'Tabel Ukuran Koin', coinGenLink: 'Generator Koin Custom', medalMakerLink: 'Desainer Medali Custom', homeAria: 'Beranda MedalPinSupply.com' },
-  ar: { sampleKitLink: 'تصميم 24 ساعة وصندوق العينات', corpGiftsLink: 'هدايا الشركات والفعاليات', costCalcLink: 'حاسبة التكلفة والقوالب', sizeChartLink: 'جدول مقاسات العملات', coinGenLink: 'مصمم العملات التفاعلي', medalMakerLink: 'مصمم الميداليات', homeAria: 'الصفحة الرئيسية MedalPinSupply.com' }
+const FOOTER_EXTRA_I18N: Record<SupportedLanguage, { sampleKitLink: string; corpGiftsLink: string; costCalcLink: string; sizeChartLink: string; coinGenLink: string; medalMakerLink: string; wholesaleLink: string; homeAria: string }> = {
+  en: { sampleKitLink: '24h Proof & Sample Kit', corpGiftsLink: 'Corporate & Event Gifts', costCalcLink: 'Cost & Mold Calculator', sizeChartLink: 'Challenge Coin Size Chart', coinGenLink: 'Custom Coin Generator', medalMakerLink: 'Custom Medal Maker', wholesaleLink: 'Wholesale Price Guide ($0.24+)', homeAria: 'MedalPinSupply.com Homepage' },
+  de: { sampleKitLink: '24h-Entwurf & Musterkoffer', corpGiftsLink: 'Firmengeschenke & Jubiläen', costCalcLink: 'Kosten- & Formenrechner', sizeChartLink: 'Coin Größentabelle (mm)', coinGenLink: 'Challenge Coin Konfigurator', medalMakerLink: 'Medaillen-Konfigurator', wholesaleLink: 'Großhandel-Preisliste ($0.24+)', homeAria: 'MedalPinSupply.com Startseite' },
+  fr: { sampleKitLink: 'BAT 24h & Coffret Échantillons', corpGiftsLink: 'Cadeaux d’Entreprise & VIP', costCalcLink: 'Calculateur de Coût & Moules', sizeChartLink: 'Guide Tailles Coin (mm)', coinGenLink: 'Générateur Challenge Coin', medalMakerLink: 'Créateur de Médaille', wholesaleLink: 'Tarifs Usine en Gros ($0.24+)', homeAria: 'Accueil MedalPinSupply.com' },
+  nl: { sampleKitLink: '24u Proef & Monsterdoos', corpGiftsLink: 'Relatiegeschenken & Jubilea', costCalcLink: 'Kosten- & Matrijscalculator', sizeChartLink: 'Coin Maattabel (mm)', coinGenLink: 'Challenge Coin Ontwerper', medalMakerLink: 'Medaille Ontwerper', wholesaleLink: 'Groothandel Prijslijst ($0.24+)', homeAria: 'MedalPinSupply.com Startpagina' },
+  es: { sampleKitLink: 'Boceto 24h y Muestras', corpGiftsLink: 'Regalos Corporativos y Eventos', costCalcLink: 'Calculadora de Costos y Moldes', sizeChartLink: 'Tabla de Tamaños Coin', coinGenLink: 'Generador de Monedas', medalMakerLink: 'Diseñador de Medallas', wholesaleLink: 'Lista de Precios ($0.24+)', homeAria: 'Inicio MedalPinSupply.com' },
+  it: { sampleKitLink: 'Bozza 24h e Kit Campioni', corpGiftsLink: 'Regali Aziendali ed Eventi', costCalcLink: 'Calcolatore Costi e Stampi', sizeChartLink: 'Tabella Dimensioni Coin', coinGenLink: 'Configuratore Coin 3D', medalMakerLink: 'Creatore Medaglie Online', wholesaleLink: 'Listino Prezzi Fabbrica ($0.24+)', homeAria: 'Home MedalPinSupply.com' },
+  pt: { sampleKitLink: 'Arte 24h e Kit de Amostras', corpGiftsLink: 'Brindes Corporativos e Eventos', costCalcLink: 'Calculadora de Custos e Moldes', sizeChartLink: 'Tabela Tamanhos Coin', coinGenLink: 'Gerador de Moedas', medalMakerLink: 'Criador de Medalhas', wholesaleLink: 'Tabela de Preços Fábrica ($0.24+)', homeAria: 'Início MedalPinSupply.com' },
+  sv: { sampleKitLink: '24h Skiss & Provlåda', corpGiftsLink: 'Företagsgåvor & Jubileum', costCalcLink: 'Kostnads- & Formkalkylator', sizeChartLink: 'Coin Storleksguide', coinGenLink: 'Challenge Coin Generator', medalMakerLink: 'Medaljdesigner Online', wholesaleLink: 'Fabriksprislista ($0.24+)', homeAria: 'MedalPinSupply.com Startsida' },
+  da: { sampleKitLink: '24t Skitse & Prøveæske', corpGiftsLink: 'Firmagaver & Jubilæum', costCalcLink: 'Pris- & Værktøjsberegner', sizeChartLink: 'Coin Størrelsesguide', coinGenLink: 'Challenge Coin Designer', medalMakerLink: 'Medaljedesigner', wholesaleLink: 'Engros Prisliste ($0.24+)', homeAria: 'MedalPinSupply.com Forside' },
+  no: { sampleKitLink: '24t Skisse & Prøveboks', corpGiftsLink: 'Firmagaver & Jubileum', costCalcLink: 'Kostnads- & Verktøykalkulator', sizeChartLink: 'Coin Størrelseskart', coinGenLink: 'Challenge Coin Generator', medalMakerLink: 'Medaljedesigner', wholesaleLink: 'Engros Prisliste ($0.24+)', homeAria: 'MedalPinSupply.com Forside' },
+  fi: { sampleKitLink: '24h Vedos & Näytepakkaus', corpGiftsLink: 'Yrityslahjat & Tapahtumat', costCalcLink: 'Hinta- & Muottilaskuri', sizeChartLink: 'Kolikon Kokotaulukko', coinGenLink: 'Kolikkosuunnittelutyökalu', medalMakerLink: 'Mitalisuunnittelija', wholesaleLink: 'Tukkuhinnasto ($0.24+)', homeAria: 'MedalPinSupply.com Etusivu' },
+  pl: { sampleKitLink: 'Projekt 24h i Pudełko Próbek', corpGiftsLink: 'Upominki Firmowe i Eventowe', costCalcLink: 'Kalkulator Kosztów i Matryc', sizeChartLink: 'Tabela Rozmiarów Coin', coinGenLink: 'Kreator Monet 3D', medalMakerLink: 'Kreator Medali 3D', wholesaleLink: 'Cennik Hurtowy ($0.24+)', homeAria: 'Strona główna MedalPinSupply.com' },
+  cs: { sampleKitLink: '24h Náhled a Sada Vzorků', corpGiftsLink: 'Firemní Dárky a Ocenění', costCalcLink: 'Kalkulačka Nákladů a Forem', sizeChartLink: 'Tabulka Velikostí Mincí', coinGenLink: 'Generátor Mincí Online', medalMakerLink: 'Návrhář Medailí Online', wholesaleLink: 'Velkoobchodní Ceník ($0.24+)', homeAria: 'Úvodní stránka MedalPinSupply.com' },
+  ru: { sampleKitLink: 'Макет 24ч и Набор образцов', corpGiftsLink: 'Корпоративные подарки', costCalcLink: 'Калькулятор цен и штампов', sizeChartLink: 'Размеры монет и значков', coinGenLink: 'Конструктор монет', medalMakerLink: 'Конструктор медалей', wholesaleLink: 'Оптовый прайс-лист ($0.24+)', homeAria: 'Главная страница MedalPinSupply.com' },
+  ja: { sampleKitLink: '24時間無料校正＆サンプルキット', corpGiftsLink: '企業周年・VIP記念品', costCalcLink: '原価＆金型費シミュレーター', sizeChartLink: 'コイン実寸サイズ表', coinGenLink: 'コイン仕様ジェネレーター', medalMakerLink: 'オリジナルメダル作成', wholesaleLink: '工場直販価格表 ($0.24〜)', homeAria: 'MedalPinSupply.com トップページ' },
+  ko: { sampleKitLink: '24시간 무료 시안 & 샘플 키트', corpGiftsLink: '기업 기념품 & 근속 선물', costCalcLink: '원가 및 금형비 계산기', sizeChartLink: '코인 규격 사이즈표', coinGenLink: '코인 시안 생성기', medalMakerLink: '커스텀 메달 제작기', wholesaleLink: '공장 도매 단가표 ($0.24+)', homeAria: 'MedalPinSupply.com 홈' },
+  id: { sampleKitLink: 'Desain 24 Jam & Paket Sampel', corpGiftsLink: 'Suvenir Korporat & Acara', costCalcLink: 'Kalkulator Biaya & Cetakan', sizeChartLink: 'Tabel Ukuran Koin', coinGenLink: 'Generator Koin Custom', medalMakerLink: 'Desainer Medali Custom', wholesaleLink: 'Daftar Harga Grosir ($0.24+)', homeAria: 'Beranda MedalPinSupply.com' },
+  ar: { sampleKitLink: 'تصميم 24 ساعة وصندوق العينات', corpGiftsLink: 'هدايا الشركات والفعاليات', costCalcLink: 'حاسبة التكلفة والقوالب', sizeChartLink: 'جدول مقاسات العملات', coinGenLink: 'مصمم العملات التفاعلي', medalMakerLink: 'مصمم الميداليات', wholesaleLink: 'قائمة أسعار المصنع ($0.24+)', homeAria: 'الصفحة الرئيسية MedalPinSupply.com' }
 };
 const footerExtra = FOOTER_EXTRA_I18N[currentLang] || FOOTER_EXTRA_I18N.en;
 ---
@@ -113,7 +113,7 @@ const footerExtra = FOOTER_EXTRA_I18N[currentLang] || FOOTER_EXTRA_I18N.en;
       </div>
     </div>
 
-    <!-- Col 2: 6 Core Categories -->
+    <!-- Col 2: 6 Core Categories + Full Catalog & Wholesale Guide (8 links) -->
     <div class="footer-col">
       <h4 class="footer-heading">{t('footer.col1Title')}</h4>
       <ul class="footer-links">
@@ -124,10 +124,12 @@ const footerExtra = FOOTER_EXTRA_I18N[currentLang] || FOOTER_EXTRA_I18N.en;
             </a>
           </li>
         ))}
+        <li><a href={getLocalizedPath('/products', currentLang)}>{t('nav.allCatalog')}</a></li>
+        <li><a href={getLocalizedPath('/wholesale-catalog', currentLang)}>{footerExtra.wholesaleLink}</a></li>
       </ul>
     </div>
 
-    <!-- Col 3: Featured Collections & Customization -->
+    <!-- Col 3: Featured Collections & Customization (8 links) -->
     <div class="footer-col">
       <h4 class="footer-heading">{t('footer.col2Title')}</h4>
       <ul class="footer-links">
@@ -138,16 +140,13 @@ const footerExtra = FOOTER_EXTRA_I18N[currentLang] || FOOTER_EXTRA_I18N.en;
             </a>
           </li>
         ))}
-        <li><a href={getLocalizedPath('/products', currentLang)}>{t('nav.allCatalog')}</a></li>
-        <li><a href={getLocalizedPath('/wholesale-catalog', currentLang)}>{t('footer.col1Title')} · $0.24+</a></li>
-        <li><a href={getLocalizedPath('/sample-kit', currentLang)}>{footerExtra.sampleKitLink}</a></li>
         <li><a href={getLocalizedPath('/corporate-gifts', currentLang)}>{footerExtra.corpGiftsLink}</a></li>
         <li><a href={getLocalizedPath('/custom-branding', currentLang)}>{t('nav.customLogo')}</a></li>
         <li><a href={getLocalizedPath('/custom-packaging', currentLang)}>{t('nav.customPackaging')}</a></li>
       </ul>
     </div>
 
-    <!-- Col 4: Engineering Insights & Company -->
+    <!-- Col 4: Engineering Insights & Interactive Tools (8 links) -->
     <div class="footer-col">
       <h4 class="footer-heading">{t('footer.col3Title')}</h4>
       <ul class="footer-links">
@@ -155,16 +154,14 @@ const footerExtra = FOOTER_EXTRA_I18N[currentLang] || FOOTER_EXTRA_I18N.en;
         <li><a href={getLocalizedPath('/insights/custom-marathon-and-5k-10k-finisher-medals-race-director-sourcing-guide', currentLang)}>{t('footer.guide2')}</a></li>
         <li><a href={getLocalizedPath('/insights/custom-military-and-law-enforcement-challenge-coins-sizing-edge-guide', currentLang)}>{t('footer.guide3')}</a></li>
         <li><a href={getLocalizedPath('/insights/european-trolley-coin-keyrings-1-euro-vs-12-sided-uk-pound-specs', currentLang)}>{t('footer.guide4')}</a></li>
+        <li><a href={getLocalizedPath('/custom-medal-maker', currentLang)}>{footerExtra.medalMakerLink}</a></li>
+        <li><a href={getLocalizedPath('/custom-coin-generator', currentLang)}>{footerExtra.coinGenLink}</a></li>
         <li><a href={getLocalizedPath('/cost-calculator', currentLang)}>{footerExtra.costCalcLink}</a></li>
         <li><a href={getLocalizedPath('/challenge-coin-size-chart', currentLang)}>{footerExtra.sizeChartLink}</a></li>
-        <li><a href={getLocalizedPath('/custom-coin-generator', currentLang)}>{footerExtra.coinGenLink}</a></li>
-        <li><a href={getLocalizedPath('/custom-medal-maker', currentLang)}>{footerExtra.medalMakerLink}</a></li>
-        <li><a href={getLocalizedPath('/compliance-safety', currentLang)}>{t('nav.complianceSafety')}</a></li>
-        <li><a href={getLocalizedPath('/about', currentLang)}>{t('nav.about')}</a></li>
       </ul>
     </div>
 
-    <!-- Col 5: Direct Sourcing Desk -->
+    <!-- Col 5: Direct Sourcing Desk & Buyer Trust (7 items) -->
     <div class="footer-col contact-col">
       <h4 class="footer-heading">{t('nav.contact')}</h4>
       <ul class="footer-links contact-links">
@@ -181,8 +178,12 @@ const footerExtra = FOOTER_EXTRA_I18N[currentLang] || FOOTER_EXTRA_I18N.en;
           <span class="contact-text-nowrap">{t('footer.location')}</span>
         </li>
         <li class="contact-rfq-item">
-          <a href={getLocalizedPath('/contact', currentLang)} class="highlight-link">{t('nav.contact')} &amp; {t('nav.requestQuote')}</a>
+          <a href={getLocalizedPath('/contact', currentLang)} class="highlight-link">{t('nav.requestQuote')}</a>
         </li>
+        <li class="contact-divider" aria-hidden="true"></li>
+        <li><a href={getLocalizedPath('/sample-kit', currentLang)}>{footerExtra.sampleKitLink}</a></li>
+        <li><a href={getLocalizedPath('/compliance-safety', currentLang)}>{t('nav.complianceSafety')}</a></li>
+        <li><a href={getLocalizedPath('/about', currentLang)}>{t('nav.about')}</a></li>
       </ul>
     </div>
   </div>
@@ -268,8 +269,8 @@ const footerExtra = FOOTER_EXTRA_I18N[currentLang] || FOOTER_EXTRA_I18N.en;
   /* 2. MAIN FOOTER CONTAINER */
   .footer-container {
     display: grid;
-    grid-template-columns: 1.45fr 1fr 1fr 1fr 1.05fr;
-    gap: 2.25rem;
+    grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr) minmax(0, 1fr) minmax(0, 1.15fr) minmax(0, 1.05fr);
+    gap: 1.85rem;
     padding-top: 3.5rem;
     padding-bottom: 3.25rem;
   }
@@ -277,6 +278,8 @@ const footerExtra = FOOTER_EXTRA_I18N[currentLang] || FOOTER_EXTRA_I18N.en;
   .footer-col {
     display: flex;
     flex-direction: column;
+    min-width: 0;
+    max-width: 100%;
   }
 
   /* Brand Column */
@@ -346,11 +349,15 @@ const footerExtra = FOOTER_EXTRA_I18N[currentLang] || FOOTER_EXTRA_I18N.en;
   .footer-heading {
     color: #ffffff;
     font-family: var(--font-heading, system-ui, sans-serif);
-    font-size: 1.02rem;
+    font-size: 0.98rem;
     font-weight: 700;
-    margin-bottom: 1.15rem;
+    line-height: 1.35;
+    min-height: 2.75rem;
+    display: flex;
+    align-items: flex-end;
+    margin: 0 0 1.05rem 0;
     position: relative;
-    padding-bottom: 0.45rem;
+    padding-bottom: 0.5rem;
   }
 
   .footer-heading::after {
@@ -387,15 +394,33 @@ const footerExtra = FOOTER_EXTRA_I18N[currentLang] || FOOTER_EXTRA_I18N.en;
     transform: translateX(4px);
   }
 
-  .highlight-link {
-    color: #38bdf8 !important;
+  .footer-links a.highlight-link {
+    display: inline-flex;
+    align-items: center;
+    padding: 0.42rem 0.8rem;
+    border-radius: 0.5rem;
+    background: rgba(56, 189, 248, 0.12);
+    border: 1px solid rgba(56, 189, 248, 0.3);
+    color: #7dd3fc !important;
     font-weight: 700;
-    margin-top: 0.2rem;
-    font-size: 0.9rem;
+    font-size: 0.86rem;
+    line-height: 1.3;
+    margin-top: 0.15rem;
   }
 
-  .highlight-link:hover {
-    text-decoration: underline;
+  .footer-links a.highlight-link:hover {
+    background: rgba(56, 189, 248, 0.2);
+    border-color: rgba(56, 189, 248, 0.5);
+    color: #ffffff !important;
+    transform: none;
+    text-decoration: none;
+  }
+
+  .contact-divider {
+    height: 1px;
+    background: rgba(255, 255, 255, 0.08);
+    margin: 0.35rem 0 0.2rem;
+    width: 100%;
   }
 
   /* Contact Items */
@@ -726,12 +751,16 @@ const footerExtra = FOOTER_EXTRA_I18N[currentLang] || FOOTER_EXTRA_I18N.en;
       gap: 1.25rem;
     }
     .footer-container {
-      grid-template-columns: repeat(3, 1fr);
+      grid-template-columns: repeat(2, minmax(0, 1fr));
       gap: 2rem;
     }
     .brand-col {
-      grid-column: span 3;
-      max-width: 650px;
+      grid-column: span 2;
+      max-width: 680px;
+    }
+    .footer-heading {
+      min-height: 0;
+      align-items: flex-start;
     }
     .network-cards-grid {
       grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -741,10 +770,9 @@ const footerExtra = FOOTER_EXTRA_I18N[currentLang] || FOOTER_EXTRA_I18N.en;
 
   @media (max-width: 768px) {
     .footer-container {
-      grid-template-columns: 1fr 1fr;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
     }
-    .brand-col,
-    .contact-col {
+    .brand-col {
       grid-column: span 2;
     }
     .network-header-line {
@@ -754,12 +782,13 @@ const footerExtra = FOOTER_EXTRA_I18N[currentLang] || FOOTER_EXTRA_I18N.en;
 
   @media (max-width: 640px) {
     .trust-bar-grid,
-    .footer-container,
     .network-cards-grid {
       grid-template-columns: 1fr;
     }
-    .brand-col,
-    .contact-col {
+    .footer-container {
+      grid-template-columns: minmax(0, 1fr);
+    }
+    .brand-col {
       grid-column: span 1;
     }
     .network-badge {
