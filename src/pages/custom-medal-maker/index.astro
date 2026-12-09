@@ -269,17 +269,26 @@ const breadcrumbSchema = {
             <div class="step-pane" data-pane="4">
               <div class="calc-field">
                 <label for="mm-logo-upload">Upload Your Event / Club Logo (PNG, SVG, JPG, WEBP)</label>
-                <div class="upload-drop-row">
-                  <input type="file" id="mm-logo-upload" accept="image/png,image/svg+xml,image/jpeg,image/webp" />
+                <div class="upload-dropzone-wrap">
+                  <label for="mm-logo-upload" class="upload-dropzone">
+                    <input type="file" id="mm-logo-upload" class="sr-only-file" accept="image/png,image/svg+xml,image/jpeg,image/webp" />
+                    <span class="upload-icon-pill" aria-hidden="true">↑</span>
+                    <span class="upload-copy">
+                      <strong>Click to upload artwork</strong>
+                      <span id="mm-file-name">PNG, SVG, JPG or WEBP · Previewed locally in your browser</span>
+                    </span>
+                  </label>
                   <button type="button" id="mm-clear-logo-btn" class="btn-clear-logo" hidden>Remove Logo</button>
                 </div>
-                <small class="field-hint">Previewed locally in your browser; automatically attached when you submit your quote.</small>
               </div>
 
               <div class="two-col-fields" id="mm-logo-adjust-row">
                 <div class="calc-field">
                   <label for="mm-logo-scale">Logo Scale (<span id="mm-scale-val">82</span>%)</label>
-                  <input type="range" id="mm-logo-scale" min="40" max="125" value="82" />
+                  <div class="range-control-box">
+                    <input type="range" id="mm-logo-scale" min="40" max="125" value="82" />
+                    <span class="range-val-badge" id="mm-scale-badge">82%</span>
+                  </div>
                 </div>
                 <div class="calc-field">
                   <label for="mm-emblem-preset">Or Pick Quick Preset Icon</label>
@@ -295,6 +304,7 @@ const breadcrumbSchema = {
 
               <div class="step-nav-row">
                 <button type="button" class="btn btn-outline step-next-btn" data-goto="3">← Back</button>
+                <button type="button" id="mm-goto-rfq-btn" class="btn btn-primary">Continue to Free 24h Quote ↓</button>
               </div>
             </div>
           </div>
@@ -472,8 +482,33 @@ const breadcrumbSchema = {
               </svg>
             </div>
 
-            <div class="gen-spec-summary" id="mm-spec-summary">
-              Shape: Circle | Diameter: 70 mm (2.75 in) | Thickness: 3.5 mm | Finish: Shiny Gold | Enamel: Navy Blue | Ribbon: 32 mm Dual Racing Stripe (Crimson Red)
+            <div class="spec-sheet-card" aria-live="polite">
+              <div class="spec-sheet-grid">
+                <div class="spec-cell">
+                  <span class="spec-k">Shape &amp; Size</span>
+                  <strong class="spec-v" id="mm-spec-shape-size">Circle · 70 mm × 3.5 mm</strong>
+                </div>
+                <div class="spec-cell">
+                  <span class="spec-k">Metal &amp; Enamel</span>
+                  <strong class="spec-v" id="mm-spec-finish">Shiny Gold · Navy Blue</strong>
+                </div>
+                <div class="spec-cell">
+                  <span class="spec-k">Neck Ribbon</span>
+                  <strong class="spec-v" id="mm-spec-ribbon">32 mm Dual Racing Stripe (Crimson Red)</strong>
+                </div>
+                <div class="spec-cell">
+                  <span class="spec-k">Medal Engraving</span>
+                  <strong class="spec-v" id="mm-spec-text">CITY MARATHON 2027 / 42.2 KM · FINISHER</strong>
+                </div>
+                <div class="spec-cell">
+                  <span class="spec-k">Ribbon Imprint</span>
+                  <strong class="spec-v" id="mm-spec-rib-text">FINISHER 2027</strong>
+                </div>
+                <div class="spec-cell">
+                  <span class="spec-k">Center Artwork</span>
+                  <strong class="spec-v" id="mm-spec-logo">Marathon Runner</strong>
+                </div>
+              </div>
             </div>
 
             <div class="canvas-actions">
@@ -565,13 +600,30 @@ const breadcrumbSchema = {
     var elScaleVal = document.getElementById('mm-scale-val');
     var elUploadedImg = document.getElementById('mm-uploaded-logo-img');
 
+    var SHAPE_LABELS = {
+      circle: 'Circle',
+      shield: 'Shield',
+      hexagon: 'Hexagon',
+      star: 'Star',
+      cutout: 'Cutout Frame'
+    };
+    var PRESET_LABELS = {
+      runner: 'Marathon Runner',
+      trophy: 'Championship Cup',
+      star: 'Champion Star',
+      shield: 'Victory Crest',
+      none: 'No Icon (Text Only)'
+    };
+
     function getSpecSummary() {
       var pal = PLATING[elPlat.value] || PLATING.gold;
       var enParts = (elEnamel.value || '').split('|');
       var rbParts = (elRibColor.value || '').split('|');
       var styleLbl = elRibStyle.options[elRibStyle.selectedIndex] ? elRibStyle.options[elRibStyle.selectedIndex].text : elRibStyle.value;
+      var shapeLbl = SHAPE_LABELS[currentShape] || currentShape;
+      var artLbl = uploadedLogoDataUrl ? 'Custom Uploaded Logo' : (PRESET_LABELS[elPreset.value] || elPreset.value);
       return (
-        'Shape: ' + currentShape +
+        'Shape: ' + shapeLbl +
         ' | Diameter: ' + elDiam.value +
         ' | Thickness: ' + elThick.value +
         ' | Finish: ' + pal.label +
@@ -580,7 +632,7 @@ const breadcrumbSchema = {
         ' | Top Text: "' + (elTop.value || '').trim() + '"' +
         ' | Bottom Text: "' + (elBot.value || '').trim() + '"' +
         ' | Ribbon Text: "' + (elRibText.value || '').trim() + '"' +
-        ' | Logo: ' + (uploadedLogoDataUrl ? 'Custom Uploaded Artwork' : elPreset.value)
+        ' | Artwork: ' + artLbl
       );
     }
 
@@ -705,7 +757,22 @@ const breadcrumbSchema = {
         });
       }
 
-      document.getElementById('mm-spec-summary').textContent = getSpecSummary();
+      var shapeLbl = SHAPE_LABELS[currentShape] || currentShape;
+      var mmShortSpec = (elDiam.value || '70 mm').split(' (')[0];
+      var styleLbl = elRibStyle.options[elRibStyle.selectedIndex] ? elRibStyle.options[elRibStyle.selectedIndex].text : elRibStyle.value;
+      var artLbl = uploadedLogoDataUrl ? 'Custom Uploaded Logo' : (PRESET_LABELS[elPreset.value] || elPreset.value);
+      var sShapeSize = document.getElementById('mm-spec-shape-size');
+      var sFinish = document.getElementById('mm-spec-finish');
+      var sRibbon = document.getElementById('mm-spec-ribbon');
+      var sText = document.getElementById('mm-spec-text');
+      var sRibText = document.getElementById('mm-spec-rib-text');
+      var sLogo = document.getElementById('mm-spec-logo');
+      if (sShapeSize) sShapeSize.textContent = shapeLbl + ' · ' + mmShortSpec + ' × ' + elThick.value;
+      if (sFinish) sFinish.textContent = pal.label + ' · ' + (enParts[1] || 'Navy Blue');
+      if (sRibbon) sRibbon.textContent = elRibW.value + ' ' + styleLbl + ' (' + (rbParts[1] || 'Crimson Red') + ')';
+      if (sText) sText.textContent = ((elTop.value || 'CUSTOM MEDAL') + ' / ' + (elBot.value || 'FINISHER')).toUpperCase();
+      if (sRibText) sRibText.textContent = rTxt || 'NONE';
+      if (sLogo) sLogo.textContent = artLbl;
       if (emitTrack) trackMedal('tool_interaction', currentShape + '_' + elPlat.value);
     }
 
@@ -724,17 +791,22 @@ const breadcrumbSchema = {
     [elTop, elBot, elRibText].forEach(function (el) {
       if (el) el.addEventListener('input', function () { renderMedal(false); });
     });
+    var elScaleBadge = document.getElementById('mm-scale-badge');
     if (elScale) {
       elScale.addEventListener('input', function () {
         if (elScaleVal) elScaleVal.textContent = elScale.value;
+        if (elScaleBadge) elScaleBadge.textContent = elScale.value + '%';
         renderMedal(false);
       });
     }
 
+    var elFileName = document.getElementById('mm-file-name');
+    var defaultFileHint = 'PNG, SVG, JPG or WEBP · Previewed locally in your browser';
     if (elUpload) {
       elUpload.addEventListener('change', function (e) {
         var file = e.target.files && e.target.files[0];
         if (!file) return;
+        if (elFileName) elFileName.textContent = 'Attached: ' + file.name;
         var reader = new FileReader();
         reader.onload = function (ev) {
           uploadedLogoDataUrl = String(ev.target && ev.target.result || '');
@@ -748,8 +820,18 @@ const breadcrumbSchema = {
       elClearLogo.addEventListener('click', function () {
         uploadedLogoDataUrl = '';
         if (elUpload) elUpload.value = '';
+        if (elFileName) elFileName.textContent = defaultFileHint;
         elClearLogo.hidden = true;
         renderMedal(false);
+      });
+    }
+    var gotoRfqBtn = document.getElementById('mm-goto-rfq-btn');
+    if (gotoRfqBtn) {
+      gotoRfqBtn.addEventListener('click', function () {
+        var rfqEl = document.getElementById('mm-rfq-form');
+        var emailInput = document.getElementById('mm-email');
+        if (rfqEl) rfqEl.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        if (emailInput) setTimeout(function () { emailInput.focus(); }, 300);
       });
     }
     renderMedal(false);
@@ -906,7 +988,7 @@ const breadcrumbSchema = {
 <style>
   .studio-grid {
     display: grid;
-    grid-template-columns: 1.05fr 0.95fr;
+    grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
     gap: 1.75rem;
     align-items: start;
   }
@@ -970,21 +1052,112 @@ const breadcrumbSchema = {
   .calc-field { display: flex; flex-direction: column; gap: 0.35rem; margin-bottom: 1rem; }
   .calc-field label { font-size: 0.84rem; font-weight: 700; color: #334155; }
   .calc-field select, .calc-field input[type="text"], .calc-field input[type="email"] {
-    padding: 0.62rem 0.8rem;
+    height: 44px;
+    padding: 0 0.85rem;
     border: 1px solid #cbd5e1;
     border-radius: 8px;
     font-size: 0.92rem;
     color: #0f172a;
     background: #ffffff;
+    box-sizing: border-box;
   }
-  .upload-drop-row { display: flex; gap: 0.65rem; align-items: center; flex-wrap: wrap; }
+  .upload-dropzone-wrap {
+    display: flex;
+    flex-direction: column;
+    gap: 0.55rem;
+  }
+  .upload-dropzone {
+    display: flex;
+    align-items: center;
+    gap: 0.85rem;
+    padding: 0.85rem 1rem;
+    border: 1.5px dashed #94a3b8;
+    border-radius: 10px;
+    background: #f8fafc;
+    cursor: pointer;
+    transition: border-color 0.16s ease, background 0.16s ease;
+    position: relative;
+  }
+  .upload-dropzone:hover {
+    border-color: #0284c7;
+    background: #f0f9ff;
+  }
+  .sr-only-file {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    border: 0;
+  }
+  .upload-icon-pill {
+    flex-shrink: 0;
+    width: 36px;
+    height: 36px;
+    border-radius: 9px;
+    background: #0284c7;
+    color: #ffffff;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1rem;
+    font-weight: 800;
+  }
+  .upload-copy {
+    display: flex;
+    flex-direction: column;
+    gap: 0.15rem;
+    min-width: 0;
+  }
+  .upload-copy strong {
+    font-size: 0.88rem;
+    color: #0f172a;
+    font-weight: 700;
+  }
+  .upload-copy span {
+    font-size: 0.78rem;
+    color: #475569;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+  .range-control-box {
+    height: 44px;
+    padding: 0 0.75rem;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    background: #f8fafc;
+    display: flex;
+    align-items: center;
+    gap: 0.65rem;
+    box-sizing: border-box;
+  }
+  .range-control-box input[type="range"] {
+    flex: 1 1 auto;
+    min-width: 0;
+    margin: 0;
+    accent-color: #0284c7;
+    cursor: pointer;
+  }
+  .range-val-badge {
+    flex-shrink: 0;
+    font-size: 0.78rem;
+    font-weight: 800;
+    color: #0369a1;
+    background: #e0f2fe;
+    padding: 0.2rem 0.48rem;
+    border-radius: 6px;
+  }
   .btn-clear-logo {
-    padding: 0.4rem 0.75rem;
+    align-self: flex-start;
+    padding: 0.35rem 0.75rem;
     border-radius: 6px;
     border: 1px solid #ef4444;
     background: #fef2f2;
     color: #b91c1c;
-    font-size: 0.8rem;
+    font-size: 0.78rem;
     font-weight: 700;
     cursor: pointer;
   }
@@ -1009,16 +1182,40 @@ const breadcrumbSchema = {
     padding: 0.85rem;
     margin-bottom: 1rem;
   }
-  .gen-spec-summary {
-    background: #0f172a;
-    color: #e2e8f0;
-    padding: 0.8rem 0.95rem;
-    border-radius: 8px;
-    font-size: 0.82rem;
-    line-height: 1.5;
+  .spec-sheet-card {
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    padding: 0.85rem;
     margin-bottom: 1rem;
   }
+  .spec-sheet-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.65rem 0.9rem;
+  }
+  .spec-cell {
+    display: flex;
+    flex-direction: column;
+    gap: 0.12rem;
+    min-width: 0;
+  }
+  .spec-k {
+    font-size: 0.72rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: #64748b;
+  }
+  .spec-v {
+    font-size: 0.82rem;
+    font-weight: 700;
+    color: #0f172a;
+    line-height: 1.35;
+    overflow-wrap: break-word;
+  }
   .canvas-actions { display: flex; gap: 0.65rem; flex-wrap: wrap; margin-bottom: 0.85rem; }
+  .canvas-actions .btn { flex: 1 1 0; justify-content: center; text-align: center; }
   .gen-cross-links { display: flex; gap: 0.65rem; flex-wrap: wrap; font-size: 0.86rem; align-items: center; }
   .gen-cross-links a { color: #0284c7; font-weight: 600; text-decoration: underline; }
 

@@ -163,6 +163,26 @@ const MEDAL_FAQS: MedalMakerFaq[] = [
   {
     question: 'Can we order custom gold, silver, and bronze plating from the same single medal mold?',
     answer: 'Yes. Ordering 1st/2nd/3rd place (Shiny Gold, Shiny Silver, Antique Bronze) or multiple distance colorways from the same steel die shares one single mold tooling fee, keeping custom tooling costs low for 5K/10K/Half/Full marathon events.'
+  },
+  {
+    question: 'What do custom 2D vs. 3D race medal molds cost, and how long are they stored?',
+    answer: 'Direct Fuzhou factory 2D stamping dies cost $120–$180 USD, while deep 3D sculpted zinc-alloy molds (for multi-level landmarks, cutouts, or spinner cores) cost $280–$420 USD one-time. All paid custom steel dies are archived free for 3 years for $0.00 tooling fees on identical annual repeat race orders.'
+  },
+  {
+    question: 'Should we choose woven or full-color dye-sublimated neck ribbons (25mm, 32mm, or 38mm)?',
+    answer: 'Choose full-color dye-sublimated satin ribbons when your event artwork features gradients, multi-color sponsor logos, or high-contrast runner graphics, and woven jacquard ribbons for clean classic 1–3 color crests. Standard marathon runs specify 25mm or 32mm; flagship marathons and triathlons prefer extra-wide 38mm ribbons with sewn V-folds and optional breakaway safety clasps.'
+  },
+  {
+    question: 'How fast can physical samples and bulk race medals be delivered before event day?',
+    answer: 'After approving your free 24-hour vector artwork proof, physical pre-production medal samples finish in 7–12 business days. Mass production finishes in 15–22 business days, with 5–8 day DDP express air courier (including customs clearance) straight to your race expo or fulfillment warehouse.'
+  },
+  {
+    question: 'Can we add interactive bottle openers, 360-degree spinners, glow enamel, or back laser engraving?',
+    answer: 'Yes. Our die-casting workshop regularly adds recessed bottle-opener slots, dual-axle 360-degree spinning centerpieces, phosphorescent glow-in-the-dark night-run enamel, translucent stained glass, and fiber-laser sequential bib numbers or division text on the medal reverse.'
+  },
+  {
+    question: 'Do MedalPinSupply race medals and neck ribbons meet US CPSIA and EU EN71-3 / REACH safety rules?',
+    answer: 'Yes. Every marathon and youth tournament medal uses certified low-lead virgin Zamak #3 zinc (<0.005% Pb) or solid C26000 brass paired with non-phthalate Pantone enamels and nickel-safe electroplating compliant with US CPSIA (<90 ppm lead), California Prop 65, EU EN71-3, and REACH / EN 1811 standards.'
   }
 ];
 
