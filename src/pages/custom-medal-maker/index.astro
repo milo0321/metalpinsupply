@@ -387,38 +387,41 @@ const breadcrumbSchema = {
                 <rect x="192" y="182" width="36" height="16" rx="3" fill="url(#mmMetalGrad)" stroke="#451a03" stroke-width="1.5" />
                 <circle cx="210" cy="204" r="11" fill="none" stroke="url(#mmMetalGrad)" stroke-width="5" />
 
-                <!-- MEDAL BODY (5 switchable shapes) -->
+                <!-- MEDAL BODY + TEXT + EMBLEM (Scales dynamically with Diameter) -->
+                <g id="mm-medal-scale-wrap" transform="translate(210,318) scale(0.96) translate(-210,-318)">
                 <g id="mm-medal-body">
                   <!-- Circle -->
                   <g id="shape-circle">
-                    <circle cx="210" cy="318" r="126" fill="url(#mmMetalGrad)" stroke="#451a03" stroke-width="3" />
+                    <circle class="mm-metal-outer" cx="210" cy="318" r="126" fill="url(#mmMetalGrad)" stroke="#451a03" stroke-width="3" />
                     <circle class="mm-enamel-well" cx="210" cy="318" r="112" fill="#1e3a8a" stroke="#fef3c7" stroke-width="2" />
                     <circle cx="210" cy="318" r="76" fill="url(#mmMetalGrad)" stroke="#fef3c7" stroke-width="2" />
                   </g>
                   <!-- Shield -->
-                  <g id="shape-shield" hidden>
-                    <path d="M 96,216 L 324,216 L 324,330 C 324,398 210,446 210,446 C 210,446 96,398 96,330 Z" fill="url(#mmMetalGrad)" stroke="#451a03" stroke-width="3" />
+                  <g id="shape-shield" display="none" style="display:none">
+                    <path class="mm-metal-outer" d="M 96,216 L 324,216 L 324,330 C 324,398 210,446 210,446 C 210,446 96,398 96,330 Z" fill="url(#mmMetalGrad)" stroke="#451a03" stroke-width="3" />
                     <path class="mm-enamel-well" d="M 110,230 L 310,230 L 310,328 C 310,386 210,428 210,428 C 210,428 110,386 110,328 Z" fill="#1e3a8a" stroke="#fef3c7" stroke-width="2" />
                     <circle cx="210" cy="318" r="72" fill="url(#mmMetalGrad)" stroke="#fef3c7" stroke-width="2" />
                   </g>
                   <!-- Hexagon -->
-                  <g id="shape-hexagon" hidden>
-                    <polygon points="210,192 320,255 320,381 210,444 100,381 100,255" fill="url(#mmMetalGrad)" stroke="#451a03" stroke-width="3" />
+                  <g id="shape-hexagon" display="none" style="display:none">
+                    <polygon class="mm-metal-outer" points="210,192 320,255 320,381 210,444 100,381 100,255" fill="url(#mmMetalGrad)" stroke="#451a03" stroke-width="3" />
                     <polygon class="mm-enamel-well" points="210,206 307,262 307,374 210,430 113,374 113,262" fill="#1e3a8a" stroke="#fef3c7" stroke-width="2" />
                     <circle cx="210" cy="318" r="72" fill="url(#mmMetalGrad)" stroke="#fef3c7" stroke-width="2" />
                   </g>
                   <!-- Star -->
-                  <g id="shape-star" hidden>
-                    <polygon points="210,186 248,266 336,278 272,340 288,428 210,386 132,428 148,340 84,278 172,266" fill="url(#mmMetalGrad)" stroke="#451a03" stroke-width="3" />
+                  <g id="shape-star" display="none" style="display:none">
+                    <polygon class="mm-metal-outer" points="210,186 248,266 336,278 272,340 288,428 210,386 132,428 148,340 84,278 172,266" fill="url(#mmMetalGrad)" stroke="#451a03" stroke-width="3" />
                     <circle class="mm-enamel-well" cx="210" cy="318" r="78" fill="#1e3a8a" stroke="#fef3c7" stroke-width="2" />
                     <circle cx="210" cy="318" r="64" fill="url(#mmMetalGrad)" stroke="#fef3c7" stroke-width="1.8" />
                   </g>
-                  <!-- Cutout Ring -->
-                  <g id="shape-cutout" hidden>
-                    <circle cx="210" cy="318" r="126" fill="url(#mmMetalGrad)" stroke="#451a03" stroke-width="3" />
+                  <!-- Cutout Ring (suspended core with 4 metallic bridges) -->
+                  <g id="shape-cutout" display="none" style="display:none">
+                    <circle class="mm-metal-outer" cx="210" cy="318" r="126" fill="url(#mmMetalGrad)" stroke="#451a03" stroke-width="3" />
                     <circle class="mm-enamel-well" cx="210" cy="318" r="112" fill="#1e3a8a" stroke="#fef3c7" stroke-width="2" />
-                    <circle cx="210" cy="318" r="82" fill="#f1f5f9" stroke="url(#mmMetalGrad)" stroke-width="8" />
-                    <circle cx="210" cy="318" r="72" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="4 3" />
+                    <circle cx="210" cy="318" r="82" fill="#e2e8f0" stroke="url(#mmMetalGrad)" stroke-width="6" />
+                    <rect x="204" y="232" width="12" height="172" fill="url(#mmMetalGrad)" />
+                    <rect x="124" y="312" width="172" height="12" fill="url(#mmMetalGrad)" />
+                    <circle cx="210" cy="318" r="64" fill="url(#mmMetalGrad)" stroke="#451a03" stroke-width="2" />
                   </g>
                 </g>
 
@@ -436,20 +439,21 @@ const breadcrumbSchema = {
                     <circle cx="218" cy="288" r="9" fill="#451a03" opacity="0.88" />
                     <path d="M 192,308 L 214,300 L 232,312 L 246,304 L 248,312 L 230,322 L 218,314 L 210,330 L 228,348 L 220,354 L 202,336 L 188,354 L 180,348 L 198,324 L 204,312 Z" fill="#451a03" opacity="0.88" />
                   </g>
-                  <g id="emblem-trophy" hidden>
+                  <g id="emblem-trophy" display="none" style="display:none">
                     <path d="M 186,284 L 234,284 L 230,318 C 228,330 220,338 210,338 C 200,338 192,330 190,318 Z M 198,338 L 222,338 L 220,352 L 232,358 L 188,358 L 200,352 Z" fill="#451a03" opacity="0.88" />
                   </g>
-                  <g id="emblem-star" hidden>
+                  <g id="emblem-star" display="none" style="display:none">
                     <polygon points="210,276 220,302 248,304 226,322 234,350 210,334 186,350 194,322 172,304 200,302" fill="#451a03" opacity="0.88" />
                   </g>
-                  <g id="emblem-shield" hidden>
+                  <g id="emblem-shield" display="none" style="display:none">
                     <path d="M 184,284 L 236,284 L 236,320 C 236,342 210,358 210,358 C 210,358 184,342 184,320 Z" fill="#451a03" opacity="0.88" />
                   </g>
                 </g>
 
                 <!-- Uploaded User Logo Image -->
                 <g clip-path="url(#mmLogoClip)">
-                  <image id="mm-uploaded-logo-img" href="" x="158" y="266" width="104" height="104" preserveAspectRatio="xMidYMid meet" hidden />
+                  <image id="mm-uploaded-logo-img" href="" x="158" y="266" width="104" height="104" preserveAspectRatio="xMidYMid meet" display="none" style="display:none" />
+                </g>
                 </g>
               </svg>
             </div>
@@ -566,18 +570,35 @@ const breadcrumbSchema = {
       );
     }
 
+    function setSvgVisible(el, visible) {
+      if (!el) return;
+      el.removeAttribute('hidden');
+      el.setAttribute('display', visible ? 'inline' : 'none');
+      el.style.display = visible ? '' : 'none';
+    }
+
     function renderMedal(emitTrack) {
       var pal = PLATING[elPlat.value] || PLATING.gold;
       document.getElementById('mm-stop-1').setAttribute('stop-color', pal.s1);
       document.getElementById('mm-stop-2').setAttribute('stop-color', pal.s2);
       document.getElementById('mm-stop-3').setAttribute('stop-color', pal.s3);
 
+      var diamScale = elDiam.value.indexOf('65') === 0 ? 0.89
+        : elDiam.value.indexOf('75') === 0 ? 1.01
+        : elDiam.value.indexOf('80') === 0 ? 1.07
+        : 0.95;
+      var scaleWrap = document.getElementById('mm-medal-scale-wrap');
+      if (scaleWrap) {
+        scaleWrap.setAttribute('transform', 'translate(210,318) scale(' + diamScale + ') translate(-210,-318)');
+      }
+
+      var rimWidth = elThick.value.indexOf('4.0') === 0 ? '5' : elThick.value.indexOf('3.0') === 0 ? '2' : '3.5';
+      document.querySelectorAll('.mm-metal-outer').forEach(function (el) {
+        el.setAttribute('stroke-width', rimWidth);
+      });
+
       ['circle', 'shield', 'hexagon', 'star', 'cutout'].forEach(function (s) {
-        var g = document.getElementById('shape-' + s);
-        if (g) {
-          if (s === currentShape) g.removeAttribute('hidden');
-          else g.setAttribute('hidden', '');
-        }
+        setSvgVisible(document.getElementById('shape-' + s), s === currentShape);
       });
 
       var enParts = (elEnamel.value || '').split('|');
@@ -618,10 +639,10 @@ const breadcrumbSchema = {
 
       var presetGroup = document.getElementById('mm-preset-emblem');
       if (uploadedLogoDataUrl) {
-        if (presetGroup) presetGroup.setAttribute('hidden', '');
+        setSvgVisible(presetGroup, false);
         if (elUploadedImg) {
           elUploadedImg.setAttribute('href', uploadedLogoDataUrl);
-          elUploadedImg.removeAttribute('hidden');
+          setSvgVisible(elUploadedImg, true);
           var pct = parseInt(elScale.value || '82', 10) / 100;
           var size = Math.round(126 * pct);
           var offset = Math.round(size / 2);
@@ -631,14 +652,10 @@ const breadcrumbSchema = {
           elUploadedImg.setAttribute('y', String(318 - offset));
         }
       } else {
-        if (elUploadedImg) elUploadedImg.setAttribute('hidden', '');
-        if (presetGroup) presetGroup.removeAttribute('hidden');
+        setSvgVisible(elUploadedImg, false);
+        setSvgVisible(presetGroup, true);
         ['runner', 'trophy', 'star', 'shield'].forEach(function (em) {
-          var g = document.getElementById('emblem-' + em);
-          if (g) {
-            if (em === elPreset.value) g.removeAttribute('hidden');
-            else g.setAttribute('hidden', '');
-          }
+          setSvgVisible(document.getElementById('emblem-' + em), em === elPreset.value);
         });
       }
 
