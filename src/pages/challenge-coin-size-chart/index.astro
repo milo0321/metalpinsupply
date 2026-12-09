@@ -207,8 +207,8 @@ const breadcrumbSchema = {
             <strong class="glass-kpi-val">Quarter · €1 · Card</strong>
           </div>
           <div class="glass-kpi-card">
-            <span class="glass-kpi-label">Factory MOQ</span>
-            <strong class="glass-kpi-val">300 pcs</strong>
+            <span class="glass-kpi-label">Screen Calibration</span>
+            <strong class="glass-kpi-val">1:1 Card Match</strong>
           </div>
         </div>
 
@@ -235,8 +235,8 @@ const breadcrumbSchema = {
           />
         </div>
         <div class="hero-showcase-meta">
-          <span>US Quarter / €1 Compare</span>
-          <span>1.0" – 3.0" True Scale</span>
+          <span>Credit Card / Quarter Compare</span>
+          <span>1.0" – 3.0" True Ratio</span>
           <span>24h Free Vector Proof</span>
         </div>
       </div>
@@ -280,19 +280,45 @@ const breadcrumbSchema = {
 
       <div class="comparator-stage">
         <div class="comparator-visual-box">
-          <!-- Switchable Physical Reference Object -->
+          <!-- Switchable Physical Reference Object + 1:1 Screen Calibrator Trigger -->
           <div class="ref-switcher-header">
             <div class="ref-switcher-bar" role="group" aria-label="Everyday Reference Object">
               <button type="button" class="ref-btn active" data-ref="quarter">US Quarter (24.26 mm)</button>
               <button type="button" class="ref-btn" data-ref="euro">€1 Euro (23.25 mm)</button>
-              <button type="button" class="ref-btn" data-ref="card">Credit Card (85.6 mm)</button>
+              <button type="button" class="ref-btn" data-ref="card">Credit Card (85.6×54 mm)</button>
             </div>
-            <span class="size-ratio-badge" id="size-ratio-badge">2.09× Ø · 4.38× area</span>
+            <div class="ref-right-tools">
+              <span class="size-ratio-badge" id="size-ratio-badge">2.09× Ø · 4.38× area</span>
+              <button type="button" class="calibrate-toggle-btn" id="calibrate-toggle-btn">
+                Calibrate 1:1 True Size
+              </button>
+            </div>
+          </div>
+
+          <!-- Optional 1:1 Screen Calibration Panel -->
+          <div class="calibration-bar" id="calibration-bar" hidden>
+            <div class="cal-copy">
+              <strong>Hold a real credit/bank card against your screen</strong>
+              <span>Slide until the dark card below matches your physical card width (85.6 mm) — every coin switches to 1:1 life size.</span>
+            </div>
+            <div class="cal-controls">
+              <input type="range" id="dpi-scale-slider" min="2.4" max="5.5" step="0.05" value="3.78" aria-label="Screen pixels per millimeter" />
+              <span class="cal-val" id="dpi-scale-val">3.78 px/mm</span>
+              <button type="button" id="calibrate-reset-btn" class="cal-reset-btn">Reset Fit View</button>
+            </div>
           </div>
 
           <!-- Calibrated True-to-Scale Physical Mat -->
-          <div class="physical-compare-mat">
+          <div class="physical-compare-mat" id="physical-compare-mat">
             <div class="compare-baseline-grid">
+              <!-- Vertical Millimeter Axis -->
+              <div class="mat-vertical-ruler" aria-hidden="true">
+                <span class="vr-tick" style="bottom: calc(80 * var(--mm-scale));">80 mm</span>
+                <span class="vr-tick" style="bottom: calc(53.98 * var(--mm-scale));">54 Card</span>
+                <span class="vr-tick" style="bottom: calc(25.4 * var(--mm-scale));">25 (1")</span>
+                <span class="vr-tick" style="bottom: 0;">0 mm</span>
+              </div>
+
               <!-- Reference Item (Quarter / Euro / Credit Card) -->
               <div class="physical-obj-col">
                 <div class="caliper-tag" id="ref-caliper-tag">24.26 mm (0.955")</div>
@@ -308,7 +334,7 @@ const breadcrumbSchema = {
                 </div>
                 <div class="physical-card-frame" id="ref-card-frame" hidden style="--card-w: 85.6; --card-h: 53.98;">
                   <div class="card-chip"></div>
-                  <span class="card-brand">BANK CARD REF</span>
+                  <span class="card-brand">STANDARD BANK CARD</span>
                   <span class="card-dims">85.6 × 53.98 mm (ISO ID-1)</span>
                 </div>
                 <span class="circle-caption" id="ref-caption">US Quarter · 24.26 mm</span>
@@ -381,65 +407,104 @@ const breadcrumbSchema = {
       </div>
     </section>
 
-    <!-- SECTION 2: ALL 9 PHYSICAL SIZES SIDE-BY-SIDE LINEUP + IN-HAND PALM REFERENCE -->
+    <!-- SECTION 2: TRUE-TO-SCALE LINEUP WITH REAL EVERYDAY REFERENCE OBJECTS + PALM PHOTO -->
     <section id="mps-physical-lineup" class="section lineup-section">
       <div class="section-header-center">
-        <span class="badge">True-to-Scale Studio Lineup</span>
-        <h2 class="section-title">Every Coin &amp; Pin Diameter Side-by-Side (1.0" – 3.0")</h2>
-        <p class="section-subtitle">Aligned on a calibrated millimeter baseline against a US Quarter (24.26 mm) and Standard Credit Card short edge (54.0 mm). Click any item to inspect full specs.</p>
+        <span class="badge">True-to-Scale Everyday Reference Lineup</span>
+        <h2 class="section-title">Credit Card, Quarter &amp; €1 Euro vs. Every Coin Size (1.0" – 3.0")</h2>
+        <p class="section-subtitle">All physical items rest flush on the same 0 mm steel baseline with rim-exact 1:1 transparent cutouts. Notice how 2.0" (50.8 mm) sits just below a bank card's 54.0 mm short edge. Click any size to inspect specs.</p>
       </div>
 
       <div class="physical-lineup-card">
         <div class="lineup-scroll-wrap">
-          <div class="lineup-track">
-            <!-- Credit Card Short Edge (53.98 mm) Horizontal Datum Line -->
+          <div class="lineup-grid">
+            <!-- Row 1 Overlay: Exact 53.98 mm Credit Card Datum Line aligned to Row 1 bottom -->
             <div class="card-height-datum" aria-hidden="true">
-              <span>Credit Card Height Datum: 54.0 mm (2.125")</span>
+              <span class="datum-pill">Credit Card Height Datum: 54.0 mm (2.125")</span>
             </div>
 
-            <!-- Everyday US Quarter Datum -->
-            <div class="lineup-item is-ref-item">
-              <div class="lineup-coin-wrap" style="--lu-d: 24.26;">
-                <img
-                  src="/images/studio/reference-us-quarter-silver.webp"
-                  alt="US Quarter 24.26 mm reference"
-                  width="600"
-                  height="600"
-                  loading="lazy"
-                />
-              </div>
-              <div class="lineup-labels">
-                <strong>0.955"</strong>
-                <span>24.3 mm</span>
-                <em class="lu-tag is-ref">US Quarter</em>
-              </div>
+            <!-- Col 1: Vertical Millimeter Ruler -->
+            <div class="lineup-ruler-cell" aria-hidden="true">
+              <span class="lr-tick" style="bottom: calc(76.2 * var(--lu));">76 mm</span>
+              <span class="lr-tick is-card" style="bottom: calc(53.98 * var(--lu));">54 Card</span>
+              <span class="lr-tick" style="bottom: calc(25.4 * var(--lu));">25 (1")</span>
+              <span class="lr-tick" style="bottom: 0;">0 mm</span>
             </div>
+            <div class="lineup-label-spacer" style="grid-column: 1; grid-row: 2;"></div>
 
-            <!-- All 8 Factory Coin & Pin Presets -->
-            {SIZE_PRESETS.map((p) => (
-              <button
-                type="button"
-                class:list={['lineup-item', 'is-clickable', { active: p.id === 'coin-51' }]}
-                data-lineup-id={p.id}
-                title={`Select ${p.inches} (${p.mm}) ${p.type}`}
-              >
-                <div class="lineup-coin-wrap" style={`--lu-d: ${p.diameterMm};`}>
-                  <img
-                    src={p.kind === 'pin' ? '/images/studio/enamel-pin-size-sample-gold.webp' : '/images/studio/challenge-coin-size-sample-antique-gold.webp'}
-                    alt={`${p.inches} (${p.mm}) ${p.type} scale preview`}
-                    width="600"
-                    height="600"
-                    loading="lazy"
-                  />
+            <!-- Col 2: Visual ISO Credit Card Reference (85.6 × 53.98 mm) -->
+            <div class="lineup-obj-cell" style="grid-column: 2; grid-row: 1;">
+              <div class="lineup-card-ref" style="--card-w: 85.6; --card-h: 53.98;">
+                <div class="card-chip"></div>
+                <div class="card-meta">
+                  <strong>CREDIT CARD</strong>
+                  <span>85.6 × 54.0 mm</span>
                 </div>
-                <div class="lineup-labels">
+              </div>
+            </div>
+            <div class="lineup-lbl-cell" style="grid-column: 2; grid-row: 2;">
+              <strong>3.37" × 2.13"</strong>
+              <span>85.6 × 54 mm</span>
+              <em class="lu-tag is-ref">Everyday Ref</em>
+            </div>
+
+            <!-- Col 3: US Quarter (24.26 mm) -->
+            <div class="lineup-obj-cell" style="grid-column: 3; grid-row: 1;">
+              <div class="lineup-coin-wrap" style="--lu-d: 24.26;">
+                <img src="/images/studio/reference-us-quarter-silver.webp" alt="US Quarter 24.26 mm reference" width="600" height="600" loading="lazy" />
+              </div>
+            </div>
+            <div class="lineup-lbl-cell" style="grid-column: 3; grid-row: 2;">
+              <strong>0.955"</strong>
+              <span>24.3 mm</span>
+              <em class="lu-tag is-ref">US Quarter</em>
+            </div>
+
+            <!-- Col 4: €1 Euro Coin (23.25 mm) -->
+            <div class="lineup-obj-cell" style="grid-column: 4; grid-row: 1;">
+              <div class="lineup-coin-wrap" style="--lu-d: 23.25;">
+                <img src="/images/studio/reference-1-euro-coin.webp" alt="1 Euro coin 23.25 mm reference" width="600" height="600" loading="lazy" />
+              </div>
+            </div>
+            <div class="lineup-lbl-cell" style="grid-column: 4; grid-row: 2;">
+              <strong>0.915"</strong>
+              <span>23.3 mm</span>
+              <em class="lu-tag is-ref">€1 Euro</em>
+            </div>
+
+            <!-- Cols 5–12: All 8 Clickable Factory Coin & Pin Sizes -->
+            {SIZE_PRESETS.map((p, idx) => (
+              <>
+                <button
+                  type="button"
+                  class:list={['lineup-obj-cell', 'is-clickable', { active: p.id === 'coin-51' }]}
+                  style={`grid-column: ${idx + 5}; grid-row: 1;`}
+                  data-lineup-id={p.id}
+                  title={`Select ${p.inches} (${p.mm}) ${p.type}`}
+                >
+                  <div class="lineup-coin-wrap" style={`--lu-d: ${p.diameterMm};`}>
+                    <img
+                      src={p.kind === 'pin' ? '/images/studio/enamel-pin-size-sample-gold.webp' : '/images/studio/challenge-coin-size-sample-antique-gold.webp'}
+                      alt={`${p.inches} (${p.mm}) ${p.type} scale preview`}
+                      width="600"
+                      height="600"
+                      loading="lazy"
+                    />
+                  </div>
+                </button>
+                <button
+                  type="button"
+                  class:list={['lineup-lbl-cell', 'is-clickable', { active: p.id === 'coin-51' }]}
+                  style={`grid-column: ${idx + 5}; grid-row: 2;`}
+                  data-lineup-id={p.id}
+                >
                   <strong>{p.inches}</strong>
                   <span>{p.mm}</span>
                   <em class:list={['lu-tag', { 'is-best': p.id === 'coin-51' }]}>
-                    {p.id === 'coin-51' ? '#1 Bestseller' : p.kind === 'pin' ? 'Pin' : 'Coin'}
+                    {p.id === 'coin-51' ? '#1 Popular' : p.kind === 'pin' ? 'Pin' : 'Coin'}
                   </em>
-                </div>
-              </button>
+                </button>
+              </>
             ))}
           </div>
         </div>
@@ -466,11 +531,11 @@ const breadcrumbSchema = {
             </div>
             <div class="feel-tier is-featured">
               <strong>2.0" (50.8 mm · #1 Military &amp; Corporate Standard)</strong>
-              <p>Slightly smaller than a credit card's short edge (54 mm). Fills the center of an adult palm (as shown left) with 48 g solid heft and crisp 3D relief.</p>
+              <p>3.2 mm shorter than a standard bank card's short edge (54 mm). Fills the center of an adult palm (as shown left) with 48 g solid heft and crisp 3D relief.</p>
             </div>
             <div class="feel-tier">
               <strong>2.25" – 3.0" (57.2 – 76.2 mm · VIP &amp; Finisher Grade)</strong>
-              <p>Noticeably wider than a credit card's 54 mm height. Heavy 62–115 g weight engineered for velvet presentation boxes, desk displays, and race medals.</p>
+              <p>Exceeds a credit card's 54 mm height (2.25" is +3.2 mm taller; 3.0" is +22.2 mm taller). Heavy 62–115 g weight engineered for velvet boxes and finisher medals.</p>
             </div>
           </div>
         </div>
@@ -537,8 +602,15 @@ const breadcrumbSchema = {
 <script is:inline>
   (function () {
     var btns = document.querySelectorAll('.size-pill-btn');
-    var lineupBtns = document.querySelectorAll('.lineup-item[data-lineup-id]');
+    var lineupBtns = document.querySelectorAll('[data-lineup-id]');
     var refBtns = document.querySelectorAll('.ref-btn');
+
+    var compareMat = document.getElementById('physical-compare-mat');
+    var calToggleBtn = document.getElementById('calibrate-toggle-btn');
+    var calBar = document.getElementById('calibration-bar');
+    var dpiSlider = document.getElementById('dpi-scale-slider');
+    var dpiVal = document.getElementById('dpi-scale-val');
+    var calResetBtn = document.getElementById('calibrate-reset-btn');
 
     var refCoinFrame = document.getElementById('ref-quarter-frame');
     var refCardFrame = document.getElementById('ref-card-frame');
@@ -581,13 +653,14 @@ const breadcrumbSchema = {
       card: {
         diam: 53.98,
         caliper: '85.6 × 53.98 mm',
-        caption: 'ISO Credit Card',
+        caption: 'Credit Card (ISO ID-1)',
         img: ''
       }
     };
 
     var currentRef = 'quarter';
     var currentDiam = 50.8;
+    var isCalibrating = false;
     var currentSummary = '2.0" (50.8 mm) Challenge Coin | Thickness: 3.8 mm | Weight: 48 g (1.69 oz) | Min Font: 6.0 pt';
 
     function trackTool(eventName, label) {
@@ -600,11 +673,12 @@ const breadcrumbSchema = {
 
     function updateReferenceVisual() {
       var refInfo = REF_DATA[currentRef] || REF_DATA.quarter;
+      refBtns.forEach(function (rb) { rb.classList.toggle('active', rb.getAttribute('data-ref') === currentRef); });
       if (currentRef === 'card') {
         if (refCoinFrame) refCoinFrame.hidden = true;
         if (refCardFrame) refCardFrame.hidden = false;
         var cardPct = Math.round((currentDiam / 53.98) * 100);
-        if (ratioBadge) ratioBadge.textContent = cardPct + '% of credit card height';
+        if (ratioBadge) ratioBadge.textContent = cardPct + '% of card height';
       } else {
         if (refCoinFrame) {
           refCoinFrame.hidden = false;
@@ -682,6 +756,45 @@ const breadcrumbSchema = {
       if (emitTrack) trackTool('tool_interaction', inches + ' ' + typ);
     }
 
+    function applyCalibration(active, pxPerMm) {
+      isCalibrating = active;
+      if (calToggleBtn) calToggleBtn.classList.toggle('active', active);
+      if (calBar) calBar.hidden = !active;
+      if (compareMat) {
+        compareMat.classList.toggle('is-calibrated', active);
+        if (active) {
+          compareMat.style.setProperty('--mm-scale', pxPerMm + 'px');
+        } else {
+          compareMat.style.removeProperty('--mm-scale');
+        }
+      }
+    }
+
+    if (calToggleBtn) {
+      calToggleBtn.addEventListener('click', function () {
+        var next = !isCalibrating;
+        if (next) {
+          currentRef = 'card';
+          updateReferenceVisual();
+        }
+        applyCalibration(next, dpiSlider ? dpiSlider.value : '3.78');
+        trackTool('tool_interaction', next ? 'open_1to1_calibrator' : 'close_1to1_calibrator');
+      });
+    }
+
+    if (dpiSlider) {
+      dpiSlider.addEventListener('input', function () {
+        if (dpiVal) dpiVal.textContent = dpiSlider.value + ' px/mm';
+        applyCalibration(true, dpiSlider.value);
+      });
+    }
+
+    if (calResetBtn) {
+      calResetBtn.addEventListener('click', function () {
+        applyCalibration(false, '2.35');
+      });
+    }
+
     btns.forEach(function (btn) {
       btn.addEventListener('click', function () {
         selectPresetById(btn.getAttribute('data-preset-id'), true);
@@ -698,8 +811,6 @@ const breadcrumbSchema = {
 
     refBtns.forEach(function (rb) {
       rb.addEventListener('click', function () {
-        refBtns.forEach(function (b) { b.classList.remove('active'); });
-        rb.classList.add('active');
         currentRef = rb.getAttribute('data-ref') || 'quarter';
         updateReferenceVisual();
         trackTool('tool_interaction', 'ref_' + currentRef);
@@ -760,7 +871,7 @@ const breadcrumbSchema = {
 
   .comparator-stage {
     display: grid;
-    grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.92fr);
+    grid-template-columns: minmax(0, 1.12fr) minmax(0, 0.88fr);
     gap: 1.75rem;
     align-items: stretch;
   }
@@ -768,7 +879,7 @@ const breadcrumbSchema = {
     background: #ffffff;
     border: 1px solid #e2e8f0;
     border-radius: 14px;
-    padding: 1.5rem;
+    padding: 1.45rem;
     box-shadow: 0 8px 24px rgba(15, 23, 42, 0.05);
     min-width: 0;
     max-width: 100%;
@@ -780,58 +891,113 @@ const breadcrumbSchema = {
     align-items: center;
     justify-content: space-between;
     gap: 0.5rem;
-    margin-bottom: 0.9rem;
+    margin-bottom: 0.85rem;
   }
-  .ref-switcher-bar {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 0.35rem;
-  }
+  .ref-switcher-bar { display: flex; flex-wrap: wrap; gap: 0.35rem; }
   .ref-btn {
-    padding: 0.38rem 0.65rem;
+    padding: 0.38rem 0.62rem;
     border-radius: 7px;
     border: 1px solid #cbd5e1;
     background: #f8fafc;
     color: #334155;
-    font-size: 0.74rem;
+    font-size: 0.73rem;
     font-weight: 700;
     cursor: pointer;
     transition: all 0.14s ease;
   }
-  .ref-btn.active, .ref-btn:hover {
-    background: #0f172a;
-    color: #ffffff;
-    border-color: #0f172a;
-  }
+  .ref-btn.active, .ref-btn:hover { background: #0f172a; color: #ffffff; border-color: #0f172a; }
+
+  .ref-right-tools { display: flex; align-items: center; gap: 0.45rem; flex-wrap: wrap; }
   .size-ratio-badge {
-    font-size: 0.75rem;
+    font-size: 0.73rem;
     font-weight: 800;
     color: #0369a1;
     background: #e0f2fe;
     border: 1px solid #bae6fd;
-    padding: 0.25rem 0.65rem;
+    padding: 0.25rem 0.6rem;
     border-radius: 999px;
     white-space: nowrap;
   }
+  .calibrate-toggle-btn {
+    padding: 0.34rem 0.62rem;
+    border-radius: 999px;
+    border: 1px solid #0284c7;
+    background: #ffffff;
+    color: #0284c7;
+    font-size: 0.72rem;
+    font-weight: 700;
+    cursor: pointer;
+    white-space: nowrap;
+    transition: all 0.14s ease;
+  }
+  .calibrate-toggle-btn.active, .calibrate-toggle-btn:hover { background: #0284c7; color: #ffffff; }
+
+  .calibration-bar[hidden] { display: none !important; }
+  .calibration-bar {
+    background: #f0f9ff;
+    border: 1px solid #bae6fd;
+    border-radius: 10px;
+    padding: 0.75rem 0.9rem;
+    margin-bottom: 0.85rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+  .cal-copy strong { display: block; font-size: 0.82rem; color: #0c4a6e; margin-bottom: 0.12rem; }
+  .cal-copy span { font-size: 0.75rem; color: #0369a1; line-height: 1.35; }
+  .cal-controls { display: flex; align-items: center; gap: 0.6rem; flex-wrap: wrap; }
+  .cal-controls input[type="range"] { flex: 1 1 160px; margin: 0; accent-color: #0284c7; cursor: pointer; }
+  .cal-val { font-size: 0.75rem; font-weight: 800; color: #0369a1; white-space: nowrap; }
+  .cal-reset-btn {
+    padding: 0.28rem 0.6rem;
+    border-radius: 6px;
+    border: 1px solid #94a3b8;
+    background: #ffffff;
+    color: #334155;
+    font-size: 0.72rem;
+    font-weight: 700;
+    cursor: pointer;
+  }
 
   .physical-compare-mat {
-    --mm-scale: 2.35px;
+    --mm-scale: 2.3px;
     background-color: #f8fafc;
     background-image:
       linear-gradient(to right, rgba(148, 163, 184, 0.14) 1px, transparent 1px),
       linear-gradient(to bottom, rgba(148, 163, 184, 0.14) 1px, transparent 1px);
-    background-size: 23.5px 23.5px;
+    background-size: 23px 23px;
     border: 1px solid #cbd5e1;
     border-radius: 12px;
-    padding: 1.25rem 0.85rem 1rem;
+    padding: 1.15rem 0.85rem 0.9rem;
     margin-bottom: 1rem;
+  }
+  .physical-compare-mat.is-calibrated {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
   }
   .compare-baseline-grid {
     display: flex;
     align-items: flex-end;
     justify-content: space-around;
-    gap: 0.75rem;
-    min-height: 220px;
+    gap: 0.65rem;
+    min-height: 210px;
+  }
+  .mat-vertical-ruler {
+    position: relative;
+    width: 44px;
+    height: calc(80 * var(--mm-scale));
+    border-right: 1.5px solid #94a3b8;
+    flex-shrink: 0;
+    margin-bottom: 24px;
+  }
+  .vr-tick {
+    position: absolute;
+    right: 4px;
+    transform: translateY(50%);
+    font-size: 0.64rem;
+    font-weight: 700;
+    color: #64748b;
+    white-space: nowrap;
   }
   .physical-obj-col {
     display: flex;
@@ -850,18 +1016,15 @@ const breadcrumbSchema = {
     padding: 0.16rem 0.5rem;
     white-space: nowrap;
   }
-  .caliper-tag.is-primary {
-    background: #0f172a;
-    color: #ffffff;
-    border-color: #0f172a;
-  }
+  .caliper-tag.is-primary { background: #0f172a; color: #ffffff; border-color: #0f172a; }
+  .physical-item-frame[hidden] { display: none !important; }
   .physical-item-frame {
     width: calc(var(--obj-w) * var(--mm-scale));
     height: calc(var(--obj-w) * var(--mm-scale));
     display: flex;
     align-items: center;
     justify-content: center;
-    transition: width 0.24s ease, height 0.24s ease;
+    transition: width 0.22s ease, height 0.22s ease;
     flex-shrink: 0;
   }
   .physical-item-frame img {
@@ -869,7 +1032,7 @@ const breadcrumbSchema = {
     height: 100%;
     display: block;
     object-fit: contain;
-    mix-blend-mode: multiply;
+    filter: drop-shadow(0 5px 8px rgba(15, 23, 42, 0.22));
   }
 
   .physical-card-frame[hidden] { display: none !important; }
@@ -879,7 +1042,7 @@ const breadcrumbSchema = {
     border-radius: 9px;
     background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
     border: 1px solid #334155;
-    padding: 0.6rem;
+    padding: 0.55rem;
     box-sizing: border-box;
     display: flex;
     flex-direction: column;
@@ -890,15 +1053,15 @@ const breadcrumbSchema = {
   }
   .card-chip {
     width: 24px;
-    height: 18px;
+    height: 17px;
     border-radius: 4px;
     background: linear-gradient(135deg, #fde68a, #d97706);
     border: 1px solid rgba(255, 255, 255, 0.35);
   }
-  .card-brand { font-size: 0.68rem; font-weight: 800; letter-spacing: 0.08em; color: #f8fafc; }
-  .card-dims { font-size: 0.62rem; color: #94a3b8; font-weight: 600; }
+  .card-brand { font-size: 0.66rem; font-weight: 800; letter-spacing: 0.08em; color: #f8fafc; }
+  .card-dims { font-size: 0.6rem; color: #94a3b8; font-weight: 600; }
 
-  .circle-caption { font-size: 0.82rem; font-weight: 700; color: #334155; text-align: center; }
+  .circle-caption { font-size: 0.8rem; font-weight: 700; color: #334155; text-align: center; height: 18px; line-height: 18px; }
   .visual-vs { font-weight: 800; font-size: 0.9rem; color: #64748b; text-transform: uppercase; align-self: center; }
 
   .thickness-compare-strip {
@@ -918,11 +1081,7 @@ const breadcrumbSchema = {
   }
   .thick-strip-head strong { color: #0f172a; }
   .thick-strip-head span { color: #0369a1; font-weight: 700; }
-  .thick-bars-row {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 0.75rem;
-  }
+  .thick-bars-row { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.75rem; }
   .thick-row-item { display: flex; flex-direction: column; gap: 0.25rem; }
   .thick-name { font-size: 0.72rem; font-weight: 600; color: #475569; }
   .thick-bar-track {
@@ -934,12 +1093,7 @@ const breadcrumbSchema = {
     display: flex;
     align-items: center;
   }
-  .thick-edge-bar {
-    width: 100%;
-    border-radius: 2px;
-    display: block;
-    transition: height 0.2s ease;
-  }
+  .thick-edge-bar { width: 100%; border-radius: 2px; display: block; transition: height 0.2s ease; }
   .thick-edge-bar.is-ref {
     background: repeating-linear-gradient(90deg, #94a3b8 0 2px, #cbd5e1 2px 4px);
     border: 1px solid #64748b;
@@ -968,7 +1122,7 @@ const breadcrumbSchema = {
   .spec-dl dd { margin: 0; font-size: 0.9rem; font-weight: 600; color: #0f172a; text-align: right; }
   .spec-card-actions { display: flex; flex-wrap: wrap; gap: 0.65rem; }
 
-  /* FULL-WIDTH 9-ITEM LINEUP */
+  /* TRUE-TO-SCALE 11-ITEM LINEUP WITH SHARED GRID ROW-1 BASELINE */
   .physical-lineup-card {
     background: #ffffff;
     border: 1px solid #e2e8f0;
@@ -977,95 +1131,147 @@ const breadcrumbSchema = {
     box-shadow: 0 8px 24px rgba(15, 23, 42, 0.05);
     margin-bottom: 1.75rem;
   }
-  .lineup-scroll-wrap {
-    overflow-x: auto;
-    -webkit-overflow-scrolling: touch;
-  }
-  .lineup-track {
-    --lineup-scale: 1.82px;
+  .lineup-scroll-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+  .lineup-grid {
+    --lu: 1.85px;
     position: relative;
-    display: flex;
-    align-items: flex-end;
-    justify-content: space-between;
-    gap: 0.85rem;
-    min-width: 860px;
-    padding: 2.2rem 1rem 0.85rem;
-    background: linear-gradient(180deg, #f8fafc 0%, #f1f5f9 100%);
+    display: grid;
+    grid-template-columns: 44px auto repeat(10, auto);
+    column-gap: 0.72rem;
+    row-gap: 0.6rem;
+    align-items: end;
+    min-width: 1020px;
+    padding: 2.2rem 1rem 0.95rem;
+    background-color: #f8fafc;
+    background-image: linear-gradient(to bottom, rgba(148, 163, 184, 0.09) 1px, transparent 1px);
+    background-size: 100% calc(10 * var(--lu));
     border: 1px solid #cbd5e1;
     border-radius: 10px;
   }
   .card-height-datum {
-    position: absolute;
-    left: 0;
-    right: 0;
-    /* Positioned from bottom of coin images: labels height ~64px + padding ~14px + 53.98mm * 1.82px */
-    bottom: calc(78px + 53.98 * var(--lineup-scale));
+    grid-column: 1 / -1;
+    grid-row: 1;
+    align-self: end;
+    height: calc(53.98 * var(--lu));
     border-top: 1.5px dashed #0284c7;
+    border-bottom: 1.5px solid #94a3b8;
+    position: relative;
     pointer-events: none;
     z-index: 1;
   }
-  .card-height-datum span {
+  .datum-pill {
     position: absolute;
-    right: 0.75rem;
-    top: -1.35rem;
+    left: 52px;
+    top: -1.55rem;
     font-size: 0.7rem;
-    font-weight: 700;
+    font-weight: 800;
     color: #0369a1;
     background: #e0f2fe;
-    padding: 0.12rem 0.5rem;
+    border: 1px solid #bae6fd;
+    padding: 0.14rem 0.55rem;
     border-radius: 999px;
+    white-space: nowrap;
   }
-  .lineup-item {
+
+  .lineup-ruler-cell {
+    grid-column: 1;
+    grid-row: 1;
+    align-self: end;
+    position: relative;
+    width: 44px;
+    height: calc(78 * var(--lu));
+    border-right: 1.5px solid #94a3b8;
+    z-index: 2;
+  }
+  .lr-tick {
+    position: absolute;
+    right: 5px;
+    transform: translateY(50%);
+    font-size: 0.62rem;
+    font-weight: 700;
+    color: #64748b;
+    white-space: nowrap;
+  }
+  .lr-tick.is-card { color: #0284c7; font-weight: 800; }
+
+  .lineup-obj-cell {
     position: relative;
     z-index: 2;
     display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 0.45rem;
+    align-items: flex-end;
+    justify-content: center;
     background: transparent;
-    border: 2px solid transparent;
-    border-radius: 10px;
-    padding: 0.45rem 0.35rem;
-    transition: all 0.16s ease;
-    flex: 0 0 auto;
+    border: none;
+    padding: 0;
+    margin: 0;
   }
-  .lineup-item.is-clickable { cursor: pointer; }
-  .lineup-item.is-clickable:hover { background: rgba(255, 255, 255, 0.75); border-color: #93c5fd; }
-  .lineup-item.active { background: #ffffff; border-color: #0284c7; box-shadow: 0 6px 16px rgba(2, 132, 199, 0.16); }
+  .lineup-obj-cell.is-clickable, .lineup-lbl-cell.is-clickable { cursor: pointer; }
+
+  .lineup-card-ref {
+    width: calc(var(--card-w) * var(--lu));
+    height: calc(var(--card-h) * var(--lu));
+    border-radius: 8px;
+    background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
+    border: 1px solid #334155;
+    padding: 0.45rem 0.55rem;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    box-shadow: 0 5px 12px rgba(15, 23, 42, 0.22);
+  }
+  .lineup-card-ref .card-meta { display: flex; flex-direction: column; gap: 0.08rem; text-align: left; }
+  .lineup-card-ref .card-meta strong { font-size: 0.64rem; color: #f8fafc; letter-spacing: 0.06em; }
+  .lineup-card-ref .card-meta span { font-size: 0.6rem; color: #94a3b8; font-weight: 600; }
 
   .lineup-coin-wrap {
-    width: calc(var(--lu-d) * var(--lineup-scale));
-    height: calc(var(--lu-d) * var(--lineup-scale));
+    width: calc(var(--lu-d) * var(--lu));
+    height: calc(var(--lu-d) * var(--lu));
     display: flex;
     align-items: center;
     justify-content: center;
+    border-radius: 50%;
+    transition: transform 0.16s ease, box-shadow 0.16s ease;
   }
   .lineup-coin-wrap img {
     width: 100%;
     height: 100%;
     display: block;
     object-fit: contain;
-    mix-blend-mode: multiply;
+    filter: drop-shadow(0 4px 7px rgba(15, 23, 42, 0.22));
   }
-  .lineup-labels {
+  .lineup-obj-cell.is-clickable:hover .lineup-coin-wrap { transform: translateY(-2px); }
+  .lineup-obj-cell.active .lineup-coin-wrap {
+    box-shadow: 0 0 0 3px #0284c7;
+  }
+
+  .lineup-lbl-cell {
     display: flex;
     flex-direction: column;
     align-items: center;
     gap: 0.08rem;
-    height: 54px;
+    background: transparent;
+    border: 1.5px solid transparent;
+    border-radius: 8px;
+    padding: 0.35rem 0.3rem;
+    transition: all 0.14s ease;
   }
-  .lineup-labels strong { font-size: 0.85rem; color: #0f172a; font-weight: 800; line-height: 1.2; }
-  .lineup-labels span { font-size: 0.72rem; color: #475569; line-height: 1.2; }
+  .lineup-lbl-cell.is-clickable:hover { background: #ffffff; border-color: #93c5fd; }
+  .lineup-lbl-cell.active { background: #ffffff; border-color: #0284c7; box-shadow: 0 3px 10px rgba(2, 132, 199, 0.14); }
+  .lineup-lbl-cell strong { font-size: 0.84rem; color: #0f172a; font-weight: 800; line-height: 1.2; }
+  .lineup-lbl-cell span { font-size: 0.71rem; color: #475569; line-height: 1.2; }
+
   .lu-tag {
     font-style: normal;
-    font-size: 0.64rem;
+    font-size: 0.62rem;
     font-weight: 700;
     text-transform: uppercase;
-    padding: 0.12rem 0.4rem;
+    padding: 0.12rem 0.42rem;
     border-radius: 999px;
     background: #e2e8f0;
     color: #334155;
     margin-top: 0.12rem;
+    white-space: nowrap;
   }
   .lu-tag.is-ref { background: #cbd5e1; color: #0f172a; }
   .lu-tag.is-best { background: #fef3c7; color: #92400e; }
@@ -1108,8 +1314,9 @@ const breadcrumbSchema = {
     .comparator-stage, .in-hand-ref-card { grid-template-columns: minmax(0, 1fr); }
   }
   @media (max-width: 640px) {
-    .physical-compare-mat { --mm-scale: 1.55px; padding: 0.95rem 0.5rem; }
-    .compare-baseline-grid { min-height: 155px; }
+    .physical-compare-mat:not(.is-calibrated) { --mm-scale: 1.48px; padding: 0.9rem 0.45rem; }
+    .compare-baseline-grid { min-height: 150px; }
+    .mat-vertical-ruler { width: 38px; }
     .thick-bars-row { grid-template-columns: minmax(0, 1fr); }
     .spec-dl > div { flex-direction: column; gap: 0.15rem; }
     .spec-dl dd { text-align: left; }
