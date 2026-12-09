@@ -363,8 +363,12 @@ const breadcrumbSchema = {
                   <clipPath id="mmLogoClip">
                     <circle cx="210" cy="318" r="64" />
                   </clipPath>
-                  <path id="mmTopArc" d="M 105,318 A 105,105 0 1,1 315,318" />
-                  <path id="mmBotArc" d="M 110,332 A 100,100 0 0,0 310,332" />
+                  <path id="mmTopArc" d="M 115,318 A 95,95 0 1,1 305,318" />
+                  <path id="mmBotArc" d="M 115,318 A 95,95 0 0,0 305,318" />
+                  <filter id="mm3dDepth" x="-15%" y="-15%" width="130%" height="140%">
+                    <feDropShadow id="mm-rim-extrude" dx="0" dy="5.5" stdDeviation="0" flood-color="#451a03" flood-opacity="0.88" />
+                    <feDropShadow id="mm-cast-shadow" dx="0" dy="9" stdDeviation="5" flood-color="#0f172a" flood-opacity="0.22" />
+                  </filter>
                 </defs>
 
                 <!-- Neck Ribbon V-Straps -->
@@ -387,9 +391,9 @@ const breadcrumbSchema = {
                 <rect x="192" y="182" width="36" height="16" rx="3" fill="url(#mmMetalGrad)" stroke="#451a03" stroke-width="1.5" />
                 <circle cx="210" cy="204" r="11" fill="none" stroke="url(#mmMetalGrad)" stroke-width="5" />
 
-                <!-- MEDAL BODY + TEXT + EMBLEM (Scales dynamically with Diameter) -->
-                <g id="mm-medal-scale-wrap" transform="translate(210,318) scale(0.96) translate(-210,-318)">
-                <g id="mm-medal-body">
+                <!-- MEDAL BODY + TEXT + EMBLEM (Scales dynamically with Diameter anchored at jump ring) -->
+                <g id="mm-medal-scale-wrap" transform="translate(210,204) scale(0.90) translate(-210,-204)">
+                <g id="mm-medal-body" filter="url(#mm3dDepth)">
                   <!-- Circle -->
                   <g id="shape-circle">
                     <circle class="mm-metal-outer" cx="210" cy="318" r="126" fill="url(#mmMetalGrad)" stroke="#451a03" stroke-width="3" />
@@ -425,11 +429,11 @@ const breadcrumbSchema = {
                   </g>
                 </g>
 
-                <!-- Curved Medal Text -->
-                <text font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="800" letter-spacing="1.8" fill="#f8fafc">
+                <!-- Curved Medal Text (centered inside enamel track) -->
+                <text font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="800" letter-spacing="1.6" fill="#f8fafc" dominant-baseline="central">
                   <textPath id="mm-svg-top" href="#mmTopArc" startOffset="50%" text-anchor="middle">CITY MARATHON 2027</textPath>
                 </text>
-                <text font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="700" letter-spacing="1.4" fill="#f8fafc">
+                <text font-family="system-ui, -apple-system, sans-serif" font-size="11.5" font-weight="700" letter-spacing="1.2" fill="#f8fafc" dominant-baseline="central">
                   <textPath id="mm-svg-bot" href="#mmBotArc" startOffset="50%" text-anchor="middle">42.2 KM · FINISHER</textPath>
                 </text>
 
@@ -454,6 +458,16 @@ const breadcrumbSchema = {
                 <g clip-path="url(#mmLogoClip)">
                   <image id="mm-uploaded-logo-img" href="" x="158" y="266" width="104" height="104" preserveAspectRatio="xMidYMid meet" display="none" style="display:none" />
                 </g>
+                </g>
+
+                <!-- Live CAD Diameter & Thickness Gauge -->
+                <g id="mm-cad-gauge" font-family="system-ui, -apple-system, sans-serif">
+                  <line id="mm-dim-line" x1="97" y1="478" x2="323" y2="478" stroke="#64748b" stroke-width="1.5" stroke-dasharray="4 3" />
+                  <line id="mm-dim-tick-l" x1="97" y1="473" x2="97" y2="483" stroke="#64748b" stroke-width="1.5" />
+                  <line id="mm-dim-tick-r" x1="323" y1="473" x2="323" y2="483" stroke="#64748b" stroke-width="1.5" />
+                  <rect x="132" y="467" width="156" height="22" rx="6" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1" />
+                  <rect id="mm-thick-bar" x="140" y="475" width="16" height="6" rx="1.5" fill="url(#mmMetalGrad)" stroke="#451a03" stroke-width="0.9" />
+                  <text id="mm-dim-label" x="220" y="482" text-anchor="middle" font-size="10.5" font-weight="800" fill="#0f172a">Ø 70 mm · 3.5 mm</text>
                 </g>
               </svg>
             </div>
@@ -583,19 +597,51 @@ const breadcrumbSchema = {
       document.getElementById('mm-stop-2').setAttribute('stop-color', pal.s2);
       document.getElementById('mm-stop-3').setAttribute('stop-color', pal.s3);
 
-      var diamScale = elDiam.value.indexOf('65') === 0 ? 0.89
-        : elDiam.value.indexOf('75') === 0 ? 1.01
-        : elDiam.value.indexOf('80') === 0 ? 1.07
-        : 0.95;
+      var diamScale = elDiam.value.indexOf('65') === 0 ? 0.80
+        : elDiam.value.indexOf('75') === 0 ? 1.00
+        : elDiam.value.indexOf('80') === 0 ? 1.10
+        : 0.90;
       var scaleWrap = document.getElementById('mm-medal-scale-wrap');
       if (scaleWrap) {
-        scaleWrap.setAttribute('transform', 'translate(210,318) scale(' + diamScale + ') translate(-210,-318)');
+        scaleWrap.setAttribute('transform', 'translate(210,204) scale(' + diamScale + ') translate(-210,-204)');
       }
 
-      var rimWidth = elThick.value.indexOf('4.0') === 0 ? '5' : elThick.value.indexOf('3.0') === 0 ? '2' : '3.5';
+      var is40 = elThick.value.indexOf('4.0') === 0;
+      var is30 = elThick.value.indexOf('3.0') === 0;
+      var rimWidth = is40 ? '5' : is30 ? '2' : '3.5';
       document.querySelectorAll('.mm-metal-outer').forEach(function (el) {
         el.setAttribute('stroke-width', rimWidth);
       });
+
+      var rimExtrude = document.getElementById('mm-rim-extrude');
+      if (rimExtrude) rimExtrude.setAttribute('dy', is40 ? '9.5' : is30 ? '2.5' : '5.5');
+      var castShadow = document.getElementById('mm-cast-shadow');
+      if (castShadow) castShadow.setAttribute('dy', is40 ? '13' : is30 ? '4.5' : '8.5');
+
+      var arcR = currentShape === 'star' ? 71 : 95;
+      var topArc = document.getElementById('mmTopArc');
+      var botArc = document.getElementById('mmBotArc');
+      if (topArc) topArc.setAttribute('d', 'M ' + (210 - arcR) + ',318 A ' + arcR + ',' + arcR + ' 0 1,1 ' + (210 + arcR) + ',318');
+      if (botArc) botArc.setAttribute('d', 'M ' + (210 - arcR) + ',318 A ' + arcR + ',' + arcR + ' 0 0,0 ' + (210 + arcR) + ',318');
+
+      var halfSpan = Math.round(126 * diamScale);
+      var dimL = document.getElementById('mm-dim-line');
+      var tickL = document.getElementById('mm-dim-tick-l');
+      var tickR = document.getElementById('mm-dim-tick-r');
+      if (dimL) { dimL.setAttribute('x1', String(210 - halfSpan)); dimL.setAttribute('x2', String(210 + halfSpan)); }
+      if (tickL) { tickL.setAttribute('x1', String(210 - halfSpan)); tickL.setAttribute('x2', String(210 - halfSpan)); }
+      if (tickR) { tickR.setAttribute('x1', String(210 + halfSpan)); tickR.setAttribute('x2', String(210 + halfSpan)); }
+      var thickBar = document.getElementById('mm-thick-bar');
+      if (thickBar) {
+        var barH = is40 ? 10 : is30 ? 3 : 6;
+        thickBar.setAttribute('height', String(barH));
+        thickBar.setAttribute('y', String(478 - Math.round(barH / 2)));
+      }
+      var dimLbl = document.getElementById('mm-dim-label');
+      if (dimLbl) {
+        var mmShort = (elDiam.value || '70 mm').split(' (')[0];
+        dimLbl.textContent = 'Ø ' + mmShort + ' · ' + (elThick.value || '3.5 mm');
+      }
 
       ['circle', 'shield', 'hexagon', 'star', 'cutout'].forEach(function (s) {
         setSvgVisible(document.getElementById('shape-' + s), s === currentShape);
