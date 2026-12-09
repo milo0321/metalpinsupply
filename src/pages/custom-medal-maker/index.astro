@@ -12,6 +12,81 @@ const pageUrl = `https://medalpinsupply.com${getLocalizedPath('/custom-medal-mak
 const homeUrl = `https://medalpinsupply.com${getLocalizedPath('/', currentLang)}`;
 const catalogUrl = `https://medalpinsupply.com${getLocalizedPath('/wholesale-catalog', currentLang)}`;
 
+const FACTORY_SAMPLES = [
+  {
+    key: '3d-zinc',
+    slug: 'custom-3d-marathon-finisher-medals',
+    href: getLocalizedPath('/products/custom-3d-marathon-finisher-medals', currentLang),
+    img: '/images/products/custom-3d-marathon-finisher-medals.webp',
+    title: '3D Sculpted Zinc Finisher',
+    tag: 'Zinc Alloy · Antique Gold'
+  },
+  {
+    key: 'gold-silver-bronze',
+    slug: 'gold-silver-bronze-award-medals',
+    href: getLocalizedPath('/products/gold-silver-bronze-award-medals', currentLang),
+    img: '/images/products/gold-silver-bronze-award-medals.webp',
+    title: 'Gold / Silver / Bronze Podium Set',
+    tag: 'Die-Struck · Tri-Plating'
+  },
+  {
+    key: 'cutout',
+    slug: 'cut-out-hollow-sports-medals',
+    href: getLocalizedPath('/products/cut-out-hollow-sports-medals', currentLang),
+    img: '/images/products/cut-out-hollow-sports-medals.webp',
+    title: 'Cutout Openwork Race Medal',
+    tag: 'Hollow Spoke · 3D Cast'
+  },
+  {
+    key: 'dual',
+    slug: 'dual-plated-luxury-medallions',
+    href: getLocalizedPath('/products/dual-plated-luxury-medallions', currentLang),
+    img: '/images/products/dual-plated-luxury-medallions.webp',
+    title: 'Dual-Plated Gold & Nickel',
+    tag: 'Two-Tone Masking'
+  },
+  {
+    key: 'black-nickel',
+    slug: 'glow-in-the-dark-night-run-medals',
+    href: getLocalizedPath('/products/glow-in-the-dark-night-run-medals', currentLang),
+    img: '/images/products/glow-in-the-dark-night-run-medals.webp',
+    title: 'Black Nickel Night-Run Edition',
+    tag: 'Gunmetal · Luminous'
+  },
+  {
+    key: 'brass',
+    slug: 'die-struck-brass-academic-medals',
+    href: getLocalizedPath('/products/die-struck-brass-academic-medals', currentLang),
+    img: '/images/products/die-struck-brass-academic-medals.webp',
+    title: 'Heavy Die-Struck Brass',
+    tag: 'Brass 8.5 g/cm³ · Satin'
+  },
+  {
+    key: 'enamel-5k',
+    slug: 'custom-5k-10k-running-medals',
+    href: getLocalizedPath('/products/custom-5k-10k-running-medals', currentLang),
+    img: '/images/products/custom-5k-10k-running-medals.webp',
+    title: 'Color-Filled 5K / 10K Enamel',
+    tag: 'Soft Enamel · Pantone'
+  },
+  {
+    key: 'aluminum',
+    slug: 'virtual-race-mail-ready-medals',
+    href: getLocalizedPath('/products/virtual-race-mail-ready-medals', currentLang),
+    img: '/images/products/virtual-race-mail-ready-medals.webp',
+    title: 'Lightweight Mail-Ready Medal',
+    tag: 'Low Freight · Aluminum / Iron'
+  },
+  {
+    key: 'spinner',
+    slug: 'custom-spinner-race-medals',
+    href: getLocalizedPath('/products/custom-spinner-race-medals', currentLang),
+    img: '/images/products/custom-spinner-race-medals.webp',
+    title: 'Kinetic Spinner Race Medal',
+    tag: 'Multi-Piece Zinc + Dye-Sub'
+  }
+];
+
 const appSchema = {
   '@context': 'https://schema.org',
   '@type': 'WebApplication',
@@ -72,20 +147,20 @@ const breadcrumbSchema = {
 
         <div class="hero-glass-grid">
           <div class="glass-kpi-card">
-            <span class="glass-kpi-label">Shapes Included</span>
-            <strong class="glass-kpi-val">5 + Custom Die</strong>
+            <span class="glass-kpi-label">Base Alloys</span>
+            <strong class="glass-kpi-val">4 Metals + Live Weight</strong>
+          </div>
+          <div class="glass-kpi-card">
+            <span class="glass-kpi-label">Surface Finishes</span>
+            <strong class="glass-kpi-val">7 Platings + Enamel PMS</strong>
           </div>
           <div class="glass-kpi-card">
             <span class="glass-kpi-label">Neck Ribbon Width</span>
             <strong class="glass-kpi-val">25 / 32 / 38 mm</strong>
           </div>
           <div class="glass-kpi-card">
-            <span class="glass-kpi-label">Logo Upload</span>
-            <strong class="glass-kpi-val">PNG / SVG / JPG</strong>
-          </div>
-          <div class="glass-kpi-card">
             <span class="glass-kpi-label">Direct RFQ</span>
-            <strong class="glass-kpi-val">Auto-Attach SVG</strong>
+            <strong class="glass-kpi-val">Auto-Attach PNG Mockup</strong>
           </div>
         </div>
 
@@ -112,8 +187,8 @@ const breadcrumbSchema = {
           />
         </div>
         <div class="hero-showcase-meta">
-          <span>Gold / Silver / Bronze</span>
-          <span>Dye-Sub V-Ribbon</span>
+          <span>Zinc / Iron / Brass / Alu</span>
+          <span>Live Unit &amp; Order Weight</span>
           <span>24h Factory Vector Proof</span>
         </div>
       </div>
@@ -134,23 +209,45 @@ const breadcrumbSchema = {
         <!-- LEFT: 4-STEP DESIGNER PANEL + 1-CLICK RFQ -->
         <div class="studio-left-col">
           <div class="studio-tabs" role="tablist" aria-label="Medal Design Steps">
-            <button type="button" class="studio-tab active" data-step="1">1. Shape &amp; Size</button>
-            <button type="button" class="studio-tab" data-step="2">2. Metal &amp; Enamel</button>
+            <button type="button" class="studio-tab active" data-step="1">1. Shape &amp; Alloy</button>
+            <button type="button" class="studio-tab" data-step="2">2. Plating &amp; Color</button>
             <button type="button" class="studio-tab" data-step="3">3. Neck Ribbon</button>
-            <button type="button" class="studio-tab" data-step="4">4. Logo &amp; Icon</button>
+            <button type="button" class="studio-tab" data-step="4">4. Logo &amp; Crest</button>
           </div>
 
           <div class="studio-card">
-            <!-- STEP 1 -->
+            <!-- STEP 1: SHAPE, ALLOY & DIMENSIONS -->
             <div class="step-pane active" data-pane="1">
               <div class="calc-field">
-                <label>Medal Silhouette Shape</label>
+                <label>Medal Silhouette Shape (Real Blank Studio Base)</label>
                 <div class="shape-grid" id="mm-shape-group">
                   <button type="button" class="shape-btn active" data-shape="circle">● Circle</button>
-                  <button type="button" class="shape-btn" data-shape="shield">🛡 Shield</button>
+                  <button type="button" class="shape-btn" data-shape="shield">⬟ Shield</button>
                   <button type="button" class="shape-btn" data-shape="hexagon">⬡ Hexagon</button>
                   <button type="button" class="shape-btn" data-shape="star">★ Star</button>
-                  <button type="button" class="shape-btn" data-shape="cutout">◎ Cutout Ring</button>
+                  <button type="button" class="shape-btn" data-shape="cutout">◎ Cutout</button>
+                </div>
+              </div>
+
+              <div class="calc-field">
+                <label>Base Metal Alloy &amp; Process</label>
+                <div class="material-grid" id="mm-material-group">
+                  <button type="button" class="material-btn active" data-material="zinc">
+                    <strong>Zinc Alloy (Zamak-3)</strong>
+                    <span>3D Sculpted / Cutout · 6.6 g/cm³</span>
+                  </button>
+                  <button type="button" class="material-btn" data-material="iron">
+                    <strong>Die-Struck Iron</strong>
+                    <span>2D Flat Economical · 7.87 g/cm³</span>
+                  </button>
+                  <button type="button" class="material-btn" data-material="brass">
+                    <strong>Die-Struck Brass</strong>
+                    <span>Heavyweight VIP · 8.5 g/cm³</span>
+                  </button>
+                  <button type="button" class="material-btn" data-material="aluminum">
+                    <strong>Lightweight Aluminum</strong>
+                    <span>Virtual Run Mailer · 2.7 g/cm³</span>
+                  </button>
                 </div>
               </div>
 
@@ -174,44 +271,96 @@ const breadcrumbSchema = {
                 </div>
               </div>
 
+              <div class="live-weight-banner" aria-live="polite">
+                <span class="weight-banner-dot" aria-hidden="true"></span>
+                <span>
+                  Est. Unit Weight: <strong id="mm-step1-weight">~94 g / pc</strong>
+                  <span class="weight-break" id="mm-step1-break">(Medal 80 g + Ribbon 14 g)</span>
+                  · <span id="mm-step1-bulk">500 pcs ≈ 51 kg gross</span>
+                </span>
+              </div>
+
               <div class="step-nav-row">
-                <button type="button" class="btn btn-primary step-next-btn" data-goto="2">Next: Metal &amp; Enamel →</button>
+                <button type="button" class="btn btn-primary step-next-btn" data-goto="2">Next: Plating &amp; Color →</button>
               </div>
             </div>
 
-            <!-- STEP 2 -->
+            <!-- STEP 2: VISUAL PLATING, ENAMEL PROCESS & COLOR SWATCHES -->
             <div class="step-pane" data-pane="2">
+              <div class="calc-field">
+                <label>Electroplating Metallic Finish</label>
+                <div class="plating-swatch-grid" id="mm-plating-group">
+                  <button type="button" class="plating-swatch-btn active" data-plating="gold">
+                    <span class="swatch-metal-dot sw-gold"></span>
+                    <span>Shiny Gold</span>
+                  </button>
+                  <button type="button" class="plating-swatch-btn" data-plating="antGold">
+                    <span class="swatch-metal-dot sw-ant-gold"></span>
+                    <span>Antique Gold</span>
+                  </button>
+                  <button type="button" class="plating-swatch-btn" data-plating="silver">
+                    <span class="swatch-metal-dot sw-silver"></span>
+                    <span>Shiny Silver</span>
+                  </button>
+                  <button type="button" class="plating-swatch-btn" data-plating="antSilver">
+                    <span class="swatch-metal-dot sw-ant-silver"></span>
+                    <span>Antique Silver</span>
+                  </button>
+                  <button type="button" class="plating-swatch-btn" data-plating="antBronze">
+                    <span class="swatch-metal-dot sw-ant-bronze"></span>
+                    <span>Antique Bronze</span>
+                  </button>
+                  <button type="button" class="plating-swatch-btn" data-plating="blackNickel">
+                    <span class="swatch-metal-dot sw-black-nickel"></span>
+                    <span>Black Nickel</span>
+                  </button>
+                  <button type="button" class="plating-swatch-btn" data-plating="dualGoldSilver">
+                    <span class="swatch-metal-dot sw-dual"></span>
+                    <span>Dual Gold+Silver</span>
+                  </button>
+                </div>
+              </div>
+
+              <div class="calc-field">
+                <label>Recessed Enamel Process</label>
+                <div class="proc-toggle-group" id="mm-enamel-proc-group">
+                  <button type="button" class="proc-btn active" data-proc="soft">Soft Enamel</button>
+                  <button type="button" class="proc-btn" data-proc="hard">Hard Enamel (Cloisonné)</button>
+                  <button type="button" class="proc-btn" data-proc="none">3D Die-Struck (No Paint)</button>
+                </div>
+              </div>
+
+              <div class="calc-field" id="mm-enamel-palette-field">
+                <div class="swatch-header-row">
+                  <label>Enamel Color Track &amp; Custom Pantone PMS</label>
+                  <span class="selected-color-label" id="mm-enamel-name-label">Navy Blue (#1E3A8A)</span>
+                </div>
+                <div class="enamel-swatch-row" id="mm-enamel-swatches">
+                  <button type="button" class="enamel-dot-btn active" data-hex="#1e3a8a" data-name="Navy Blue" title="Navy Blue #1E3A8A" style="background:#1e3a8a;"></button>
+                  <button type="button" class="enamel-dot-btn" data-hex="#b91c1c" data-name="Marathon Red" title="Marathon Red #B91C1C" style="background:#b91c1c;"></button>
+                  <button type="button" class="enamel-dot-btn" data-hex="#047857" data-name="Emerald Green" title="Emerald Green #047857" style="background:#047857;"></button>
+                  <button type="button" class="enamel-dot-btn" data-hex="#0f172a" data-name="Jet Black" title="Jet Black #0F172A" style="background:#0f172a;"></button>
+                  <button type="button" class="enamel-dot-btn" data-hex="#d97706" data-name="Championship Gold" title="Championship Gold #D97706" style="background:#d97706;"></button>
+                  <button type="button" class="enamel-dot-btn" data-hex="#6d28d9" data-name="Royal Purple" title="Royal Purple #6D28D9" style="background:#6d28d9;"></button>
+                  <button type="button" class="enamel-dot-btn" data-hex="#ea580c" data-name="Sunset Orange" title="Sunset Orange #EA580C" style="background:#ea580c;"></button>
+                  <button type="button" class="enamel-dot-btn is-light-swatch" data-hex="#f8fafc" data-name="Arctic White" title="Arctic White #F8FAFC" style="background:#f8fafc;"></button>
+                  <label class="custom-color-chip" title="Pick Custom Color">
+                    <input type="color" id="mm-enamel-custom" value="#1e3a8a" />
+                    <span>Custom</span>
+                  </label>
+                  <input type="text" id="mm-pantone" class="pms-input" maxlength="18" placeholder="Optional PMS (e.g. 286 C)" />
+                </div>
+              </div>
+
               <div class="two-col-fields">
                 <div class="calc-field">
-                  <label for="mm-plating">Electroplating Finish</label>
-                  <select id="mm-plating">
-                    <option value="gold" selected>Shiny Gold (1st Place / Finisher)</option>
-                    <option value="silver">Shiny Silver / Nickel (2nd Place)</option>
-                    <option value="antBronze">Antique Bronze (3rd / Vintage)</option>
-                    <option value="antGold">Antique Gold (Classic 3D)</option>
-                    <option value="blackNickel">Black Nickel (Night Run)</option>
-                  </select>
+                  <label for="mm-top-text">Top Curved Event Title</label>
+                  <input type="text" id="mm-top-text" maxlength="26" value="CITY MARATHON 2027" />
                 </div>
                 <div class="calc-field">
-                  <label for="mm-enamel">Recessed Enamel Color</label>
-                  <select id="mm-enamel">
-                    <option value="#1e3a8a|Navy Blue" selected>Navy Blue (#1E3A8A)</option>
-                    <option value="#b91c1c|Marathon Red">Marathon Red (#B91C1C)</option>
-                    <option value="#047857|Emerald Green">Emerald Green (#047857)</option>
-                    <option value="#0f172a|Jet Black">Jet Black (#0F172A)</option>
-                    <option value="none|Die-Struck 3D (No Paint)">Die-Struck 3D (No Enamel)</option>
-                  </select>
+                  <label for="mm-bot-text">Bottom Distance / Subtitle</label>
+                  <input type="text" id="mm-bot-text" maxlength="26" value="42.2 KM · FINISHER" />
                 </div>
-              </div>
-
-              <div class="calc-field">
-                <label for="mm-top-text">Top Curved Event Title</label>
-                <input type="text" id="mm-top-text" maxlength="26" value="CITY MARATHON 2027" />
-              </div>
-
-              <div class="calc-field">
-                <label for="mm-bot-text">Bottom Distance / Award Subtitle</label>
-                <input type="text" id="mm-bot-text" maxlength="26" value="42.2 KM · FINISHER" />
               </div>
 
               <div class="step-nav-row">
@@ -220,7 +369,7 @@ const breadcrumbSchema = {
               </div>
             </div>
 
-            <!-- STEP 3 -->
+            <!-- STEP 3: NECK RIBBON -->
             <div class="step-pane" data-pane="3">
               <div class="two-col-fields">
                 <div class="calc-field">
@@ -261,11 +410,11 @@ const breadcrumbSchema = {
 
               <div class="step-nav-row">
                 <button type="button" class="btn btn-outline step-next-btn" data-goto="2">← Back</button>
-                <button type="button" class="btn btn-primary step-next-btn" data-goto="4">Next: Logo &amp; Submit →</button>
+                <button type="button" class="btn btn-primary step-next-btn" data-goto="4">Next: Logo &amp; Crest →</button>
               </div>
             </div>
 
-            <!-- STEP 4 -->
+            <!-- STEP 4: LOGO UPLOAD & ENGRAVED CENTER CREST -->
             <div class="step-pane" data-pane="4">
               <div class="calc-field">
                 <label for="mm-logo-upload">Upload Your Event / Club Logo (PNG, SVG, JPG, WEBP)</label>
@@ -291,13 +440,13 @@ const breadcrumbSchema = {
                   </div>
                 </div>
                 <div class="calc-field">
-                  <label for="mm-emblem-preset">Or Pick Quick Preset Icon</label>
+                  <label for="mm-emblem-preset">Or Pick Die-Struck Center Crest</label>
                   <select id="mm-emblem-preset">
-                    <option value="runner" selected>Marathon Runner</option>
-                    <option value="trophy">Championship Cup</option>
-                    <option value="star">Champion Star</option>
-                    <option value="shield">Victory Crest</option>
-                    <option value="none">No Icon (Text Only)</option>
+                    <option value="laurel" selected>Classic Laurel Wreath</option>
+                    <option value="wing">Winged Runner Crest</option>
+                    <option value="mountain">Summit Trail Emblem</option>
+                    <option value="torch">Victory Torch Crest</option>
+                    <option value="none">Clean Blank Center (Text / Logo Only)</option>
                   </select>
                 </div>
               </div>
@@ -312,8 +461,8 @@ const breadcrumbSchema = {
           <!-- 1-CLICK RFQ SUBMISSION BOX -->
           <form id="mm-rfq-form" class="studio-rfq-card" novalidate>
             <div class="rfq-head">
-              <h3>Submit This Design for Free 24h Factory Proof + Quote</h3>
-              <p>Your live SVG mockup &amp; selected ribbon/metal specs attach automatically.</p>
+              <h3>Submit This Spec for Free 24h Factory Proof + Quote</h3>
+              <p>Your photorealistic mockup, metal alloy, plating/PMS, and estimated weight attach automatically.</p>
             </div>
 
             <div class="two-col-fields">
@@ -354,134 +503,139 @@ const breadcrumbSchema = {
           </form>
         </div>
 
-        <!-- RIGHT: STICKY LIVE MEDAL + RIBBON CANVAS -->
+        <!-- RIGHT: PHOTOREALISTIC METAL BLANK STAGE + 8-CELL WEIGHT SPEC + FACTORY SAMPLES -->
         <div class="studio-right-col">
           <div class="canvas-card">
-            <div class="canvas-wrap">
-              <svg id="live-medal-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 500" width="380" height="452" role="img" aria-label="Live custom race medal and ribbon SVG preview">
+            <div class="stage-topbar">
+              <span class="stage-mode-pill">Photorealistic Metal Studio</span>
+              <span class="stage-weight-pill" id="mm-stage-weight-pill">Est. ~94 g / pc</span>
+            </div>
+
+            <div class="medal-stage" id="mm-medal-stage">
+              <!-- Layer 1: Woven Grosgrain Neck Ribbon SVG -->
+              <svg id="mm-ribbon-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 165" role="img" aria-label="Custom neck ribbon preview">
                 <defs>
-                  <radialGradient id="mmMetalGrad" cx="32%" cy="28%" r="74%">
-                    <stop id="mm-stop-1" offset="0%" stop-color="#fef08a" />
-                    <stop id="mm-stop-2" offset="56%" stop-color="#d97706" />
-                    <stop id="mm-stop-3" offset="100%" stop-color="#78350f" />
-                  </radialGradient>
                   <linearGradient id="mmSubGrad" x1="0%" y1="0%" x2="100%" y2="100%">
                     <stop id="mm-rib-g1" offset="0%" stop-color="#b91c1c" />
                     <stop offset="50%" stop-color="#f59e0b" />
                     <stop id="mm-rib-g2" offset="100%" stop-color="#1d4ed8" />
                   </linearGradient>
-                  <clipPath id="mmLogoClip">
-                    <circle cx="210" cy="318" r="64" />
-                  </clipPath>
-                  <path id="mmTopArc" d="M 115,318 A 95,95 0 1,1 305,318" />
-                  <path id="mmBotArc" d="M 115,318 A 95,95 0 0,0 305,318" />
-                  <filter id="mm3dDepth" x="-15%" y="-15%" width="130%" height="140%">
-                    <feDropShadow id="mm-rim-extrude" dx="0" dy="5.5" stdDeviation="0" flood-color="#451a03" flood-opacity="0.88" />
-                    <feDropShadow id="mm-cast-shadow" dx="0" dy="9" stdDeviation="5" flood-color="#0f172a" flood-opacity="0.22" />
-                  </filter>
+                  <pattern id="mmGrosgrainPat" width="6" height="4" patternUnits="userSpaceOnUse">
+                    <rect width="6" height="2" fill="#000000" fill-opacity="0.10" />
+                    <rect y="2" width="6" height="2" fill="#ffffff" fill-opacity="0.06" />
+                  </pattern>
                 </defs>
-
-                <!-- Neck Ribbon V-Straps -->
                 <g id="mm-ribbon-group">
-                  <polygon id="mm-rib-left" points="118,16 170,16 218,196 184,196" fill="#b91c1c" />
-                  <polygon id="mm-rib-right" points="250,16 302,16 236,196 202,196" fill="#991b1b" />
-                  <!-- Optional Dual Stripes -->
-                  <polygon id="mm-stripe-left" points="140,16 148,16 204,196 198,196" fill="#ffffff" opacity="0.88" />
-                  <polygon id="mm-stripe-right" points="272,16 280,16 222,196 216,196" fill="#ffffff" opacity="0.88" />
-                  <!-- Ribbon Imprint Text -->
-                  <text transform="translate(158,108) rotate(72)" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="800" letter-spacing="1.4" fill="#ffffff">
+                  <polygon id="mm-rib-left" points="114,0 166,0 212,158 180,158" fill="#b91c1c" />
+                  <polygon id="mm-rib-right" points="234,0 286,0 220,158 188,158" fill="#991b1b" />
+                  <!-- Woven Grosgrain Texture Overlay -->
+                  <polygon points="114,0 166,0 212,158 180,158" fill="url(#mmGrosgrainPat)" />
+                  <polygon points="234,0 286,0 220,158 188,158" fill="url(#mmGrosgrainPat)" />
+                  <!-- Dual Center Racing Stripes -->
+                  <polygon id="mm-stripe-left" points="136,0 144,0 198,158 192,158" fill="#ffffff" opacity="0.88" />
+                  <polygon id="mm-stripe-right" points="256,0 264,0 208,158 202,158" fill="#ffffff" opacity="0.88" />
+                  <!-- V-Fold Shading at Jump Slot -->
+                  <polygon points="178,144 222,144 218,162 182,162" fill="#0f172a" opacity="0.22" />
+                  <!-- Strap Imprint Text -->
+                  <text transform="translate(154,76) rotate(72)" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="10.5" font-weight="800" letter-spacing="1.4" fill="#ffffff">
                     <tspan id="mm-rib-txt-left">FINISHER 2027</tspan>
                   </text>
-                  <text transform="translate(262,108) rotate(-72)" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="800" letter-spacing="1.4" fill="#ffffff">
+                  <text transform="translate(246,76) rotate(-72)" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="10.5" font-weight="800" letter-spacing="1.4" fill="#ffffff">
                     <tspan id="mm-rib-txt-right">FINISHER 2027</tspan>
                   </text>
                 </g>
-
-                <!-- Ribbon Sewn V-Loop & Metal Jump Ring -->
-                <rect x="192" y="182" width="36" height="16" rx="3" fill="url(#mmMetalGrad)" stroke="#451a03" stroke-width="1.5" />
-                <circle cx="210" cy="204" r="11" fill="none" stroke="url(#mmMetalGrad)" stroke-width="5" />
-
-                <!-- MEDAL BODY + TEXT + EMBLEM (Scales dynamically with Diameter anchored at jump ring) -->
-                <g id="mm-medal-scale-wrap" transform="translate(210,204) scale(0.90) translate(-210,-204)">
-                <g id="mm-medal-body" filter="url(#mm3dDepth)">
-                  <!-- Circle -->
-                  <g id="shape-circle">
-                    <circle class="mm-metal-outer" cx="210" cy="318" r="126" fill="url(#mmMetalGrad)" stroke="#451a03" stroke-width="3" />
-                    <circle class="mm-enamel-well" cx="210" cy="318" r="112" fill="#1e3a8a" stroke="#fef3c7" stroke-width="2" />
-                    <circle cx="210" cy="318" r="76" fill="url(#mmMetalGrad)" stroke="#fef3c7" stroke-width="2" />
-                  </g>
-                  <!-- Shield -->
-                  <g id="shape-shield" display="none" style="display:none">
-                    <path class="mm-metal-outer" d="M 96,216 L 324,216 L 324,330 C 324,398 210,446 210,446 C 210,446 96,398 96,330 Z" fill="url(#mmMetalGrad)" stroke="#451a03" stroke-width="3" />
-                    <path class="mm-enamel-well" d="M 110,230 L 310,230 L 310,328 C 310,386 210,428 210,428 C 210,428 110,386 110,328 Z" fill="#1e3a8a" stroke="#fef3c7" stroke-width="2" />
-                    <circle cx="210" cy="318" r="72" fill="url(#mmMetalGrad)" stroke="#fef3c7" stroke-width="2" />
-                  </g>
-                  <!-- Hexagon -->
-                  <g id="shape-hexagon" display="none" style="display:none">
-                    <polygon class="mm-metal-outer" points="210,192 320,255 320,381 210,444 100,381 100,255" fill="url(#mmMetalGrad)" stroke="#451a03" stroke-width="3" />
-                    <polygon class="mm-enamel-well" points="210,206 307,262 307,374 210,430 113,374 113,262" fill="#1e3a8a" stroke="#fef3c7" stroke-width="2" />
-                    <circle cx="210" cy="318" r="72" fill="url(#mmMetalGrad)" stroke="#fef3c7" stroke-width="2" />
-                  </g>
-                  <!-- Star -->
-                  <g id="shape-star" display="none" style="display:none">
-                    <polygon class="mm-metal-outer" points="210,186 248,266 336,278 272,340 288,428 210,386 132,428 148,340 84,278 172,266" fill="url(#mmMetalGrad)" stroke="#451a03" stroke-width="3" />
-                    <circle class="mm-enamel-well" cx="210" cy="318" r="78" fill="#1e3a8a" stroke="#fef3c7" stroke-width="2" />
-                    <circle cx="210" cy="318" r="64" fill="url(#mmMetalGrad)" stroke="#fef3c7" stroke-width="1.8" />
-                  </g>
-                  <!-- Cutout Ring (suspended core with 4 metallic bridges) -->
-                  <g id="shape-cutout" display="none" style="display:none">
-                    <circle class="mm-metal-outer" cx="210" cy="318" r="126" fill="url(#mmMetalGrad)" stroke="#451a03" stroke-width="3" />
-                    <circle class="mm-enamel-well" cx="210" cy="318" r="112" fill="#1e3a8a" stroke="#fef3c7" stroke-width="2" />
-                    <circle cx="210" cy="318" r="82" fill="#e2e8f0" stroke="url(#mmMetalGrad)" stroke-width="6" />
-                    <rect x="204" y="232" width="12" height="172" fill="url(#mmMetalGrad)" />
-                    <rect x="124" y="312" width="172" height="12" fill="url(#mmMetalGrad)" />
-                    <circle cx="210" cy="318" r="64" fill="url(#mmMetalGrad)" stroke="#451a03" stroke-width="2" />
-                  </g>
-                </g>
-
-                <!-- Curved Medal Text (centered inside enamel track) -->
-                <text font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="800" letter-spacing="1.6" fill="#f8fafc" dominant-baseline="central">
-                  <textPath id="mm-svg-top" href="#mmTopArc" startOffset="50%" text-anchor="middle">CITY MARATHON 2027</textPath>
-                </text>
-                <text font-family="system-ui, -apple-system, sans-serif" font-size="11.5" font-weight="700" letter-spacing="1.2" fill="#f8fafc" dominant-baseline="central">
-                  <textPath id="mm-svg-bot" href="#mmBotArc" startOffset="50%" text-anchor="middle">42.2 KM · FINISHER</textPath>
-                </text>
-
-                <!-- Built-in Center Presets (hidden when custom logo uploaded) -->
-                <g id="mm-preset-emblem">
-                  <g id="emblem-runner">
-                    <circle cx="218" cy="288" r="9" fill="#451a03" opacity="0.88" />
-                    <path d="M 192,308 L 214,300 L 232,312 L 246,304 L 248,312 L 230,322 L 218,314 L 210,330 L 228,348 L 220,354 L 202,336 L 188,354 L 180,348 L 198,324 L 204,312 Z" fill="#451a03" opacity="0.88" />
-                  </g>
-                  <g id="emblem-trophy" display="none" style="display:none">
-                    <path d="M 186,284 L 234,284 L 230,318 C 228,330 220,338 210,338 C 200,338 192,330 190,318 Z M 198,338 L 222,338 L 220,352 L 232,358 L 188,358 L 200,352 Z" fill="#451a03" opacity="0.88" />
-                  </g>
-                  <g id="emblem-star" display="none" style="display:none">
-                    <polygon points="210,276 220,302 248,304 226,322 234,350 210,334 186,350 194,322 172,304 200,302" fill="#451a03" opacity="0.88" />
-                  </g>
-                  <g id="emblem-shield" display="none" style="display:none">
-                    <path d="M 184,284 L 236,284 L 236,320 C 236,342 210,358 210,358 C 210,358 184,342 184,320 Z" fill="#451a03" opacity="0.88" />
-                  </g>
-                </g>
-
-                <!-- Uploaded User Logo Image -->
-                <g clip-path="url(#mmLogoClip)">
-                  <image id="mm-uploaded-logo-img" href="" x="158" y="266" width="104" height="104" preserveAspectRatio="xMidYMid meet" display="none" style="display:none" />
-                </g>
-                </g>
-
-                <!-- Live CAD Diameter & Thickness Gauge -->
-                <g id="mm-cad-gauge" font-family="system-ui, -apple-system, sans-serif">
-                  <line id="mm-dim-line" x1="97" y1="478" x2="323" y2="478" stroke="#64748b" stroke-width="1.5" stroke-dasharray="4 3" />
-                  <line id="mm-dim-tick-l" x1="97" y1="473" x2="97" y2="483" stroke="#64748b" stroke-width="1.5" />
-                  <line id="mm-dim-tick-r" x1="323" y1="473" x2="323" y2="483" stroke="#64748b" stroke-width="1.5" />
-                  <rect x="132" y="467" width="156" height="22" rx="6" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1" />
-                  <rect id="mm-thick-bar" x="140" y="475" width="16" height="6" rx="1.5" fill="url(#mmMetalGrad)" stroke="#451a03" stroke-width="0.9" />
-                  <text id="mm-dim-label" x="220" y="482" text-anchor="middle" font-size="10.5" font-weight="800" fill="#0f172a">Ø 70 mm · 3.5 mm</text>
-                </g>
               </svg>
+
+              <!-- Layer 2: Scaled Real Blank Silver Photo + Filtered Plating + Vector Overlay -->
+              <div class="medal-assembly" id="mm-medal-assembly">
+                <img
+                  id="mm-blank-photo"
+                  src="/images/studio/blank-race-medal-circle-silver.webp"
+                  alt="Photorealistic blank metallic medal base preview"
+                  width="800"
+                  height="800"
+                  loading="eager"
+                />
+                <svg id="mm-overlay-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" aria-hidden="true">
+                  <defs>
+                    <clipPath id="mmLogoClip">
+                      <circle id="mm-logo-clip-circle" cx="199" cy="215" r="70" />
+                    </clipPath>
+                    <path id="mmTopArc" d="M 81,215 A 118,118 0 1,1 317,215" />
+                    <path id="mmBotArc" d="M 81,215 A 118,118 0 0,0 317,215" />
+                    <linearGradient id="mmHardGloss" x1="0%" y1="0%" x2="100%" y2="100%">
+                      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.32" />
+                      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.04" />
+                      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.16" />
+                    </linearGradient>
+                    <filter id="mmTextRelief" x="-10%" y="-10%" width="120%" height="120%">
+                      <feDropShadow dx="0" dy="0.8" stdDeviation="0.4" flood-color="#0f172a" flood-opacity="0.42" />
+                    </filter>
+                  </defs>
+
+                  <!-- Recessed Enamel Color Well (follows shape inner rim) -->
+                  <circle id="mm-enamel-ring" cx="199" cy="215" r="118" fill="none" stroke="#1e3a8a" stroke-width="34" opacity="0.72" />
+                  <circle id="mm-enamel-gloss" cx="199" cy="215" r="118" fill="none" stroke="url(#mmHardGloss)" stroke-width="34" display="none" style="display:none" />
+
+                  <!-- Dual-Plated Center Medallion Gold Overlay (shown only for dualGoldSilver) -->
+                  <circle id="mm-dual-gold-disc" cx="199" cy="215" r="92" fill="#d97706" opacity="0.36" display="none" style="display:none" />
+
+                  <!-- Curved Engraved Text -->
+                  <text id="mm-top-text-el" font-family="system-ui, -apple-system, sans-serif" font-size="15.5" font-weight="800" letter-spacing="1.7" fill="#f8fafc" dominant-baseline="central" filter="url(#mmTextRelief)">
+                    <textPath id="mm-svg-top" href="#mmTopArc" startOffset="50%" text-anchor="middle">CITY MARATHON 2027</textPath>
+                  </text>
+                  <text id="mm-bot-text-el" font-family="system-ui, -apple-system, sans-serif" font-size="13.5" font-weight="800" letter-spacing="1.3" fill="#f8fafc" dominant-baseline="central" filter="url(#mmTextRelief)">
+                    <textPath id="mm-svg-bot" href="#mmBotArc" startOffset="50%" text-anchor="middle">42.2 KM · FINISHER</textPath>
+                  </text>
+
+                  <!-- Fine Die-Struck Center Crest Presets (Zero Cartoon Stick Figures) -->
+                  <g id="mm-preset-emblem" transform="translate(199,215)" stroke="#1e293b" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.68">
+                    <g id="emblem-laurel">
+                      <path d="M -38,24 C -46,6 -44,-16 -24,-34 M 38,24 C 46,6 44,-16 24,-34" stroke-width="2.6" />
+                      <path d="M -36,12 L -46,4 M -39,-4 L -48,-12 M -33,-20 L -42,-28 M 36,12 L 46,4 M 39,-4 L 48,-12 M 33,-20 L 42,-28" stroke-width="2.2" />
+                      <path d="M -18,28 L 0,36 L 18,28" stroke-width="2.5" />
+                      <polygon points="0,-24 6,-9 22,-8 10,2 14,17 0,9 -14,17 -10,2 -22,-8 -6,-9" stroke-width="2.3" />
+                    </g>
+                    <g id="emblem-wing" display="none" style="display:none">
+                      <path d="M -42,-12 C -26,-20 -10,-16 0,-6 C 10,-16 26,-20 42,-12" stroke-width="2.5" />
+                      <path d="M -36,-2 C -22,-8 -8,-6 0,2 C 8,-6 22,-8 36,-2" stroke-width="2.2" />
+                      <path d="M -26,8 C -16,3 -6,5 0,10 C 6,5 16,3 26,8" stroke-width="2.0" />
+                      <circle cx="0" cy="-24" r="7.5" stroke-width="2.4" />
+                    </g>
+                    <g id="emblem-mountain" display="none" style="display:none">
+                      <polygon points="-44,20 -14,-22 6,4 22,-14 44,20" stroke-width="2.6" />
+                      <polyline points="-22,-10 -14,-4 -6,-10" stroke-width="2" />
+                      <circle cx="24" cy="-28" r="8" stroke-width="2.2" />
+                      <line x1="-40" y1="28" x2="40" y2="28" stroke-width="2.2" />
+                    </g>
+                    <g id="emblem-torch" display="none" style="display:none">
+                      <polygon points="-14,-4 14,-4 8,36 -8,36" stroke-width="2.5" />
+                      <line x1="-18" y1="-4" x2="18" y2="-4" stroke-width="2.8" />
+                      <path d="M 0,-36 C 14,-26 15,-12 0,-7 C -15,-12 -14,-26 0,-36 Z" stroke-width="2.4" />
+                      <path d="M 0,-26 C 6,-20 6,-13 0,-11 C -6,-13 -6,-20 0,-26 Z" stroke-width="1.8" />
+                    </g>
+                  </g>
+
+                  <!-- Uploaded User Logo Image -->
+                  <g clip-path="url(#mmLogoClip)">
+                    <image id="mm-uploaded-logo-img" href="" x="148" y="164" width="102" height="102" preserveAspectRatio="xMidYMid meet" display="none" style="display:none" />
+                  </g>
+                </svg>
+              </div>
+
+              <!-- Layer 3: Live CAD Caliper & Thickness Readout -->
+              <div class="cad-ruler-bar">
+                <div class="cad-span-track">
+                  <span class="cad-span-line" id="mm-cad-span-line"></span>
+                </div>
+                <div class="cad-readout-pill">
+                  <span class="cad-thick-swatch" id="mm-cad-thick-swatch"></span>
+                  <span id="mm-cad-label">Ø 70 mm × 3.5 mm · Zinc · ~94 g</span>
+                </div>
+              </div>
             </div>
 
+            <!-- 8-CELL STRUCTURED ENGINEERING & WEIGHT SPEC SHEET -->
             <div class="spec-sheet-card" aria-live="polite">
               <div class="spec-sheet-grid">
                 <div class="spec-cell">
@@ -489,8 +643,20 @@ const breadcrumbSchema = {
                   <strong class="spec-v" id="mm-spec-shape-size">Circle · 70 mm × 3.5 mm</strong>
                 </div>
                 <div class="spec-cell">
-                  <span class="spec-k">Metal &amp; Enamel</span>
-                  <strong class="spec-v" id="mm-spec-finish">Shiny Gold · Navy Blue</strong>
+                  <span class="spec-k">Base Alloy</span>
+                  <strong class="spec-v" id="mm-spec-material">Zinc Alloy (Zamak-3)</strong>
+                </div>
+                <div class="spec-cell">
+                  <span class="spec-k">Plating &amp; Enamel</span>
+                  <strong class="spec-v" id="mm-spec-finish">Shiny Gold · Soft Enamel (Navy Blue)</strong>
+                </div>
+                <div class="spec-cell is-weight-cell">
+                  <span class="spec-k">Est. Unit Weight</span>
+                  <strong class="spec-v spec-weight-hi" id="mm-spec-unit-weight">~94 g / pc (80 g + 14 g)</strong>
+                </div>
+                <div class="spec-cell is-weight-cell">
+                  <span class="spec-k">Est. Order Weight</span>
+                  <strong class="spec-v spec-weight-hi" id="mm-spec-order-weight">500 pcs ≈ 51 kg (3 cartons)</strong>
                 </div>
                 <div class="spec-cell">
                   <span class="spec-k">Neck Ribbon</span>
@@ -501,20 +667,36 @@ const breadcrumbSchema = {
                   <strong class="spec-v" id="mm-spec-text">CITY MARATHON 2027 / 42.2 KM · FINISHER</strong>
                 </div>
                 <div class="spec-cell">
-                  <span class="spec-k">Ribbon Imprint</span>
-                  <strong class="spec-v" id="mm-spec-rib-text">FINISHER 2027</strong>
-                </div>
-                <div class="spec-cell">
                   <span class="spec-k">Center Artwork</span>
-                  <strong class="spec-v" id="mm-spec-logo">Marathon Runner</strong>
+                  <strong class="spec-v" id="mm-spec-logo">Classic Laurel Wreath</strong>
                 </div>
               </div>
             </div>
 
             <div class="canvas-actions">
-              <button type="button" id="mm-download-svg-btn" class="btn btn-outline">Download SVG Mockup</button>
+              <button type="button" id="mm-download-png-btn" class="btn btn-outline">Download PNG Mockup</button>
               <button type="button" id="mm-copy-spec-btn" class="btn calc-copy-btn">Copy Spec Summary</button>
             </div>
+
+            <!-- REAL FACTORY PRODUCTION REFERENCE STRIP -->
+            <div class="factory-ref-box">
+              <div class="factory-ref-head">
+                <span>Real Fuzhou Factory Samples Matching Your Config</span>
+                <a href={getLocalizedPath('/collections/custom-medals', currentLang)}>All 20 Medal Styles →</a>
+              </div>
+              <div class="factory-ref-grid" id="mm-factory-ref-grid">
+                {FACTORY_SAMPLES.slice(0, 3).map((s) => (
+                  <a href={s.href} class="factory-ref-card" data-sample-key={s.key}>
+                    <img src={s.img} alt={s.title} width="160" height="120" loading="lazy" />
+                    <div class="factory-ref-meta">
+                      <strong>{s.title}</strong>
+                      <span>{s.tag}</span>
+                    </div>
+                  </a>
+                ))}
+              </div>
+            </div>
+
             <div class="gen-cross-links">
               <a href={getLocalizedPath('/challenge-coin-size-chart', currentLang)}>Compare Size Chart →</a>
               <span aria-hidden="true">·</span>
@@ -547,17 +729,89 @@ const breadcrumbSchema = {
   </div>
 </Layout>
 
+<script id="mm-factory-samples-data" type="application/json" set:html={JSON.stringify(FACTORY_SAMPLES)} />
+
 <script is:inline>
   (function () {
-    var PLATING = {
-      gold: { s1: '#fef08a', s2: '#d97706', s3: '#78350f', label: 'Shiny Gold' },
-      silver: { s1: '#f8fafc', s2: '#94a3b8', s3: '#475569', label: 'Shiny Silver' },
-      antBronze: { s1: '#e7cba9', s2: '#926239', s3: '#432818', label: 'Antique Bronze' },
-      antGold: { s1: '#f3d285', s2: '#a16207', s3: '#422006', label: 'Antique Gold' },
-      blackNickel: { s1: '#64748b', s2: '#334155', s3: '#0f172a', label: 'Black Nickel' }
+    var BLANK_PHOTOS = {
+      circle: '/images/studio/blank-race-medal-circle-silver.webp',
+      shield: '/images/studio/blank-race-medal-shield-silver.webp',
+      hexagon: '/images/studio/blank-race-medal-hexagon-silver.webp',
+      star: '/images/studio/blank-race-medal-star-silver.webp',
+      cutout: '/images/studio/blank-race-medal-cutout-ring-silver.webp'
     };
 
+    var SHAPE_GEOM = {
+      circle:  { cx: 199, cy: 215, arcR: 118, logoR: 70, enR: 118, enW: 34, dualR: 92, topFs: 15.5, botFs: 13.5 },
+      shield:  { cx: 199, cy: 198, arcR: 92,  logoR: 58, enR: 92,  enW: 22, dualR: 74, topFs: 13.5, botFs: 11.8 },
+      hexagon: { cx: 199, cy: 213, arcR: 102, logoR: 62, enR: 102, enW: 26, dualR: 82, topFs: 14.2, botFs: 12.2 },
+      star:    { cx: 199, cy: 224, arcR: 84,  logoR: 54, enR: 84,  enW: 20, dualR: 68, topFs: 12.5, botFs: 11.2 },
+      cutout:  { cx: 199, cy: 215, arcR: 136, logoR: 58, enR: 136, enW: 20, dualR: 74, topFs: 13.5, botFs: 11.8 }
+    };
+
+    var ALLOYS = {
+      zinc:     { label: 'Zinc Alloy (Zamak-3)', shortLabel: 'Zinc Alloy', density: 6.60 },
+      iron:     { label: 'Die-Struck Iron',      shortLabel: 'Iron',       density: 7.87 },
+      brass:    { label: 'Die-Struck Brass',     shortLabel: 'Brass',      density: 8.50 },
+      aluminum: { label: 'Lightweight Aluminum', shortLabel: 'Aluminum',   density: 2.70 }
+    };
+
+    var SHAPE_AREA = {
+      circle: 1.00,
+      shield: 0.94,
+      hexagon: 0.84,
+      star: 0.62,
+      cutout: 0.72
+    };
+
+    var RIBBON_GRAMS = {
+      '25 mm': 11,
+      '32 mm': 14,
+      '38 mm': 18
+    };
+
+    var PLATING = {
+      gold:           { label: 'Shiny Gold',        filter: 'sepia(1) saturate(3.05) hue-rotate(8deg) brightness(1.06) contrast(1.05)', edgeColor: '#78350f', textOnMetal: '#451a03' },
+      antGold:        { label: 'Antique Gold',      filter: 'sepia(1) saturate(2.15) hue-rotate(4deg) brightness(0.84) contrast(1.22)', edgeColor: '#422006', textOnMetal: '#2e1604' },
+      silver:         { label: 'Shiny Silver',      filter: 'saturate(0.06) brightness(1.07) contrast(1.08)',                          edgeColor: '#475569', textOnMetal: '#0f172a' },
+      antSilver:      { label: 'Antique Silver',    filter: 'saturate(0.06) brightness(0.84) contrast(1.26)',                          edgeColor: '#334155', textOnMetal: '#0f172a' },
+      antBronze:      { label: 'Antique Bronze',    filter: 'sepia(1) saturate(2.1) hue-rotate(-14deg) brightness(0.76) contrast(1.24)', edgeColor: '#432818', textOnMetal: '#fef3c7' },
+      blackNickel:    { label: 'Black Nickel',      filter: 'grayscale(1) brightness(0.46) contrast(1.42)',                            edgeColor: '#0f172a', textOnMetal: '#fef08a' },
+      dualGoldSilver: { label: 'Dual Gold + Silver',filter: 'saturate(0.06) brightness(1.05) contrast(1.10)',                          edgeColor: '#475569', textOnMetal: '#0f172a' }
+    };
+
+    var SHAPE_LABELS = {
+      circle: 'Circle',
+      shield: 'Shield',
+      hexagon: 'Hexagon',
+      star: 'Star',
+      cutout: 'Cutout Ring'
+    };
+
+    var PRESET_LABELS = {
+      laurel: 'Classic Laurel Wreath',
+      wing: 'Winged Runner Crest',
+      mountain: 'Summit Trail Emblem',
+      torch: 'Victory Torch Crest',
+      none: 'Clean Blank Center (Text / Logo Only)'
+    };
+
+    var PROC_LABELS = {
+      soft: 'Soft Enamel',
+      hard: 'Hard Enamel',
+      none: '3D Die-Struck (No Paint)'
+    };
+
+    var samplesRaw = document.getElementById('mm-factory-samples-data');
+    var FACTORY_SAMPLES = [];
+    try { FACTORY_SAMPLES = JSON.parse(samplesRaw ? samplesRaw.textContent : '[]'); } catch (e) {}
+
     var currentShape = 'circle';
+    var currentMaterial = 'zinc';
+    var currentPlating = 'gold';
+    var currentProc = 'soft';
+    var currentEnamelHex = '#1e3a8a';
+    var currentEnamelName = 'Navy Blue';
     var uploadedLogoDataUrl = '';
     var TURNSTILE_KEY = '0x4AAAAAAGQ7Ymi90f_zxDHO';
     var pageEnterTs = Date.now();
@@ -585,8 +839,8 @@ const breadcrumbSchema = {
 
     var elDiam = document.getElementById('mm-diam');
     var elThick = document.getElementById('mm-thick');
-    var elPlat = document.getElementById('mm-plating');
-    var elEnamel = document.getElementById('mm-enamel');
+    var elCustomColor = document.getElementById('mm-enamel-custom');
+    var elPantone = document.getElementById('mm-pantone');
     var elTop = document.getElementById('mm-top-text');
     var elBot = document.getElementById('mm-bot-text');
     var elRibW = document.getElementById('mm-ribbon-width');
@@ -599,35 +853,64 @@ const breadcrumbSchema = {
     var elScale = document.getElementById('mm-logo-scale');
     var elScaleVal = document.getElementById('mm-scale-val');
     var elUploadedImg = document.getElementById('mm-uploaded-logo-img');
+    var elQty = document.getElementById('mm-qty');
 
-    var SHAPE_LABELS = {
-      circle: 'Circle',
-      shield: 'Shield',
-      hexagon: 'Hexagon',
-      star: 'Star',
-      cutout: 'Cutout Frame'
-    };
-    var PRESET_LABELS = {
-      runner: 'Marathon Runner',
-      trophy: 'Championship Cup',
-      star: 'Champion Star',
-      shield: 'Victory Crest',
-      none: 'No Icon (Text Only)'
-    };
+    function isLightColor(hex) {
+      var h = (hex || '#000000').replace('#', '');
+      if (h.length !== 6) return false;
+      var r = parseInt(h.substr(0, 2), 16);
+      var g = parseInt(h.substr(2, 2), 16);
+      var b = parseInt(h.substr(4, 2), 16);
+      return (r * 0.299 + g * 0.587 + b * 0.114) > 175;
+    }
+
+    function computeWeights() {
+      var diamMm = parseFloat((elDiam.value || '70').split(' ')[0]) || 70;
+      var thickMm = parseFloat((elThick.value || '3.5').split(' ')[0]) || 3.5;
+      var alloy = ALLOYS[currentMaterial] || ALLOYS.zinc;
+      var areaFactor = SHAPE_AREA[currentShape] || 1.0;
+      var metalGrams = Math.max(8, Math.round(
+        Math.PI * Math.pow(diamMm / 20, 2) * (thickMm / 10) * areaFactor * 0.90 * alloy.density
+      ));
+      var ribbonGrams = RIBBON_GRAMS[elRibW.value] || 14;
+      var unitGrams = metalGrams + ribbonGrams;
+      var qtyNum = parseInt(((elQty ? elQty.value : '500') || '500').replace(/[^\d]/g, ''), 10) || 500;
+      var grossKg = Math.max(1, Math.ceil((unitGrams * qtyNum / 1000) * 1.08));
+      var cartons = Math.max(1, Math.ceil(grossKg / 18));
+      return {
+        diamMm: diamMm,
+        thickMm: thickMm,
+        metalGrams: metalGrams,
+        ribbonGrams: ribbonGrams,
+        unitGrams: unitGrams,
+        qtyNum: qtyNum,
+        grossKg: grossKg,
+        cartons: cartons
+      };
+    }
+
+    function getEnamelSummary() {
+      if (currentProc === 'none') return '3D Die-Struck (No Paint)';
+      var pms = (elPantone && elPantone.value || '').trim();
+      return PROC_LABELS[currentProc] + ' (' + currentEnamelName + (pms ? ' · PMS ' + pms : '') + ')';
+    }
 
     function getSpecSummary() {
-      var pal = PLATING[elPlat.value] || PLATING.gold;
-      var enParts = (elEnamel.value || '').split('|');
+      var w = computeWeights();
+      var alloy = ALLOYS[currentMaterial] || ALLOYS.zinc;
+      var pal = PLATING[currentPlating] || PLATING.gold;
       var rbParts = (elRibColor.value || '').split('|');
       var styleLbl = elRibStyle.options[elRibStyle.selectedIndex] ? elRibStyle.options[elRibStyle.selectedIndex].text : elRibStyle.value;
       var shapeLbl = SHAPE_LABELS[currentShape] || currentShape;
       var artLbl = uploadedLogoDataUrl ? 'Custom Uploaded Logo' : (PRESET_LABELS[elPreset.value] || elPreset.value);
       return (
         'Shape: ' + shapeLbl +
-        ' | Diameter: ' + elDiam.value +
-        ' | Thickness: ' + elThick.value +
+        ' | Alloy: ' + alloy.label +
+        ' | Size: ' + w.diamMm + ' mm × ' + w.thickMm.toFixed(1) + ' mm' +
+        ' | Est. Unit Weight: ~' + w.unitGrams + ' g (' + w.metalGrams + 'g metal + ' + w.ribbonGrams + 'g ribbon)' +
+        ' | Est. Order Gross: ' + w.qtyNum.toLocaleString() + ' pcs ≈ ' + w.grossKg + ' kg (' + w.cartons + ' cartons)' +
         ' | Finish: ' + pal.label +
-        ' | Enamel: ' + (enParts[1] || 'Navy Blue') +
+        ' | Enamel: ' + getEnamelSummary() +
         ' | Ribbon: ' + elRibW.value + ' ' + styleLbl + ' (' + (rbParts[1] || 'Crimson Red') + ')' +
         ' | Top Text: "' + (elTop.value || '').trim() + '"' +
         ' | Bottom Text: "' + (elBot.value || '').trim() + '"' +
@@ -643,68 +926,140 @@ const breadcrumbSchema = {
       el.style.display = visible ? '' : 'none';
     }
 
-    function renderMedal(emitTrack) {
-      var pal = PLATING[elPlat.value] || PLATING.gold;
-      document.getElementById('mm-stop-1').setAttribute('stop-color', pal.s1);
-      document.getElementById('mm-stop-2').setAttribute('stop-color', pal.s2);
-      document.getElementById('mm-stop-3').setAttribute('stop-color', pal.s3);
+    function updateFactorySamples() {
+      var grid = document.getElementById('mm-factory-ref-grid');
+      if (!grid || !FACTORY_SAMPLES.length) return;
+      var pickedKeys = [];
+      if (currentShape === 'cutout') pickedKeys.push('cutout');
+      if (currentPlating === 'blackNickel') pickedKeys.push('black-nickel');
+      if (currentPlating === 'dualGoldSilver') pickedKeys.push('dual');
+      if (currentMaterial === 'brass') pickedKeys.push('brass');
+      if (currentMaterial === 'aluminum') pickedKeys.push('aluminum');
+      if (currentProc !== 'none' && currentEnamelHex !== '#f8fafc') pickedKeys.push('enamel-5k');
+      pickedKeys.push('3d-zinc', 'gold-silver-bronze', 'spinner');
 
-      var diamScale = elDiam.value.indexOf('65') === 0 ? 0.80
-        : elDiam.value.indexOf('75') === 0 ? 1.00
-        : elDiam.value.indexOf('80') === 0 ? 1.10
-        : 0.90;
-      var scaleWrap = document.getElementById('mm-medal-scale-wrap');
-      if (scaleWrap) {
-        scaleWrap.setAttribute('transform', 'translate(210,204) scale(' + diamScale + ') translate(-210,-204)');
-      }
-
-      var is40 = elThick.value.indexOf('4.0') === 0;
-      var is30 = elThick.value.indexOf('3.0') === 0;
-      var rimWidth = is40 ? '5' : is30 ? '2' : '3.5';
-      document.querySelectorAll('.mm-metal-outer').forEach(function (el) {
-        el.setAttribute('stroke-width', rimWidth);
+      var seen = {};
+      var chosen = [];
+      pickedKeys.forEach(function (k) {
+        if (chosen.length >= 3 || seen[k]) return;
+        var found = FACTORY_SAMPLES.find(function (s) { return s.key === k; });
+        if (found) { seen[k] = true; chosen.push(found); }
       });
 
-      var rimExtrude = document.getElementById('mm-rim-extrude');
-      if (rimExtrude) rimExtrude.setAttribute('dy', is40 ? '9.5' : is30 ? '2.5' : '5.5');
-      var castShadow = document.getElementById('mm-cast-shadow');
-      if (castShadow) castShadow.setAttribute('dy', is40 ? '13' : is30 ? '4.5' : '8.5');
+      grid.innerHTML = chosen.map(function (s) {
+        return '<a href="' + s.href + '" class="factory-ref-card">' +
+          '<img src="' + s.img + '" alt="' + s.title + '" width="160" height="120" loading="lazy" />' +
+          '<div class="factory-ref-meta"><strong>' + s.title + '</strong><span>' + s.tag + '</span></div>' +
+          '</a>';
+      }).join('');
+    }
 
-      var arcR = currentShape === 'star' ? 71 : 95;
+    function renderMedal(emitTrack) {
+      var w = computeWeights();
+      var alloy = ALLOYS[currentMaterial] || ALLOYS.zinc;
+      var pal = PLATING[currentPlating] || PLATING.gold;
+      var geom = SHAPE_GEOM[currentShape] || SHAPE_GEOM.circle;
+
+      // 1. Blank photo swap & electroplating filter
+      var blankImg = document.getElementById('mm-blank-photo');
+      if (blankImg) {
+        var targetSrc = BLANK_PHOTOS[currentShape] || BLANK_PHOTOS.circle;
+        if (blankImg.getAttribute('src') !== targetSrc) {
+          blankImg.setAttribute('src', targetSrc);
+        }
+        var extDepth = w.thickMm >= 4.0 ? 7.5 : w.thickMm <= 3.0 ? 2.5 : 4.5;
+        blankImg.style.filter = pal.filter + ' drop-shadow(0 ' + extDepth + 'px 0 ' + pal.edgeColor + ') drop-shadow(0 ' + (extDepth + 6) + 'px 10px rgba(15,23,42,0.22))';
+      }
+
+      // 2. Diameter scale anchored at top bail
+      var diamScale = w.diamMm <= 65 ? 0.84 : w.diamMm >= 80 ? 1.08 : w.diamMm >= 75 ? 1.00 : 0.92;
+      var assembly = document.getElementById('mm-medal-assembly');
+      if (assembly) {
+        assembly.style.transform = 'scale(' + diamScale + ')';
+      }
+
+      // 3. Shape-aligned overlay geometry & arcs
       var topArc = document.getElementById('mmTopArc');
       var botArc = document.getElementById('mmBotArc');
-      if (topArc) topArc.setAttribute('d', 'M ' + (210 - arcR) + ',318 A ' + arcR + ',' + arcR + ' 0 1,1 ' + (210 + arcR) + ',318');
-      if (botArc) botArc.setAttribute('d', 'M ' + (210 - arcR) + ',318 A ' + arcR + ',' + arcR + ' 0 0,0 ' + (210 + arcR) + ',318');
+      if (topArc) topArc.setAttribute('d', 'M ' + (geom.cx - geom.arcR) + ',' + geom.cy + ' A ' + geom.arcR + ',' + geom.arcR + ' 0 1,1 ' + (geom.cx + geom.arcR) + ',' + geom.cy);
+      if (botArc) botArc.setAttribute('d', 'M ' + (geom.cx - geom.arcR) + ',' + geom.cy + ' A ' + geom.arcR + ',' + geom.arcR + ' 0 0,0 ' + (geom.cx + geom.arcR) + ',' + geom.cy);
 
-      var halfSpan = Math.round(126 * diamScale);
-      var dimL = document.getElementById('mm-dim-line');
-      var tickL = document.getElementById('mm-dim-tick-l');
-      var tickR = document.getElementById('mm-dim-tick-r');
-      if (dimL) { dimL.setAttribute('x1', String(210 - halfSpan)); dimL.setAttribute('x2', String(210 + halfSpan)); }
-      if (tickL) { tickL.setAttribute('x1', String(210 - halfSpan)); tickL.setAttribute('x2', String(210 - halfSpan)); }
-      if (tickR) { tickR.setAttribute('x1', String(210 + halfSpan)); tickR.setAttribute('x2', String(210 + halfSpan)); }
-      var thickBar = document.getElementById('mm-thick-bar');
-      if (thickBar) {
-        var barH = is40 ? 10 : is30 ? 3 : 6;
-        thickBar.setAttribute('height', String(barH));
-        thickBar.setAttribute('y', String(478 - Math.round(barH / 2)));
+      var enRing = document.getElementById('mm-enamel-ring');
+      var enGloss = document.getElementById('mm-enamel-gloss');
+      var paletteField = document.getElementById('mm-enamel-palette-field');
+      var showEnamel = currentProc !== 'none';
+      if (paletteField) paletteField.classList.toggle('is-disabled', !showEnamel);
+      if (enRing) {
+        enRing.setAttribute('cx', String(geom.cx));
+        enRing.setAttribute('cy', String(geom.cy));
+        enRing.setAttribute('r', String(geom.enR));
+        enRing.setAttribute('stroke-width', String(geom.enW));
+        enRing.setAttribute('stroke', currentEnamelHex);
+        enRing.setAttribute('opacity', currentProc === 'hard' ? '0.86' : '0.70');
+        setSvgVisible(enRing, showEnamel);
       }
-      var dimLbl = document.getElementById('mm-dim-label');
-      if (dimLbl) {
-        var mmShort = (elDiam.value || '70 mm').split(' (')[0];
-        dimLbl.textContent = 'Ø ' + mmShort + ' · ' + (elThick.value || '3.5 mm');
+      if (enGloss) {
+        enGloss.setAttribute('cx', String(geom.cx));
+        enGloss.setAttribute('cy', String(geom.cy));
+        enGloss.setAttribute('r', String(geom.enR));
+        enGloss.setAttribute('stroke-width', String(geom.enW));
+        setSvgVisible(enGloss, currentProc === 'hard');
       }
 
-      ['circle', 'shield', 'hexagon', 'star', 'cutout'].forEach(function (s) {
-        setSvgVisible(document.getElementById('shape-' + s), s === currentShape);
-      });
+      var dualDisc = document.getElementById('mm-dual-gold-disc');
+      if (dualDisc) {
+        dualDisc.setAttribute('cx', String(geom.cx));
+        dualDisc.setAttribute('cy', String(geom.cy));
+        dualDisc.setAttribute('r', String(geom.dualR));
+        setSvgVisible(dualDisc, currentPlating === 'dualGoldSilver');
+      }
 
-      var enParts = (elEnamel.value || '').split('|');
-      var enColor = enParts[0] === 'none' ? 'url(#mmMetalGrad)' : enParts[0];
-      document.querySelectorAll('.mm-enamel-well').forEach(function (el) {
-        el.setAttribute('fill', enColor);
-      });
+      // Contrast-aware engraved text fill
+      var textColor = showEnamel
+        ? (isLightColor(currentEnamelHex) ? '#0f172a' : '#f8fafc')
+        : pal.textOnMetal;
+      var topEl = document.getElementById('mm-top-text-el');
+      var botEl = document.getElementById('mm-bot-text-el');
+      if (topEl) { topEl.setAttribute('fill', textColor); topEl.setAttribute('font-size', String(geom.topFs)); }
+      if (botEl) { botEl.setAttribute('fill', textColor); botEl.setAttribute('font-size', String(geom.botFs)); }
 
+      document.getElementById('mm-svg-top').textContent = (elTop.value || 'CUSTOM MEDAL').toUpperCase();
+      document.getElementById('mm-svg-bot').textContent = (elBot.value || 'FINISHER').toUpperCase();
+
+      // 4. Center crest / uploaded logo aligned to geom
+      var clipCircle = document.getElementById('mm-logo-clip-circle');
+      if (clipCircle) {
+        clipCircle.setAttribute('cx', String(geom.cx));
+        clipCircle.setAttribute('cy', String(geom.cy));
+        clipCircle.setAttribute('r', String(geom.logoR));
+      }
+      var presetGroup = document.getElementById('mm-preset-emblem');
+      if (presetGroup) {
+        var crestScale = (geom.logoR / 70).toFixed(2);
+        presetGroup.setAttribute('transform', 'translate(' + geom.cx + ',' + geom.cy + ') scale(' + crestScale + ')');
+        presetGroup.setAttribute('stroke', currentPlating === 'blackNickel' ? '#e2e8f0' : '#1e293b');
+      }
+      if (uploadedLogoDataUrl) {
+        setSvgVisible(presetGroup, false);
+        if (elUploadedImg) {
+          elUploadedImg.setAttribute('href', uploadedLogoDataUrl);
+          setSvgVisible(elUploadedImg, true);
+          var pct = parseInt(elScale.value || '82', 10) / 100;
+          var size = Math.round((geom.logoR * 1.9) * pct);
+          elUploadedImg.setAttribute('width', String(size));
+          elUploadedImg.setAttribute('height', String(size));
+          elUploadedImg.setAttribute('x', String(geom.cx - Math.round(size / 2)));
+          elUploadedImg.setAttribute('y', String(geom.cy - Math.round(size / 2)));
+        }
+      } else {
+        setSvgVisible(elUploadedImg, false);
+        setSvgVisible(presetGroup, true);
+        ['laurel', 'wing', 'mountain', 'torch'].forEach(function (em) {
+          setSvgVisible(document.getElementById('emblem-' + em), em === elPreset.value);
+        });
+      }
+
+      // 5. Ribbon styling
       var rbParts = (elRibColor.value || '').split('|');
       var rbHex = rbParts[0] || '#b91c1c';
       var rLeft = document.getElementById('mm-rib-left');
@@ -727,55 +1082,47 @@ const breadcrumbSchema = {
       }
 
       var scaleF = elRibW.value === '38 mm' ? 1.15 : elRibW.value === '25 mm' ? 0.84 : 1.0;
-      document.getElementById('mm-ribbon-group').setAttribute('transform', 'translate(' + (210 * (1 - scaleF)).toFixed(1) + ',0) scale(' + scaleF + ',1)');
-
-      document.getElementById('mm-svg-top').textContent = (elTop.value || 'CUSTOM MEDAL').toUpperCase();
-      document.getElementById('mm-svg-bot').textContent = (elBot.value || 'FINISHER').toUpperCase();
+      document.getElementById('mm-ribbon-group').setAttribute('transform', 'translate(' + (200 * (1 - scaleF)).toFixed(1) + ',0) scale(' + scaleF + ',1)');
       var rTxt = (elRibText.value || '').toUpperCase();
       document.getElementById('mm-rib-txt-left').textContent = rTxt;
       document.getElementById('mm-rib-txt-right').textContent = rTxt;
 
-      var presetGroup = document.getElementById('mm-preset-emblem');
-      if (uploadedLogoDataUrl) {
-        setSvgVisible(presetGroup, false);
-        if (elUploadedImg) {
-          elUploadedImg.setAttribute('href', uploadedLogoDataUrl);
-          setSvgVisible(elUploadedImg, true);
-          var pct = parseInt(elScale.value || '82', 10) / 100;
-          var size = Math.round(126 * pct);
-          var offset = Math.round(size / 2);
-          elUploadedImg.setAttribute('width', String(size));
-          elUploadedImg.setAttribute('height', String(size));
-          elUploadedImg.setAttribute('x', String(210 - offset));
-          elUploadedImg.setAttribute('y', String(318 - offset));
-        }
-      } else {
-        setSvgVisible(elUploadedImg, false);
-        setSvgVisible(presetGroup, true);
-        ['runner', 'trophy', 'star', 'shield'].forEach(function (em) {
-          setSvgVisible(document.getElementById('emblem-' + em), em === elPreset.value);
-        });
-      }
+      // 6. Live CAD ruler & weight readouts across Step 1, Stage Topbar, and 8-Cell Spec Card
+      var cadSpan = document.getElementById('mm-cad-span-line');
+      if (cadSpan) cadSpan.style.width = Math.round(diamScale * 74) + '%';
+      var cadSwatch = document.getElementById('mm-cad-thick-swatch');
+      if (cadSwatch) cadSwatch.style.height = (w.thickMm >= 4.0 ? 8 : w.thickMm <= 3.0 ? 3.5 : 5.5) + 'px';
+      var cadLbl = document.getElementById('mm-cad-label');
+      if (cadLbl) cadLbl.textContent = 'Ø ' + w.diamMm + ' mm × ' + w.thickMm.toFixed(1) + ' mm · ' + alloy.shortLabel + ' · ~' + w.unitGrams + ' g';
 
-      var shapeLbl = SHAPE_LABELS[currentShape] || currentShape;
-      var mmShortSpec = (elDiam.value || '70 mm').split(' (')[0];
+      var stageWeight = document.getElementById('mm-stage-weight-pill');
+      if (stageWeight) stageWeight.textContent = 'Est. ~' + w.unitGrams + ' g / pc';
+
+      var step1W = document.getElementById('mm-step1-weight');
+      var step1B = document.getElementById('mm-step1-break');
+      var step1Bulk = document.getElementById('mm-step1-bulk');
+      if (step1W) step1W.textContent = '~' + w.unitGrams + ' g / pc';
+      if (step1B) step1B.textContent = '(Medal ' + w.metalGrams + ' g + Ribbon ' + w.ribbonGrams + ' g)';
+      if (step1Bulk) step1Bulk.textContent = w.qtyNum.toLocaleString() + ' pcs ≈ ' + w.grossKg + ' kg gross';
+
       var styleLbl = elRibStyle.options[elRibStyle.selectedIndex] ? elRibStyle.options[elRibStyle.selectedIndex].text : elRibStyle.value;
+      var shapeLbl = SHAPE_LABELS[currentShape] || currentShape;
       var artLbl = uploadedLogoDataUrl ? 'Custom Uploaded Logo' : (PRESET_LABELS[elPreset.value] || elPreset.value);
-      var sShapeSize = document.getElementById('mm-spec-shape-size');
-      var sFinish = document.getElementById('mm-spec-finish');
-      var sRibbon = document.getElementById('mm-spec-ribbon');
-      var sText = document.getElementById('mm-spec-text');
-      var sRibText = document.getElementById('mm-spec-rib-text');
-      var sLogo = document.getElementById('mm-spec-logo');
-      if (sShapeSize) sShapeSize.textContent = shapeLbl + ' · ' + mmShortSpec + ' × ' + elThick.value;
-      if (sFinish) sFinish.textContent = pal.label + ' · ' + (enParts[1] || 'Navy Blue');
-      if (sRibbon) sRibbon.textContent = elRibW.value + ' ' + styleLbl + ' (' + (rbParts[1] || 'Crimson Red') + ')';
-      if (sText) sText.textContent = ((elTop.value || 'CUSTOM MEDAL') + ' / ' + (elBot.value || 'FINISHER')).toUpperCase();
-      if (sRibText) sRibText.textContent = rTxt || 'NONE';
-      if (sLogo) sLogo.textContent = artLbl;
-      if (emitTrack) trackMedal('tool_interaction', currentShape + '_' + elPlat.value);
+
+      document.getElementById('mm-spec-shape-size').textContent = shapeLbl + ' · ' + w.diamMm + ' mm × ' + w.thickMm.toFixed(1) + ' mm';
+      document.getElementById('mm-spec-material').textContent = alloy.label;
+      document.getElementById('mm-spec-finish').textContent = pal.label + ' · ' + getEnamelSummary();
+      document.getElementById('mm-spec-unit-weight').textContent = '~' + w.unitGrams + ' g / pc (' + w.metalGrams + 'g + ' + w.ribbonGrams + 'g)';
+      document.getElementById('mm-spec-order-weight').textContent = w.qtyNum.toLocaleString() + ' pcs ≈ ' + w.grossKg + ' kg (' + w.cartons + ' cartons)';
+      document.getElementById('mm-spec-ribbon').textContent = elRibW.value + ' ' + styleLbl + ' (' + (rbParts[1] || 'Crimson Red') + ')';
+      document.getElementById('mm-spec-text').textContent = ((elTop.value || 'CUSTOM MEDAL') + ' / ' + (elBot.value || 'FINISHER')).toUpperCase();
+      document.getElementById('mm-spec-logo').textContent = artLbl;
+
+      updateFactorySamples();
+      if (emitTrack) trackMedal('tool_interaction', currentShape + '_' + currentMaterial + '_' + currentPlating);
     }
 
+    // Event Bindings: Shape, Alloy, Plating, Enamel Process, Swatches
     document.querySelectorAll('.shape-btn').forEach(function (btn) {
       btn.addEventListener('click', function () {
         document.querySelectorAll('.shape-btn').forEach(function (b) { b.classList.remove('active'); });
@@ -785,12 +1132,68 @@ const breadcrumbSchema = {
       });
     });
 
-    [elDiam, elThick, elPlat, elEnamel, elRibW, elRibStyle, elRibColor, elPreset].forEach(function (el) {
+    document.querySelectorAll('.material-btn').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        document.querySelectorAll('.material-btn').forEach(function (b) { b.classList.remove('active'); });
+        btn.classList.add('active');
+        currentMaterial = btn.getAttribute('data-material') || 'zinc';
+        renderMedal(true);
+      });
+    });
+
+    document.querySelectorAll('.plating-swatch-btn').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        document.querySelectorAll('.plating-swatch-btn').forEach(function (b) { b.classList.remove('active'); });
+        btn.classList.add('active');
+        currentPlating = btn.getAttribute('data-plating') || 'gold';
+        renderMedal(true);
+      });
+    });
+
+    document.querySelectorAll('.proc-btn').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        document.querySelectorAll('.proc-btn').forEach(function (b) { b.classList.remove('active'); });
+        btn.classList.add('active');
+        currentProc = btn.getAttribute('data-proc') || 'soft';
+        renderMedal(true);
+      });
+    });
+
+    var enamelNameLbl = document.getElementById('mm-enamel-name-label');
+    document.querySelectorAll('.enamel-dot-btn').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        document.querySelectorAll('.enamel-dot-btn').forEach(function (b) { b.classList.remove('active'); });
+        btn.classList.add('active');
+        currentEnamelHex = btn.getAttribute('data-hex') || '#1e3a8a';
+        currentEnamelName = btn.getAttribute('data-name') || 'Custom';
+        if (elCustomColor) elCustomColor.value = currentEnamelHex;
+        if (enamelNameLbl) enamelNameLbl.textContent = currentEnamelName + ' (' + currentEnamelHex.toUpperCase() + ')';
+        renderMedal(true);
+      });
+    });
+
+    if (elCustomColor) {
+      elCustomColor.addEventListener('input', function () {
+        document.querySelectorAll('.enamel-dot-btn').forEach(function (b) { b.classList.remove('active'); });
+        currentEnamelHex = elCustomColor.value || '#1e3a8a';
+        currentEnamelName = 'Custom HEX';
+        if (enamelNameLbl) enamelNameLbl.textContent = currentEnamelHex.toUpperCase();
+        renderMedal(false);
+      });
+    }
+
+    if (elPantone) {
+      elPantone.addEventListener('input', function () { renderMedal(false); });
+    }
+
+    [elDiam, elThick, elRibW, elRibStyle, elRibColor, elPreset, elQty].forEach(function (el) {
       if (el) el.addEventListener('change', function () { renderMedal(true); });
     });
+
     [elTop, elBot, elRibText].forEach(function (el) {
       if (el) el.addEventListener('input', function () { renderMedal(false); });
     });
+
     var elScaleBadge = document.getElementById('mm-scale-badge');
     if (elScale) {
       elScale.addEventListener('input', function () {
@@ -836,26 +1239,121 @@ const breadcrumbSchema = {
     }
     renderMedal(false);
 
-    function getSvgBlob() {
-      var svgEl = document.getElementById('live-medal-svg');
-      var serializer = new XMLSerializer();
-      var svgStr = '<?xml version="1.0" encoding="UTF-8"?>\n' + serializer.serializeToString(svgEl);
-      return new Blob([svgStr], { type: 'image/svg+xml;charset=utf-8' });
+    // Offscreen Canvas Composite PNG Generator (real photo + filter + ribbon + SVG overlay + engineering footer)
+    function svgToImage(svgEl) {
+      return new Promise(function (resolve, reject) {
+        try {
+          var clone = svgEl.cloneNode(true);
+          clone.setAttribute('xmlns', 'http://www.w3.org/2000/svg');
+          var xml = new XMLSerializer().serializeToString(clone);
+          var blob = new Blob([xml], { type: 'image/svg+xml;charset=utf-8' });
+          var url = URL.createObjectURL(blob);
+          var img = new Image();
+          img.onload = function () { URL.revokeObjectURL(url); resolve(img); };
+          img.onerror = function (err) { URL.revokeObjectURL(url); reject(err); };
+          img.src = url;
+        } catch (err) { reject(err); }
+      });
     }
 
-    var dlBtn = document.getElementById('mm-download-svg-btn');
+    function renderCompositePngBlob() {
+      var w = computeWeights();
+      var alloy = ALLOYS[currentMaterial] || ALLOYS.zinc;
+      var pal = PLATING[currentPlating] || PLATING.gold;
+      var ribbonSvg = document.getElementById('mm-ribbon-svg');
+      var overlaySvg = document.getElementById('mm-overlay-svg');
+      var blankImg = document.getElementById('mm-blank-photo');
+
+      return Promise.all([svgToImage(ribbonSvg), svgToImage(overlaySvg)]).then(function (imgs) {
+        var ribImg = imgs[0];
+        var ovImg = imgs[1];
+        var canvas = document.createElement('canvas');
+        canvas.width = 840;
+        canvas.height = 1040;
+        var ctx = canvas.getContext('2d');
+
+        // Studio backdrop
+        ctx.fillStyle = '#f8fafc';
+        ctx.fillRect(0, 0, 840, 1040);
+
+        // Top spec banner
+        ctx.fillStyle = '#0f172a';
+        ctx.fillRect(0, 0, 840, 56);
+        ctx.fillStyle = '#f8fafc';
+        ctx.font = 'bold 18px system-ui, sans-serif';
+        ctx.fillText('MEDALPINSUPPLY.COM · CUSTOM MEDAL FACTORY SPEC MOCKUP', 28, 35);
+
+        // Ribbon centered at top
+        var ribW = 680;
+        var ribH = 280;
+        var ribX = (840 - ribW) / 2;
+        var ribY = 66;
+        ctx.drawImage(ribImg, ribX, ribY, ribW, ribH);
+
+        // Medal assembly scaled from top bail
+        var diamScale = w.diamMm <= 65 ? 0.84 : w.diamMm >= 80 ? 1.08 : w.diamMm >= 75 ? 1.00 : 0.92;
+        var baseBox = 580;
+        var drawBox = baseBox * diamScale;
+        var medalX = (840 - drawBox) / 2;
+        var medalY = 278;
+
+        if (blankImg && blankImg.complete) {
+          ctx.save();
+          ctx.globalCompositeOperation = 'multiply';
+          if ('filter' in ctx) ctx.filter = pal.filter;
+          ctx.drawImage(blankImg, medalX, medalY, drawBox, drawBox);
+          ctx.restore();
+        }
+        ctx.drawImage(ovImg, medalX, medalY, drawBox, drawBox);
+
+        // Bottom engineering spec strip
+        ctx.fillStyle = '#0f172a';
+        ctx.fillRect(0, 944, 840, 96);
+        ctx.fillStyle = '#38bdf8';
+        ctx.font = 'bold 15px system-ui, sans-serif';
+        ctx.fillText(
+          (SHAPE_LABELS[currentShape] || currentShape).toUpperCase() +
+          ' · ' + w.diamMm + ' mm × ' + w.thickMm.toFixed(1) + ' mm · ' +
+          alloy.label.toUpperCase() + ' · EST. ~' + w.unitGrams + ' g / PC',
+          28, 980
+        );
+        ctx.fillStyle = '#cbd5e1';
+        ctx.font = '600 14px system-ui, sans-serif';
+        ctx.fillText(
+          'Finish: ' + pal.label + ' | Enamel: ' + getEnamelSummary() + ' | Order: ' + w.qtyNum.toLocaleString() + ' pcs ≈ ' + w.grossKg + ' kg',
+          28, 1012
+        );
+
+        return new Promise(function (resolve) {
+          canvas.toBlob(function (blob) { resolve(blob); }, 'image/png');
+        });
+      });
+    }
+
+    var dlBtn = document.getElementById('mm-download-png-btn');
     if (dlBtn) {
       dlBtn.addEventListener('click', function () {
-        var blob = getSvgBlob();
-        var url = URL.createObjectURL(blob);
-        var a = document.createElement('a');
-        a.href = url;
-        a.download = 'medalpinsupply-custom-medal-design.svg';
-        document.body.appendChild(a);
-        a.click();
-        document.body.removeChild(a);
-        URL.revokeObjectURL(url);
-        trackMedal('tool_complete', 'download_medal_svg');
+        var origText = dlBtn.textContent;
+        dlBtn.disabled = true;
+        dlBtn.textContent = 'Rendering PNG Mockup...';
+        renderCompositePngBlob().then(function (blob) {
+          if (!blob) throw new Error('empty');
+          var url = URL.createObjectURL(blob);
+          var a = document.createElement('a');
+          a.href = url;
+          a.download = 'medalpinsupply-custom-medal-mockup.png';
+          document.body.appendChild(a);
+          a.click();
+          document.body.removeChild(a);
+          URL.revokeObjectURL(url);
+          trackMedal('tool_complete', 'download_medal_png');
+        }).catch(function () {
+          navigator.clipboard && navigator.clipboard.writeText(getSpecSummary());
+          alert('PNG export unavailable in this browser — full spec copied to clipboard.');
+        }).finally(function () {
+          dlBtn.disabled = false;
+          dlBtn.textContent = origText;
+        });
       });
     }
 
@@ -917,21 +1415,24 @@ const breadcrumbSchema = {
         }
 
         submitBtn.disabled = true;
-        submitBtn.textContent = 'Attaching SVG Design & Sending...';
+        submitBtn.textContent = 'Attaching Spec Mockup & Sending...';
         statusEl.hidden = true;
 
-        getOptionalTurnstileToken().then(function (tsToken) {
+        var pngPromise = renderCompositePngBlob().catch(function () { return null; });
+        Promise.all([getOptionalTurnstileToken(), pngPromise]).then(function (results) {
+          var tsToken = results[0];
+          var pngBlob = results[1];
           var fd = new FormData();
-          var svgBlob = getSvgBlob();
-          var svgFile = new File([svgBlob], 'medalpinsupply-custom-medal-design.svg', { type: 'image/svg+xml' });
-          fd.append('artworkFile', svgFile);
+          if (pngBlob) {
+            fd.append('artworkFile', new File([pngBlob], 'medalpinsupply-custom-medal-mockup.png', { type: 'image/png' }));
+          }
           fd.append('workEmail', email);
           fd.append('fullName', (nameEl.value || '').trim() || 'Online Medal Maker Buyer');
-          fd.append('productName', 'Custom Race Medal (Online Medal Maker)');
+          fd.append('productName', 'Custom Race Medal (' + (ALLOYS[currentMaterial] ? ALLOYS[currentMaterial].label : currentMaterial) + ')');
           fd.append('estimatedQuantity', qtyEl.value);
-          fd.append('brandingMode', currentShape + ' + ' + elPlat.value + ' + ' + elRibW.value + ' Ribbon');
+          fd.append('brandingMode', currentShape + ' + ' + currentMaterial + ' + ' + currentPlating + ' + ' + elRibW.value + ' Ribbon');
           fd.append('inquiryDetails',
-            '=== CUSTOM MEDAL MAKER DESIGN SUBMISSION ===\n' +
+            '=== CUSTOM MEDAL MAKER ENGINEERING SUBMISSION ===\n' +
             getSpecSummary() + '\n' +
             'Quantity: ' + qtyEl.value + '\n' +
             'Notes / Event Date / Phone: ' + ((notesEl.value || '').trim() || 'None provided')
@@ -954,7 +1455,7 @@ const breadcrumbSchema = {
               if (json && json.success) {
                 statusEl.hidden = false;
                 statusEl.className = 'rfq-status is-success';
-                statusEl.textContent = '✅ Design SVG & specs sent! Check ' + email + ' — our engineering team will send your 24h factory proof & quote shortly.';
+                statusEl.textContent = '✅ Mockup & weight specs sent! Check ' + email + ' — our engineering team will send your 24h factory proof & quote shortly.';
                 trackMedal('generate_lead', qtyEl.value, { currency: 'USD', value: 1 });
                 trackMedal('tool_complete', 'submit_medal_rfq');
               } else {
@@ -966,7 +1467,7 @@ const breadcrumbSchema = {
             .catch(function () {
               statusEl.hidden = false;
               statusEl.className = 'rfq-status is-error';
-              statusEl.textContent = 'Network error. Please download your SVG mockup above and email sales@medalpinsupply.com.';
+              statusEl.textContent = 'Network error. Please download your PNG mockup above and email sales@medalpinsupply.com.';
             })
             .finally(function () {
               submitBtn.disabled = false;
@@ -992,19 +1493,20 @@ const breadcrumbSchema = {
     gap: 1.75rem;
     align-items: start;
   }
+  .studio-left-col, .studio-right-col { min-width: 0; max-width: 100%; }
   .studio-tabs {
     display: grid;
-    grid-template-columns: repeat(4, 1fr);
+    grid-template-columns: repeat(4, minmax(0, 1fr));
     gap: 0.45rem;
     margin-bottom: 0.9rem;
   }
   .studio-tab {
-    padding: 0.65rem 0.5rem;
+    padding: 0.65rem 0.45rem;
     border-radius: 10px;
     border: 1px solid #cbd5e1;
     background: #ffffff;
     color: #334155;
-    font-size: 0.82rem;
+    font-size: 0.81rem;
     font-weight: 700;
     cursor: pointer;
     transition: all 0.16s ease;
@@ -1018,38 +1520,205 @@ const breadcrumbSchema = {
     background: #ffffff;
     border: 1px solid #e2e8f0;
     border-radius: 14px;
-    padding: 1.5rem;
+    padding: 1.45rem;
     box-shadow: 0 8px 24px rgba(15, 23, 42, 0.05);
   }
   .studio-card { margin-bottom: 1.25rem; }
   .step-pane { display: none; }
   .step-pane.active { display: block; }
+
   .shape-grid {
     display: grid;
-    grid-template-columns: repeat(5, 1fr);
-    gap: 0.5rem;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 0.45rem;
   }
   .shape-btn {
-    padding: 0.65rem 0.4rem;
+    padding: 0.62rem 0.35rem;
     border: 1px solid #cbd5e1;
     border-radius: 9px;
     background: #f8fafc;
     color: #0f172a;
-    font-size: 0.82rem;
+    font-size: 0.8rem;
     font-weight: 700;
     cursor: pointer;
+    transition: all 0.15s ease;
   }
   .shape-btn.active, .shape-btn:hover {
     background: #0284c7;
     color: #ffffff;
     border-color: #0284c7;
   }
+
+  .material-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.55rem;
+  }
+  .material-btn {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.14rem;
+    padding: 0.65rem 0.8rem;
+    border: 1px solid #cbd5e1;
+    border-radius: 9px;
+    background: #f8fafc;
+    color: #0f172a;
+    text-align: left;
+    cursor: pointer;
+    transition: all 0.15s ease;
+  }
+  .material-btn strong { font-size: 0.84rem; font-weight: 700; line-height: 1.25; }
+  .material-btn span { font-size: 0.74rem; color: #475569; line-height: 1.25; }
+  .material-btn.active, .material-btn:hover {
+    background: #0f172a;
+    border-color: #0f172a;
+    color: #ffffff;
+  }
+  .material-btn.active span, .material-btn:hover span { color: #94a3b8; }
+
+  .live-weight-banner {
+    display: flex;
+    align-items: center;
+    gap: 0.55rem;
+    padding: 0.65rem 0.85rem;
+    border-radius: 9px;
+    background: #f0f9ff;
+    border: 1px solid #bae6fd;
+    color: #0c4a6e;
+    font-size: 0.82rem;
+    line-height: 1.4;
+    margin-bottom: 0.95rem;
+  }
+  .weight-banner-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: #0284c7;
+    flex-shrink: 0;
+  }
+  .weight-break { color: #0369a1; }
+
+  .plating-swatch-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 0.45rem;
+  }
+  .plating-swatch-btn {
+    display: flex;
+    align-items: center;
+    gap: 0.45rem;
+    padding: 0.5rem 0.55rem;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    background: #f8fafc;
+    color: #0f172a;
+    font-size: 0.77rem;
+    font-weight: 700;
+    cursor: pointer;
+    text-align: left;
+    transition: all 0.15s ease;
+  }
+  .plating-swatch-btn.active, .plating-swatch-btn:hover {
+    background: #0f172a;
+    color: #ffffff;
+    border-color: #0f172a;
+  }
+  .swatch-metal-dot {
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    flex-shrink: 0;
+    border: 1px solid rgba(15, 23, 42, 0.25);
+  }
+  .sw-gold { background: radial-gradient(circle at 30% 30%, #fef08a, #d97706 70%, #78350f); }
+  .sw-ant-gold { background: radial-gradient(circle at 30% 30%, #f3d285, #92600e 65%, #422006); }
+  .sw-silver { background: radial-gradient(circle at 30% 30%, #ffffff, #94a3b8 70%, #475569); }
+  .sw-ant-silver { background: radial-gradient(circle at 30% 30%, #cbd5e1, #64748b 65%, #334155); }
+  .sw-ant-bronze { background: radial-gradient(circle at 30% 30%, #e7cba9, #8c5a32 68%, #432818); }
+  .sw-black-nickel { background: radial-gradient(circle at 30% 30%, #64748b, #1e293b 65%, #020617); }
+  .sw-dual { background: linear-gradient(135deg, #fde047 50%, #cbd5e1 50%); }
+
+  .proc-toggle-group {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 0.45rem;
+  }
+  .proc-btn {
+    padding: 0.55rem 0.5rem;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    background: #f8fafc;
+    color: #334155;
+    font-size: 0.79rem;
+    font-weight: 700;
+    cursor: pointer;
+  }
+  .proc-btn.active, .proc-btn:hover {
+    background: #0284c7;
+    color: #ffffff;
+    border-color: #0284c7;
+  }
+
+  .calc-field.is-disabled { opacity: 0.45; pointer-events: none; }
+  .swatch-header-row { display: flex; justify-content: space-between; align-items: center; gap: 0.5rem; }
+  .selected-color-label { font-size: 0.76rem; font-weight: 700; color: #0369a1; }
+  .enamel-swatch-row {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0.48rem;
+  }
+  .enamel-dot-btn {
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    border: 2px solid #ffffff;
+    box-shadow: 0 0 0 1px #cbd5e1;
+    cursor: pointer;
+    flex-shrink: 0;
+    transition: transform 0.12s ease, box-shadow 0.12s ease;
+  }
+  .enamel-dot-btn.active, .enamel-dot-btn:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 0 2px #0284c7;
+  }
+  .custom-color-chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    height: 30px;
+    padding: 0 0.55rem;
+    border-radius: 999px;
+    border: 1px solid #cbd5e1;
+    background: #f8fafc;
+    font-size: 0.75rem;
+    font-weight: 700;
+    color: #334155;
+    cursor: pointer;
+  }
+  .custom-color-chip input[type="color"] {
+    width: 18px;
+    height: 18px;
+    border: none;
+    padding: 0;
+    background: transparent;
+    cursor: pointer;
+  }
+  .pms-input {
+    flex: 1 1 140px;
+    min-width: 120px;
+    height: 34px !important;
+    font-size: 0.8rem !important;
+    padding: 0 0.65rem !important;
+  }
+
   .two-col-fields {
     display: grid;
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 0.9rem;
   }
-  .calc-field { display: flex; flex-direction: column; gap: 0.35rem; margin-bottom: 1rem; }
+  .calc-field { display: flex; flex-direction: column; gap: 0.35rem; margin-bottom: 1rem; min-width: 0; }
   .calc-field label { font-size: 0.84rem; font-weight: 700; color: #334155; }
   .calc-field select, .calc-field input[type="text"], .calc-field input[type="email"] {
     height: 44px;
@@ -1060,12 +1729,10 @@ const breadcrumbSchema = {
     color: #0f172a;
     background: #ffffff;
     box-sizing: border-box;
+    width: 100%;
   }
-  .upload-dropzone-wrap {
-    display: flex;
-    flex-direction: column;
-    gap: 0.55rem;
-  }
+
+  .upload-dropzone-wrap { display: flex; flex-direction: column; gap: 0.55rem; }
   .upload-dropzone {
     display: flex;
     align-items: center;
@@ -1078,10 +1745,7 @@ const breadcrumbSchema = {
     transition: border-color 0.16s ease, background 0.16s ease;
     position: relative;
   }
-  .upload-dropzone:hover {
-    border-color: #0284c7;
-    background: #f0f9ff;
-  }
+  .upload-dropzone:hover { border-color: #0284c7; background: #f0f9ff; }
   .sr-only-file {
     position: absolute;
     width: 1px;
@@ -1105,24 +1769,10 @@ const breadcrumbSchema = {
     font-size: 1rem;
     font-weight: 800;
   }
-  .upload-copy {
-    display: flex;
-    flex-direction: column;
-    gap: 0.15rem;
-    min-width: 0;
-  }
-  .upload-copy strong {
-    font-size: 0.88rem;
-    color: #0f172a;
-    font-weight: 700;
-  }
-  .upload-copy span {
-    font-size: 0.78rem;
-    color: #475569;
-    overflow: hidden;
-    text-overflow: ellipsis;
-    white-space: nowrap;
-  }
+  .upload-copy { display: flex; flex-direction: column; gap: 0.15rem; min-width: 0; }
+  .upload-copy strong { font-size: 0.88rem; color: #0f172a; font-weight: 700; }
+  .upload-copy span { font-size: 0.78rem; color: #475569; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+
   .range-control-box {
     height: 44px;
     padding: 0 0.75rem;
@@ -1134,13 +1784,7 @@ const breadcrumbSchema = {
     gap: 0.65rem;
     box-sizing: border-box;
   }
-  .range-control-box input[type="range"] {
-    flex: 1 1 auto;
-    min-width: 0;
-    margin: 0;
-    accent-color: #0284c7;
-    cursor: pointer;
-  }
+  .range-control-box input[type="range"] { flex: 1 1 auto; min-width: 0; margin: 0; accent-color: #0284c7; cursor: pointer; }
   .range-val-badge {
     flex-shrink: 0;
     font-size: 0.78rem;
@@ -1161,7 +1805,6 @@ const breadcrumbSchema = {
     font-weight: 700;
     cursor: pointer;
   }
-  .field-hint { font-size: 0.76rem; color: #64748b; }
   .step-nav-row { display: flex; justify-content: space-between; gap: 0.75rem; margin-top: 0.5rem; }
 
   .rfq-head h3 { margin: 0 0 0.25rem; font-size: 1.12rem; color: #0f172a; }
@@ -1171,17 +1814,120 @@ const breadcrumbSchema = {
   .rfq-status.is-success { background: #ecfdf5; border: 1px solid #10b981; color: #065f46; }
   .rfq-status.is-error { background: #fef2f2; border: 1px solid #ef4444; color: #991b1b; }
 
-  .studio-right-col { position: sticky; top: 5.5rem; }
-  .canvas-wrap {
+  .studio-right-col { position: sticky; top: 5.25rem; }
+  .stage-topbar {
     display: flex;
-    justify-content: center;
     align-items: center;
-    background: radial-gradient(circle at center, #ffffff 0%, #e2e8f0 100%);
+    justify-content: space-between;
+    gap: 0.5rem;
+    margin-bottom: 0.75rem;
+  }
+  .stage-mode-pill {
+    font-size: 0.72rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: #334155;
+    background: #f1f5f9;
+    padding: 0.28rem 0.65rem;
+    border-radius: 999px;
+  }
+  .stage-weight-pill {
+    font-size: 0.78rem;
+    font-weight: 800;
+    color: #0369a1;
+    background: #e0f2fe;
+    border: 1px solid #bae6fd;
+    padding: 0.28rem 0.72rem;
+    border-radius: 999px;
+  }
+
+  .medal-stage {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background: radial-gradient(circle at 50% 55%, #ffffff 0%, #f1f5f9 100%);
     border: 1px solid #cbd5e1;
     border-radius: 12px;
-    padding: 0.85rem;
+    padding: 0 0.85rem 0.9rem;
     margin-bottom: 1rem;
+    overflow: hidden;
   }
+  #mm-ribbon-svg {
+    width: 100%;
+    max-width: 310px;
+    height: auto;
+    display: block;
+    position: relative;
+    z-index: 1;
+  }
+  .medal-assembly {
+    position: relative;
+    width: 100%;
+    max-width: 310px;
+    aspect-ratio: 1 / 1;
+    margin-top: -28px;
+    transform-origin: 50% 6%;
+    transition: transform 0.22s ease;
+    z-index: 2;
+  }
+  #mm-blank-photo {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: contain;
+    mix-blend-mode: multiply;
+    transition: filter 0.2s ease;
+  }
+  #mm-overlay-svg {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+  }
+
+  .cad-ruler-bar {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.35rem;
+    margin-top: 0.45rem;
+  }
+  .cad-span-track {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+  }
+  .cad-span-line {
+    height: 2px;
+    width: 68%;
+    background: repeating-linear-gradient(90deg, #64748b 0 6px, transparent 6px 10px);
+    position: relative;
+    transition: width 0.2s ease;
+  }
+  .cad-readout-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    padding: 0.25rem 0.72rem;
+    border-radius: 7px;
+    background: #ffffff;
+    border: 1px solid #cbd5e1;
+    font-size: 0.76rem;
+    font-weight: 800;
+    color: #0f172a;
+  }
+  .cad-thick-swatch {
+    width: 14px;
+    height: 5.5px;
+    border-radius: 2px;
+    background: linear-gradient(180deg, #cbd5e1, #475569);
+    border: 1px solid #334155;
+    display: inline-block;
+  }
+
   .spec-sheet-card {
     background: #f8fafc;
     border: 1px solid #e2e8f0;
@@ -1194,39 +1940,68 @@ const breadcrumbSchema = {
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 0.65rem 0.9rem;
   }
-  .spec-cell {
+  .spec-cell { display: flex; flex-direction: column; gap: 0.12rem; min-width: 0; }
+  .spec-k { font-size: 0.7rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em; color: #64748b; }
+  .spec-v { font-size: 0.81rem; font-weight: 700; color: #0f172a; line-height: 1.35; overflow-wrap: break-word; }
+  .spec-weight-hi { color: #0369a1; }
+
+  .canvas-actions { display: flex; gap: 0.65rem; flex-wrap: wrap; margin-bottom: 0.95rem; }
+  .canvas-actions .btn { flex: 1 1 0; justify-content: center; text-align: center; }
+
+  .factory-ref-box {
+    border-top: 1px solid #e2e8f0;
+    padding-top: 0.9rem;
+    margin-bottom: 0.85rem;
+  }
+  .factory-ref-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 0.78rem;
+    font-weight: 700;
+    color: #334155;
+    margin-bottom: 0.55rem;
+  }
+  .factory-ref-head a { color: #0284c7; text-decoration: none; white-space: nowrap; }
+  .factory-ref-head a:hover { text-decoration: underline; }
+  .factory-ref-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 0.55rem;
+  }
+  .factory-ref-card {
     display: flex;
     flex-direction: column;
-    gap: 0.12rem;
-    min-width: 0;
+    border: 1px solid #e2e8f0;
+    border-radius: 9px;
+    background: #ffffff;
+    overflow: hidden;
+    text-decoration: none;
+    transition: border-color 0.15s ease, transform 0.15s ease;
   }
-  .spec-k {
-    font-size: 0.72rem;
-    font-weight: 700;
-    text-transform: uppercase;
-    letter-spacing: 0.04em;
-    color: #64748b;
-  }
-  .spec-v {
-    font-size: 0.82rem;
-    font-weight: 700;
-    color: #0f172a;
-    line-height: 1.35;
-    overflow-wrap: break-word;
-  }
-  .canvas-actions { display: flex; gap: 0.65rem; flex-wrap: wrap; margin-bottom: 0.85rem; }
-  .canvas-actions .btn { flex: 1 1 0; justify-content: center; text-align: center; }
-  .gen-cross-links { display: flex; gap: 0.65rem; flex-wrap: wrap; font-size: 0.86rem; align-items: center; }
+  .factory-ref-card:hover { border-color: #0284c7; transform: translateY(-2px); }
+  .factory-ref-card img { width: 100%; height: 74px; object-fit: contain; background: #ffffff; padding: 0.25rem; box-sizing: border-box; }
+  .factory-ref-meta { padding: 0.35rem 0.45rem 0.45rem; display: flex; flex-direction: column; gap: 0.1rem; }
+  .factory-ref-meta strong { font-size: 0.72rem; color: #0f172a; line-height: 1.25; }
+  .factory-ref-meta span { font-size: 0.66rem; color: #64748b; line-height: 1.2; }
+
+  .gen-cross-links { display: flex; gap: 0.65rem; flex-wrap: wrap; font-size: 0.84rem; align-items: center; }
   .gen-cross-links a { color: #0284c7; font-weight: 600; text-decoration: underline; }
 
+  @media (max-width: 1024px) {
+    .plating-swatch-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  }
   @media (max-width: 960px) {
-    .studio-grid { grid-template-columns: 1fr; }
+    .studio-grid { grid-template-columns: minmax(0, 1fr); }
     .studio-right-col { position: static; }
   }
   @media (max-width: 640px) {
-    .studio-tabs { grid-template-columns: repeat(2, 1fr); }
-    .shape-grid { grid-template-columns: repeat(3, 1fr); }
-    .two-col-fields { grid-template-columns: 1fr; }
+    .studio-tabs { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .shape-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .material-grid, .two-col-fields, .proc-toggle-group, .spec-sheet-grid { grid-template-columns: minmax(0, 1fr); }
+    .plating-swatch-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .factory-ref-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     .canvas-actions .btn { width: 100%; justify-content: center; text-align: center; }
   }
 </style>
