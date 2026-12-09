@@ -1,0 +1,1715 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import GeoDirectAnswer from '../../components/GeoDirectAnswer.astro';
+import { getLanguageFromURL, getLocalizedPath, useTranslations } from '../../i18n/utils';
+import { getPinMakerContent } from '../../i18n/pinAndPantoneLocalization';
+
+const currentLang = getLanguageFromURL(Astro.url);
+const t = useTranslations(currentLang);
+const pm = getPinMakerContent(currentLang);
+
+const pageUrl = `https://medalpinsupply.com${getLocalizedPath('/custom-enamel-pin-maker', currentLang)}`;
+const homeUrl = `https://medalpinsupply.com${getLocalizedPath('/', currentLang)}`;
+const catalogUrl = `https://medalpinsupply.com${getLocalizedPath('/wholesale-catalog', currentLang)}`;
+
+const FACTORY_PIN_SKUS = [
+  {
+    key: 'hardEnamel',
+    href: getLocalizedPath('/products/custom-hard-enamel-lapel-pins', currentLang),
+    img: '/images/products/custom-hard-enamel-lapel-pins.webp',
+    title: 'Cloisonne Hard Enamel Pin',
+    tag: 'Flush Polish · Jewelry Grade'
+  },
+  {
+    key: 'softEnamel',
+    href: getLocalizedPath('/products/custom-soft-enamel-lapel-pins', currentLang),
+    img: '/images/products/custom-soft-enamel-lapel-pins.webp',
+    title: 'Die-Struck Soft Enamel Pin',
+    tag: 'Raised Metal Lines · Crisp'
+  },
+  {
+    key: 'blackNickel',
+    href: getLocalizedPath('/products/black-nickel-enamel-lapel-pins', currentLang),
+    img: '/images/products/black-nickel-enamel-lapel-pins.webp',
+    title: 'Black Nickel Enamel Pin',
+    tag: 'High-Contrast Pop Culture'
+  },
+  {
+    key: 'glitter',
+    href: getLocalizedPath('/products/custom-glitter-enamel-pins', currentLang),
+    img: '/images/products/custom-glitter-enamel-pins.webp',
+    title: 'Glitter & Glow Enamel Pin',
+    tag: 'Specialty Sparkle & Epoxy'
+  },
+  {
+    key: 'trading',
+    href: getLocalizedPath('/products/custom-baseball-trading-pins', currentLang),
+    img: '/images/products/custom-baseball-trading-pins.webp',
+    title: 'Sports & Trading Enamel Pin',
+    tag: '2-Post · Dual Dangle Ready'
+  },
+  {
+    key: 'cardPack',
+    href: getLocalizedPath('/products/custom-pin-backing-cards', currentLang),
+    img: '/images/products/custom-pin-backing-cards.webp',
+    title: '400gsm Pin Backing Cards',
+    tag: 'Retail Hang-Hole Mounted'
+  }
+];
+
+const appSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'WebApplication',
+  name: pm.appName,
+  applicationCategory: 'DesignApplication',
+  operatingSystem: 'All',
+  url: pageUrl,
+  description: pm.appDesc,
+  offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' }
+};
+
+const faqSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: pm.faqs.map((f) => ({
+    '@type': 'Question',
+    name: f.question,
+    acceptedAnswer: { '@type': 'Answer', text: f.answer }
+  }))
+};
+
+const breadcrumbSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: t('breadcrumb.home'), item: homeUrl },
+    { '@type': 'ListItem', position: 2, name: t('nav.allCatalog'), item: catalogUrl },
+    { '@type': 'ListItem', position: 3, name: pm.breadcrumb, item: pageUrl }
+  ]
+};
+---
+
+<Layout
+  title={pm.metaTitle}
+  description={pm.metaDesc}
+  ogImage="/images/products/custom-hard-enamel-lapel-pins.webp"
+  activePage="wholesale-catalog"
+  jsonLd={[appSchema, faqSchema, breadcrumbSchema]}
+>
+  <section class="grand-hero">
+    <div class="container grand-hero-grid">
+      <div class="grand-hero-info">
+        <nav class="hero-breadcrumb" aria-label={t('breadcrumb.home')}>
+          <a href={getLocalizedPath('/', currentLang)}>{t('breadcrumb.home')}</a>
+          <span class="bc-sep">/</span>
+          <a href={getLocalizedPath('/wholesale-catalog', currentLang)}>{t('nav.allCatalog')}</a>
+          <span class="bc-sep">/</span>
+          <span class="bc-current">{pm.breadcrumb}</span>
+        </nav>
+
+        <div class="hero-badges-row">
+          <span class="badge badge-gold">{pm.badge1}</span>
+          <span class="badge badge-emerald">{pm.badge2}</span>
+        </div>
+
+        <h1 class="grand-hero-title">{pm.heroTitle}</h1>
+        <p class="grand-hero-lead">{pm.metaDesc}</p>
+
+        <div class="hero-glass-grid">
+          <div class="glass-kpi-card">
+            <span class="glass-kpi-label">Min Metal Line</span>
+            <strong class="glass-kpi-val">0.20–0.25 mm</strong>
+          </div>
+          <div class="glass-kpi-card">
+            <span class="glass-kpi-label">Free Die-Line</span>
+            <strong class="glass-kpi-val">1:1 Vector SVG</strong>
+          </div>
+          <div class="glass-kpi-card">
+            <span class="glass-kpi-label">2D Steel Mold Vault</span>
+            <strong class="glass-kpi-val">3 Years ($0 Reorder)</strong>
+          </div>
+          <div class="glass-kpi-card">
+            <span class="glass-kpi-label">Compliance</span>
+            <strong class="glass-kpi-val">CPSIA &amp; EN71-3</strong>
+          </div>
+        </div>
+
+        <div class="hero-actions">
+          <a href="#mps-pin-studio" class="btn btn-accent btn-hero">{pm.ctaStart} ↓</a>
+          <a href={getLocalizedPath('/pantone-color-matcher', currentLang)} class="btn btn-secondary-dark btn-hero">
+            {pm.ctaPantone} →
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-showcase-card">
+        <div class="hero-showcase-top">
+          <span class="sku-pill">Fuzhou Direct Stamping &amp; Enamel Line</span>
+          <span class="hero-showcase-price">MOQ 100 pcs · Free Die-Line</span>
+        </div>
+        <div class="hero-showcase-img-wrap">
+          <img
+            src="/images/products/custom-hard-enamel-lapel-pins.webp"
+            alt="Custom cloisonne hard enamel and soft enamel lapel pins manufactured in Fuzhou"
+            width="800"
+            height="600"
+            loading="eager"
+          />
+        </div>
+        <div class="hero-showcase-meta">
+          <span>Auto 1 vs 2 Posts</span>
+          <span>Live Mold Amortization</span>
+          <span>Zero-Gate SVG + PNG</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="container">
+    <GeoDirectAnswer title={pm.geoTitle} answer={pm.geoAnswer} />
+
+    <section id="mps-pin-studio" class="section">
+      <div class="section-header-center">
+        <span class="badge">{pm.toolBadge}</span>
+        <h2 class="section-title">{pm.toolTitle}</h2>
+        <p class="section-subtitle">{pm.toolSub}</p>
+      </div>
+
+      <div class="pin-studio-grid">
+        <!-- LEFT COLUMN: 4-STEP CONFIGURATOR + LIVE ENGINEERING CHECKS + OPTIONAL RFQ -->
+        <div class="pin-left-col">
+          <div class="pin-tabs" role="tablist" aria-label="Enamel Pin Builder Steps">
+            <button type="button" class="pin-tab active" data-step="1">1. Size &amp; Craft</button>
+            <button type="button" class="pin-tab" data-step="2">2. Metal &amp; PMS</button>
+            <button type="button" class="pin-tab" data-step="3">3. Backing &amp; Card</button>
+            <button type="button" class="pin-tab" data-step="4">4. Art &amp; Date</button>
+          </div>
+
+          <div class="pin-card">
+            <!-- STEP 1: SHAPE, SIZE & CRAFT -->
+            <div class="step-pane active" data-pane="1">
+              <div class="calc-field">
+                <label>Silhouette / Die Cut Shape</label>
+                <div class="shape-grid" id="pm-shape-group">
+                  <button type="button" class="shape-btn active" data-shape="circle">
+                    <strong>Circle</strong>
+                    <span>Round Badge</span>
+                  </button>
+                  <button type="button" class="shape-btn" data-shape="shield">
+                    <strong>Shield</strong>
+                    <span>Crest / Club</span>
+                  </button>
+                  <button type="button" class="shape-btn" data-shape="square">
+                    <strong>Square</strong>
+                    <span>Chamfered</span>
+                  </button>
+                  <button type="button" class="shape-btn" data-shape="hexagon">
+                    <strong>Hexagon</strong>
+                    <span>Geometric</span>
+                  </button>
+                  <button type="button" class="shape-btn" data-shape="diecut">
+                    <strong>Die-Cut</strong>
+                    <span>Custom Edge</span>
+                  </button>
+                </div>
+              </div>
+
+              <div class="two-col-fields">
+                <div class="calc-field">
+                  <label for="pm-size">Longest Dimension (in / mm)</label>
+                  <select id="pm-size">
+                    <option value="0.75">0.75" (19.1 mm · Collar / Mini)</option>
+                    <option value="1.00">1.00" (25.4 mm · Standard Lapel)</option>
+                    <option value="1.25" selected>1.25" (31.8 mm · #1 Most Popular)</option>
+                    <option value="1.50">1.50" (38.1 mm · Backpack / Collector)</option>
+                    <option value="1.75">1.75" (44.5 mm · Trading Pin)</option>
+                    <option value="2.00">2.00" (50.8 mm · Oversized Art)</option>
+                  </select>
+                </div>
+                <div class="calc-field">
+                  <label for="pm-craft">Enamel &amp; Stamping Process</label>
+                  <select id="pm-craft">
+                    <option value="softEnamel" selected>Soft Enamel (Tactile Raised Lines)</option>
+                    <option value="hardEnamel">Cloisonne Hard Enamel (Flush Polish)</option>
+                    <option value="dieStruck">Die-Struck No Paint (Antique / Sandblast)</option>
+                    <option value="offsetPrinted">CMYK Offset Printed + Epoxy Dome</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="step-nav-row">
+                <button type="button" class="btn btn-primary step-next-btn" data-goto="2">Next: Plating &amp; Colors →</button>
+              </div>
+            </div>
+
+            <!-- STEP 2: PLATING, ENAMEL FILL, EFFECTS & TEXT -->
+            <div class="step-pane" data-pane="2">
+              <div class="calc-field">
+                <label>Electroplated Metal Finish</label>
+                <div class="plating-swatch-grid" id="pm-plating-group">
+                  <button type="button" class="plating-swatch-btn active" data-plating="shinyGold">
+                    <span class="swatch-dot sw-gold"></span>
+                    <span>Shiny Gold</span>
+                  </button>
+                  <button type="button" class="plating-swatch-btn" data-plating="shinyNickel">
+                    <span class="swatch-dot sw-silver"></span>
+                    <span>Shiny Nickel</span>
+                  </button>
+                  <button type="button" class="plating-swatch-btn" data-plating="blackNickel">
+                    <span class="swatch-dot sw-blacknickel"></span>
+                    <span>Black Nickel</span>
+                  </button>
+                  <button type="button" class="plating-swatch-btn" data-plating="dyedBlack">
+                    <span class="swatch-dot sw-dyedblack"></span>
+                    <span>Dyed Black</span>
+                  </button>
+                  <button type="button" class="plating-swatch-btn" data-plating="roseGold">
+                    <span class="swatch-dot sw-rosegold"></span>
+                    <span>Rose Gold</span>
+                  </button>
+                  <button type="button" class="plating-swatch-btn" data-plating="antiqueBronze">
+                    <span class="swatch-dot sw-bronze"></span>
+                    <span>Antique Bronze</span>
+                  </button>
+                  <button type="button" class="plating-swatch-btn" data-plating="antiqueSilver">
+                    <span class="swatch-dot sw-pewter"></span>
+                    <span>Antique Silver</span>
+                  </button>
+                </div>
+              </div>
+
+              <div class="calc-field" id="pm-enamel-field">
+                <div class="swatch-header-row">
+                  <label>Primary Enamel Fill &amp; Pantone (PMS C)</label>
+                  <button type="button" id="pm-import-pms-btn" class="import-pms-btn" hidden>
+                    Import Saved Pantone Sheet
+                  </button>
+                </div>
+                <div class="enamel-swatch-row">
+                  <button type="button" class="enamel-dot-btn active" data-hex="#0033a0" data-pms="286 C" data-name="Hero Blue" style="background:#0033a0;" title="PMS 286 C"></button>
+                  <button type="button" class="enamel-dot-btn" data-hex="#c8102e" data-pms="186 C" data-name="Racing Red" style="background:#c8102e;" title="PMS 186 C"></button>
+                  <button type="button" class="enamel-dot-btn" data-hex="#00843d" data-pms="348 C" data-name="Varsity Green" style="background:#00843d;" title="PMS 348 C"></button>
+                  <button type="button" class="enamel-dot-btn" data-hex="#ffcd00" data-pms="116 C" data-name="Trophy Gold" style="background:#ffcd00;" title="PMS 116 C"></button>
+                  <button type="button" class="enamel-dot-btn" data-hex="#582c83" data-pms="268 C" data-name="Royal Purple" style="background:#582c83;" title="PMS 268 C"></button>
+                  <button type="button" class="enamel-dot-btn" data-hex="#f8fafc" data-pms="White" data-name="Opaque White" style="background:#f8fafc;" title="White"></button>
+                  <button type="button" class="enamel-dot-btn" data-hex="#101820" data-pms="Black 6 C" data-name="Jet Black" style="background:#101820;" title="Black 6 C"></button>
+                  <label class="custom-color-chip" title="Custom HEX Color">
+                    <input type="color" id="pm-enamel-custom" value="#0033a0" />
+                    <span>HEX</span>
+                  </label>
+                  <input type="text" id="pm-pantone" class="pms-input" maxlength="36" placeholder="PMS (e.g. 286 C, 186 C)" value="286 C" />
+                </div>
+                <div id="pm-imported-chips" class="imported-chips-row" hidden></div>
+              </div>
+
+              <div class="two-col-fields">
+                <div class="calc-field">
+                  <label for="pm-effect">Special Enamel Effect</label>
+                  <select id="pm-effect">
+                    <option value="none|0|Standard Solid Enamel" selected>Standard Solid Enamel (+$0.00)</option>
+                    <option value="glitter|0.12|Fine Glitter Sparkle Enamel">Fine Glitter Enamel (+$0.12/pc)</option>
+                    <option value="glow|0.18|Glow-in-Dark Phosphor">Glow-in-Dark Enamel (+$0.18/pc)</option>
+                    <option value="epoxy|0.08|Clear Protective Epoxy Dome">Clear Epoxy Dome (+$0.08/pc)</option>
+                  </select>
+                </div>
+                <div class="calc-field">
+                  <label for="pm-qty-select">Estimate Quantity Tier</label>
+                  <select id="pm-qty-select">
+                    <option value="100">100 pcs (Small Batch)</option>
+                    <option value="300" selected>300 pcs (Best Value Start)</option>
+                    <option value="500">500 pcs (Event Bulk Tier)</option>
+                    <option value="1000">1,000 pcs (Retail / Trade Tier)</option>
+                    <option value="2000">2,000 pcs (Factory Distribution)</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="two-col-fields">
+                <div class="calc-field">
+                  <label for="pm-top-text">Top Rim Text / Title</label>
+                  <input type="text" id="pm-top-text" maxlength="20" value="FOUNDERS CLUB" />
+                </div>
+                <div class="calc-field">
+                  <label for="pm-bottom-text">Bottom Text / Year</label>
+                  <input type="text" id="pm-bottom-text" maxlength="20" value="EST. 2027" />
+                </div>
+              </div>
+
+              <div class="step-nav-row">
+                <button type="button" class="btn btn-outline step-next-btn" data-goto="1">← Back</button>
+                <button type="button" class="btn btn-primary step-next-btn" data-goto="3">Next: Backing &amp; Card →</button>
+              </div>
+            </div>
+
+            <!-- STEP 3: BACKING ATTACHMENT & PACKAGING -->
+            <div class="step-pane" data-pane="3">
+              <div class="calc-field">
+                <label for="pm-backing">Pin Backing Clutch / Attachment</label>
+                <select id="pm-backing">
+                  <option value="rubber|0|Black PVC Rubber Clutch" selected>Black PVC Rubber Clutch (+$0.00 · Comfy on Shirts)</option>
+                  <option value="butterfly|0|Standard Brass Butterfly Clutch">Brass Butterfly Clutch (+$0.00 · Classic Lanyard)</option>
+                  <option value="locking|0.28|Deluxe Spring Locking Clutch">Deluxe Locking Clutch (+$0.28/pc · Heavy Bags / Vests)</option>
+                  <option value="magnet|0.45|Strong Neodymium Suit Magnet">No-Hole Magnet Backing (+$0.45/pc · Silk Suits)</option>
+                  <option value="safety|0.12|Bar Brooch Safety Pin">Bar Brooch Safety Pin (+$0.12/pc · Heavy Ribbons)</option>
+                </select>
+                <p class="field-practical-note" id="pm-backing-advice">
+                  PVC rubber clutches grip tightly and never poke skin inside collars or denim jackets.
+                </p>
+              </div>
+
+              <div class="calc-field">
+                <label for="pm-packaging">Retail Card &amp; Presentation Packaging</label>
+                <select id="pm-packaging">
+                  <option value="polybag|0|Individual Sealed Polybag" selected>Individual Sealed Polybag (+$0.00 · Bulk Ready)</option>
+                  <option value="backingCard|0.12|Custom 400gsm Printed Backing Card + Bag">Custom 400gsm Backing Card + Polybag (+$0.12/pc)</option>
+                  <option value="acrylicBox|0.45|Clear Acrylic Display Box + Foam">Clear Acrylic Display Box + Foam (+$0.45/pc)</option>
+                  <option value="velvetBox|0.95|Flocked Velvet Presentation Gift Box">Velvet Presentation Gift Box (+$0.95/pc)</option>
+                </select>
+              </div>
+
+              <div class="two-col-fields" id="pm-card-text-row" hidden>
+                <div class="calc-field">
+                  <label for="pm-card-brand">Backing Card Header Text</label>
+                  <input type="text" id="pm-card-brand" maxlength="24" value="YOUR BRAND" />
+                </div>
+                <div class="calc-field">
+                  <label for="pm-card-sub">Backing Card Tagline / URL</label>
+                  <input type="text" id="pm-card-sub" maxlength="28" value="LIMITED EDITION ENAMEL" />
+                </div>
+              </div>
+
+              <div class="step-nav-row">
+                <button type="button" class="btn btn-outline step-next-btn" data-goto="2">← Back</button>
+                <button type="button" class="btn btn-primary step-next-btn" data-goto="4">Next: Artwork &amp; Deadline →</button>
+              </div>
+            </div>
+
+            <!-- STEP 4: ARTWORK UPLOAD + EVENT DEADLINE CHECKER -->
+            <div class="step-pane" data-pane="4">
+              <div class="calc-field">
+                <label for="pm-logo-upload">Upload Logo or Sketch (PNG, SVG, JPG, WEBP — Browser Local)</label>
+                <div class="upload-dropzone-wrap">
+                  <label for="pm-logo-upload" class="upload-dropzone">
+                    <input type="file" id="pm-logo-upload" class="sr-only-file" accept="image/png,image/svg+xml,image/jpeg,image/webp" />
+                    <span class="upload-icon-pill" aria-hidden="true">↑</span>
+                    <span class="upload-copy">
+                      <strong>Click to preview artwork inside metal rim</strong>
+                      <span id="pm-file-name">100% private in browser · Optional rough sketch supported</span>
+                    </span>
+                  </label>
+                  <button type="button" id="pm-clear-logo-btn" class="btn-clear-logo" hidden>Remove Artwork</button>
+                </div>
+              </div>
+
+              <div class="two-col-fields">
+                <div class="calc-field">
+                  <label for="pm-logo-scale">Artwork Scale (<span id="pm-scale-val">78</span>%)</label>
+                  <div class="range-control-box">
+                    <input type="range" id="pm-logo-scale" min="35" max="125" value="78" />
+                    <span class="range-val-badge" id="pm-scale-badge">78%</span>
+                  </div>
+                </div>
+                <div class="calc-field">
+                  <label for="pm-preset-mark">Or Quick Vector Emblem</label>
+                  <select id="pm-preset-mark">
+                    <option value="crestStar" selected>Star Crest Emblem</option>
+                    <option value="crown">Founders Crown</option>
+                    <option value="mountain">Outdoor Peak Badge</option>
+                    <option value="none">Text Only (No Emblem)</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="calc-field">
+                <label for="pm-event-date">Target In-Hand Event Date (Optional Deadline Check)</label>
+                <input type="date" id="pm-event-date" />
+                <div id="pm-deadline-result" class="deadline-pill is-neutral">
+                  Pick your event date to verify whether Standard (12–15d production + transit) or Rush workflow applies.
+                </div>
+              </div>
+
+              <div class="step-nav-row">
+                <button type="button" class="btn btn-outline step-next-btn" data-goto="3">← Back</button>
+                <button type="button" id="pm-goto-rfq-btn" class="btn btn-outline">Optional: Request 24h Vector Proof ↓</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- LIVE MANUFACTURING ENGINEERING ADVISORY BOX (ALWAYS VISIBLE & GENUINELY HELPFUL) -->
+          <div class="eng-advisory-box" aria-live="polite">
+            <div class="eng-adv-head">
+              <strong>Live Factory Engineering Check</strong>
+              <span class="eng-post-badge" id="pm-post-badge">1 Clutch Post Centered</span>
+            </div>
+            <ul class="eng-adv-list" id="pm-adv-list">
+              <li class="adv-ok">31.8 mm (1.25") supports 0.20 mm min metal ridges and crisp center text.</li>
+              <li class="adv-ok">Hero Blue (286 C) keeps high visual contrast against Shiny Gold metal walls.</li>
+            </ul>
+          </div>
+
+          <!-- OPTIONAL 1-CLICK RFQ FORM -->
+          <form id="pm-rfq-form" class="pin-rfq-card" novalidate>
+            <div class="rfq-head">
+              <h3>Optional: Attach Spec &amp; Mockup for Free 24h Vector Proof</h3>
+              <p>Only have a rough sketch or want exact landed shipping? Your rendered PNG pin mockup, PMS list &amp; 2D mold breakdown attach automatically.</p>
+            </div>
+
+            <div class="two-col-fields">
+              <div class="calc-field">
+                <label for="pm-email">Work Email *</label>
+                <input type="email" id="pm-email" name="workEmail" placeholder="events@yourorg.com" required />
+              </div>
+              <div class="calc-field">
+                <label for="pm-name">Your Name / Organization</label>
+                <input type="text" id="pm-name" name="fullName" placeholder="e.g. Alex Rivera · Craft Co." />
+              </div>
+            </div>
+
+            <div class="calc-field">
+              <label for="pm-notes">Delivery Country / Postal Code or Special Notes (Optional)</label>
+              <input type="text" id="pm-notes" name="notes" placeholder="e.g. Austin TX 78701, 4 Pantone colors, 400gsm card" />
+            </div>
+
+            <input type="text" name="rx_bot_trap_hp9" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px;opacity:0;" aria-hidden="true" />
+            <div id="pm-turnstile-holder" style="margin-bottom: 0.75rem;"></div>
+
+            <button type="submit" id="pm-submit-btn" class="btn btn-primary btn-rfq-submit">
+              Submit Pin Specs for 24h Factory Proof →
+            </button>
+            <div id="pm-rfq-status" class="rfq-status" hidden></div>
+          </form>
+        </div>
+
+        <!-- RIGHT COLUMN: PHOTOREALISTIC PIN STAGE + COST MATRIX + FREE SVG/PNG EXPORTS -->
+        <div class="pin-right-col">
+          <div class="canvas-card">
+            <div class="stage-topbar">
+              <span class="stage-mode-pill" id="pm-stage-mode-pill">1.25" (31.8 mm) · 1 Clutch Post</span>
+              <span class="stage-weight-pill" id="pm-stage-price-pill">~$1.24/pc all-in @ 300 pcs</span>
+            </div>
+
+            <div class="pin-stage" id="pm-stage">
+              <!-- Optional Live 400gsm Backing Card Backdrop -->
+              <div class="backing-card-backdrop" id="pm-backing-card-el" hidden>
+                <div class="card-hang-hole" aria-hidden="true"></div>
+                <div class="card-top-brand" id="pm-card-brand-out">YOUR BRAND</div>
+                <div class="card-pin-spacer"></div>
+                <div class="card-bot-sub" id="pm-card-sub-out">LIMITED EDITION ENAMEL</div>
+              </div>
+
+              <div class="pin-canvas-box" id="pm-canvas-box">
+                <img
+                  id="pm-blank-photo"
+                  src="/images/studio/blank-enamel-pin-circle-silver.webp"
+                  alt="Photorealistic blank electroplated metal lapel pin preview"
+                  width="520"
+                  height="519"
+                  loading="eager"
+                />
+                <svg id="pm-overlay-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 520" aria-hidden="true">
+                  <defs>
+                    <linearGradient id="pmMetalHighlight" x1="0%" y1="0%" x2="100%" y2="100%">
+                      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.9" />
+                      <stop offset="50%" stop-color="#ffffff" stop-opacity="0" />
+                      <stop offset="100%" stop-color="#0f172a" stop-opacity="0.45" />
+                    </linearGradient>
+                    <clipPath id="pmInnerClip">
+                      <circle id="pm-clip-circle" cx="260" cy="260" r="218" />
+                      <rect id="pm-clip-rect" x="48" y="48" width="424" height="424" rx="44" display="none" style="display:none" />
+                    </clipPath>
+                    <path id="pmTopArc" d="M 92,260 A 168,168 0 1,1 428,260" />
+                    <path id="pmBotArc" d="M 92,260 A 168,168 0 0,0 428,260" />
+                  </defs>
+
+                  <!-- Inner Enamel Background Base -->
+                  <g clip-path="url(#pmInnerClip)">
+                    <rect id="pm-enamel-bg" x="0" y="0" width="520" height="520" fill="#0033a0" opacity="0.86" />
+                    <!-- Subtle Satin Sheen over Enamel -->
+                    <rect x="0" y="0" width="520" height="520" fill="url(#pmMetalHighlight)" opacity="0.16" />
+
+                    <!-- Preset Geometric Vector Emblem -->
+                    <g id="pm-preset-mark-group" transform="translate(260,260)" stroke="#fde047" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.92">
+                      <g id="pm-mark-crestStar">
+                        <polygon points="0,-62 18,-20 62,-16 28,14 38,58 0,34 -38,58 -28,14 -62,-16 -18,-20" stroke-width="4.5" />
+                        <circle cx="0" cy="0" r="14" stroke-width="3.2" />
+                      </g>
+                      <g id="pm-mark-crown" display="none" style="display:none">
+                        <polygon points="-58,36 -66,-24 -26,8 0,-42 26,8 66,-24 58,36" stroke-width="4.5" />
+                        <line x1="-58" y1="50" x2="58" y2="50" stroke-width="4.5" />
+                      </g>
+                      <g id="pm-mark-mountain" display="none" style="display:none">
+                        <polygon points="-72,44 -14,-44 18,4 40,-24 74,44" stroke-width="4.5" />
+                        <circle cx="-38" cy="-38" r="14" stroke-width="3.5" />
+                      </g>
+                    </g>
+
+                    <!-- Uploaded Custom Artwork -->
+                    <image id="pm-uploaded-logo" href="" x="140" y="140" width="240" height="240" preserveAspectRatio="xMidYMid meet" display="none" style="display:none" />
+                  </g>
+
+                  <!-- Curved Metal Rim Text -->
+                  <g id="pm-curved-text-group">
+                    <text font-family="system-ui, -apple-system, sans-serif" font-size="25" font-weight="900" letter-spacing="2.4" fill="#fde047" dominant-baseline="central">
+                      <textPath id="pm-svg-top" href="#pmTopArc" startOffset="50%" text-anchor="middle">FOUNDERS CLUB</textPath>
+                    </text>
+                    <text font-family="system-ui, -apple-system, sans-serif" font-size="21" font-weight="800" letter-spacing="2" fill="#fde047" dominant-baseline="central">
+                      <textPath id="pm-svg-bot" href="#pmBotArc" startOffset="50%" text-anchor="middle">EST. 2027</textPath>
+                    </text>
+                  </g>
+
+                  <!-- Flat Header/Footer Text for Shield & Square -->
+                  <g id="pm-flat-text-group" display="none" style="display:none">
+                    <text id="pm-flat-top" x="260" y="96" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="23" font-weight="900" letter-spacing="2" fill="#fde047">FOUNDERS CLUB</text>
+                    <text id="pm-flat-bot" x="260" y="438" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="19" font-weight="800" letter-spacing="1.6" fill="#fde047">EST. 2027</text>
+                  </g>
+                </svg>
+              </div>
+
+              <div class="pin-stage-caption" id="pm-stage-caption">
+                1.25" (31.8 mm) Circle · Soft Enamel · Shiny Gold · PMS 286 C · ~14 g/pc
+              </div>
+            </div>
+
+            <!-- HONEST LINE-ITEM BREAKDOWN -->
+            <div class="spec-sheet-card" aria-live="polite">
+              <div class="spec-sheet-grid">
+                <div class="spec-cell">
+                  <span class="spec-k">Dimensions &amp; Posts</span>
+                  <strong class="spec-v" id="pm-spec-size">1.25" (31.8 mm) · 1 Post</strong>
+                </div>
+                <div class="spec-cell">
+                  <span class="spec-k">Craft &amp; Min Line</span>
+                  <strong class="spec-v" id="pm-spec-craft">Soft Enamel · ≥0.20 mm line</strong>
+                </div>
+                <div class="spec-cell">
+                  <span class="spec-k">Plating &amp; Pantone C</span>
+                  <strong class="spec-v" id="pm-spec-plating">Shiny Gold · PMS 286 C</strong>
+                </div>
+                <div class="spec-cell">
+                  <span class="spec-k">Unit EXW (Ex-Mold)</span>
+                  <strong class="spec-v spec-hi" id="pm-spec-unit">$0.79 / pc</strong>
+                </div>
+                <div class="spec-cell">
+                  <span class="spec-k">2D Mold Fee (1-Time)</span>
+                  <strong class="spec-v" id="pm-spec-mold">$135 (3-Yr Free Vault)</strong>
+                </div>
+                <div class="spec-cell">
+                  <span class="spec-k">Effective All-In / Pin</span>
+                  <strong class="spec-v spec-hi" id="pm-spec-allin">$1.24 / pc @ 300 pcs</strong>
+                </div>
+                <div class="spec-cell">
+                  <span class="spec-k">Backing &amp; Card Pack</span>
+                  <strong class="spec-v" id="pm-spec-pack">Rubber Clutch · Sealed Bag</strong>
+                </div>
+                <div class="spec-cell">
+                  <span class="spec-k">Est. Carton Weight</span>
+                  <strong class="spec-v" id="pm-spec-weight">300 pcs ≈ 5 kg (1 carton)</strong>
+                </div>
+              </div>
+
+              <!-- 4-TIER MOLD AMORTIZATION STRIP (REAL BUYER CLARITY) -->
+              <div class="tier-amort-strip" id="pm-tier-strip">
+                <div class="ta-title">Transparent Mold Amortization (Effective Cost Per Pin Incl. One-Time Mold):</div>
+                <div class="ta-grid">
+                  <button type="button" class="ta-cell" data-qty-pick="100"><span>100 pcs</span><strong id="ta-100">$2.28/pc</strong></button>
+                  <button type="button" class="ta-cell is-active" data-qty-pick="300"><span>300 pcs</span><strong id="ta-300">$1.24/pc</strong></button>
+                  <button type="button" class="ta-cell" data-qty-pick="500"><span>500 pcs</span><strong id="ta-500">$0.97/pc</strong></button>
+                  <button type="button" class="ta-cell" data-qty-pick="1000"><span>1,000 pcs</span><strong id="ta-1000">$0.76/pc</strong></button>
+                </div>
+              </div>
+            </div>
+
+            <!-- ZERO-GATE ALTRUISTIC EXPORTS -->
+            <div class="canvas-actions-3">
+              <button type="button" id="pm-download-png-btn" class="btn btn-outline">Download PNG Mockup</button>
+              <button type="button" id="pm-download-svg-btn" class="btn btn-primary">Download 1:1 SVG Die-Line</button>
+              <button type="button" id="pm-copy-spec-btn" class="btn calc-copy-btn">Copy Spec Summary</button>
+            </div>
+
+            <!-- MATCHING FACTORY PIN SKUS -->
+            <div class="factory-ref-box">
+              <div class="factory-ref-head">
+                <span>Comparable Fuzhou Enamel Pin Reference Builds</span>
+                <a href={getLocalizedPath('/collections/custom-enamel-pins', currentLang)}>All Enamel Pins →</a>
+              </div>
+              <div class="factory-ref-grid" id="pm-factory-ref-grid">
+                {FACTORY_PIN_SKUS.slice(0, 3).map((s) => (
+                  <a href={s.href} class="factory-ref-card">
+                    <img src={s.img} alt={s.title} width="160" height="120" loading="lazy" />
+                    <div class="factory-ref-meta">
+                      <strong>{s.title}</strong>
+                      <span>{s.tag}</span>
+                    </div>
+                  </a>
+                ))}
+              </div>
+            </div>
+
+            <div class="gen-cross-links">
+              <a href={getLocalizedPath('/pantone-color-matcher', currentLang)}>Pantone C Color Matcher →</a>
+              <span aria-hidden="true">·</span>
+              <a href={getLocalizedPath('/challenge-coin-size-chart', currentLang)}>True-Scale Pin &amp; Coin Size Chart →</a>
+              <span aria-hidden="true">·</span>
+              <a href={getLocalizedPath('/cost-calculator', currentLang)}>Landed Margin Calculator →</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-header-center">
+        <span class="badge">Pin Engineering FAQ</span>
+        <h2 class="section-title">{pm.faqTitle}</h2>
+      </div>
+      <div class="faq-list">
+        {pm.faqs.map((faq, idx) => (
+          <div class:list={['accordion-item', { active: idx === 0 }]}>
+            <button type="button" class="accordion-header">
+              <span>{faq.question}</span>
+              <span class="accordion-icon">+</span>
+            </button>
+            <div class="accordion-content">
+              <p>{faq.answer}</p>
+            </div>
+          </div>
+        ))}
+      </div>
+    </section>
+  </div>
+</Layout>
+
+<script id="pm-skus-data" type="application/json" set:html={JSON.stringify(FACTORY_PIN_SKUS)}></script>
+
+<script is:inline>
+  (function () {
+    var SHAPES = {
+      circle:  { label: 'Circle',         img: '/images/studio/blank-enamel-pin-circle-silver.webp',  vw: 520, vh: 519, isRound: true },
+      shield:  { label: 'Shield Crest',   img: '/images/studio/blank-enamel-pin-shield-silver.webp',  vw: 413, vh: 520, isRound: false },
+      square:  { label: 'Rounded Square', img: '/images/studio/blank-enamel-pin-square-silver.webp',  vw: 515, vh: 520, isRound: false },
+      hexagon: { label: 'Hexagon',        img: '/images/studio/blank-enamel-pin-hexagon-silver.webp', vw: 437, vh: 520, isRound: false },
+      diecut:  { label: 'Custom Die-Cut', img: '/images/studio/blank-enamel-pin-shield-silver.webp',  vw: 413, vh: 520, isRound: false }
+    };
+
+    var SIZES = {
+      '0.75': { mm: 19.1, base100: 0.72, base300: 0.56, base500: 0.48, base1000: 0.39, base2000: 0.31, mold: 120, grams: 6,  posts: 1, minLine: '0.25 mm' },
+      '1.00': { mm: 25.4, base100: 0.82, base300: 0.65, base500: 0.56, base1000: 0.46, base2000: 0.38, mold: 125, grams: 9,  posts: 1, minLine: '0.20 mm' },
+      '1.25': { mm: 31.8, base100: 0.93, base300: 0.79, base500: 0.70, base1000: 0.58, base2000: 0.49, mold: 135, grams: 14, posts: 1, minLine: '0.20 mm' },
+      '1.50': { mm: 38.1, base100: 1.15, base300: 0.96, base500: 0.85, base1000: 0.72, base2000: 0.61, mold: 145, grams: 20, posts: 2, minLine: '0.20 mm' },
+      '1.75': { mm: 44.5, base100: 1.38, base300: 1.16, base500: 1.02, base1000: 0.86, base2000: 0.74, mold: 155, grams: 27, posts: 2, minLine: '0.20 mm' },
+      '2.00': { mm: 50.8, base100: 1.65, base300: 1.40, base500: 1.24, base1000: 1.05, base2000: 0.90, mold: 165, grams: 35, posts: 2, minLine: '0.20 mm' }
+    };
+
+    var CRAFTS = {
+      softEnamel:    { label: 'Soft Enamel', mul: 1.00, moldAdd: 0, minWall: '0.20 mm', hasEnamel: true },
+      hardEnamel:    { label: 'Cloisonne Hard Enamel', mul: 1.18, moldAdd: 10, minWall: '0.25 mm', hasEnamel: true },
+      dieStruck:     { label: 'Die-Struck No Color', mul: 0.92, moldAdd: 0, minWall: '0.20 mm', hasEnamel: false },
+      offsetPrinted: { label: 'CMYK Offset + Epoxy', mul: 1.08, moldAdd: -20, minWall: 'Gradients OK', hasEnamel: true }
+    };
+
+    var PLATINGS = {
+      shinyGold:     { label: 'Shiny Gold',     filter: 'sepia(1) saturate(3.2) hue-rotate(6deg) brightness(1.03) contrast(1.06)',  textHex: '#fef08a', isDark: false },
+      shinyNickel:   { label: 'Shiny Nickel',   filter: 'saturate(0.05) brightness(1.06) contrast(1.08)',                          textHex: '#f8fafc', isDark: false },
+      blackNickel:   { label: 'Black Nickel',   filter: 'grayscale(1) brightness(0.45) contrast(1.42)',                            textHex: '#cbd5e1', isDark: true },
+      dyedBlack:     { label: 'Dyed Black',     filter: 'grayscale(1) brightness(0.28) contrast(1.55)',                            textHex: '#e2e8f0', isDark: true },
+      roseGold:      { label: 'Rose Gold',      filter: 'sepia(1) saturate(2.5) hue-rotate(316deg) brightness(1.01) contrast(1.04)', textHex: '#fed7aa', isDark: false },
+      antiqueBronze: { label: 'Antique Bronze', filter: 'sepia(1) saturate(2.05) hue-rotate(355deg) brightness(0.76) contrast(1.22)', textHex: '#f59e0b', isDark: true },
+      antiqueSilver: { label: 'Antique Silver', filter: 'grayscale(1) brightness(0.84) contrast(1.25)',                            textHex: '#e2e8f0', isDark: false }
+    };
+
+    var BACKING_NOTES = {
+      rubber:    'PVC rubber clutches grip tightly and never poke skin inside collars or denim jackets.',
+      butterfly: 'Classic spring-ear brass clutch for lanyards, ties, and lightweight apparel.',
+      locking:   'Spring-loaded locking collar cannot slide off canvas backpacks, duty vests, or purses.',
+      magnet:    'Strong N52 suit magnet attaches over silk blouses or wool blazers with zero pin holes.',
+      safety:    'Heavy-duty horizontal safety bar distributes weight across thick coats or ribbon sashes.'
+    };
+
+    var skusRaw = document.getElementById('pm-skus-data');
+    var FACTORY_PIN_SKUS = [];
+    try { FACTORY_PIN_SKUS = JSON.parse(skusRaw ? skusRaw.textContent : '[]'); } catch (e) {}
+
+    var currentShape = 'circle';
+    var currentPlating = 'shinyGold';
+    var currentEnamelHex = '#0033a0';
+    var currentEnamelName = 'Hero Blue';
+    var uploadedLogoUrl = '';
+    var TURNSTILE_KEY = '0x4AAAAAAGQ7Ymi90f_zxDHO';
+    var pageEnterTs = Date.now();
+
+    var tabs = document.querySelectorAll('.pin-tab');
+    var panes = document.querySelectorAll('.step-pane');
+    function goStep(stepNum) {
+      tabs.forEach(function (t) { t.classList.toggle('active', t.getAttribute('data-step') === String(stepNum)); });
+      panes.forEach(function (p) { p.classList.toggle('active', p.getAttribute('data-pane') === String(stepNum)); });
+    }
+    tabs.forEach(function (t) { t.addEventListener('click', function () { goStep(t.getAttribute('data-step')); }); });
+    document.querySelectorAll('.step-next-btn').forEach(function (b) {
+      b.addEventListener('click', function () { goStep(b.getAttribute('data-goto')); });
+    });
+
+    function trackTool(eventName, detail, extra) {
+      try {
+        if (typeof window.gtag === 'function') {
+          window.gtag('event', eventName, Object.assign({ tool_name: 'custom_enamel_pin_maker', selection: detail }, extra || {}));
+        }
+      } catch (e) {}
+    }
+
+    var elSize = document.getElementById('pm-size');
+    var elCraft = document.getElementById('pm-craft');
+    var elPms = document.getElementById('pm-pantone');
+    var elCustomEnamel = document.getElementById('pm-enamel-custom');
+    var elEffect = document.getElementById('pm-effect');
+    var elQty = document.getElementById('pm-qty-select');
+    var elTopTxt = document.getElementById('pm-top-text');
+    var elBotTxt = document.getElementById('pm-bottom-text');
+    var elBacking = document.getElementById('pm-backing');
+    var elPack = document.getElementById('pm-packaging');
+    var elCardBrand = document.getElementById('pm-card-brand');
+    var elCardSub = document.getElementById('pm-card-sub');
+    var elUpload = document.getElementById('pm-logo-upload');
+    var elClearLogo = document.getElementById('pm-clear-logo-btn');
+    var elScale = document.getElementById('pm-logo-scale');
+    var elPreset = document.getElementById('pm-preset-mark');
+    var elDate = document.getElementById('pm-event-date');
+
+    function setSvgVisible(el, visible) {
+      if (!el) return;
+      el.setAttribute('display', visible ? 'inline' : 'none');
+      el.style.display = visible ? '' : 'none';
+    }
+
+    function hexLum(hex) {
+      var h = (hex || '#0033a0').replace('#', '');
+      if (h.length === 3) h = h[0] + h[0] + h[1] + h[1] + h[2] + h[2];
+      var r = parseInt(h.substr(0, 2), 16) / 255;
+      var g = parseInt(h.substr(2, 2), 16) / 255;
+      var b = parseInt(h.substr(4, 2), 16) / 255;
+      return 0.2126 * r + 0.7152 * g + 0.0722 * b;
+    }
+
+    function computePriceForQty(qty) {
+      var s = SIZES[elSize.value] || SIZES['1.25'];
+      var c = CRAFTS[elCraft.value] || CRAFTS.softEnamel;
+      var effParts = (elEffect.value || 'none|0|Standard').split('|');
+      var backParts = (elBacking.value || 'rubber|0|Rubber').split('|');
+      var packParts = (elPack.value || 'polybag|0|Polybag').split('|');
+
+      var baseTier = qty >= 2000 ? s.base2000 : qty >= 1000 ? s.base1000 : qty >= 500 ? s.base500 : qty >= 300 ? s.base300 : s.base100;
+      var unitExMold = (baseTier * c.mul) + parseFloat(effParts[1] || '0') + parseFloat(backParts[1] || '0') + parseFloat(packParts[1] || '0');
+      var moldFee = Math.max(85, s.mold + c.moldAdd);
+      var allIn = unitExMold + (moldFee / qty);
+      return {
+        unitExMold: unitExMold,
+        moldFee: moldFee,
+        allIn: allIn,
+        subtotal: Math.round((unitExMold * qty) + moldFee)
+      };
+    }
+
+    function computeEconomics() {
+      var qty = parseInt(elQty.value || '300', 10) || 300;
+      var s = SIZES[elSize.value] || SIZES['1.25'];
+      var packParts = (elPack.value || 'polybag|0|Polybag').split('|');
+      var extraG = packParts[0] === 'velvetBox' ? 35 : packParts[0] === 'acrylicBox' ? 22 : packParts[0] === 'backingCard' ? 6 : 2;
+      var grossKg = Math.max(1, Math.ceil(((s.grams + extraG) * qty / 1000) * 1.08));
+      return Object.assign(computePriceForQty(qty), {
+        qty: qty,
+        grams: s.grams,
+        grossKg: grossKg,
+        cartons: Math.max(1, Math.ceil(grossKg / 15)),
+        backLabel: (elBacking.value || '').split('|')[2] || 'Rubber Clutch',
+        packLabel: packParts[2] || 'Sealed Polybag',
+        effLabel: (elEffect.value || '').split('|')[2] || 'Standard Enamel'
+      });
+    }
+
+    function updateAdvisories() {
+      var szKey = elSize.value || '1.25';
+      var s = SIZES[szKey] || SIZES['1.25'];
+      var c = CRAFTS[elCraft.value] || CRAFTS.softEnamel;
+      var p = PLATINGS[currentPlating] || PLATINGS.shinyGold;
+      var lum = hexLum(currentEnamelHex);
+
+      var badge = document.getElementById('pm-post-badge');
+      if (badge) badge.textContent = s.posts === 2 ? '2 Clutch Posts (Anti-Spin)' : '1 Clutch Post Centered';
+
+      var items = [];
+      if (elCraft.value === 'offsetPrinted') {
+        items.push('<li class="adv-ok">Offset Printed + Clear Epoxy supports unlimited color gradients &amp; sub-0.2 mm lines without metal walls.</li>');
+      } else if (szKey === '0.75') {
+        items.push('<li class="adv-warn">0.75" (19.1 mm) mini pin: keep raised metal lines ≥0.25 mm and limit detail/text to crisp block letters.</li>');
+      } else {
+        items.push('<li class="adv-ok">' + szKey + '" (' + s.mm + ' mm): ' + c.label + ' requires ≥' + c.minWall + ' metal borders and ≥0.30 mm enamel wells.</li>');
+      }
+
+      if (s.posts === 2) {
+        items.push('<li class="adv-ok">' + s.mm + ' mm width automatically ships with 2 back posts so pins stay level on bags and lapels.</li>');
+      }
+
+      if (c.hasEnamel && p.isDark && lum < 0.22) {
+        items.push('<li class="adv-warn">Contrast Alert: Dark enamel (' + (elPms.value || currentEnamelHex) + ') touches dark ' + p.label + ' lines—try Gold, Nickel, or lighter enamel for crispness.</li>');
+      } else if (c.hasEnamel) {
+        items.push('<li class="adv-ok">Clean border separation between ' + p.label + ' metal walls and PMS ' + (elPms.value || currentEnamelHex) + '.</li>');
+      }
+
+      var listEl = document.getElementById('pm-adv-list');
+      if (listEl) listEl.innerHTML = items.join('');
+    }
+
+    function updateMatchedSkus() {
+      var grid = document.getElementById('pm-factory-ref-grid');
+      if (!grid || !FACTORY_PIN_SKUS.length) return;
+      var preferred = [];
+      if (elPack.value.indexOf('backingCard') === 0) preferred.push('cardPack');
+      if (elEffect.value.indexOf('glitter') === 0 || elEffect.value.indexOf('glow') === 0) preferred.push('glitter');
+      if (currentPlating === 'blackNickel') preferred.push('blackNickel');
+      preferred.push(elCraft.value === 'hardEnamel' ? 'hardEnamel' : 'softEnamel');
+      preferred.push('hardEnamel', 'softEnamel', 'trading');
+
+      var seen = {}, picked = [];
+      preferred.forEach(function (k) {
+        if (picked.length >= 3 || seen[k]) return;
+        var found = FACTORY_PIN_SKUS.find(function (x) { return x.key === k; });
+        if (found) { seen[k] = true; picked.push(found); }
+      });
+      grid.innerHTML = picked.map(function (s) {
+        return '<a href="' + s.href + '" class="factory-ref-card">' +
+          '<img src="' + s.img + '" alt="' + s.title + '" width="160" height="120" loading="lazy" />' +
+          '<div class="factory-ref-meta"><strong>' + s.title + '</strong><span>' + s.tag + '</span></div></a>';
+      }).join('');
+    }
+
+    function getSpecSummary() {
+      var sh = SHAPES[currentShape] || SHAPES.circle;
+      var sz = SIZES[elSize.value] || SIZES['1.25'];
+      var c = CRAFTS[elCraft.value] || CRAFTS.softEnamel;
+      var pl = PLATINGS[currentPlating] || PLATINGS.shinyGold;
+      var eco = computeEconomics();
+      var dateStr = (elDate && elDate.value) ? ' | Target Event: ' + elDate.value : '';
+
+      return (
+        'Shape: ' + sh.label + ' | Size: ' + elSize.value + '" (' + sz.mm + ' mm, ' + sz.posts + ' post)' +
+        ' | Craft: ' + c.label + ' (min line ' + c.minWall + ')' +
+        ' | Plating: ' + pl.label +
+        ' | Enamel PMS: ' + (c.hasEnamel ? (elPms.value || currentEnamelName) + ' (' + currentEnamelHex.toUpperCase() + ')' : 'Die-Struck No Paint') +
+        ' | Effect: ' + eco.effLabel +
+        ' | Backing: ' + eco.backLabel +
+        ' | Pack: ' + eco.packLabel +
+        ' | Qty: ' + eco.qty.toLocaleString() + ' pcs (~$' + eco.unitExMold.toFixed(2) + '/pc EXW + $' + eco.moldFee + ' 2D mold = $' + eco.allIn.toFixed(2) + '/pc all-in)' +
+        ' | Text: "' + (elTopTxt.value || '').trim() + '" / "' + (elBotTxt.value || '').trim() + '"' +
+        dateStr
+      );
+    }
+
+    function renderStudio(emitTrack) {
+      var sh = SHAPES[currentShape] || SHAPES.circle;
+      var sz = SIZES[elSize.value] || SIZES['1.25'];
+      var c = CRAFTS[elCraft.value] || CRAFTS.softEnamel;
+      var pl = PLATINGS[currentPlating] || PLATINGS.shinyGold;
+      var eco = computeEconomics();
+
+      var blankImg = document.getElementById('pm-blank-photo');
+      if (blankImg) {
+        if (blankImg.getAttribute('src') !== sh.img) blankImg.setAttribute('src', sh.img);
+        blankImg.setAttribute('width', String(sh.vw));
+        blankImg.setAttribute('height', String(sh.vh));
+        blankImg.style.filter = pl.filter + ' drop-shadow(0 8px 14px rgba(15,23,42,0.22))';
+      }
+
+      var ovSvg = document.getElementById('pm-overlay-svg');
+      if (ovSvg) ovSvg.setAttribute('viewBox', '0 0 ' + sh.vw + ' ' + sh.vh);
+      var cx = Math.round(sh.vw / 2), cy = Math.round(sh.vh / 2);
+
+      var clipCircle = document.getElementById('pm-clip-circle');
+      var clipRect = document.getElementById('pm-clip-rect');
+      if (sh.isRound) {
+        setSvgVisible(clipCircle, true);
+        setSvgVisible(clipRect, false);
+      } else {
+        setSvgVisible(clipCircle, false);
+        setSvgVisible(clipRect, true);
+        if (clipRect) {
+          clipRect.setAttribute('x', currentShape === 'square' ? '36' : '48');
+          clipRect.setAttribute('y', '42');
+          clipRect.setAttribute('width', String(sh.vw - (currentShape === 'square' ? 72 : 96)));
+          clipRect.setAttribute('height', String(sh.vh - 84));
+        }
+      }
+
+      var enamelBg = document.getElementById('pm-enamel-bg');
+      var enamelField = document.getElementById('pm-enamel-field');
+      if (enamelField) enamelField.classList.toggle('is-disabled', !c.hasEnamel);
+      if (enamelBg) {
+        if (!c.hasEnamel) {
+          enamelBg.setAttribute('opacity', '0');
+        } else {
+          enamelBg.setAttribute('fill', currentEnamelHex);
+          enamelBg.setAttribute('opacity', elCraft.value === 'hardEnamel' ? '0.92' : '0.84');
+        }
+      }
+
+      var topVal = (elTopTxt.value || '').toUpperCase();
+      var botVal = (elBotTxt.value || '').toUpperCase();
+      var txtColor = c.hasEnamel ? pl.textHex : '#1e293b';
+
+      var curvedGrp = document.getElementById('pm-curved-text-group');
+      var flatGrp = document.getElementById('pm-flat-text-group');
+      if (sh.isRound) {
+        setSvgVisible(curvedGrp, true);
+        setSvgVisible(flatGrp, false);
+        var sTop = document.getElementById('pm-svg-top');
+        var sBot = document.getElementById('pm-svg-bot');
+        if (sTop) { sTop.textContent = topVal; sTop.parentElement.setAttribute('fill', txtColor); }
+        if (sBot) { sBot.textContent = botVal; sBot.parentElement.setAttribute('fill', txtColor); }
+      } else {
+        setSvgVisible(curvedGrp, false);
+        setSvgVisible(flatGrp, true);
+        var fTop = document.getElementById('pm-flat-top');
+        var fBot = document.getElementById('pm-flat-bot');
+        if (fTop) { fTop.setAttribute('x', String(cx)); fTop.setAttribute('fill', txtColor); fTop.textContent = topVal; }
+        if (fBot) { fBot.setAttribute('x', String(cx)); fBot.setAttribute('fill', txtColor); fBot.textContent = botVal; }
+      }
+
+      var logoEl = document.getElementById('pm-uploaded-logo');
+      var markGrp = document.getElementById('pm-preset-mark-group');
+      if (uploadedLogoUrl) {
+        setSvgVisible(markGrp, false);
+        if (logoEl) {
+          logoEl.setAttribute('href', uploadedLogoUrl);
+          setSvgVisible(logoEl, true);
+          var pct = parseInt(elScale.value || '78', 10) / 100;
+          var dim = Math.round(250 * pct);
+          logoEl.setAttribute('width', String(dim));
+          logoEl.setAttribute('height', String(dim));
+          logoEl.setAttribute('x', String(cx - Math.round(dim / 2)));
+          logoEl.setAttribute('y', String(cy - Math.round(dim / 2)));
+        }
+      } else {
+        setSvgVisible(logoEl, false);
+        setSvgVisible(markGrp, elPreset.value !== 'none');
+        if (markGrp) {
+          markGrp.setAttribute('transform', 'translate(' + cx + ',' + cy + ') scale(' + (sh.isRound ? '1' : '0.92') + ')');
+          markGrp.setAttribute('stroke', txtColor);
+        }
+        ['crestStar', 'crown', 'mountain'].forEach(function (k) {
+          setSvgVisible(document.getElementById('pm-mark-' + k), k === elPreset.value);
+        });
+      }
+
+      // Optional 400gsm Backing Card live stage frame
+      var isCard = elPack.value.indexOf('backingCard') === 0;
+      var cardRow = document.getElementById('pm-card-text-row');
+      var cardEl = document.getElementById('pm-backing-card-el');
+      if (cardRow) cardRow.hidden = !isCard;
+      if (cardEl) cardEl.hidden = !isCard;
+      var bOut = document.getElementById('pm-card-brand-out');
+      var sOut = document.getElementById('pm-card-sub-out');
+      if (bOut) bOut.textContent = ((elCardBrand && elCardBrand.value) || 'YOUR BRAND').toUpperCase();
+      if (sOut) sOut.textContent = ((elCardSub && elCardSub.value) || 'LIMITED EDITION ENAMEL').toUpperCase();
+
+      // KPI & Line-item table updates
+      document.getElementById('pm-stage-mode-pill').textContent = elSize.value + '" (' + sz.mm + ' mm) · ' + sz.posts + (sz.posts > 1 ? ' Clutch Posts' : ' Clutch Post');
+      document.getElementById('pm-stage-price-pill').textContent = '~$' + eco.allIn.toFixed(2) + '/pc all-in @ ' + eco.qty + ' pcs';
+      document.getElementById('pm-stage-caption').textContent =
+        elSize.value + '" (' + sz.mm + ' mm) ' + sh.label + ' · ' + c.label + ' · ' + pl.label +
+        (c.hasEnamel ? ' · PMS ' + (elPms.value || currentEnamelHex) : '') + ' · ~' + eco.grams + ' g/pc';
+
+      document.getElementById('pm-spec-size').textContent = elSize.value + '" (' + sz.mm + ' mm) · ' + sz.posts + (sz.posts > 1 ? ' Posts' : ' Post');
+      document.getElementById('pm-spec-craft').textContent = c.label + ' · ≥' + c.minWall;
+      document.getElementById('pm-spec-plating').textContent = pl.label + (c.hasEnamel ? ' · PMS ' + (elPms.value || currentEnamelHex) : ' · No Paint');
+      document.getElementById('pm-spec-unit').textContent = '$' + eco.unitExMold.toFixed(2) + ' / pc';
+      document.getElementById('pm-spec-mold').textContent = '$' + eco.moldFee + ' (3-Yr Free Vault)';
+      document.getElementById('pm-spec-allin').textContent = '$' + eco.allIn.toFixed(2) + ' / pc @ ' + eco.qty + ' pcs';
+      document.getElementById('pm-spec-pack').textContent = eco.backLabel + ' · ' + eco.packLabel;
+      document.getElementById('pm-spec-weight').textContent = eco.qty.toLocaleString() + ' pcs ≈ ' + eco.grossKg + ' kg (' + eco.cartons + ' ctn)';
+
+      [100, 300, 500, 1000].forEach(function (q) {
+        var r = computePriceForQty(q);
+        var el = document.getElementById('ta-' + q);
+        if (el) el.textContent = '$' + r.allIn.toFixed(2) + '/pc';
+        var cell = el ? el.closest('.ta-cell') : null;
+        if (cell) cell.classList.toggle('is-active', eco.qty === q);
+      });
+
+      var backKey = (elBacking.value || 'rubber|0').split('|')[0];
+      var advEl = document.getElementById('pm-backing-advice');
+      if (advEl) advEl.textContent = BACKING_NOTES[backKey] || BACKING_NOTES.rubber;
+
+      updateAdvisories();
+      updateMatchedSkus();
+      if (emitTrack) trackTool('tool_interaction', currentShape + '_' + elSize.value + '_' + elCraft.value);
+    }
+
+    // Check saved Pantone sheet from /pantone-color-matcher
+    try {
+      var savedRaw = localStorage.getItem('mps_pantone_sheet');
+      if (savedRaw) {
+        var saved = JSON.parse(savedRaw);
+        if (saved && Array.isArray(saved.colors) && saved.colors.length) {
+          var importBtn = document.getElementById('pm-import-pms-btn');
+          var chipsRow = document.getElementById('pm-imported-chips');
+          if (importBtn) {
+            importBtn.hidden = false;
+            importBtn.textContent = 'Import ' + saved.colors.length + ' Matched PMS C Colors';
+            importBtn.addEventListener('click', function () {
+              var first = saved.colors[0];
+              if (first && first.hex) {
+                currentEnamelHex = first.hex;
+                currentEnamelName = first.code;
+                if (elCustomEnamel) elCustomEnamel.value = first.hex;
+              }
+              if (elPms) elPms.value = saved.colors.map(function (c) { return c.code; }).slice(0, 4).join(', ');
+              if (chipsRow) {
+                chipsRow.hidden = false;
+                chipsRow.innerHTML = saved.colors.map(function (c) {
+                  return '<button type="button" class="imp-pms-chip" data-hex="' + c.hex + '" data-code="' + c.code + '">' +
+                    '<span style="background:' + c.hex + '"></span>' + c.code + '</button>';
+                }).join('');
+                chipsRow.querySelectorAll('.imp-pms-chip').forEach(function (ch) {
+                  ch.addEventListener('click', function () {
+                    currentEnamelHex = ch.getAttribute('data-hex') || '#0033a0';
+                    currentEnamelName = ch.getAttribute('data-code') || 'PMS';
+                    if (elCustomEnamel) elCustomEnamel.value = currentEnamelHex;
+                    renderStudio(true);
+                  });
+                });
+              }
+              renderStudio(true);
+            });
+          }
+        }
+      }
+    } catch (e) {}
+
+    document.querySelectorAll('.shape-btn').forEach(function (b) {
+      b.addEventListener('click', function () {
+        document.querySelectorAll('.shape-btn').forEach(function (x) { x.classList.remove('active'); });
+        b.classList.add('active');
+        currentShape = b.getAttribute('data-shape') || 'circle';
+        renderStudio(true);
+      });
+    });
+
+    document.querySelectorAll('.plating-swatch-btn').forEach(function (b) {
+      b.addEventListener('click', function () {
+        document.querySelectorAll('.plating-swatch-btn').forEach(function (x) { x.classList.remove('active'); });
+        b.classList.add('active');
+        currentPlating = b.getAttribute('data-plating') || 'shinyGold';
+        renderStudio(true);
+      });
+    });
+
+    document.querySelectorAll('.enamel-dot-btn').forEach(function (b) {
+      b.addEventListener('click', function () {
+        document.querySelectorAll('.enamel-dot-btn').forEach(function (x) { x.classList.remove('active'); });
+        b.classList.add('active');
+        currentEnamelHex = b.getAttribute('data-hex') || '#0033a0';
+        currentEnamelName = b.getAttribute('data-name') || 'Enamel';
+        if (elCustomEnamel) elCustomEnamel.value = currentEnamelHex;
+        if (elPms) elPms.value = b.getAttribute('data-pms') || '';
+        renderStudio(true);
+      });
+    });
+
+    if (elCustomEnamel) {
+      elCustomEnamel.addEventListener('input', function () {
+        document.querySelectorAll('.enamel-dot-btn').forEach(function (x) { x.classList.remove('active'); });
+        currentEnamelHex = elCustomEnamel.value || '#0033a0';
+        currentEnamelName = 'Custom HEX';
+        renderStudio(false);
+      });
+    }
+
+    document.querySelectorAll('.ta-cell').forEach(function (cell) {
+      cell.addEventListener('click', function () {
+        var q = cell.getAttribute('data-qty-pick');
+        if (q && elQty) { elQty.value = q; renderStudio(true); }
+      });
+    });
+
+    [elSize, elCraft, elEffect, elQty, elBacking, elPack, elPreset].forEach(function (el) {
+      if (el) el.addEventListener('change', function () { renderStudio(true); });
+    });
+    [elPms, elTopTxt, elBotTxt, elCardBrand, elCardSub].forEach(function (el) {
+      if (el) el.addEventListener('input', function () { renderStudio(false); });
+    });
+    if (elScale) {
+      elScale.addEventListener('input', function () {
+        document.getElementById('pm-scale-val').textContent = elScale.value;
+        document.getElementById('pm-scale-badge').textContent = elScale.value + '%';
+        renderStudio(false);
+      });
+    }
+
+    if (elDate) {
+      elDate.addEventListener('change', function () {
+        var resEl = document.getElementById('pm-deadline-result');
+        if (!resEl || !elDate.value) return;
+        var target = new Date(elDate.value + 'T00:00:00');
+        var diffDays = Math.ceil((target.getTime() - Date.now()) / 86400000);
+        if (diffDays >= 23) {
+          resEl.className = 'deadline-pill is-safe';
+          resEl.textContent = '✅ Green Light (' + diffDays + ' days left): Fits Standard 12–15d production + 5–8d air courier comfortably.';
+        } else if (diffDays >= 14) {
+          resEl.className = 'deadline-pill is-rush';
+          resEl.textContent = '⚠ Tight Window (' + diffDays + ' days left): Approve 24h proof within 48 hours and request Rush Air Priority.';
+        } else {
+          resEl.className = 'deadline-pill is-urgent';
+          resEl.textContent = '🔴 Urgent (' + diffDays + ' days left): Ask our Fuzhou desk below about expedited printed pins or rush line capacity.';
+        }
+      });
+    }
+
+    var elFileName = document.getElementById('pm-file-name');
+    var defaultFileHint = '100% private in browser · Optional rough sketch supported';
+    if (elUpload) {
+      elUpload.addEventListener('change', function (e) {
+        var f = e.target.files && e.target.files[0];
+        if (!f) return;
+        if (elFileName) elFileName.textContent = 'Attached: ' + f.name;
+        var reader = new FileReader();
+        reader.onload = function (ev) {
+          uploadedLogoUrl = String(ev.target && ev.target.result || '');
+          if (elClearLogo) elClearLogo.hidden = false;
+          renderStudio(true);
+        };
+        reader.readAsDataURL(f);
+      });
+    }
+    if (elClearLogo) {
+      elClearLogo.addEventListener('click', function () {
+        uploadedLogoUrl = '';
+        if (elUpload) elUpload.value = '';
+        if (elFileName) elFileName.textContent = defaultFileHint;
+        elClearLogo.hidden = true;
+        renderStudio(false);
+      });
+    }
+
+    var gotoRfq = document.getElementById('pm-goto-rfq-btn');
+    if (gotoRfq) {
+      gotoRfq.addEventListener('click', function () {
+        var rfq = document.getElementById('pm-rfq-form');
+        var emailIn = document.getElementById('pm-email');
+        if (rfq) rfq.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        if (emailIn) setTimeout(function () { emailIn.focus(); }, 300);
+      });
+    }
+
+    renderStudio(false);
+
+    // FREE 1:1 TRUE-MILLIMETER SVG DIE-LINE GENERATOR
+    var dlSvgBtn = document.getElementById('pm-download-svg-btn');
+    if (dlSvgBtn) {
+      dlSvgBtn.addEventListener('click', function () {
+        var sz = SIZES[elSize.value] || SIZES['1.25'];
+        var mm = sz.mm;
+        var pad = 12;
+        var w = mm + pad * 2, h = mm + pad * 2;
+        var cx = w / 2, cy = h / 2, r = mm / 2;
+        var bleed = r + 1.5, safe = r - 1.8;
+
+        var shapePaths = '';
+        if (currentShape === 'square') {
+          var rad = Math.max(2, mm * 0.08);
+          shapePaths =
+            '<rect x="' + (cx - bleed) + '" y="' + (cy - bleed) + '" width="' + (bleed * 2) + '" height="' + (bleed * 2) + '" rx="' + (rad + 1) + '" fill="none" stroke="#94a3b8" stroke-width="0.25" stroke-dasharray="1.5 1"/>' +
+            '<rect x="' + (cx - r) + '" y="' + (cy - r) + '" width="' + mm + '" height="' + mm + '" rx="' + rad + '" fill="none" stroke="#dc2626" stroke-width="0.35"/>' +
+            '<rect x="' + (cx - safe) + '" y="' + (cy - safe) + '" width="' + (safe * 2) + '" height="' + (safe * 2) + '" rx="' + Math.max(1, rad - 1) + '" fill="none" stroke="#0284c7" stroke-width="0.25" stroke-dasharray="1 1"/>';
+        } else if (currentShape === 'hexagon') {
+          function hexPts(radMm) {
+            var pts = [];
+            for (var i = 0; i < 6; i++) {
+              var ang = (Math.PI / 180) * (60 * i - 90);
+              pts.push((cx + radMm * Math.cos(ang)).toFixed(2) + ',' + (cy + radMm * Math.sin(ang)).toFixed(2));
+            }
+            return pts.join(' ');
+          }
+          shapePaths =
+            '<polygon points="' + hexPts(bleed) + '" fill="none" stroke="#94a3b8" stroke-width="0.25" stroke-dasharray="1.5 1"/>' +
+            '<polygon points="' + hexPts(r) + '" fill="none" stroke="#dc2626" stroke-width="0.35"/>' +
+            '<polygon points="' + hexPts(safe) + '" fill="none" stroke="#0284c7" stroke-width="0.25" stroke-dasharray="1 1"/>';
+        } else {
+          shapePaths =
+            '<circle cx="' + cx + '" cy="' + cy + '" r="' + bleed.toFixed(2) + '" fill="none" stroke="#94a3b8" stroke-width="0.25" stroke-dasharray="1.5 1"/>' +
+            '<circle cx="' + cx + '" cy="' + cy + '" r="' + r.toFixed(2) + '" fill="none" stroke="#dc2626" stroke-width="0.35"/>' +
+            '<circle cx="' + cx + '" cy="' + cy + '" r="' + safe.toFixed(2) + '" fill="none" stroke="#0284c7" stroke-width="0.25" stroke-dasharray="1 1"/>';
+        }
+
+        var postMarkers = sz.posts === 2
+          ? '<circle cx="' + (cx - r * 0.42).toFixed(2) + '" cy="' + cy.toFixed(2) + '" r="0.9" fill="none" stroke="#059669" stroke-width="0.25"/><circle cx="' + (cx + r * 0.42).toFixed(2) + '" cy="' + cy.toFixed(2) + '" r="0.9" fill="none" stroke="#059669" stroke-width="0.25"/>'
+          : '<circle cx="' + cx.toFixed(2) + '" cy="' + cy.toFixed(2) + '" r="0.9" fill="none" stroke="#059669" stroke-width="0.25"/>';
+
+        var dxfSvg =
+          '<?xml version="1.0" encoding="UTF-8"?>\n' +
+          '<svg xmlns="http://www.w3.org/2000/svg" width="' + w.toFixed(1) + 'mm" height="' + h.toFixed(1) + 'mm" viewBox="0 0 ' + w.toFixed(2) + ' ' + h.toFixed(2) + '">\n' +
+          '  <!-- MedalPinSupply.com True 1:1 Die-Line | Red: Cut Line (' + mm + 'mm) | Blue: Safe Enamel Inset | Min Metal Line: 0.20mm -->\n' +
+          '  ' + shapePaths + '\n' +
+          '  ' + postMarkers + '\n' +
+          '  <text x="' + cx + '" y="' + (h - 3.5).toFixed(2) + '" font-family="Arial, sans-serif" font-size="2.2" text-anchor="middle" fill="#334155">1:1 CUT ' + mm + 'mm (' + elSize.value + ' in) | MIN LINE 0.20mm | ' + sz.posts + ' POST(S) | PMS ' + (elPms.value || currentEnamelHex) + '</text>\n' +
+          '</svg>';
+
+        var blob = new Blob([dxfSvg], { type: 'image/svg+xml;charset=utf-8' });
+        var url = URL.createObjectURL(blob);
+        var a = document.createElement('a');
+        a.href = url;
+        a.download = 'medalpinsupply-pin-dieline-' + mm + 'mm-' + currentShape + '.svg';
+        document.body.appendChild(a);
+        a.click();
+        document.body.removeChild(a);
+        URL.revokeObjectURL(url);
+        trackTool('tool_complete', 'download_pin_svg_dieline_' + mm + 'mm');
+      });
+    }
+
+    function svgToImage(svgEl) {
+      return new Promise(function (resolve, reject) {
+        try {
+          var clone = svgEl.cloneNode(true);
+          clone.setAttribute('xmlns', 'http://www.w3.org/2000/svg');
+          var xml = new XMLSerializer().serializeToString(clone);
+          var blob = new Blob([xml], { type: 'image/svg+xml;charset=utf-8' });
+          var url = URL.createObjectURL(blob);
+          var img = new Image();
+          img.onload = function () { URL.revokeObjectURL(url); resolve(img); };
+          img.onerror = function (err) { URL.revokeObjectURL(url); reject(err); };
+          img.src = url;
+        } catch (err) { reject(err); }
+      });
+    }
+
+    function renderCompositePngBlob() {
+      var sh = SHAPES[currentShape] || SHAPES.circle;
+      var sz = SIZES[elSize.value] || SIZES['1.25'];
+      var c = CRAFTS[elCraft.value] || CRAFTS.softEnamel;
+      var pl = PLATINGS[currentPlating] || PLATINGS.shinyGold;
+      var eco = computeEconomics();
+      var ovSvg = document.getElementById('pm-overlay-svg');
+      var blankImg = document.getElementById('pm-blank-photo');
+
+      return svgToImage(ovSvg).then(function (ovImg) {
+        var canvas = document.createElement('canvas');
+        canvas.width = 840;
+        canvas.height = 980;
+        var ctx = canvas.getContext('2d');
+
+        ctx.fillStyle = '#f8fafc';
+        ctx.fillRect(0, 0, 840, 980);
+        ctx.fillStyle = '#0f172a';
+        ctx.fillRect(0, 0, 840, 56);
+        ctx.fillStyle = '#ffffff';
+        ctx.font = 'bold 18px system-ui, sans-serif';
+        ctx.fillText('MEDALPINSUPPLY.COM · CUSTOM ENAMEL PIN SPEC SHEET', 28, 35);
+
+        var maxW = 540, maxH = 620;
+        var ratio = Math.min(maxW / sh.vw, maxH / sh.vh);
+        var dw = Math.round(sh.vw * ratio), dh = Math.round(sh.vh * ratio);
+        var dx = Math.round((840 - dw) / 2), dy = Math.round(110 + (maxH - dh) / 2);
+
+        if (elPack.value.indexOf('backingCard') === 0) {
+          ctx.fillStyle = '#ffffff';
+          ctx.strokeStyle = '#cbd5e1';
+          ctx.lineWidth = 3;
+          ctx.fillRect(190, 95, 460, 680);
+          ctx.strokeRect(190, 95, 460, 680);
+          ctx.fillStyle = '#0f172a';
+          ctx.font = 'bold 20px system-ui, sans-serif';
+          ctx.textAlign = 'center';
+          ctx.fillText(((elCardBrand && elCardBrand.value) || 'YOUR BRAND').toUpperCase(), 420, 145);
+          ctx.fillStyle = '#475569';
+          ctx.font = '600 14px system-ui, sans-serif';
+          ctx.fillText(((elCardSub && elCardSub.value) || 'LIMITED EDITION ENAMEL').toUpperCase(), 420, 745);
+          ctx.textAlign = 'left';
+        }
+
+        if (blankImg && blankImg.complete) {
+          ctx.save();
+          if ('filter' in ctx) ctx.filter = pl.filter;
+          ctx.drawImage(blankImg, dx, dy, dw, dh);
+          ctx.restore();
+        }
+        ctx.drawImage(ovImg, dx, dy, dw, dh);
+
+        ctx.fillStyle = '#0f172a';
+        ctx.fillRect(0, 880, 840, 100);
+        ctx.fillStyle = '#38bdf8';
+        ctx.font = 'bold 15px system-ui, sans-serif';
+        ctx.fillText(
+          (elSize.value + '" (' + sz.mm + 'mm) ' + sh.label + ' · ' + c.label + ' · ' + pl.label + ' · ' + sz.posts + ' Post').toUpperCase(),
+          28, 916
+        );
+        ctx.fillStyle = '#cbd5e1';
+        ctx.font = '600 14px system-ui, sans-serif';
+        ctx.fillText(
+          'PMS: ' + (elPms.value || currentEnamelHex) + ' | ' + eco.backLabel + ' | ' + eco.qty + ' pcs ≈ $' + eco.allIn.toFixed(2) + '/pc all-in (Mold $' + eco.moldFee + ')',
+          28, 950
+        );
+
+        return new Promise(function (resolve) { canvas.toBlob(resolve, 'image/png'); });
+      });
+    }
+
+    var dlPngBtn = document.getElementById('pm-download-png-btn');
+    if (dlPngBtn) {
+      dlPngBtn.addEventListener('click', function () {
+        var orig = dlPngBtn.textContent;
+        dlPngBtn.disabled = true;
+        dlPngBtn.textContent = 'Rendering PNG...';
+        renderCompositePngBlob().then(function (blob) {
+          if (!blob) throw new Error('empty');
+          var url = URL.createObjectURL(blob);
+          var a = document.createElement('a');
+          a.href = url;
+          a.download = 'medalpinsupply-pin-' + elSize.value + 'in-' + currentShape + '.png';
+          document.body.appendChild(a);
+          a.click();
+          document.body.removeChild(a);
+          URL.revokeObjectURL(url);
+          trackTool('tool_complete', 'download_pin_png');
+        }).finally(function () {
+          dlPngBtn.disabled = false;
+          dlPngBtn.textContent = orig;
+        });
+      });
+    }
+
+    var copyBtn = document.getElementById('pm-copy-spec-btn');
+    if (copyBtn) {
+      copyBtn.addEventListener('click', function () {
+        if (navigator.clipboard) navigator.clipboard.writeText(getSpecSummary()).catch(function () {});
+        var orig = copyBtn.textContent;
+        copyBtn.textContent = '✓ Copied Specs!';
+        setTimeout(function () { copyBtn.textContent = orig; }, 2200);
+        trackTool('tool_interaction', 'copy_pin_specs');
+      });
+    }
+
+    function getOptionalTurnstileToken() {
+      return new Promise(function (resolve) {
+        var holder = document.getElementById('pm-turnstile-holder');
+        if (!holder || typeof window.turnstile === 'undefined') return resolve('');
+        var done = false;
+        var timer = setTimeout(function () { if (!done) { done = true; resolve(''); } }, 4500);
+        try {
+          holder.innerHTML = '';
+          window.turnstile.render(holder, {
+            sitekey: TURNSTILE_KEY,
+            action: 'custom_pin_maker_rfq',
+            appearance: 'interaction-only',
+            callback: function (tok) { if (!done) { done = true; clearTimeout(timer); resolve(tok || ''); } },
+            'error-callback': function () { if (!done) { done = true; clearTimeout(timer); resolve(''); } }
+          });
+        } catch (err) {
+          clearTimeout(timer);
+          resolve('');
+        }
+      });
+    }
+
+    var rfqForm = document.getElementById('pm-rfq-form');
+    if (rfqForm) {
+      rfqForm.addEventListener('submit', function (e) {
+        e.preventDefault();
+        var emailEl = document.getElementById('pm-email');
+        var nameEl = document.getElementById('pm-name');
+        var notesEl = document.getElementById('pm-notes');
+        var statusEl = document.getElementById('pm-rfq-status');
+        var submitBtn = document.getElementById('pm-submit-btn');
+
+        var email = (emailEl.value || '').trim();
+        if (!/^[^\s@]+@[^\s@]+\.[a-zA-Z]{2,}$/.test(email)) {
+          statusEl.hidden = false;
+          statusEl.className = 'rfq-status is-error';
+          statusEl.textContent = 'Please enter a valid work email address.';
+          emailEl.focus();
+          return;
+        }
+
+        submitBtn.disabled = true;
+        submitBtn.textContent = 'Attaching Pin Mockup & Specs...';
+        statusEl.hidden = true;
+
+        var eco = computeEconomics();
+        var pngPromise = renderCompositePngBlob().catch(function () { return null; });
+        Promise.all([getOptionalTurnstileToken(), pngPromise]).then(function (results) {
+          var tsToken = results[0];
+          var pngBlob = results[1];
+          var fd = new FormData();
+          if (pngBlob) fd.append('artworkFile', new File([pngBlob], 'medalpinsupply-pin-mockup.png', { type: 'image/png' }));
+          fd.append('workEmail', email);
+          fd.append('fullName', (nameEl.value || '').trim() || 'Online Pin Maker Buyer');
+          fd.append('productName', elSize.value + '" Custom ' + (CRAFTS[elCraft.value] ? CRAFTS[elCraft.value].label : 'Enamel Pin'));
+          fd.append('estimatedQuantity', eco.qty + ' pcs');
+          fd.append('brandingMode', currentPlating + ' + PMS ' + (elPms.value || currentEnamelHex));
+          fd.append('inquiryDetails',
+            '=== CUSTOM ENAMEL PIN MAKER SUBMISSION ===\n' +
+            getSpecSummary() + '\n' +
+            'Notes / Zip: ' + ((notesEl.value || '').trim() || 'None provided')
+          );
+          if (tsToken) {
+            fd.append('turnstileToken', tsToken);
+            fd.append('cf-turnstile-response', tsToken);
+          }
+          fd.append('pageUrl', window.location.href);
+          fd.append('pageReferrer', document.referrer || 'Direct Visit');
+          fd.append('browserLanguage', navigator.language || 'en');
+          fd.append('screenResolution', window.screen.width + 'x' + window.screen.height);
+          fd.append('clientLocalTime', new Date().toLocaleString());
+          fd.append('timeOnPageSeconds', Math.max(1, Math.round((Date.now() - pageEnterTs) / 1000)) + 's');
+
+          fetch('/api/contact', { method: 'POST', body: fd })
+            .then(function (res) { return res.json(); })
+            .then(function (json) {
+              if (json && json.success) {
+                statusEl.hidden = false;
+                statusEl.className = 'rfq-status is-success';
+                statusEl.textContent = '✅ Mockup & pin specs sent! Our Fuzhou engineering team will return your 24h vector proof & quote to ' + email + '.';
+                trackTool('generate_lead', eco.qty + ' pcs', { currency: 'USD', value: 1 });
+              } else {
+                statusEl.hidden = false;
+                statusEl.className = 'rfq-status is-error';
+                statusEl.textContent = (json && (json.error || json.message)) || 'Submission error. Please email sales@medalpinsupply.com.';
+              }
+            })
+            .catch(function () {
+              statusEl.hidden = false;
+              statusEl.className = 'rfq-status is-error';
+              statusEl.textContent = 'Network error. Download your PNG/SVG above and email sales@medalpinsupply.com.';
+            })
+            .finally(function () {
+              submitBtn.disabled = false;
+              submitBtn.textContent = 'Submit Pin Specs for 24h Factory Proof →';
+            });
+        });
+      });
+    }
+  })();
+</script>
+
+<style>
+  .pin-studio-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+    gap: 1.75rem;
+    align-items: start;
+  }
+  .pin-left-col, .pin-right-col { min-width: 0; max-width: 100%; }
+  .pin-tabs {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 0.45rem;
+    margin-bottom: 0.9rem;
+  }
+  .pin-tab {
+    padding: 0.65rem 0.4rem;
+    border-radius: 10px;
+    border: 1px solid #cbd5e1;
+    background: #ffffff;
+    color: #334155;
+    font-size: 0.8rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.16s ease;
+  }
+  .pin-tab.active, .pin-tab:hover { background: #0f172a; color: #ffffff; border-color: #0f172a; }
+
+  .pin-card, .pin-rfq-card, .canvas-card, .eng-advisory-box {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 14px;
+    padding: 1.35rem;
+    box-shadow: 0 8px 24px rgba(15, 23, 42, 0.05);
+  }
+  .pin-card, .eng-advisory-box { margin-bottom: 1.15rem; }
+  .step-pane { display: none; }
+  .step-pane.active { display: block; }
+
+  .shape-grid { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 0.42rem; }
+  .shape-btn {
+    display: flex; flex-direction: column; align-items: center; gap: 0.12rem;
+    padding: 0.58rem 0.3rem; border: 1px solid #cbd5e1; border-radius: 9px;
+    background: #f8fafc; color: #0f172a; cursor: pointer; transition: all 0.15s ease;
+  }
+  .shape-btn strong { font-size: 0.78rem; font-weight: 700; line-height: 1.2; text-align: center; }
+  .shape-btn span { font-size: 0.66rem; color: #64748b; text-align: center; }
+  .shape-btn.active, .shape-btn:hover { background: #0284c7; color: #ffffff; border-color: #0284c7; }
+  .shape-btn.active span, .shape-btn:hover span { color: #e0f2fe; }
+
+  .plating-swatch-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0.45rem; }
+  .plating-swatch-btn {
+    display: flex; align-items: center; gap: 0.45rem; padding: 0.5rem 0.55rem;
+    border: 1px solid #cbd5e1; border-radius: 8px; background: #f8fafc; color: #0f172a;
+    font-size: 0.77rem; font-weight: 700; cursor: pointer; text-align: left;
+  }
+  .plating-swatch-btn.active, .plating-swatch-btn:hover { background: #0f172a; color: #ffffff; border-color: #0f172a; }
+  .swatch-dot { width: 17px; height: 17px; border-radius: 50%; flex-shrink: 0; border: 1px solid rgba(15, 23, 42, 0.25); }
+  .sw-gold { background: radial-gradient(circle at 30% 30%, #fef08a, #ca8a04 75%, #713f12); }
+  .sw-silver { background: radial-gradient(circle at 30% 30%, #ffffff, #94a3b8 75%, #475569); }
+  .sw-blacknickel { background: radial-gradient(circle at 30% 30%, #94a3b8, #334155 75%, #0f172a); }
+  .sw-dyedblack { background: radial-gradient(circle at 30% 30%, #475569, #1e293b 70%, #020617); }
+  .sw-rosegold { background: radial-gradient(circle at 30% 30%, #fecdd3, #d97757 75%, #7c2d12); }
+  .sw-bronze { background: radial-gradient(circle at 30% 30%, #fcd34d, #92400e 75%, #451a03); }
+  .sw-pewter { background: radial-gradient(circle at 30% 30%, #e2e8f0, #64748b 75%, #334155); }
+
+  .swatch-header-row { display: flex; justify-content: space-between; align-items: center; gap: 0.5rem; flex-wrap: wrap; }
+  .import-pms-btn {
+    padding: 0.26rem 0.65rem; border-radius: 999px; border: 1px solid #0284c7;
+    background: #e0f2fe; color: #0369a1; font-size: 0.72rem; font-weight: 700; cursor: pointer;
+  }
+  .imported-chips-row { display: flex; flex-wrap: wrap; gap: 0.35rem; margin-top: 0.4rem; }
+  .imp-pms-chip {
+    display: inline-flex; align-items: center; gap: 0.3rem; padding: 0.22rem 0.5rem;
+    border-radius: 999px; border: 1px solid #cbd5e1; background: #f8fafc;
+    font-size: 0.72rem; font-weight: 700; color: #0f172a; cursor: pointer;
+  }
+  .imp-pms-chip span { width: 12px; height: 12px; border-radius: 50%; border: 1px solid rgba(0, 0, 0, 0.2); }
+
+  .calc-field.is-disabled { opacity: 0.45; pointer-events: none; }
+  .enamel-swatch-row { display: flex; align-items: center; flex-wrap: wrap; gap: 0.48rem; }
+  .enamel-dot-btn {
+    width: 28px; height: 28px; border-radius: 50%; border: 2px solid #ffffff;
+    box-shadow: 0 0 0 1px #cbd5e1; cursor: pointer; flex-shrink: 0;
+  }
+  .enamel-dot-btn.active, .enamel-dot-btn:hover { transform: scale(1.1); box-shadow: 0 0 0 2px #0284c7; }
+  .custom-color-chip {
+    display: inline-flex; align-items: center; gap: 0.35rem; height: 30px; padding: 0 0.55rem;
+    border-radius: 999px; border: 1px solid #cbd5e1; background: #f8fafc; font-size: 0.75rem; font-weight: 700; color: #334155; cursor: pointer;
+  }
+  .custom-color-chip input[type="color"] { width: 18px; height: 18px; border: none; padding: 0; background: transparent; cursor: pointer; }
+  .pms-input { flex: 1 1 130px; min-width: 110px; height: 34px !important; font-size: 0.8rem !important; padding: 0 0.65rem !important; }
+
+  .two-col-fields { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.9rem; }
+  .calc-field { display: flex; flex-direction: column; gap: 0.35rem; margin-bottom: 1rem; min-width: 0; }
+  .calc-field label { font-size: 0.84rem; font-weight: 700; color: #334155; }
+  .calc-field select, .calc-field input[type="text"], .calc-field input[type="email"], .calc-field input[type="date"] {
+    height: 44px; padding: 0 0.85rem; border: 1px solid #cbd5e1; border-radius: 8px;
+    font-size: 0.92rem; color: #0f172a; background: #ffffff; box-sizing: border-box; width: 100%;
+  }
+  .field-practical-note { margin: 0.25rem 0 0; font-size: 0.76rem; color: #475569; line-height: 1.4; }
+
+  .upload-dropzone-wrap { display: flex; flex-direction: column; gap: 0.5rem; }
+  .upload-dropzone {
+    display: flex; align-items: center; gap: 0.85rem; padding: 0.85rem 1rem;
+    border: 1.5px dashed #94a3b8; border-radius: 10px; background: #f8fafc; cursor: pointer; position: relative;
+  }
+  .upload-dropzone:hover { border-color: #0284c7; background: #f0f9ff; }
+  .sr-only-file { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); border: 0; }
+  .upload-icon-pill {
+    flex-shrink: 0; width: 36px; height: 36px; border-radius: 9px; background: #0284c7; color: #ffffff;
+    display: inline-flex; align-items: center; justify-content: center; font-size: 1rem; font-weight: 800;
+  }
+  .upload-copy { display: flex; flex-direction: column; gap: 0.15rem; min-width: 0; }
+  .upload-copy strong { font-size: 0.86rem; color: #0f172a; }
+  .upload-copy span { font-size: 0.76rem; color: #475569; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .btn-clear-logo { align-self: flex-start; border: 1px solid #fecaca; background: #fef2f2; color: #b91c1c; font-size: 0.76rem; font-weight: 700; padding: 0.35rem 0.75rem; border-radius: 7px; cursor: pointer; }
+
+  .range-control-box { display: flex; align-items: center; gap: 0.65rem; height: 44px; padding: 0 0.75rem; border: 1px solid #cbd5e1; border-radius: 8px; background: #ffffff; }
+  .range-control-box input[type="range"] { flex: 1; accent-color: #0284c7; }
+  .range-val-badge { font-size: 0.8rem; font-weight: 800; color: #0284c7; }
+
+  .deadline-pill { margin-top: 0.35rem; padding: 0.6rem 0.8rem; border-radius: 8px; font-size: 0.78rem; font-weight: 600; line-height: 1.4; }
+  .deadline-pill.is-neutral { background: #f8fafc; border: 1px solid #e2e8f0; color: #475569; }
+  .deadline-pill.is-safe { background: #ecfdf5; border: 1px solid #a7f3d0; color: #065f46; }
+  .deadline-pill.is-rush { background: #fffbeb; border: 1px solid #fde68a; color: #92400e; }
+  .deadline-pill.is-urgent { background: #fef2f2; border: 1px solid #fecaca; color: #991b1b; }
+
+  .eng-advisory-box { background: #f8fafc; border-color: #cbd5e1; }
+  .eng-adv-head { display: flex; justify-content: space-between; align-items: center; gap: 0.5rem; margin-bottom: 0.55rem; flex-wrap: wrap; }
+  .eng-adv-head strong { font-size: 0.86rem; color: #0f172a; }
+  .eng-post-badge { font-size: 0.72rem; font-weight: 800; color: #0369a1; background: #e0f2fe; border: 1px solid #bae6fd; padding: 0.18rem 0.6rem; border-radius: 999px; }
+  .eng-adv-list { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 0.35rem; font-size: 0.79rem; line-height: 1.45; }
+  .eng-adv-list li { padding-left: 0.75rem; border-left: 3px solid #cbd5e1; color: #334155; }
+  .eng-adv-list li.adv-ok { border-left-color: #10b981; }
+  .eng-adv-list li.adv-warn { border-left-color: #f59e0b; color: #92400e; font-weight: 600; }
+
+  .step-nav-row { display: flex; justify-content: space-between; gap: 0.75rem; flex-wrap: wrap; }
+  .rfq-head h3 { margin: 0 0 0.35rem; font-size: 1.06rem; color: #0f172a; }
+  .rfq-head p { margin: 0 0 1rem; font-size: 0.84rem; color: #475569; line-height: 1.5; }
+  .btn-rfq-submit { width: 100%; justify-content: center; font-size: 0.95rem; padding: 0.9rem 1.2rem; }
+  .rfq-status { margin-top: 0.85rem; padding: 0.85rem 1rem; border-radius: 9px; font-size: 0.86rem; font-weight: 600; }
+  .rfq-status.is-success { background: #ecfdf5; border: 1px solid #a7f3d0; color: #065f46; }
+  .rfq-status.is-error { background: #fef2f2; border: 1px solid #fecaca; color: #b91c1c; }
+
+  .stage-topbar { display: flex; justify-content: space-between; align-items: center; gap: 0.5rem; margin-bottom: 0.75rem; flex-wrap: wrap; }
+  .stage-mode-pill { font-size: 0.74rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em; color: #0369a1; background: #e0f2fe; padding: 0.25rem 0.65rem; border-radius: 999px; }
+  .stage-weight-pill { font-size: 0.78rem; font-weight: 800; color: #065f46; background: #d1fae5; padding: 0.25rem 0.7rem; border-radius: 999px; }
+
+  .pin-stage {
+    position: relative; background: radial-gradient(circle at 50% 44%, #ffffff 0%, #f1f5f9 100%);
+    border: 1px solid #e2e8f0; border-radius: 12px; padding: 1.35rem 1rem 0.95rem;
+    display: flex; flex-direction: column; align-items: center; justify-content: center; margin-bottom: 1rem;
+  }
+  .backing-card-backdrop {
+    position: relative; width: 250px; min-height: 315px; background: #ffffff;
+    border: 1px solid #cbd5e1; border-radius: 10px; box-shadow: 0 10px 24px rgba(15, 23, 42, 0.12);
+    padding: 1.15rem 0.85rem 0.85rem; display: flex; flex-direction: column; align-items: center; justify-content: space-between;
+    margin-bottom: -275px; z-index: 1;
+  }
+  .card-hang-hole { width: 26px; height: 8px; border-radius: 999px; border: 1px solid #94a3b8; background: #f1f5f9; }
+  .card-top-brand { font-size: 0.82rem; font-weight: 900; letter-spacing: 0.08em; color: #0f172a; margin-top: 0.4rem; }
+  .card-pin-spacer { height: 215px; }
+  .card-bot-sub { font-size: 0.64rem; font-weight: 700; letter-spacing: 0.08em; color: #64748b; }
+
+  .pin-canvas-box { position: relative; z-index: 2; width: 100%; max-width: 245px; margin: 0 auto; display: flex; justify-content: center; align-items: center; }
+  .pin-canvas-box img { display: block; width: 100%; height: auto; max-height: 245px; object-fit: contain; transition: filter 0.2s ease; }
+  #pm-overlay-svg { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+  .pin-stage-caption { position: relative; z-index: 2; margin-top: 0.85rem; font-size: 0.77rem; font-weight: 700; color: #475569; text-align: center; }
+
+  .spec-sheet-card { background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 10px; padding: 0.8rem; margin-bottom: 0.9rem; }
+  .spec-sheet-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.55rem 0.85rem; margin-bottom: 0.75rem; }
+  .spec-cell { display: flex; flex-direction: column; gap: 0.1rem; min-width: 0; }
+  .spec-k { font-size: 0.68rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em; color: #64748b; }
+  .spec-v { font-size: 0.79rem; font-weight: 700; color: #0f172a; line-height: 1.3; word-break: break-word; }
+  .spec-hi { color: #0369a1; }
+
+  .tier-amort-strip { border-top: 1px solid #e2e8f0; padding-top: 0.65rem; }
+  .ta-title { font-size: 0.71rem; font-weight: 700; color: #475569; margin-bottom: 0.45rem; }
+  .ta-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0.4rem; }
+  .ta-cell {
+    display: flex; flex-direction: column; align-items: center; padding: 0.42rem 0.25rem;
+    border-radius: 8px; border: 1px solid #cbd5e1; background: #ffffff; cursor: pointer;
+  }
+  .ta-cell span { font-size: 0.68rem; color: #64748b; font-weight: 600; }
+  .ta-cell strong { font-size: 0.8rem; color: #0f172a; font-weight: 800; }
+  .ta-cell.is-active, .ta-cell:hover { background: #0f172a; border-color: #0f172a; }
+  .ta-cell.is-active span, .ta-cell:hover span { color: #94a3b8; }
+  .ta-cell.is-active strong, .ta-cell:hover strong { color: #38bdf8; }
+
+  .canvas-actions-3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0.55rem; margin-bottom: 1rem; }
+  .canvas-actions-3 .btn { font-size: 0.78rem; padding: 0.65rem 0.45rem; justify-content: center; text-align: center; }
+
+  .factory-ref-box { border-top: 1px solid #e2e8f0; padding-top: 0.85rem; }
+  .factory-ref-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.6rem; font-size: 0.78rem; font-weight: 700; color: #334155; }
+  .factory-ref-head a { color: #0284c7; text-decoration: none; }
+  .factory-ref-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0.55rem; }
+  .factory-ref-card {
+    display: flex; flex-direction: column; border: 1px solid #e2e8f0; border-radius: 9px;
+    overflow: hidden; background: #ffffff; text-decoration: none; color: inherit;
+  }
+  .factory-ref-card img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; display: block; }
+  .factory-ref-meta { padding: 0.45rem; display: flex; flex-direction: column; gap: 0.1rem; }
+  .factory-ref-meta strong { font-size: 0.73rem; color: #0f172a; line-height: 1.25; }
+  .factory-ref-meta span { font-size: 0.67rem; color: #64748b; }
+
+  .gen-cross-links {
+    margin-top: 0.9rem; padding-top: 0.75rem; border-top: 1px solid #e2e8f0;
+    display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 0.5rem; font-size: 0.79rem;
+  }
+  .gen-cross-links a { color: #0284c7; font-weight: 700; text-decoration: none; }
+  .gen-cross-links a:hover { text-decoration: underline; }
+
+  @media (max-width: 960px) {
+    .pin-studio-grid { grid-template-columns: minmax(0, 1fr); }
+    .shape-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .factory-ref-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  }
+  @media (max-width: 640px) {
+    .hero-actions { flex-direction: column; width: 100%; gap: 0.75rem; }
+    .hero-actions .btn { width: 100%; justify-content: center; text-align: center; }
+    .pin-tabs { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .plating-swatch-grid, .two-col-fields, .spec-sheet-grid, .canvas-actions-3 { grid-template-columns: minmax(0, 1fr); }
+    .ta-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  }
+</style>

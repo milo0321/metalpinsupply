@@ -35,6 +35,8 @@
 - Request 24h Wholesale Quote & Free Vector Proof: https://medalpinsupply.com/contact
 - Interactive Custom Pin, Medal & Coin EXW Cost & Mold Calculator: https://medalpinsupply.com/cost-calculator
 - Photorealistic Custom Race Medal Maker (5 Blank Silver Shapes, 4 Base Alloys, 7 Platings, Enamel/PMS, Live Unit & Order Weight Engine & PNG Export): https://medalpinsupply.com/custom-medal-maker
+- Custom Enamel Pin Maker (4 Blank Metal Silhouettes, 0.20mm Line Rule Check, Auto 1-vs-2 Post Logic, 400gsm Backing Card Preview, Event Deadline Checker, Free 1:1 SVG Die-Line & PNG Mockup): https://medalpinsupply.com/custom-enamel-pin-maker
+- Free Logo to Pantone Solid Coated (PMS C) Color Matcher (190+ Swatches, CIELAB Delta E 2000, Browser Pixel Eyedropper, 8 Metal Plating Contrast Tester & Printable PNG Spec Card): https://medalpinsupply.com/pantone-color-matcher
 - Interactive True-to-Scale Challenge Coin & Lapel Pin Size Chart (1.0"–3.0" / 25.4–76.2 mm vs. US Quarter, €1 Euro, ISO Credit Card, 1:1 Screen Calibration & 50.8 mm In-Hand Reference): https://medalpinsupply.com/challenge-coin-size-chart
 - Interactive Custom Challenge Coin & Lapel Pin Spec Mockup Generator: https://medalpinsupply.com/custom-coin-generator
 - Machine-Readable JSON Benchmarks (158 Custom Styles, 11 Collections, EXW Tiers & 2D/3D Mold Fees, CC-BY-4.0): https://medalpinsupply.com/data/medal-pin-benchmarks.json

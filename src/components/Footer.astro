@@ -3,6 +3,7 @@ import { COLLECTIONS } from '../data/collections';
 import LanguagePicker from './LanguagePicker.astro';
 import { getLanguageFromURL, getLocalizedPath, useTranslations } from '../i18n/utils';
 import type { SupportedLanguage } from '../i18n/config';
+import { getPinPantoneFooterLabels } from '../i18n/pinAndPantoneLocalization';
 
 interface Props {
   currentLang?: SupportedLanguage;
@@ -35,6 +36,7 @@ const FOOTER_EXTRA_I18N: Record<SupportedLanguage, { sampleKitLink: string; corp
   ar: { sampleKitLink: 'تصميم 24 ساعة وصندوق العينات', corpGiftsLink: 'هدايا الشركات والفعاليات', costCalcLink: 'حاسبة التكلفة والقوالب', sizeChartLink: 'جدول مقاسات العملات', coinGenLink: 'مصمم العملات التفاعلي', medalMakerLink: 'مصمم الميداليات', wholesaleLink: 'قائمة أسعار المصنع ($0.24+)', homeAria: 'الصفحة الرئيسية MedalPinSupply.com' }
 };
 const footerExtra = FOOTER_EXTRA_I18N[currentLang] || FOOTER_EXTRA_I18N.en;
+const ppFooter = getPinPantoneFooterLabels(currentLang);
 ---
 
 <footer class="footer">
@@ -142,6 +144,7 @@ const footerExtra = FOOTER_EXTRA_I18N[currentLang] || FOOTER_EXTRA_I18N.en;
         ))}
         <li><a href={getLocalizedPath('/corporate-gifts', currentLang)}>{footerExtra.corpGiftsLink}</a></li>
         <li><a href={getLocalizedPath('/custom-branding', currentLang)}>{t('nav.customLogo')}</a></li>
+        <li><a href={getLocalizedPath('/pantone-color-matcher', currentLang)}>{ppFooter.pantoneMatcherLink}</a></li>
         <li><a href={getLocalizedPath('/custom-packaging', currentLang)}>{t('nav.customPackaging')}</a></li>
       </ul>
     </div>
@@ -155,6 +158,7 @@ const footerExtra = FOOTER_EXTRA_I18N[currentLang] || FOOTER_EXTRA_I18N.en;
         <li><a href={getLocalizedPath('/insights/custom-military-and-law-enforcement-challenge-coins-sizing-edge-guide', currentLang)}>{t('footer.guide3')}</a></li>
         <li><a href={getLocalizedPath('/insights/european-trolley-coin-keyrings-1-euro-vs-12-sided-uk-pound-specs', currentLang)}>{t('footer.guide4')}</a></li>
         <li><a href={getLocalizedPath('/custom-medal-maker', currentLang)}>{footerExtra.medalMakerLink}</a></li>
+        <li><a href={getLocalizedPath('/custom-enamel-pin-maker', currentLang)}>{ppFooter.pinMakerLink}</a></li>
         <li><a href={getLocalizedPath('/custom-coin-generator', currentLang)}>{footerExtra.coinGenLink}</a></li>
         <li><a href={getLocalizedPath('/cost-calculator', currentLang)}>{footerExtra.costCalcLink}</a></li>
         <li><a href={getLocalizedPath('/challenge-coin-size-chart', currentLang)}>{footerExtra.sizeChartLink}</a></li>

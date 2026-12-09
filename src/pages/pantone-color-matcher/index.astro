@@ -1,0 +1,1214 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import GeoDirectAnswer from '../../components/GeoDirectAnswer.astro';
+import { getLanguageFromURL, getLocalizedPath, useTranslations } from '../../i18n/utils';
+import { getPantoneMatcherContent } from '../../i18n/pinAndPantoneLocalization';
+import { PANTONE_COATED } from '../../data/pantoneCoated';
+
+const currentLang = getLanguageFromURL(Astro.url);
+const t = useTranslations(currentLang);
+const pm = getPantoneMatcherContent(currentLang);
+
+const pageUrl = `https://medalpinsupply.com${getLocalizedPath('/pantone-color-matcher', currentLang)}`;
+const homeUrl = `https://medalpinsupply.com${getLocalizedPath('/', currentLang)}`;
+const catalogUrl = `https://medalpinsupply.com${getLocalizedPath('/wholesale-catalog', currentLang)}`;
+
+const appSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'WebApplication',
+  name: pm.appName,
+  applicationCategory: 'DesignApplication',
+  operatingSystem: 'All',
+  url: pageUrl,
+  description: pm.appDesc,
+  offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' }
+};
+
+const faqSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: pm.faqs.map((f) => ({
+    '@type': 'Question',
+    name: f.question,
+    acceptedAnswer: { '@type': 'Answer', text: f.answer }
+  }))
+};
+
+const breadcrumbSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: t('breadcrumb.home'), item: homeUrl },
+    { '@type': 'ListItem', position: 2, name: t('nav.allCatalog'), item: catalogUrl },
+    { '@type': 'ListItem', position: 3, name: pm.breadcrumb, item: pageUrl }
+  ]
+};
+---
+
+<Layout
+  title={pm.metaTitle}
+  description={pm.metaDesc}
+  ogImage="/images/factory/pantone-enamel-color-fill-diamond-polishing.webp"
+  activePage="wholesale-catalog"
+  jsonLd={[appSchema, faqSchema, breadcrumbSchema]}
+>
+  <section class="grand-hero">
+    <div class="container grand-hero-grid">
+      <div class="grand-hero-info">
+        <nav class="hero-breadcrumb" aria-label={t('breadcrumb.home')}>
+          <a href={getLocalizedPath('/', currentLang)}>{t('breadcrumb.home')}</a>
+          <span class="bc-sep">/</span>
+          <a href={getLocalizedPath('/wholesale-catalog', currentLang)}>{t('nav.allCatalog')}</a>
+          <span class="bc-sep">/</span>
+          <span class="bc-current">{pm.breadcrumb}</span>
+        </nav>
+
+        <div class="hero-badges-row">
+          <span class="badge badge-gold">{pm.badge1}</span>
+          <span class="badge badge-emerald">{pm.badge2}</span>
+        </div>
+
+        <h1 class="grand-hero-title">{pm.heroTitle}</h1>
+        <p class="grand-hero-lead">{pm.metaDesc}</p>
+
+        <div class="hero-glass-grid">
+          <div class="glass-kpi-card">
+            <span class="glass-kpi-label">Color Standard</span>
+            <strong class="glass-kpi-val">Pantone Coated (C)</strong>
+          </div>
+          <div class="glass-kpi-card">
+            <span class="glass-kpi-label">Match Algorithm</span>
+            <strong class="glass-kpi-val">CIELAB ΔE2000</strong>
+          </div>
+          <div class="glass-kpi-card">
+            <span class="glass-kpi-label">Contrast Engine</span>
+            <strong class="glass-kpi-val">8 Metal Platings</strong>
+          </div>
+          <div class="glass-kpi-card">
+            <span class="glass-kpi-label">Free Output</span>
+            <strong class="glass-kpi-val">PNG Card + PMS List</strong>
+          </div>
+        </div>
+
+        <div class="hero-actions">
+          <a href="#mps-pantone-tool" class="btn btn-accent btn-hero">{pm.ctaStart} ↓</a>
+          <a href={getLocalizedPath('/custom-enamel-pin-maker', currentLang)} class="btn btn-secondary-dark btn-hero">
+            {pm.ctaPinMaker} →
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-showcase-card">
+        <div class="hero-showcase-top">
+          <span class="sku-pill">Enamel Mixing &amp; Polishing Lab</span>
+          <span class="hero-showcase-price">{PANTONE_COATED.length} PMS C Swatches</span>
+        </div>
+        <div class="hero-showcase-img-wrap">
+          <img
+            src="/images/factory/pantone-enamel-color-fill-diamond-polishing.webp"
+            alt="Fuzhou enamel syringe color fill and diamond stone flushing workshop"
+            width="800"
+            height="600"
+            loading="eager"
+          />
+        </div>
+        <div class="hero-showcase-meta">
+          <span>Pixel Eyedropper</span>
+          <span>ΔE Perceptual Score</span>
+          <span>100% Browser Private</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="container">
+    <GeoDirectAnswer title={pm.geoTitle} answer={pm.geoAnswer} />
+
+    <section id="mps-pantone-tool" class="section">
+      <div class="section-header-center">
+        <span class="badge">{pm.toolBadge}</span>
+        <h2 class="section-title">{pm.toolTitle}</h2>
+        <p class="section-subtitle">{pm.toolSub}</p>
+      </div>
+
+      <div class="pantone-workbench-grid">
+        <!-- LEFT COLUMN: 3 INPUT MODES (LOGO EYEDROPPER / HEX CONVERTER / SWATCH SEARCH) -->
+        <div class="pw-left-col">
+          <div class="pw-tabs" role="tablist" aria-label="Color Input Methods">
+            <button type="button" class="pw-tab active" data-mode="logo">1. Upload Logo / Pick Pixel</button>
+            <button type="button" class="pw-tab" data-mode="hex">2. HEX to PMS C</button>
+            <button type="button" class="pw-tab" data-mode="browse">3. Search 190+ PMS C</button>
+          </div>
+
+          <div class="pw-card">
+            <!-- MODE 1: UPLOAD LOGO + AUTO PALETTE + INTERACTIVE PIXEL EYEDROPPER -->
+            <div class="pw-pane active" data-pane="logo">
+              <div class="upload-bar">
+                <label for="pt-logo-file" class="upload-drop-btn">
+                  <input type="file" id="pt-logo-file" class="sr-only-file" accept="image/png,image/jpeg,image/svg+xml,image/webp" />
+                  <span>↑ Upload Brand Logo (PNG, JPG, SVG, WEBP)</span>
+                </label>
+                <button type="button" id="pt-demo-btn" class="btn btn-outline btn-demo-crest">
+                  Load Sample Shield Crest
+                </button>
+              </div>
+              <p class="privacy-note">
+                Processed locally in browser Canvas memory — nothing is uploaded anywhere unless you optionally submit a factory quote.
+              </p>
+
+              <div class="canvas-eyedropper-box">
+                <canvas id="pt-canvas" width="460" height="270" aria-label="Interactive logo pixel eyedropper canvas"></canvas>
+                <div class="eyedropper-bar" aria-live="polite">
+                  <div class="eye-swatch" id="pt-eye-swatch" style="background:#0033a0;"></div>
+                  <div class="eye-info">
+                    <strong id="pt-eye-hex">#0033A0</strong>
+                    <span id="pt-eye-pms">Click any pixel on canvas to inspect &amp; add nearest PMS C</span>
+                  </div>
+                  <button type="button" id="pt-eye-add" class="btn-mini-add">+ Add</button>
+                </div>
+              </div>
+
+              <div class="extracted-block">
+                <div class="ext-head">
+                  <strong>Auto-Extracted Dominant Colors → Nearest Pantone C</strong>
+                  <span id="pt-ext-count">Top 6 palette matches</span>
+                </div>
+                <div id="pt-extracted-grid" class="extracted-grid"></div>
+              </div>
+            </div>
+
+            <!-- MODE 2: HEX / COLOR PICKER -> TOP 5 CLOSEST PANTONE C -->
+            <div class="pw-pane" data-pane="hex">
+              <div class="hex-input-box">
+                <label class="hex-picker-label" for="pt-color-picker">
+                  <input type="color" id="pt-color-picker" value="#0033a0" />
+                  <span>Color Picker</span>
+                </label>
+                <div class="hex-text-wrap">
+                  <label for="pt-hex-input">Brand HEX or RGB Code</label>
+                  <input type="text" id="pt-hex-input" maxlength="9" value="#0033A0" placeholder="#0033A0" />
+                </div>
+              </div>
+
+              <div class="ext-head">
+                <strong>Top 5 Perceptually Closest Pantone Solid Coated (CIELAB ΔE2000)</strong>
+              </div>
+              <div id="pt-hex-matches" class="hex-matches-list"></div>
+            </div>
+
+            <!-- MODE 3: SEARCHABLE 190+ PANTONE COATED SWATCH LIBRARY -->
+            <div class="pw-pane" data-pane="browse">
+              <div class="search-controls">
+                <input type="search" id="pt-search-input" placeholder="Search code or name (e.g. 286, Reflex, Cool Gray, 871)..." />
+                <div class="family-pills" id="pt-family-group">
+                  <button type="button" class="fam-pill active" data-fam="all">All</button>
+                  <button type="button" class="fam-pill" data-fam="red">Reds</button>
+                  <button type="button" class="fam-pill" data-fam="orange">Oranges</button>
+                  <button type="button" class="fam-pill" data-fam="yellow">Yellows</button>
+                  <button type="button" class="fam-pill" data-fam="green">Greens</button>
+                  <button type="button" class="fam-pill" data-fam="blue">Blues</button>
+                  <button type="button" class="fam-pill" data-fam="purple">Purples</button>
+                  <button type="button" class="fam-pill" data-fam="neutral">Neutrals</button>
+                  <button type="button" class="fam-pill" data-fam="metallic">Metallics &amp; Neons</button>
+                </div>
+              </div>
+              <div id="pt-library-grid" class="library-swatch-grid"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- RIGHT COLUMN: ENAMEL COLOR SHEET + PLATING CONTRAST TESTER + ZERO-GATE EXPORT -->
+        <div class="pw-right-col">
+          <div class="pw-card">
+            <div class="sheet-topbar">
+              <div>
+                <h3 class="sheet-title">My Enamel Color Spec Sheet</h3>
+                <span class="sheet-count" id="pt-sheet-count">4 colors selected (4 included in standard pin pricing)</span>
+              </div>
+              <button type="button" id="pt-clear-sheet" class="btn-clear-sm">Clear All</button>
+            </div>
+
+            <!-- METAL PLATING CONTRAST TESTER -->
+            <div class="plating-tester-box">
+              <label>Test Border Contrast Against 8 Metal Platings:</label>
+              <div class="plating-mini-row" id="pt-plating-group">
+                <button type="button" class="pm-btn active" data-pl="shinyGold">Shiny Gold</button>
+                <button type="button" class="pm-btn" data-pl="shinyNickel">Shiny Nickel</button>
+                <button type="button" class="pm-btn" data-pl="blackNickel">Black Nickel</button>
+                <button type="button" class="pm-btn" data-pl="dyedBlack">Dyed Black</button>
+                <button type="button" class="pm-btn" data-pl="antiqueGold">Antique Gold</button>
+                <button type="button" class="pm-btn" data-pl="antiqueSilver">Antique Silver</button>
+                <button type="button" class="pm-btn" data-pl="antiqueBronze">Antique Bronze</button>
+                <button type="button" class="pm-btn" data-pl="roseGold">Rose Gold</button>
+              </div>
+            </div>
+
+            <div id="pt-color-sheet" class="color-sheet-list"></div>
+
+            <!-- ZERO-GATE EXPORT ACTIONS -->
+            <div class="sheet-export-grid">
+              <button type="button" id="pt-copy-sheet-btn" class="btn btn-outline">Copy Pantone Spec List</button>
+              <button type="button" id="pt-download-card-btn" class="btn btn-outline">Download PNG Color Card</button>
+              <a href={getLocalizedPath('/custom-enamel-pin-maker', currentLang)} id="pt-send-pin-maker" class="btn btn-primary">
+                Use Colors in Pin Maker →
+              </a>
+            </div>
+          </div>
+
+          <!-- OPTIONAL QUOTE / PROOF SUBMISSION -->
+          <form id="pt-rfq-form" class="pw-card pw-rfq-card" novalidate>
+            <div class="rfq-head">
+              <h3>Optional: Send Pantone Sheet for 24h Factory Color Check</h3>
+              <p>Your rendered PNG Pantone Color Card and metal plating specs attach automatically with zero re-typing.</p>
+            </div>
+            <div class="two-col-fields">
+              <div class="calc-field">
+                <label for="pt-email">Work Email *</label>
+                <input type="email" id="pt-email" name="workEmail" placeholder="design@yourcompany.com" required />
+              </div>
+              <div class="calc-field">
+                <label for="pt-prod">Target Item</label>
+                <select id="pt-prod">
+                  <option value="Custom Enamel Pins">Custom Enamel Pins</option>
+                  <option value="Custom Race Medals">Custom Race Medals</option>
+                  <option value="Challenge Coins">Challenge Coins</option>
+                  <option value="Metal Keychains / Tokens">Metal Keychains / Tokens</option>
+                </select>
+              </div>
+            </div>
+            <div class="calc-field">
+              <label for="pt-notes">Special Notes (Glitter / Glow / Quantity)</label>
+              <input type="text" id="pt-notes" name="notes" placeholder="e.g. 500 pcs hard enamel, PMS 286 C + 186 C, Shiny Gold" />
+            </div>
+            <input type="text" name="rx_bot_trap_hp9" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px;opacity:0;" aria-hidden="true" />
+            <div id="pt-turnstile-holder" style="margin-bottom: 0.75rem;"></div>
+            <button type="submit" id="pt-submit-btn" class="btn btn-primary btn-rfq-submit">
+              Email Pantone Card to Engineering Desk →
+            </button>
+            <div id="pt-rfq-status" class="rfq-status" hidden></div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- HONEST ENGINEERING REFERENCE TABLES -->
+    <section class="section">
+      <div class="section-header-center">
+        <span class="badge">Engineering Reference</span>
+        <h2 class="section-title">Enamel Craft, Metal Line &amp; Attachment Matrix</h2>
+        <p class="section-subtitle">Practical manufacturing tolerances before exporting your vector file to production.</p>
+      </div>
+
+      <div class="table-scroll-wrap">
+        <table class="comparison-table">
+          <thead>
+            <tr>
+              <th>Process</th>
+              <th>Min Metal Line</th>
+              <th>Min Enamel Pocket</th>
+              <th>Gradients / Photos</th>
+              <th>Surface Feel</th>
+              <th>Best For</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Soft Enamel</strong></td>
+              <td>0.20 mm</td>
+              <td>0.30 mm</td>
+              <td>No (Solid PMS C only)</td>
+              <td>Tactile raised metal ridges</td>
+              <td>Pop-art pins, trading pins, high-contrast black nickel</td>
+            </tr>
+            <tr>
+              <td><strong>Cloisonne Hard Enamel</strong></td>
+              <td>0.25 mm</td>
+              <td>0.30 mm</td>
+              <td>No (Solid PMS C only)</td>
+              <td>Flush diamond-polished smooth</td>
+              <td>Corporate lapel pins, jewelry merch, uniform badges</td>
+            </tr>
+            <tr>
+              <td><strong>Die-Struck No Paint</strong></td>
+              <td>0.20 mm</td>
+              <td>N/A</td>
+              <td>No (Recessed antique relief)</td>
+              <td>Classic textured all-metal</td>
+              <td>Years-of-service pins, military coins, academic seals</td>
+            </tr>
+            <tr>
+              <td><strong>CMYK Offset + Epoxy Dome</strong></td>
+              <td>No wall needed</td>
+              <td>No wall needed</td>
+              <td>Yes (Full CMYK gradients)</td>
+              <td>Smooth glossy domed top</td>
+              <td>Portraits, subtle fades, hairline sub-0.20 mm art</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="ref-cross-strip">
+        <a href={getLocalizedPath('/custom-enamel-pin-maker', currentLang)}>Custom Enamel Pin Maker →</a>
+        <a href={getLocalizedPath('/custom-medal-maker', currentLang)}>Custom Race Medal Maker →</a>
+        <a href={getLocalizedPath('/custom-coin-generator', currentLang)}>Custom Coin Generator →</a>
+        <a href={getLocalizedPath('/challenge-coin-size-chart', currentLang)}>Pin &amp; Coin Size Chart →</a>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-header-center">
+        <span class="badge">Color &amp; Enamel FAQ</span>
+        <h2 class="section-title">{pm.faqTitle}</h2>
+      </div>
+      <div class="faq-list">
+        {pm.faqs.map((faq, idx) => (
+          <div class:list={['accordion-item', { active: idx === 0 }]}>
+            <button type="button" class="accordion-header">
+              <span>{faq.question}</span>
+              <span class="accordion-icon">+</span>
+            </button>
+            <div class="accordion-content">
+              <p>{faq.answer}</p>
+            </div>
+          </div>
+        ))}
+      </div>
+    </section>
+  </div>
+</Layout>
+
+<script id="pt-swatches-data" type="application/json" set:html={JSON.stringify(PANTONE_COATED)}></script>
+
+<script is:inline>
+  (function () {
+    var swatchesRaw = document.getElementById('pt-swatches-data');
+    var SWATCHES = [];
+    try { SWATCHES = JSON.parse(swatchesRaw ? swatchesRaw.textContent : '[]'); } catch (e) {}
+
+    var PLATINGS = {
+      shinyGold:     { label: 'Shiny Gold',     hex: '#D4AF37' },
+      shinyNickel:   { label: 'Shiny Nickel',   hex: '#CBD5E1' },
+      blackNickel:   { label: 'Black Nickel',   hex: '#334155' },
+      dyedBlack:     { label: 'Dyed Black',     hex: '#111827' },
+      antiqueGold:   { label: 'Antique Gold',   hex: '#8C6D23' },
+      antiqueSilver: { label: 'Antique Silver', hex: '#94A3B8' },
+      antiqueBronze: { label: 'Antique Bronze', hex: '#784820' },
+      roseGold:      { label: 'Rose Gold',      hex: '#D48C70' }
+    };
+
+    var TURNSTILE_KEY = '0x4AAAAAAGQ7Ymi90f_zxDHO';
+    var pageEnterTs = Date.now();
+    var currentPlating = 'shinyGold';
+    var currentFam = 'all';
+
+    // Default starter crest sheet so buyers see immediate clarity
+    var colorSheet = [];
+    ['286 C', '186 C', '123 C', 'White'].forEach(function (code) {
+      var found = SWATCHES.find(function (s) { return s.code === code; });
+      if (found) colorSheet.push(found);
+    });
+
+    function hexToRgb(hex) {
+      var h = (hex || '#000000').replace('#', '').trim();
+      if (h.length === 3) h = h[0] + h[0] + h[1] + h[1] + h[2] + h[2];
+      var n = parseInt(h, 16);
+      if (isNaN(n)) return [0, 0, 0];
+      return [(n >> 16) & 255, (n >> 8) & 255, n & 255];
+    }
+
+    function rgbToHex(r, g, b) {
+      return '#' + [r, g, b].map(function (v) {
+        var s = Math.max(0, Math.min(255, Math.round(v))).toString(16);
+        return s.length === 1 ? '0' + s : s;
+      }).join('').toUpperCase();
+    }
+
+    function rgbToLab(rgb) {
+      var r = rgb[0] / 255, g = rgb[1] / 255, b = rgb[2] / 255;
+      r = r > 0.04045 ? Math.pow((r + 0.055) / 1.055, 2.4) : r / 12.92;
+      g = g > 0.04045 ? Math.pow((g + 0.055) / 1.055, 2.4) : g / 12.92;
+      b = b > 0.04045 ? Math.pow((b + 0.055) / 1.055, 2.4) : b / 12.92;
+
+      var x = (r * 0.4124 + g * 0.3576 + b * 0.1805) / 0.95047;
+      var y = (r * 0.2126 + g * 0.7152 + b * 0.0722) / 1.00000;
+      var z = (r * 0.0193 + g * 0.1192 + b * 0.9505) / 1.08883;
+
+      function f(t) { return t > 0.008856 ? Math.cbrt(t) : (7.787 * t) + (16 / 116); }
+      x = f(x); y = f(y); z = f(z);
+      return [(116 * y) - 16, 500 * (x - y), 200 * (y - z)];
+    }
+
+    // Perceptual CIELAB ΔE2000 color difference
+    function ciede2000(lab1, lab2) {
+      var L1 = lab1[0], a1 = lab1[1], b1 = lab1[2];
+      var L2 = lab2[0], a2 = lab2[1], b2 = lab2[2];
+      var avgLp = (L1 + L2) / 2;
+      var C1 = Math.sqrt(a1 * a1 + b1 * b1), C2 = Math.sqrt(a2 * a2 + b2 * b2);
+      var avgC = (C1 + C2) / 2;
+      var G = 0.5 * (1 - Math.sqrt(Math.pow(avgC, 7) / (Math.pow(avgC, 7) + Math.pow(25, 7))));
+      var a1p = (1 + G) * a1, a2p = (1 + G) * a2;
+      var C1p = Math.sqrt(a1p * a1p + b1 * b1), C2p = Math.sqrt(a2p * a2p + b2 * b2);
+      var avgCp = (C1p + C2p) / 2;
+      var h1p = Math.atan2(b1, a1p) * 180 / Math.PI; if (h1p < 0) h1p += 360;
+      var h2p = Math.atan2(b2, a2p) * 180 / Math.PI; if (h2p < 0) h2p += 360;
+
+      var avgHp = Math.abs(h1p - h2p) > 180 ? (h1p + h2p + 360) / 2 : (h1p + h2p) / 2;
+      if (C1p === 0 || C2p === 0) avgHp = h1p + h2p;
+
+      var T = 1 - 0.17 * Math.cos((avgHp - 30) * Math.PI / 180)
+        + 0.24 * Math.cos((2 * avgHp) * Math.PI / 180)
+        + 0.32 * Math.cos((3 * avgHp + 6) * Math.PI / 180)
+        - 0.20 * Math.cos((4 * avgHp - 63) * Math.PI / 180);
+
+      var dhp = h2p - h1p;
+      if (Math.abs(dhp) > 180) dhp += (h2p <= h1p) ? 360 : -360;
+      var dLp = L2 - L1;
+      var dCp = C2p - C1p;
+      var dHp = 2 * Math.sqrt(C1p * C2p) * Math.sin((dhp / 2) * Math.PI / 180);
+
+      var Sl = 1 + (0.015 * Math.pow(avgLp - 50, 2)) / Math.sqrt(20 + Math.pow(avgLp - 50, 2));
+      var Sc = 1 + 0.045 * avgCp;
+      var Sh = 1 + 0.015 * avgCp * T;
+      var dTheta = 30 * Math.exp(-Math.pow((avgHp - 275) / 25, 2));
+      var Rc = 2 * Math.sqrt(Math.pow(avgCp, 7) / (Math.pow(avgCp, 7) + Math.pow(25, 7)));
+      var Rt = -Rc * Math.sin(2 * dTheta * Math.PI / 180);
+
+      return Math.sqrt(
+        Math.pow(dLp / Sl, 2) +
+        Math.pow(dCp / Sc, 2) +
+        Math.pow(dHp / Sh, 2) +
+        Rt * (dCp / Sc) * (dHp / Sh)
+      );
+    }
+
+    SWATCHES.forEach(function (s) {
+      s.rgb = hexToRgb(s.hex);
+      s.lab = rgbToLab(s.rgb);
+    });
+
+    function findClosestSwatches(hex, count) {
+      var targetLab = rgbToLab(hexToRgb(hex));
+      return SWATCHES.map(function (s) {
+        return { swatch: s, deltaE: ciede2000(targetLab, s.lab) };
+      }).sort(function (a, b) { return a.deltaE - b.deltaE; }).slice(0, count || 5);
+    }
+
+    function wcagContrast(hex1, hex2) {
+      function relLum(rgb) {
+        var a = rgb.map(function (v) {
+          v /= 255;
+          return v <= 0.03928 ? v / 12.92 : Math.pow((v + 0.055) / 1.055, 2.4);
+        });
+        return 0.2126 * a[0] + 0.7152 * a[1] + 0.0722 * a[2];
+      }
+      var l1 = relLum(hexToRgb(hex1)), l2 = relLum(hexToRgb(hex2));
+      return (Math.max(l1, l2) + 0.05) / (Math.min(l1, l2) + 0.05);
+    }
+
+    function trackTool(eventName, detail, extra) {
+      try {
+        if (typeof window.gtag === 'function') {
+          window.gtag('event', eventName, Object.assign({ tool_name: 'pantone_color_matcher', selection: detail }, extra || {}));
+        }
+      } catch (e) {}
+    }
+
+    // Tabs switching
+    var pwTabs = document.querySelectorAll('.pw-tab');
+    var pwPanes = document.querySelectorAll('.pw-pane');
+    pwTabs.forEach(function (t) {
+      t.addEventListener('click', function () {
+        var m = t.getAttribute('data-mode');
+        pwTabs.forEach(function (x) { x.classList.toggle('active', x.getAttribute('data-mode') === m); });
+        pwPanes.forEach(function (p) { p.classList.toggle('active', p.getAttribute('data-pane') === m); });
+      });
+    });
+
+    function addToSheet(swatch) {
+      if (!swatch) return;
+      if (colorSheet.some(function (c) { return c.code === swatch.code; })) return;
+      if (colorSheet.length >= 10) colorSheet.shift();
+      colorSheet.push(swatch);
+      renderSheet();
+      trackTool('tool_interaction', 'add_pms_' + swatch.code);
+    }
+
+    function renderSheet() {
+      var listEl = document.getElementById('pt-color-sheet');
+      var cntEl = document.getElementById('pt-sheet-count');
+      var pl = PLATINGS[currentPlating] || PLATINGS.shinyGold;
+
+      if (cntEl) {
+        if (colorSheet.length <= 4) {
+          cntEl.textContent = colorSheet.length + ' color(s) selected (included in standard pin quote)';
+        } else {
+          cntEl.textContent = colorSheet.length + ' colors selected (+$' + ((colorSheet.length - 4) * 0.06).toFixed(2) + '/pc typical multi-fill)';
+        }
+      }
+
+      if (!listEl) return;
+      if (!colorSheet.length) {
+        listEl.innerHTML = '<div class="empty-sheet-hint">Click "+ Add" on any logo pixel, HEX match, or library swatch to build your factory Pantone list.</div>';
+        return;
+      }
+
+      listEl.innerHTML = colorSheet.map(function (s, idx) {
+        var cr = wcagContrast(s.hex, pl.hex);
+        var crOk = cr >= 2.2;
+        var crLabel = crOk ? ('Contrast ' + cr.toFixed(1) + ':1 OK') : ('Low contrast vs ' + pl.label + ' (' + cr.toFixed(1) + ':1)');
+        return '<div class="sheet-row">' +
+          '<div class="sheet-bezel" style="border-color:' + pl.hex + '; background:' + s.hex + ';" title="' + pl.label + ' rim around PMS ' + s.code + '"></div>' +
+          '<div class="sheet-meta">' +
+            '<strong>PMS ' + s.code + '</strong>' +
+            '<span>' + s.name + ' · ' + s.hex.toUpperCase() + '</span>' +
+            '<em class="cr-badge ' + (crOk ? 'is-ok' : 'is-warn') + '">' + crLabel + '</em>' +
+          '</div>' +
+          '<button type="button" class="sheet-rm-btn" data-rm-idx="' + idx + '" aria-label="Remove ' + s.code + '">×</button>' +
+        '</div>';
+      }).join('');
+
+      listEl.querySelectorAll('.sheet-rm-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var i = parseInt(btn.getAttribute('data-rm-idx') || '-1', 10);
+          if (i >= 0) { colorSheet.splice(i, 1); renderSheet(); }
+        });
+      });
+
+      try {
+        localStorage.setItem('mps_pantone_sheet', JSON.stringify({
+          plating: pl.label,
+          colors: colorSheet.map(function (s) { return { code: s.code, name: s.name, hex: s.hex }; })
+        }));
+      } catch (e) {}
+    }
+
+    // Canvas & Eyedropper + Palette Extractor
+    var canvas = document.getElementById('pt-canvas');
+    var ctx = canvas ? canvas.getContext('2d', { willReadFrequently: true }) : null;
+    var eyeHexEl = document.getElementById('pt-eye-hex');
+    var eyeSwatchEl = document.getElementById('pt-eye-swatch');
+    var eyePmsEl = document.getElementById('pt-eye-pms');
+    var lastEyeMatch = findClosestSwatches('#0033A0', 1)[0];
+
+    function inspectRgb(r, g, b) {
+      var hex = rgbToHex(r, g, b);
+      var hit = findClosestSwatches(hex, 1)[0];
+      lastEyeMatch = hit;
+      if (eyeSwatchEl) eyeSwatchEl.style.background = hex;
+      if (eyeHexEl) eyeHexEl.textContent = hex;
+      if (eyePmsEl && hit) {
+        eyePmsEl.textContent = 'Nearest: PMS ' + hit.swatch.code + ' (ΔE ' + hit.deltaE.toFixed(1) + ')';
+      }
+    }
+
+    function extractPaletteFromCanvas() {
+      if (!ctx || !canvas) return;
+      var imgData = ctx.getImageData(0, 0, canvas.width, canvas.height).data;
+      var buckets = {};
+      for (var i = 0; i < imgData.length; i += 16) { // step 4 pixels
+        var a = imgData[i + 3];
+        if (a < 180) continue;
+        var r = imgData[i], g = imgData[i + 1], b = imgData[i + 2];
+        // Quantize to 24-step buckets so similar anti-aliased shades cluster cleanly
+        var qr = Math.round(r / 24) * 24;
+        var qg = Math.round(g / 24) * 24;
+        var qb = Math.round(b / 24) * 24;
+        var key = qr + ',' + qg + ',' + qb;
+        if (!buckets[key]) buckets[key] = { count: 0, rSum: 0, gSum: 0, bSum: 0 };
+        buckets[key].count++;
+        buckets[key].rSum += r;
+        buckets[key].gSum += g;
+        buckets[key].bSum += b;
+      }
+
+      var sorted = Object.keys(buckets).map(function (k) {
+        var b = buckets[k];
+        return {
+          count: b.count,
+          r: Math.round(b.rSum / b.count),
+          g: Math.round(b.gSum / b.count),
+          b: Math.round(b.bSum / b.count)
+        };
+      }).sort(function (a, b) { return b.count - a.count; });
+
+      // Skip huge checkerboard / outer light neutral canvas background if top bucket is almost white & >40%
+      var totalSamples = sorted.reduce(function (acc, x) { return acc + x.count; }, 0) || 1;
+      if (sorted[0] && sorted[0].r > 238 && sorted[0].g > 238 && sorted[0].b > 238 && (sorted[0].count / totalSamples) > 0.35) {
+        sorted.shift();
+      }
+
+      var distinct = [];
+      sorted.forEach(function (c) {
+        if (distinct.length >= 6) return;
+        var hex = rgbToHex(c.r, c.g, c.b);
+        var hit = findClosestSwatches(hex, 1)[0];
+        if (!hit) return;
+        // Deduplicate if two extracted tones map to the exact same Pantone code or very close LAB
+        var dup = distinct.some(function (d) {
+          return d.match.swatch.code === hit.swatch.code || ciede2000(rgbToLab([c.r, c.g, c.b]), rgbToLab(hexToRgb(d.srcHex))) < 11;
+        });
+        if (!dup) distinct.push({ srcHex: hex, match: hit });
+      });
+
+      var grid = document.getElementById('pt-extracted-grid');
+      if (!grid) return;
+      grid.innerHTML = distinct.map(function (item, idx) {
+        var s = item.match.swatch;
+        var de = item.match.deltaE;
+        var qTag = de < 2.2 ? 'Exact Match' : de < 5.5 ? 'Close Match' : 'Nearest PMS';
+        return '<div class="ext-card">' +
+          '<div class="ext-dual-bar">' +
+            '<span style="background:' + item.srcHex + ';" title="Logo Color ' + item.srcHex + '"></span>' +
+            '<span style="background:' + s.hex + ';" title="PMS ' + s.code + '"></span>' +
+          '</div>' +
+          '<div class="ext-body">' +
+            '<strong>PMS ' + s.code + '</strong>' +
+            '<span>ΔE ' + de.toFixed(1) + ' · ' + qTag + '</span>' +
+            '<button type="button" class="btn-mini-add" data-ext-idx="' + idx + '">+ Add to Sheet</button>' +
+          '</div>' +
+        '</div>';
+      }).join('');
+
+      grid.querySelectorAll('[data-ext-idx]').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var item = distinct[parseInt(btn.getAttribute('data-ext-idx') || '0', 10)];
+          if (item && item.match) addToSheet(item.match.swatch);
+        });
+      });
+    }
+
+    function drawDemoCrest() {
+      if (!ctx || !canvas) return;
+      ctx.clearRect(0, 0, canvas.width, canvas.height);
+      ctx.fillStyle = '#F8FAFC';
+      ctx.fillRect(0, 0, canvas.width, canvas.height);
+
+      // Clean heraldic vector demo shield on canvas so users can test pixel picker right away
+      var cx = 230, cy = 135;
+      ctx.beginPath();
+      ctx.moveTo(cx - 86, cy - 82);
+      ctx.lineTo(cx + 86, cy - 82);
+      ctx.lineTo(cx + 86, cy + 12);
+      ctx.quadraticCurveTo(cx + 84, cy + 78, cx, cy + 108);
+      ctx.quadraticCurveTo(cx - 84, cy + 78, cx - 86, cy + 12);
+      ctx.closePath();
+      ctx.fillStyle = '#0033A0';
+      ctx.fill();
+      ctx.lineWidth = 8;
+      ctx.strokeStyle = '#FFD100';
+      ctx.stroke();
+
+      // Diagonal crimson sash
+      ctx.beginPath();
+      ctx.moveTo(cx - 72, cy - 68);
+      ctx.lineTo(cx - 24, cy - 68);
+      ctx.lineTo(cx + 72, cy + 32);
+      ctx.lineTo(cx + 38, cy + 62);
+      ctx.closePath();
+      ctx.fillStyle = '#C8102E';
+      ctx.fill();
+
+      // Green laurel emblem
+      ctx.beginPath();
+      ctx.arc(cx - 32, cy + 28, 22, 0, Math.PI * 2);
+      ctx.fillStyle = '#00843D';
+      ctx.fill();
+
+      ctx.fillStyle = '#FFFFFF';
+      ctx.font = 'bold 24px system-ui, sans-serif';
+      ctx.textAlign = 'center';
+      ctx.fillText('CREST 2027', cx + 10, cy - 22);
+      ctx.textAlign = 'left';
+
+      extractPaletteFromCanvas();
+      inspectRgb(0, 51, 160);
+    }
+
+    drawDemoCrest();
+
+    var demoBtn = document.getElementById('pt-demo-btn');
+    if (demoBtn) demoBtn.addEventListener('click', drawDemoCrest);
+
+    var fileInput = document.getElementById('pt-logo-file');
+    if (fileInput) {
+      fileInput.addEventListener('change', function (e) {
+        var f = e.target.files && e.target.files[0];
+        if (!f || !ctx || !canvas) return;
+        var reader = new FileReader();
+        reader.onload = function (ev) {
+          var img = new Image();
+          img.onload = function () {
+            ctx.clearRect(0, 0, canvas.width, canvas.height);
+            ctx.fillStyle = '#F8FAFC';
+            ctx.fillRect(0, 0, canvas.width, canvas.height);
+            var ratio = Math.min((canvas.width - 28) / img.width, (canvas.height - 28) / img.height);
+            var dw = Math.round(img.width * ratio), dh = Math.round(img.height * ratio);
+            ctx.drawImage(img, Math.round((canvas.width - dw) / 2), Math.round((canvas.height - dh) / 2), dw, dh);
+            extractPaletteFromCanvas();
+            trackTool('tool_interaction', 'upload_logo_for_pms');
+          };
+          img.src = String(ev.target && ev.target.result || '');
+        };
+        reader.readAsDataURL(f);
+      });
+    }
+
+    if (canvas && ctx) {
+      function sampleCanvasEvent(e, shouldAdd) {
+        var rect = canvas.getBoundingClientRect();
+        var x = Math.max(0, Math.min(canvas.width - 1, Math.floor((e.clientX - rect.left) * (canvas.width / rect.width))));
+        var y = Math.max(0, Math.min(canvas.height - 1, Math.floor((e.clientY - rect.top) * (canvas.height / rect.height))));
+        var px = ctx.getImageData(x, y, 1, 1).data;
+        if (px[3] > 20) {
+          inspectRgb(px[0], px[1], px[2]);
+          if (shouldAdd && lastEyeMatch) addToSheet(lastEyeMatch.swatch);
+        }
+      }
+      canvas.addEventListener('mousemove', function (e) { sampleCanvasEvent(e, false); });
+      canvas.addEventListener('click', function (e) { sampleCanvasEvent(e, true); });
+    }
+
+    var eyeAddBtn = document.getElementById('pt-eye-add');
+    if (eyeAddBtn) {
+      eyeAddBtn.addEventListener('click', function () {
+        if (lastEyeMatch) addToSheet(lastEyeMatch.swatch);
+      });
+    }
+
+    // Mode 2: HEX Converter
+    var picker = document.getElementById('pt-color-picker');
+    var hexIn = document.getElementById('pt-hex-input');
+    function renderHexMatches(rawHex) {
+      var h = rawHex.trim();
+      if (h[0] !== '#') h = '#' + h;
+      if (!/^#([0-9a-fA-F]{3}|[0-9a-fA-F]{6})$/.test(h)) return;
+      var matches = findClosestSwatches(h, 5);
+      var box = document.getElementById('pt-hex-matches');
+      if (!box) return;
+      box.innerHTML = matches.map(function (m, idx) {
+        var s = m.swatch;
+        return '<div class="hex-match-row">' +
+          '<div class="hm-split">' +
+            '<span style="background:' + h + ';" title="Your HEX"></span>' +
+            '<span style="background:' + s.hex + ';" title="PMS ' + s.code + '"></span>' +
+          '</div>' +
+          '<div class="hm-meta"><strong>PMS ' + s.code + '</strong><span>' + s.name + ' · ' + s.hex + ' · ΔE2000 = ' + m.deltaE.toFixed(2) + '</span></div>' +
+          '<button type="button" class="btn-mini-add" data-hm-idx="' + idx + '">+ Add</button>' +
+        '</div>';
+      }).join('');
+      box.querySelectorAll('[data-hm-idx]').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var hit = matches[parseInt(btn.getAttribute('data-hm-idx') || '0', 10)];
+          if (hit) addToSheet(hit.swatch);
+        });
+      });
+    }
+    if (picker) {
+      picker.addEventListener('input', function () {
+        if (hexIn) hexIn.value = picker.value.toUpperCase();
+        renderHexMatches(picker.value);
+      });
+    }
+    if (hexIn) {
+      hexIn.addEventListener('input', function () {
+        var v = hexIn.value.trim();
+        if (v[0] !== '#') v = '#' + v;
+        if (/^#[0-9a-fA-F]{6}$/.test(v) && picker) picker.value = v;
+        renderHexMatches(v);
+      });
+    }
+    renderHexMatches('#0033A0');
+
+    // Mode 3: Searchable Swatch Library
+    var searchEl = document.getElementById('pt-search-input');
+    function renderLibrary() {
+      var q = ((searchEl && searchEl.value) || '').toLowerCase().trim();
+      var filtered = SWATCHES.filter(function (s) {
+        var famOk = currentFam === 'all' || s.family === currentFam;
+        if (!famOk) return false;
+        if (!q) return true;
+        return s.code.toLowerCase().indexOf(q) !== -1 || s.name.toLowerCase().indexOf(q) !== -1 || s.hex.toLowerCase().indexOf(q) !== -1;
+      });
+      var libGrid = document.getElementById('pt-library-grid');
+      if (!libGrid) return;
+      libGrid.innerHTML = filtered.map(function (s) {
+        return '<button type="button" class="lib-swatch-btn" data-lib-code="' + s.code + '">' +
+          '<span class="lib-chip" style="background:' + s.hex + ';"></span>' +
+          '<strong>' + s.code + '</strong>' +
+          '<em>' + s.hex + '</em>' +
+        '</button>';
+      }).join('');
+      libGrid.querySelectorAll('.lib-swatch-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var code = btn.getAttribute('data-lib-code');
+          var found = SWATCHES.find(function (x) { return x.code === code; });
+          if (found) addToSheet(found);
+        });
+      });
+    }
+    document.querySelectorAll('.fam-pill').forEach(function (p) {
+      p.addEventListener('click', function () {
+        document.querySelectorAll('.fam-pill').forEach(function (x) { x.classList.remove('active'); });
+        p.classList.add('active');
+        currentFam = p.getAttribute('data-fam') || 'all';
+        renderLibrary();
+      });
+    });
+    if (searchEl) searchEl.addEventListener('input', renderLibrary);
+    renderLibrary();
+
+    // Plating contrast buttons
+    document.querySelectorAll('.pm-btn').forEach(function (b) {
+      b.addEventListener('click', function () {
+        document.querySelectorAll('.pm-btn').forEach(function (x) { x.classList.remove('active'); });
+        b.classList.add('active');
+        currentPlating = b.getAttribute('data-pl') || 'shinyGold';
+        renderSheet();
+      });
+    });
+
+    var clearBtn = document.getElementById('pt-clear-sheet');
+    if (clearBtn) {
+      clearBtn.addEventListener('click', function () {
+        colorSheet = [];
+        renderSheet();
+      });
+    }
+
+    renderSheet();
+
+    function getSheetText() {
+      var pl = PLATINGS[currentPlating] || PLATINGS.shinyGold;
+      return 'Metal Plating: ' + pl.label + '\n' + colorSheet.map(function (s, i) {
+        return (i + 1) + '. PMS ' + s.code + ' (' + s.name + ') — HEX ' + s.hex + ' | RGB(' + s.rgb.join(', ') + ')';
+      }).join('\n');
+    }
+
+    function renderColorCardBlob() {
+      var pl = PLATINGS[currentPlating] || PLATINGS.shinyGold;
+      var rows = colorSheet.length ? colorSheet : SWATCHES.slice(0, 3);
+      var h = 150 + Math.ceil(rows.length / 2) * 112;
+      var c = document.createElement('canvas');
+      c.width = 840;
+      c.height = h;
+      var g = c.getContext('2d');
+
+      g.fillStyle = '#f8fafc';
+      g.fillRect(0, 0, 840, h);
+      g.fillStyle = '#0f172a';
+      g.fillRect(0, 0, 840, 62);
+      g.fillStyle = '#ffffff';
+      g.font = 'bold 18px system-ui, sans-serif';
+      g.fillText('MEDALPINSUPPLY.COM · PANTONE SOLID COATED (C) SPEC CARD', 28, 38);
+
+      g.fillStyle = '#334155';
+      g.font = 'bold 14px system-ui, sans-serif';
+      g.fillText('Plating Wall Pairing: ' + pl.label + '   |   Selected Enamel Colors: ' + rows.length, 28, 92);
+
+      rows.forEach(function (s, i) {
+        var col = i % 2, row = Math.floor(i / 2);
+        var x = 28 + col * 398, y = 112 + row * 108;
+        g.fillStyle = '#ffffff';
+        g.strokeStyle = '#cbd5e1';
+        g.lineWidth = 1.5;
+        g.fillRect(x, y, 382, 92);
+        g.strokeRect(x, y, 382, 92);
+
+        g.fillStyle = pl.hex;
+        g.fillRect(x + 12, y + 12, 68, 68);
+        g.fillStyle = s.hex;
+        g.fillRect(x + 18, y + 18, 56, 56);
+
+        g.fillStyle = '#0f172a';
+        g.font = 'bold 16px system-ui, sans-serif';
+        g.fillText('PMS ' + s.code, x + 94, y + 36);
+        g.fillStyle = '#475569';
+        g.font = '600 13px system-ui, sans-serif';
+        g.fillText(s.name, x + 94, y + 58);
+        g.fillText('HEX ' + s.hex + ' · RGB(' + s.rgb.join(',') + ')', x + 94, y + 76);
+      });
+
+      return new Promise(function (resolve) { c.toBlob(resolve, 'image/png'); });
+    }
+
+    var copySheetBtn = document.getElementById('pt-copy-sheet-btn');
+    if (copySheetBtn) {
+      copySheetBtn.addEventListener('click', function () {
+        if (navigator.clipboard) navigator.clipboard.writeText(getSheetText()).catch(function () {});
+        var orig = copySheetBtn.textContent;
+        copySheetBtn.textContent = '✓ Copied PMS List!';
+        setTimeout(function () { copySheetBtn.textContent = orig; }, 2200);
+        trackTool('tool_interaction', 'copy_pantone_sheet');
+      });
+    }
+
+    var dlCardBtn = document.getElementById('pt-download-card-btn');
+    if (dlCardBtn) {
+      dlCardBtn.addEventListener('click', function () {
+        renderColorCardBlob().then(function (blob) {
+          if (!blob) return;
+          var url = URL.createObjectURL(blob);
+          var a = document.createElement('a');
+          a.href = url;
+          a.download = 'medalpinsupply-pantone-spec-card.png';
+          document.body.appendChild(a);
+          a.click();
+          document.body.removeChild(a);
+          URL.revokeObjectURL(url);
+          trackTool('tool_complete', 'download_pantone_card');
+        });
+      });
+    }
+
+    // Turnstile + Optional RFQ
+    function getOptionalTurnstileToken() {
+      return new Promise(function (resolve) {
+        var holder = document.getElementById('pt-turnstile-holder');
+        if (!holder || typeof window.turnstile === 'undefined') return resolve('');
+        var done = false;
+        var timer = setTimeout(function () { if (!done) { done = true; resolve(''); } }, 4500);
+        try {
+          holder.innerHTML = '';
+          window.turnstile.render(holder, {
+            sitekey: TURNSTILE_KEY,
+            action: 'pantone_matcher_rfq',
+            appearance: 'interaction-only',
+            callback: function (tok) { if (!done) { done = true; clearTimeout(timer); resolve(tok || ''); } },
+            'error-callback': function () { if (!done) { done = true; clearTimeout(timer); resolve(''); } }
+          });
+        } catch (err) { clearTimeout(timer); resolve(''); }
+      });
+    }
+
+    var rfqForm = document.getElementById('pt-rfq-form');
+    if (rfqForm) {
+      rfqForm.addEventListener('submit', function (e) {
+        e.preventDefault();
+        var emailEl = document.getElementById('pt-email');
+        var prodEl = document.getElementById('pt-prod');
+        var notesEl = document.getElementById('pt-notes');
+        var statusEl = document.getElementById('pt-rfq-status');
+        var submitBtn = document.getElementById('pt-submit-btn');
+
+        var email = (emailEl.value || '').trim();
+        if (!/^[^\s@]+@[^\s@]+\.[a-zA-Z]{2,}$/.test(email)) {
+          statusEl.hidden = false;
+          statusEl.className = 'rfq-status is-error';
+          statusEl.textContent = 'Please enter a valid work email address.';
+          emailEl.focus();
+          return;
+        }
+
+        submitBtn.disabled = true;
+        submitBtn.textContent = 'Attaching Pantone Card...';
+        statusEl.hidden = true;
+
+        Promise.all([getOptionalTurnstileToken(), renderColorCardBlob().catch(function () { return null; })]).then(function (results) {
+          var tsToken = results[0], pngBlob = results[1];
+          var fd = new FormData();
+          if (pngBlob) fd.append('artworkFile', new File([pngBlob], 'medalpinsupply-pantone-card.png', { type: 'image/png' }));
+          fd.append('workEmail', email);
+          fd.append('fullName', 'Pantone Color Matcher User');
+          fd.append('productName', (prodEl && prodEl.value) || 'Custom Enamel Pins');
+          fd.append('estimatedQuantity', '300+ pcs (Pantone Matched)');
+          fd.append('brandingMode', currentPlating + ' + ' + colorSheet.length + ' PMS C Colors');
+          fd.append('inquiryDetails', '=== PANTONE COLOR MATCHER SHEET ===\n' + getSheetText() + '\nNotes: ' + ((notesEl && notesEl.value) || 'None'));
+          if (tsToken) { fd.append('turnstileToken', tsToken); fd.append('cf-turnstile-response', tsToken); }
+          fd.append('pageUrl', window.location.href);
+          fd.append('pageReferrer', document.referrer || 'Direct Visit');
+          fd.append('browserLanguage', navigator.language || 'en');
+          fd.append('timeOnPageSeconds', Math.max(1, Math.round((Date.now() - pageEnterTs) / 1000)) + 's');
+
+          fetch('/api/contact', { method: 'POST', body: fd })
+            .then(function (r) { return r.json(); })
+            .then(function (json) {
+              if (json && json.success) {
+                statusEl.hidden = false;
+                statusEl.className = 'rfq-status is-success';
+                statusEl.textContent = '✅ Pantone Color Card sent! Check ' + email + ' shortly.';
+                trackTool('generate_lead', 'pantone_sheet_rfq', { currency: 'USD', value: 1 });
+              } else {
+                statusEl.hidden = false;
+                statusEl.className = 'rfq-status is-error';
+                statusEl.textContent = (json && (json.error || json.message)) || 'Submission error. Please email sales@medalpinsupply.com.';
+              }
+            })
+            .catch(function () {
+              statusEl.hidden = false;
+              statusEl.className = 'rfq-status is-error';
+              statusEl.textContent = 'Network error. Download your PNG card above and email sales@medalpinsupply.com.';
+            })
+            .finally(function () {
+              submitBtn.disabled = false;
+              submitBtn.textContent = 'Email Pantone Card to Engineering Desk →';
+            });
+        });
+      });
+    }
+  })();
+</script>
+
+<style>
+  .pantone-workbench-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.92fr);
+    gap: 1.75rem;
+    align-items: start;
+  }
+  .pw-left-col, .pw-right-col { min-width: 0; max-width: 100%; }
+  .pw-tabs { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0.45rem; margin-bottom: 0.85rem; }
+  .pw-tab {
+    padding: 0.68rem 0.45rem; border-radius: 10px; border: 1px solid #cbd5e1;
+    background: #ffffff; color: #334155; font-size: 0.8rem; font-weight: 700; cursor: pointer;
+  }
+  .pw-tab.active, .pw-tab:hover { background: #0f172a; color: #ffffff; border-color: #0f172a; }
+
+  .pw-card {
+    background: #ffffff; border: 1px solid #e2e8f0; border-radius: 14px; padding: 1.35rem;
+    box-shadow: 0 8px 24px rgba(15, 23, 42, 0.05); margin-bottom: 1.15rem;
+  }
+  .pw-pane { display: none; }
+  .pw-pane.active { display: block; }
+
+  .upload-bar { display: flex; flex-wrap: wrap; gap: 0.65rem; align-items: center; margin-bottom: 0.45rem; }
+  .upload-drop-btn {
+    position: relative; display: inline-flex; align-items: center; padding: 0.65rem 1rem;
+    border-radius: 9px; background: #0284c7; color: #ffffff; font-size: 0.84rem; font-weight: 700; cursor: pointer;
+  }
+  .sr-only-file { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); border: 0; }
+  .btn-demo-crest { font-size: 0.8rem; padding: 0.6rem 0.9rem; }
+  .privacy-note { font-size: 0.74rem; color: #64748b; margin: 0 0 0.85rem; }
+
+  .canvas-eyedropper-box { border: 1px solid #cbd5e1; border-radius: 12px; overflow: hidden; background: #f8fafc; margin-bottom: 1rem; }
+  #pt-canvas { display: block; width: 100%; height: auto; cursor: crosshair; }
+  .eyedropper-bar {
+    display: flex; align-items: center; gap: 0.7rem; padding: 0.65rem 0.85rem;
+    background: #0f172a; color: #ffffff;
+  }
+  .eye-swatch { width: 32px; height: 32px; border-radius: 7px; border: 2px solid #ffffff; flex-shrink: 0; }
+  .eye-info { flex: 1; min-width: 0; display: flex; flex-direction: column; }
+  .eye-info strong { font-size: 0.84rem; color: #ffffff; }
+  .eye-info span { font-size: 0.74rem; color: #cbd5e1; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .btn-mini-add {
+    padding: 0.36rem 0.7rem; border-radius: 7px; border: 1px solid #0284c7;
+    background: #0284c7; color: #ffffff; font-size: 0.74rem; font-weight: 700; cursor: pointer; flex-shrink: 0;
+  }
+  .btn-mini-add:hover { background: #0369a1; }
+
+  .ext-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.65rem; font-size: 0.82rem; color: #0f172a; }
+  .ext-head span { font-size: 0.74rem; color: #64748b; }
+  .extracted-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0.65rem; }
+  .ext-card { border: 1px solid #e2e8f0; border-radius: 10px; overflow: hidden; background: #ffffff; }
+  .ext-dual-bar { display: grid; grid-template-columns: 1fr 1fr; height: 42px; }
+  .ext-body { padding: 0.55rem; display: flex; flex-direction: column; gap: 0.25rem; }
+  .ext-body strong { font-size: 0.79rem; color: #0f172a; }
+  .ext-body span { font-size: 0.69rem; color: #475569; }
+  .ext-body .btn-mini-add { margin-top: 0.2rem; width: 100%; }
+
+  .hex-input-box { display: flex; gap: 0.9rem; align-items: flex-end; margin-bottom: 1.1rem; flex-wrap: wrap; }
+  .hex-picker-label {
+    display: inline-flex; align-items: center; gap: 0.45rem; height: 44px; padding: 0 0.85rem;
+    border-radius: 9px; border: 1px solid #cbd5e1; background: #f8fafc; font-size: 0.82rem; font-weight: 700; cursor: pointer;
+  }
+  .hex-picker-label input[type="color"] { width: 26px; height: 26px; border: none; background: transparent; cursor: pointer; }
+  .hex-text-wrap { flex: 1; min-width: 170px; display: flex; flex-direction: column; gap: 0.3rem; }
+  .hex-text-wrap label { font-size: 0.8rem; font-weight: 700; color: #334155; }
+  .hex-text-wrap input { height: 44px; padding: 0 0.85rem; border: 1px solid #cbd5e1; border-radius: 9px; font-size: 0.95rem; font-weight: 700; }
+
+  .hex-matches-list { display: flex; flex-direction: column; gap: 0.55rem; }
+  .hex-match-row {
+    display: flex; align-items: center; gap: 0.75rem; padding: 0.55rem 0.75rem;
+    border: 1px solid #e2e8f0; border-radius: 10px; background: #f8fafc;
+  }
+  .hm-split { display: grid; grid-template-columns: 1fr 1fr; width: 56px; height: 36px; border-radius: 7px; overflow: hidden; border: 1px solid #cbd5e1; flex-shrink: 0; }
+  .hm-meta { flex: 1; min-width: 0; display: flex; flex-direction: column; }
+  .hm-meta strong { font-size: 0.86rem; color: #0f172a; }
+  .hm-meta span { font-size: 0.73rem; color: #475569; }
+
+  .search-controls { display: flex; flex-direction: column; gap: 0.65rem; margin-bottom: 0.85rem; }
+  #pt-search-input { height: 42px; padding: 0 0.9rem; border: 1px solid #cbd5e1; border-radius: 9px; font-size: 0.9rem; width: 100%; box-sizing: border-box; }
+  .family-pills { display: flex; flex-wrap: wrap; gap: 0.35rem; }
+  .fam-pill {
+    padding: 0.32rem 0.65rem; border-radius: 999px; border: 1px solid #cbd5e1; background: #f8fafc;
+    font-size: 0.73rem; font-weight: 700; color: #334155; cursor: pointer;
+  }
+  .fam-pill.active, .fam-pill:hover { background: #0f172a; color: #ffffff; border-color: #0f172a; }
+  .library-swatch-grid {
+    display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0.45rem;
+    max-height: 410px; overflow-y: auto; padding-right: 0.2rem;
+  }
+  .lib-swatch-btn {
+    display: flex; flex-direction: column; align-items: flex-start; padding: 0.38rem;
+    border: 1px solid #e2e8f0; border-radius: 8px; background: #ffffff; cursor: pointer; text-align: left;
+  }
+  .lib-swatch-btn:hover { border-color: #0284c7; background: #f0f9ff; }
+  .lib-chip { width: 100%; height: 28px; border-radius: 5px; border: 1px solid rgba(0, 0, 0, 0.12); margin-bottom: 0.3rem; }
+  .lib-swatch-btn strong { font-size: 0.72rem; color: #0f172a; }
+  .lib-swatch-btn em { font-style: normal; font-size: 0.65rem; color: #64748b; }
+
+  /* RIGHT SHEET */
+  .sheet-topbar { display: flex; justify-content: space-between; align-items: flex-start; gap: 0.5rem; margin-bottom: 0.85rem; }
+  .sheet-title { margin: 0 0 0.18rem; font-size: 1.08rem; color: #0f172a; }
+  .sheet-count { font-size: 0.77rem; color: #475569; font-weight: 600; }
+  .btn-clear-sm { padding: 0.3rem 0.65rem; border-radius: 7px; border: 1px solid #cbd5e1; background: #f8fafc; font-size: 0.74rem; font-weight: 700; color: #475569; cursor: pointer; }
+
+  .plating-tester-box { background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 10px; padding: 0.75rem; margin-bottom: 0.9rem; }
+  .plating-tester-box label { display: block; font-size: 0.76rem; font-weight: 700; color: #334155; margin-bottom: 0.45rem; }
+  .plating-mini-row { display: flex; flex-wrap: wrap; gap: 0.35rem; }
+  .pm-btn {
+    padding: 0.34rem 0.6rem; border-radius: 7px; border: 1px solid #cbd5e1; background: #ffffff;
+    color: #334155; font-size: 0.73rem; font-weight: 700; cursor: pointer;
+  }
+  .pm-btn.active, .pm-btn:hover { background: #0f172a; color: #ffffff; border-color: #0f172a; }
+
+  .color-sheet-list { display: flex; flex-direction: column; gap: 0.5rem; margin-bottom: 1rem; }
+  .empty-sheet-hint { padding: 1rem; border-radius: 9px; background: #f8fafc; border: 1px dashed #cbd5e1; font-size: 0.82rem; color: #64748b; text-align: center; }
+  .sheet-row {
+    display: flex; align-items: center; gap: 0.75rem; padding: 0.55rem 0.7rem;
+    border: 1px solid #e2e8f0; border-radius: 10px; background: #ffffff;
+  }
+  .sheet-bezel { width: 42px; height: 42px; border-radius: 9px; border-width: 5px; border-style: solid; flex-shrink: 0; }
+  .sheet-meta { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 0.12rem; }
+  .sheet-meta strong { font-size: 0.85rem; color: #0f172a; }
+  .sheet-meta span { font-size: 0.74rem; color: #475569; }
+  .cr-badge { font-style: normal; font-size: 0.7rem; font-weight: 700; }
+  .cr-badge.is-ok { color: #059669; }
+  .cr-badge.is-warn { color: #b45309; }
+  .sheet-rm-btn { width: 28px; height: 28px; border-radius: 50%; border: 1px solid #e2e8f0; background: #f8fafc; color: #475569; font-weight: 700; cursor: pointer; }
+
+  .sheet-export-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0.55rem; }
+  .sheet-export-grid .btn { font-size: 0.76rem; padding: 0.65rem 0.45rem; justify-content: center; text-align: center; }
+
+  .two-col-fields { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.85rem; }
+  .calc-field { display: flex; flex-direction: column; gap: 0.35rem; margin-bottom: 0.9rem; min-width: 0; }
+  .calc-field label { font-size: 0.82rem; font-weight: 700; color: #334155; }
+  .calc-field input, .calc-field select { height: 42px; padding: 0 0.85rem; border: 1px solid #cbd5e1; border-radius: 8px; font-size: 0.9rem; width: 100%; box-sizing: border-box; }
+  .rfq-head h3 { margin: 0 0 0.3rem; font-size: 1.04rem; color: #0f172a; }
+  .rfq-head p { margin: 0 0 0.85rem; font-size: 0.82rem; color: #475569; }
+  .btn-rfq-submit { width: 100%; justify-content: center; }
+  .rfq-status { margin-top: 0.75rem; padding: 0.75rem 0.9rem; border-radius: 8px; font-size: 0.84rem; font-weight: 600; }
+  .rfq-status.is-success { background: #ecfdf5; border: 1px solid #a7f3d0; color: #065f46; }
+  .rfq-status.is-error { background: #fef2f2; border: 1px solid #fecaca; color: #b91c1c; }
+
+  .table-scroll-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; margin-bottom: 1.1rem; }
+  .comparison-table { width: 100%; border-collapse: collapse; font-size: 0.86rem; background: #ffffff; border: 1px solid #e2e8f0; }
+  .comparison-table thead th { background: #0f172a; color: #ffffff; padding: 0.85rem 0.9rem; text-align: left; }
+  .comparison-table tbody td { padding: 0.8rem 0.9rem; border-bottom: 1px solid #e2e8f0; color: #1e293b; }
+  .comparison-table tbody tr:hover td { background-color: #f1f5f9; }
+  .ref-cross-strip { display: flex; flex-wrap: wrap; justify-content: center; gap: 1rem; font-size: 0.84rem; }
+  .ref-cross-strip a { color: #0284c7; font-weight: 700; text-decoration: none; }
+  .ref-cross-strip a:hover { text-decoration: underline; }
+
+  @media (max-width: 960px) {
+    .pantone-workbench-grid { grid-template-columns: minmax(0, 1fr); }
+    .extracted-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .library-swatch-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  }
+  @media (max-width: 640px) {
+    .hero-actions { flex-direction: column; width: 100%; gap: 0.75rem; }
+    .hero-actions .btn { width: 100%; justify-content: center; text-align: center; }
+    .pw-tabs, .two-col-fields, .sheet-export-grid { grid-template-columns: minmax(0, 1fr); }
+    .library-swatch-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  }
+</style>
