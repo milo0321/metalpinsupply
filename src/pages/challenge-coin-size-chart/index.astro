@@ -15,11 +15,13 @@ const catalogUrl = `https://medalpinsupply.com${getLocalizedPath('/wholesale-cat
 const SIZE_PRESETS = [
   {
     id: 'pin-25',
+    kind: 'pin',
     type: 'Enamel Pin',
     inches: '1.0"',
     mm: '25.4 mm',
     diameterMm: 25.4,
     thickness: '1.2 mm',
+    thickMm: 1.2,
     weight: '8 g (0.28 oz)',
     minFont: '4.5 pt',
     detailLevel: 'Clean 2D logo, 1–3 spot enamel colors',
@@ -28,11 +30,13 @@ const SIZE_PRESETS = [
   },
   {
     id: 'pin-32',
+    kind: 'pin',
     type: 'Enamel Pin',
     inches: '1.25"',
     mm: '31.8 mm',
     diameterMm: 31.8,
     thickness: '1.5 mm',
+    thickMm: 1.5,
     weight: '12 g (0.42 oz)',
     minFont: '5.0 pt',
     detailLevel: 'Detailed 2D hard/soft enamel + backstamp',
@@ -41,11 +45,13 @@ const SIZE_PRESETS = [
   },
   {
     id: 'coin-38',
+    kind: 'coin',
     type: 'Challenge Coin',
     inches: '1.5"',
     mm: '38.1 mm',
     diameterMm: 38.1,
     thickness: '3.0 mm',
+    thickMm: 3.0,
     weight: '26 g (0.92 oz)',
     minFont: '5.0 pt',
     detailLevel: 'Compact 2D relief + rim text',
@@ -54,11 +60,13 @@ const SIZE_PRESETS = [
   },
   {
     id: 'coin-44',
+    kind: 'coin',
     type: 'Challenge Coin',
     inches: '1.75"',
     mm: '44.5 mm',
     diameterMm: 44.5,
     thickness: '3.5 mm',
+    thickMm: 3.5,
     weight: '36 g (1.27 oz)',
     minFont: '5.5 pt',
     detailLevel: 'Standard 2D/3D dual-sided relief + rope/spur edge',
@@ -67,11 +75,13 @@ const SIZE_PRESETS = [
   },
   {
     id: 'coin-51',
+    kind: 'coin',
     type: 'Challenge Coin',
     inches: '2.0"',
     mm: '50.8 mm',
     diameterMm: 50.8,
     thickness: '3.8 mm',
+    thickMm: 3.8,
     weight: '48 g (1.69 oz)',
     minFont: '6.0 pt',
     detailLevel: 'Deep 3D sculpted emblems + diamond-cut edge + enamel',
@@ -80,11 +90,13 @@ const SIZE_PRESETS = [
   },
   {
     id: 'coin-57',
+    kind: 'coin',
     type: 'Challenge Coin',
     inches: '2.25"',
     mm: '57.2 mm',
     diameterMm: 57.2,
     thickness: '4.0 mm',
+    thickMm: 4.0,
     weight: '62 g (2.19 oz)',
     minFont: '6.5 pt',
     detailLevel: 'High-relief 3D architecture + recessed cutout / bottle opener',
@@ -93,11 +105,13 @@ const SIZE_PRESETS = [
   },
   {
     id: 'coin-64',
+    kind: 'coin',
     type: 'Challenge Coin',
     inches: '2.5"',
     mm: '63.5 mm',
     diameterMm: 63.5,
     thickness: '4.0 mm',
+    thickMm: 4.0,
     weight: '78 g (2.75 oz)',
     minFont: '7.0 pt',
     detailLevel: 'Museum-grade 3D sculpt + spinner inner core + antique dual-tone',
@@ -106,11 +120,13 @@ const SIZE_PRESETS = [
   },
   {
     id: 'coin-76',
+    kind: 'coin',
     type: 'Presentation Coin / Medal',
     inches: '3.0"',
     mm: '76.2 mm',
     diameterMm: 76.2,
     thickness: '4.5 mm',
+    thickMm: 4.5,
     weight: '115 g (4.06 oz)',
     minFont: '8.0 pt',
     detailLevel: 'Exhibition-scale 3D multi-layer relief + velvet box',
@@ -154,7 +170,7 @@ const breadcrumbSchema = {
 <Layout
   title={sc.metaTitle}
   description={sc.metaDesc}
-  ogImage="/images/factory/cnc-mold-engraving-300t-800t-stamping-line.webp"
+  ogImage="/images/studio/challenge-coin-50mm-in-hand-reference.webp"
   activePage="wholesale-catalog"
   jsonLd={[appSchema, faqSchema, breadcrumbSchema]}
 >
@@ -187,8 +203,8 @@ const breadcrumbSchema = {
             <strong class="glass-kpi-val">3.0 – 4.0 mm</strong>
           </div>
           <div class="glass-kpi-card">
-            <span class="glass-kpi-label">Pin Sizes</span>
-            <strong class="glass-kpi-val">0.75" – 1.5"</strong>
+            <span class="glass-kpi-label">Everyday References</span>
+            <strong class="glass-kpi-val">Quarter · €1 · Card</strong>
           </div>
           <div class="glass-kpi-card">
             <span class="glass-kpi-label">Factory MOQ</span>
@@ -206,21 +222,21 @@ const breadcrumbSchema = {
 
       <div class="hero-showcase-card">
         <div class="hero-showcase-top">
-          <span class="sku-pill">CNC Steel Die Spec</span>
+          <span class="sku-pill">2.0" (50.8 mm) In-Hand Scale</span>
           <span class="hero-showcase-price">±0.05 mm Tolerance</span>
         </div>
         <div class="hero-showcase-img-wrap">
           <img
-            src="/images/factory/cnc-mold-engraving-300t-800t-stamping-line.webp"
-            alt="CNC steel mold engraving and 300T hydraulic coining line for custom challenge coins"
-            width="480"
-            height="360"
+            src="/images/studio/challenge-coin-50mm-in-hand-reference.webp"
+            alt="Real 2.0 inch (50.8 mm) custom antique-gold challenge coin held in palm beside a steel metric ruler"
+            width="800"
+            height="600"
             loading="eager"
           />
         </div>
         <div class="hero-showcase-meta">
-          <span>2D Flat &amp; 3D Relief</span>
-          <span>Zinc / Brass / Bronze</span>
+          <span>US Quarter / €1 Compare</span>
+          <span>1.0" – 3.0" True Scale</span>
           <span>24h Free Vector Proof</span>
         </div>
       </div>
@@ -230,6 +246,7 @@ const breadcrumbSchema = {
   <div class="container">
     <GeoDirectAnswer title={sc.geoTitle} answer={sc.geoAnswer} />
 
+    <!-- SECTION 1: INTERACTIVE PHYSICAL SIDE-BY-SIDE COMPARATOR -->
     <section id="mps-size-comparator" class="section size-tool-section">
       <div class="section-header-center">
         <span class="badge">{sc.toolBadge}</span>
@@ -238,15 +255,17 @@ const breadcrumbSchema = {
       </div>
 
       <div class="size-preset-bar" role="tablist" aria-label="Diameter Presets">
-        {SIZE_PRESETS.map((p, idx) => (
+        {SIZE_PRESETS.map((p) => (
           <button
             type="button"
             class:list={['size-pill-btn', { active: p.id === 'coin-51' }]}
             data-preset-id={p.id}
+            data-kind={p.kind}
             data-inches={p.inches}
             data-mm={p.mm}
             data-diam={p.diameterMm}
             data-thickness={p.thickness}
+            data-thick-mm={p.thickMm}
             data-weight={p.weight}
             data-font={p.minFont}
             data-detail={p.detailLevel}
@@ -261,40 +280,81 @@ const breadcrumbSchema = {
 
       <div class="comparator-stage">
         <div class="comparator-visual-box">
-          <div class="visual-pair">
-            <div class="visual-circle-col">
-              <div class="circle-stage">
-                <svg id="ref-quarter-svg" viewBox="0 0 200 200" width="180" height="180" aria-label="US Quarter Reference 24.26mm">
-                  <circle cx="100" cy="100" r="30.3" fill="#e2e8f0" stroke="#64748b" stroke-width="2" stroke-dasharray="4 3" />
-                  <text x="100" y="96" text-anchor="middle" font-size="11" font-weight="700" fill="#1e293b">0.955"</text>
-                  <text x="100" y="110" text-anchor="middle" font-size="9.5" font-weight="600" fill="#475569">24.26 mm</text>
-                </svg>
-              </div>
-              <span class="circle-caption">Reference: US Quarter</span>
+          <!-- Switchable Physical Reference Object -->
+          <div class="ref-switcher-header">
+            <div class="ref-switcher-bar" role="group" aria-label="Everyday Reference Object">
+              <button type="button" class="ref-btn active" data-ref="quarter">US Quarter (24.26 mm)</button>
+              <button type="button" class="ref-btn" data-ref="euro">€1 Euro (23.25 mm)</button>
+              <button type="button" class="ref-btn" data-ref="card">Credit Card (85.6 mm)</button>
             </div>
+            <span class="size-ratio-badge" id="size-ratio-badge">2.09× Ø · 4.38× area</span>
+          </div>
 
-            <div class="visual-vs">vs</div>
-
-            <div class="visual-circle-col">
-              <div class="circle-stage">
-                <svg id="selected-coin-svg" viewBox="0 0 200 200" width="180" height="180" aria-label="Selected Challenge Coin Proportional Diameter">
-                  <defs>
-                    <radialGradient id="coinGrad" cx="35%" cy="35%" r="70%">
-                      <stop offset="0%" stop-color="#fef08a" />
-                      <stop offset="55%" stop-color="#d97706" />
-                      <stop offset="100%" stop-color="#78350f" />
-                    </radialGradient>
-                  </defs>
-                  <circle id="selected-coin-outer" cx="100" cy="100" r="63.5" fill="url(#coinGrad)" stroke="#92400e" stroke-width="3" />
-                  <circle id="selected-coin-inner" cx="100" cy="100" r="54" fill="none" stroke="#fef3c7" stroke-width="1.5" stroke-dasharray="3 2" />
-                  <text id="svg-coin-inches" x="100" y="96" text-anchor="middle" font-size="14" font-weight="800" fill="#ffffff">2.0"</text>
-                  <text id="svg-coin-mm" x="100" y="114" text-anchor="middle" font-size="11" font-weight="600" fill="#fef3c7">50.8 mm</text>
-                </svg>
+          <!-- Calibrated True-to-Scale Physical Mat -->
+          <div class="physical-compare-mat">
+            <div class="compare-baseline-grid">
+              <!-- Reference Item (Quarter / Euro / Credit Card) -->
+              <div class="physical-obj-col">
+                <div class="caliper-tag" id="ref-caliper-tag">24.26 mm (0.955")</div>
+                <div class="physical-item-frame" id="ref-quarter-frame" style="--obj-w: 24.26;">
+                  <img
+                    id="ref-coin-photo"
+                    src="/images/studio/reference-us-quarter-silver.webp"
+                    alt="United States Quarter 24.26 mm physical size reference"
+                    width="600"
+                    height="600"
+                    loading="eager"
+                  />
+                </div>
+                <div class="physical-card-frame" id="ref-card-frame" hidden style="--card-w: 85.6; --card-h: 53.98;">
+                  <div class="card-chip"></div>
+                  <span class="card-brand">BANK CARD REF</span>
+                  <span class="card-dims">85.6 × 53.98 mm (ISO ID-1)</span>
+                </div>
+                <span class="circle-caption" id="ref-caption">US Quarter · 24.26 mm</span>
               </div>
-              <span class="circle-caption" id="visual-selected-label">Selected: 2.0" Challenge Coin</span>
+
+              <div class="visual-vs">vs</div>
+
+              <!-- Selected Coin / Pin Real Studio Photo -->
+              <div class="physical-obj-col">
+                <div class="caliper-tag is-primary" id="sel-caliper-tag">2.0" · 50.8 mm</div>
+                <div class="physical-item-frame is-selected" id="selected-coin-frame" style="--obj-w: 50.8;">
+                  <img
+                    id="selected-coin-photo"
+                    src="/images/studio/challenge-coin-size-sample-antique-gold.webp"
+                    alt="Selected custom challenge coin true-to-scale physical preview"
+                    width="600"
+                    height="600"
+                    loading="eager"
+                  />
+                </div>
+                <span class="circle-caption" id="visual-selected-label">2.0" Challenge Coin</span>
+              </div>
             </div>
           </div>
-          <p class="scale-note">Proportional SVG ratio (1 mm = 2.5 SVG units inside viewBox; exact size depends on monitor DPI).</p>
+
+          <!-- Side-Edge Thickness Comparator -->
+          <div class="thickness-compare-strip">
+            <div class="thick-strip-head">
+              <strong>Side-Edge Thickness Comparison</strong>
+              <span id="thick-ratio-label">2.17× thicker than a US Quarter</span>
+            </div>
+            <div class="thick-bars-row">
+              <div class="thick-row-item">
+                <span class="thick-name">US Quarter Edge (1.75 mm)</span>
+                <div class="thick-bar-track">
+                  <span class="thick-edge-bar is-ref" style="height: 5.6px;"></span>
+                </div>
+              </div>
+              <div class="thick-row-item">
+                <span class="thick-name" id="thick-sel-name">Selected Edge (3.8 mm)</span>
+                <div class="thick-bar-track">
+                  <span class="thick-edge-bar is-gold" id="thickness-selected-bar" style="height: 12.2px;"></span>
+                </div>
+              </div>
+            </div>
+          </div>
         </div>
 
         <div class="comparator-spec-card">
@@ -316,6 +376,102 @@ const breadcrumbSchema = {
             </button>
             <a href={getLocalizedPath('/custom-coin-generator', currentLang)} class="btn btn-primary">{sc.ctaGenerator}</a>
             <a href={getLocalizedPath('/contact', currentLang)} class="btn btn-outline">{sc.ctaQuote}</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 2: ALL 9 PHYSICAL SIZES SIDE-BY-SIDE LINEUP + IN-HAND PALM REFERENCE -->
+    <section id="mps-physical-lineup" class="section lineup-section">
+      <div class="section-header-center">
+        <span class="badge">True-to-Scale Studio Lineup</span>
+        <h2 class="section-title">Every Coin &amp; Pin Diameter Side-by-Side (1.0" – 3.0")</h2>
+        <p class="section-subtitle">Aligned on a calibrated millimeter baseline against a US Quarter (24.26 mm) and Standard Credit Card short edge (54.0 mm). Click any item to inspect full specs.</p>
+      </div>
+
+      <div class="physical-lineup-card">
+        <div class="lineup-scroll-wrap">
+          <div class="lineup-track">
+            <!-- Credit Card Short Edge (53.98 mm) Horizontal Datum Line -->
+            <div class="card-height-datum" aria-hidden="true">
+              <span>Credit Card Height Datum: 54.0 mm (2.125")</span>
+            </div>
+
+            <!-- Everyday US Quarter Datum -->
+            <div class="lineup-item is-ref-item">
+              <div class="lineup-coin-wrap" style="--lu-d: 24.26;">
+                <img
+                  src="/images/studio/reference-us-quarter-silver.webp"
+                  alt="US Quarter 24.26 mm reference"
+                  width="600"
+                  height="600"
+                  loading="lazy"
+                />
+              </div>
+              <div class="lineup-labels">
+                <strong>0.955"</strong>
+                <span>24.3 mm</span>
+                <em class="lu-tag is-ref">US Quarter</em>
+              </div>
+            </div>
+
+            <!-- All 8 Factory Coin & Pin Presets -->
+            {SIZE_PRESETS.map((p) => (
+              <button
+                type="button"
+                class:list={['lineup-item', 'is-clickable', { active: p.id === 'coin-51' }]}
+                data-lineup-id={p.id}
+                title={`Select ${p.inches} (${p.mm}) ${p.type}`}
+              >
+                <div class="lineup-coin-wrap" style={`--lu-d: ${p.diameterMm};`}>
+                  <img
+                    src={p.kind === 'pin' ? '/images/studio/enamel-pin-size-sample-gold.webp' : '/images/studio/challenge-coin-size-sample-antique-gold.webp'}
+                    alt={`${p.inches} (${p.mm}) ${p.type} scale preview`}
+                    width="600"
+                    height="600"
+                    loading="lazy"
+                  />
+                </div>
+                <div class="lineup-labels">
+                  <strong>{p.inches}</strong>
+                  <span>{p.mm}</span>
+                  <em class:list={['lu-tag', { 'is-best': p.id === 'coin-51' }]}>
+                    {p.id === 'coin-51' ? '#1 Bestseller' : p.kind === 'pin' ? 'Pin' : 'Coin'}
+                  </em>
+                </div>
+              </button>
+            ))}
+          </div>
+        </div>
+      </div>
+
+      <!-- In-Hand 50.8 mm Palm Reference Card -->
+      <div class="in-hand-ref-card">
+        <div class="in-hand-photo-col">
+          <img
+            src="/images/studio/challenge-coin-50mm-in-hand-reference.webp"
+            alt="Real 2.0 inch (50.8 mm) custom challenge coin held in an adult palm beside a metric ruler"
+            width="800"
+            height="600"
+            loading="lazy"
+          />
+        </div>
+        <div class="in-hand-guide-col">
+          <span class="spec-type-tag">Real-World Tactile Scale Guide</span>
+          <h3>How Big Does Each Diameter Feel in Hand?</h3>
+          <div class="feel-tiers">
+            <div class="feel-tier">
+              <strong>1.5" – 1.75" (38.1 – 44.5 mm · Pocket Carry)</strong>
+              <p>Comparable to a US Silver Dollar or casino poker chip (~40 mm). Compact, light (26–36 g), and fits easily into uniform coin pockets.</p>
+            </div>
+            <div class="feel-tier is-featured">
+              <strong>2.0" (50.8 mm · #1 Military &amp; Corporate Standard)</strong>
+              <p>Slightly smaller than a credit card's short edge (54 mm). Fills the center of an adult palm (as shown left) with 48 g solid heft and crisp 3D relief.</p>
+            </div>
+            <div class="feel-tier">
+              <strong>2.25" – 3.0" (57.2 – 76.2 mm · VIP &amp; Finisher Grade)</strong>
+              <p>Noticeably wider than a credit card's 54 mm height. Heavy 62–115 g weight engineered for velvet presentation boxes, desk displays, and race medals.</p>
+            </div>
           </div>
         </div>
       </div>
@@ -381,10 +537,23 @@ const breadcrumbSchema = {
 <script is:inline>
   (function () {
     var btns = document.querySelectorAll('.size-pill-btn');
-    var outer = document.getElementById('selected-coin-outer');
-    var inner = document.getElementById('selected-coin-inner');
-    var svgIn = document.getElementById('svg-coin-inches');
-    var svgMm = document.getElementById('svg-coin-mm');
+    var lineupBtns = document.querySelectorAll('.lineup-item[data-lineup-id]');
+    var refBtns = document.querySelectorAll('.ref-btn');
+
+    var refCoinFrame = document.getElementById('ref-quarter-frame');
+    var refCardFrame = document.getElementById('ref-card-frame');
+    var refCoinPhoto = document.getElementById('ref-coin-photo');
+    var refCaliperTag = document.getElementById('ref-caliper-tag');
+    var refCaption = document.getElementById('ref-caption');
+    var selCoinFrame = document.getElementById('selected-coin-frame');
+    var selCoinPhoto = document.getElementById('selected-coin-photo');
+    var selCaliperTag = document.getElementById('sel-caliper-tag');
+    var ratioBadge = document.getElementById('size-ratio-badge');
+
+    var thickSelBar = document.getElementById('thickness-selected-bar');
+    var thickSelName = document.getElementById('thick-sel-name');
+    var thickRatioLbl = document.getElementById('thick-ratio-label');
+
     var visualLbl = document.getElementById('visual-selected-label');
     var specType = document.getElementById('spec-type');
     var specHeading = document.getElementById('spec-heading');
@@ -396,6 +565,31 @@ const breadcrumbSchema = {
     var specUse = document.getElementById('spec-use');
     var copyBtn = document.getElementById('copy-size-spec-btn');
 
+    var REF_DATA = {
+      quarter: {
+        diam: 24.26,
+        caliper: '24.26 mm (0.955")',
+        caption: 'US Quarter · 24.26 mm',
+        img: '/images/studio/reference-us-quarter-silver.webp'
+      },
+      euro: {
+        diam: 23.25,
+        caliper: '23.25 mm (0.915")',
+        caption: '€1 Euro Coin · 23.25 mm',
+        img: '/images/studio/reference-1-euro-coin.webp'
+      },
+      card: {
+        diam: 53.98,
+        caliper: '85.6 × 53.98 mm',
+        caption: 'ISO Credit Card',
+        img: ''
+      }
+    };
+
+    var currentRef = 'quarter';
+    var currentDiam = 50.8;
+    var currentSummary = '2.0" (50.8 mm) Challenge Coin | Thickness: 3.8 mm | Weight: 48 g (1.69 oz) | Min Font: 6.0 pt';
+
     function trackTool(eventName, label) {
       try {
         if (typeof window.gtag === 'function') {
@@ -404,43 +598,115 @@ const breadcrumbSchema = {
       } catch (e) {}
     }
 
-    var currentSummary = '2.0" (50.8 mm) Challenge Coin | Thickness: 3.8 mm | Weight: 48 g (1.69 oz) | Min Font: 6.0 pt';
+    function updateReferenceVisual() {
+      var refInfo = REF_DATA[currentRef] || REF_DATA.quarter;
+      if (currentRef === 'card') {
+        if (refCoinFrame) refCoinFrame.hidden = true;
+        if (refCardFrame) refCardFrame.hidden = false;
+        var cardPct = Math.round((currentDiam / 53.98) * 100);
+        if (ratioBadge) ratioBadge.textContent = cardPct + '% of credit card height';
+      } else {
+        if (refCoinFrame) {
+          refCoinFrame.hidden = false;
+          refCoinFrame.style.setProperty('--obj-w', String(refInfo.diam));
+        }
+        if (refCardFrame) refCardFrame.hidden = true;
+        if (refCoinPhoto && refCoinPhoto.getAttribute('src') !== refInfo.img) {
+          refCoinPhoto.setAttribute('src', refInfo.img);
+        }
+        var dRatio = (currentDiam / refInfo.diam).toFixed(2);
+        var aRatio = Math.pow(currentDiam / refInfo.diam, 2).toFixed(2);
+        if (ratioBadge) ratioBadge.textContent = dRatio + '× Ø · ' + aRatio + '× area';
+      }
+      if (refCaliperTag) refCaliperTag.textContent = refInfo.caliper;
+      if (refCaption) refCaption.textContent = refInfo.caption;
+    }
+
+    function selectPresetById(presetId, emitTrack) {
+      var targetBtn = null;
+      btns.forEach(function (b) {
+        var match = b.getAttribute('data-preset-id') === presetId;
+        b.classList.toggle('active', match);
+        if (match) targetBtn = b;
+      });
+      lineupBtns.forEach(function (lb) {
+        lb.classList.toggle('active', lb.getAttribute('data-lineup-id') === presetId);
+      });
+      if (!targetBtn) return;
+
+      var diam = parseFloat(targetBtn.getAttribute('data-diam') || '50.8');
+      var thickMm = parseFloat(targetBtn.getAttribute('data-thick-mm') || '3.8');
+      var kind = targetBtn.getAttribute('data-kind') || 'coin';
+      var inches = targetBtn.getAttribute('data-inches') || '';
+      var mm = targetBtn.getAttribute('data-mm') || '';
+      var typ = targetBtn.getAttribute('data-type') || '';
+      var thick = targetBtn.getAttribute('data-thickness') || '';
+      var weight = targetBtn.getAttribute('data-weight') || '';
+      var font = targetBtn.getAttribute('data-font') || '';
+      var detail = targetBtn.getAttribute('data-detail') || '';
+      var use = targetBtn.getAttribute('data-use') || '';
+
+      currentDiam = diam;
+      if (selCoinFrame) selCoinFrame.style.setProperty('--obj-w', String(diam));
+      if (selCoinPhoto) {
+        var targetPhoto = kind === 'pin'
+          ? '/images/studio/enamel-pin-size-sample-gold.webp'
+          : '/images/studio/challenge-coin-size-sample-antique-gold.webp';
+        if (selCoinPhoto.getAttribute('src') !== targetPhoto) {
+          selCoinPhoto.setAttribute('src', targetPhoto);
+        }
+      }
+      if (selCaliperTag) selCaliperTag.textContent = inches + ' · ' + mm;
+      if (visualLbl) visualLbl.textContent = inches + ' ' + typ;
+
+      if (thickSelBar) thickSelBar.style.height = Math.max(3.5, thickMm * 3.2).toFixed(1) + 'px';
+      if (thickSelName) thickSelName.textContent = 'Selected Edge (' + thick + ')';
+      if (thickRatioLbl) {
+        var tRatio = (thickMm / 1.75).toFixed(2);
+        thickRatioLbl.textContent = thickMm >= 1.75
+          ? (tRatio + '× thicker than a US Quarter')
+          : (Math.round((thickMm / 1.75) * 100) + '% of US Quarter thickness');
+      }
+
+      if (specType) specType.textContent = typ;
+      if (specHeading) specHeading.textContent = inches + ' (' + mm + ') Engineering Spec';
+      if (specDiam) specDiam.textContent = inches + ' / ' + mm;
+      if (specThick) specThick.textContent = thick;
+      if (specWeight) specWeight.textContent = weight;
+      if (specFont) specFont.textContent = font;
+      if (specDetail) specDetail.textContent = detail;
+      if (specUse) specUse.textContent = use;
+
+      updateReferenceVisual();
+      currentSummary = inches + ' (' + mm + ') ' + typ + ' | Thickness: ' + thick + ' | Weight: ' + weight + ' | Min Font: ' + font + ' | ' + detail;
+      if (emitTrack) trackTool('tool_interaction', inches + ' ' + typ);
+    }
 
     btns.forEach(function (btn) {
       btn.addEventListener('click', function () {
-        btns.forEach(function (b) { b.classList.remove('active'); });
-        btn.classList.add('active');
-
-        var diam = parseFloat(btn.getAttribute('data-diam') || '50.8');
-        var r = Math.min(95, Math.max(24, (diam * 2.5) / 2));
-        if (outer) outer.setAttribute('r', String(r));
-        if (inner) inner.setAttribute('r', String(Math.max(18, r - 8)));
-
-        var inches = btn.getAttribute('data-inches') || '';
-        var mm = btn.getAttribute('data-mm') || '';
-        var typ = btn.getAttribute('data-type') || '';
-        var thick = btn.getAttribute('data-thickness') || '';
-        var weight = btn.getAttribute('data-weight') || '';
-        var font = btn.getAttribute('data-font') || '';
-        var detail = btn.getAttribute('data-detail') || '';
-        var use = btn.getAttribute('data-use') || '';
-
-        if (svgIn) svgIn.textContent = inches;
-        if (svgMm) svgMm.textContent = mm;
-        if (visualLbl) visualLbl.textContent = 'Selected: ' + inches + ' ' + typ;
-        if (specType) specType.textContent = typ;
-        if (specHeading) specHeading.textContent = inches + ' (' + mm + ') Engineering Spec';
-        if (specDiam) specDiam.textContent = inches + ' / ' + mm;
-        if (specThick) specThick.textContent = thick;
-        if (specWeight) specWeight.textContent = weight;
-        if (specFont) specFont.textContent = font;
-        if (specDetail) specDetail.textContent = detail;
-        if (specUse) specUse.textContent = use;
-
-        currentSummary = inches + ' (' + mm + ') ' + typ + ' | Thickness: ' + thick + ' | Weight: ' + weight + ' | Min Font: ' + font + ' | ' + detail;
-        trackTool('tool_interaction', inches + ' ' + typ);
+        selectPresetById(btn.getAttribute('data-preset-id'), true);
       });
     });
+
+    lineupBtns.forEach(function (lb) {
+      lb.addEventListener('click', function () {
+        selectPresetById(lb.getAttribute('data-lineup-id'), true);
+        var stage = document.getElementById('mps-size-comparator');
+        if (stage) stage.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      });
+    });
+
+    refBtns.forEach(function (rb) {
+      rb.addEventListener('click', function () {
+        refBtns.forEach(function (b) { b.classList.remove('active'); });
+        rb.classList.add('active');
+        currentRef = rb.getAttribute('data-ref') || 'quarter';
+        updateReferenceVisual();
+        trackTool('tool_interaction', 'ref_' + currentRef);
+      });
+    });
+
+    selectPresetById('coin-51', false);
 
     if (copyBtn) {
       copyBtn.addEventListener('click', function () {
@@ -468,7 +734,7 @@ const breadcrumbSchema = {
     flex-wrap: wrap;
     justify-content: center;
     gap: 0.65rem;
-    margin-bottom: 2rem;
+    margin-bottom: 1.75rem;
   }
   .size-pill-btn {
     display: flex;
@@ -494,7 +760,7 @@ const breadcrumbSchema = {
 
   .comparator-stage {
     display: grid;
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.92fr);
     gap: 1.75rem;
     align-items: stretch;
   }
@@ -502,21 +768,186 @@ const breadcrumbSchema = {
     background: #ffffff;
     border: 1px solid #e2e8f0;
     border-radius: 14px;
-    padding: 1.75rem;
+    padding: 1.5rem;
     box-shadow: 0 8px 24px rgba(15, 23, 42, 0.05);
+    min-width: 0;
+    max-width: 100%;
   }
-  .visual-pair {
+
+  .ref-switcher-header {
     display: flex;
+    flex-wrap: wrap;
     align-items: center;
+    justify-content: space-between;
+    gap: 0.5rem;
+    margin-bottom: 0.9rem;
+  }
+  .ref-switcher-bar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.35rem;
+  }
+  .ref-btn {
+    padding: 0.38rem 0.65rem;
+    border-radius: 7px;
+    border: 1px solid #cbd5e1;
+    background: #f8fafc;
+    color: #334155;
+    font-size: 0.74rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.14s ease;
+  }
+  .ref-btn.active, .ref-btn:hover {
+    background: #0f172a;
+    color: #ffffff;
+    border-color: #0f172a;
+  }
+  .size-ratio-badge {
+    font-size: 0.75rem;
+    font-weight: 800;
+    color: #0369a1;
+    background: #e0f2fe;
+    border: 1px solid #bae6fd;
+    padding: 0.25rem 0.65rem;
+    border-radius: 999px;
+    white-space: nowrap;
+  }
+
+  .physical-compare-mat {
+    --mm-scale: 2.35px;
+    background-color: #f8fafc;
+    background-image:
+      linear-gradient(to right, rgba(148, 163, 184, 0.14) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(148, 163, 184, 0.14) 1px, transparent 1px);
+    background-size: 23.5px 23.5px;
+    border: 1px solid #cbd5e1;
+    border-radius: 12px;
+    padding: 1.25rem 0.85rem 1rem;
+    margin-bottom: 1rem;
+  }
+  .compare-baseline-grid {
+    display: flex;
+    align-items: flex-end;
     justify-content: space-around;
-    gap: 1rem;
+    gap: 0.75rem;
     min-height: 220px;
   }
-  .visual-circle-col { display: flex; flex-direction: column; align-items: center; gap: 0.65rem; }
-  .circle-stage { display: flex; align-items: center; justify-content: center; background: #f8fafc; border: 1px dashed #cbd5e1; border-radius: 12px; padding: 0.5rem; }
-  .circle-caption { font-size: 0.86rem; font-weight: 700; color: #334155; text-align: center; }
-  .visual-vs { font-weight: 800; font-size: 1rem; color: #64748b; text-transform: uppercase; }
-  .scale-note { font-size: 0.78rem; color: #64748b; text-align: center; margin: 1rem 0 0; }
+  .physical-obj-col {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.45rem;
+    min-width: 0;
+  }
+  .caliper-tag {
+    font-size: 0.72rem;
+    font-weight: 700;
+    color: #475569;
+    background: #ffffff;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    padding: 0.16rem 0.5rem;
+    white-space: nowrap;
+  }
+  .caliper-tag.is-primary {
+    background: #0f172a;
+    color: #ffffff;
+    border-color: #0f172a;
+  }
+  .physical-item-frame {
+    width: calc(var(--obj-w) * var(--mm-scale));
+    height: calc(var(--obj-w) * var(--mm-scale));
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: width 0.24s ease, height 0.24s ease;
+    flex-shrink: 0;
+  }
+  .physical-item-frame img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: contain;
+    mix-blend-mode: multiply;
+  }
+
+  .physical-card-frame[hidden] { display: none !important; }
+  .physical-card-frame {
+    width: calc(var(--card-w) * var(--mm-scale));
+    height: calc(var(--card-h) * var(--mm-scale));
+    border-radius: 9px;
+    background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
+    border: 1px solid #334155;
+    padding: 0.6rem;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    color: #cbd5e1;
+    box-shadow: 0 8px 18px rgba(15, 23, 42, 0.22);
+    flex-shrink: 0;
+  }
+  .card-chip {
+    width: 24px;
+    height: 18px;
+    border-radius: 4px;
+    background: linear-gradient(135deg, #fde68a, #d97706);
+    border: 1px solid rgba(255, 255, 255, 0.35);
+  }
+  .card-brand { font-size: 0.68rem; font-weight: 800; letter-spacing: 0.08em; color: #f8fafc; }
+  .card-dims { font-size: 0.62rem; color: #94a3b8; font-weight: 600; }
+
+  .circle-caption { font-size: 0.82rem; font-weight: 700; color: #334155; text-align: center; }
+  .visual-vs { font-weight: 800; font-size: 0.9rem; color: #64748b; text-transform: uppercase; align-self: center; }
+
+  .thickness-compare-strip {
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    padding: 0.8rem 0.95rem;
+  }
+  .thick-strip-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 0.5rem;
+    flex-wrap: wrap;
+    font-size: 0.78rem;
+    margin-bottom: 0.55rem;
+  }
+  .thick-strip-head strong { color: #0f172a; }
+  .thick-strip-head span { color: #0369a1; font-weight: 700; }
+  .thick-bars-row {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.75rem;
+  }
+  .thick-row-item { display: flex; flex-direction: column; gap: 0.25rem; }
+  .thick-name { font-size: 0.72rem; font-weight: 600; color: #475569; }
+  .thick-bar-track {
+    height: 22px;
+    background: #ffffff;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    padding: 0 0.5rem;
+    display: flex;
+    align-items: center;
+  }
+  .thick-edge-bar {
+    width: 100%;
+    border-radius: 2px;
+    display: block;
+    transition: height 0.2s ease;
+  }
+  .thick-edge-bar.is-ref {
+    background: repeating-linear-gradient(90deg, #94a3b8 0 2px, #cbd5e1 2px 4px);
+    border: 1px solid #64748b;
+  }
+  .thick-edge-bar.is-gold {
+    background: linear-gradient(180deg, #fde68a 0%, #d97706 52%, #78350f 100%);
+    border: 1px solid #78350f;
+  }
 
   .spec-type-tag {
     display: inline-block;
@@ -537,6 +968,135 @@ const breadcrumbSchema = {
   .spec-dl dd { margin: 0; font-size: 0.9rem; font-weight: 600; color: #0f172a; text-align: right; }
   .spec-card-actions { display: flex; flex-wrap: wrap; gap: 0.65rem; }
 
+  /* FULL-WIDTH 9-ITEM LINEUP */
+  .physical-lineup-card {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 14px;
+    padding: 1.25rem;
+    box-shadow: 0 8px 24px rgba(15, 23, 42, 0.05);
+    margin-bottom: 1.75rem;
+  }
+  .lineup-scroll-wrap {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+  .lineup-track {
+    --lineup-scale: 1.82px;
+    position: relative;
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 0.85rem;
+    min-width: 860px;
+    padding: 2.2rem 1rem 0.85rem;
+    background: linear-gradient(180deg, #f8fafc 0%, #f1f5f9 100%);
+    border: 1px solid #cbd5e1;
+    border-radius: 10px;
+  }
+  .card-height-datum {
+    position: absolute;
+    left: 0;
+    right: 0;
+    /* Positioned from bottom of coin images: labels height ~64px + padding ~14px + 53.98mm * 1.82px */
+    bottom: calc(78px + 53.98 * var(--lineup-scale));
+    border-top: 1.5px dashed #0284c7;
+    pointer-events: none;
+    z-index: 1;
+  }
+  .card-height-datum span {
+    position: absolute;
+    right: 0.75rem;
+    top: -1.35rem;
+    font-size: 0.7rem;
+    font-weight: 700;
+    color: #0369a1;
+    background: #e0f2fe;
+    padding: 0.12rem 0.5rem;
+    border-radius: 999px;
+  }
+  .lineup-item {
+    position: relative;
+    z-index: 2;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.45rem;
+    background: transparent;
+    border: 2px solid transparent;
+    border-radius: 10px;
+    padding: 0.45rem 0.35rem;
+    transition: all 0.16s ease;
+    flex: 0 0 auto;
+  }
+  .lineup-item.is-clickable { cursor: pointer; }
+  .lineup-item.is-clickable:hover { background: rgba(255, 255, 255, 0.75); border-color: #93c5fd; }
+  .lineup-item.active { background: #ffffff; border-color: #0284c7; box-shadow: 0 6px 16px rgba(2, 132, 199, 0.16); }
+
+  .lineup-coin-wrap {
+    width: calc(var(--lu-d) * var(--lineup-scale));
+    height: calc(var(--lu-d) * var(--lineup-scale));
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .lineup-coin-wrap img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: contain;
+    mix-blend-mode: multiply;
+  }
+  .lineup-labels {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.08rem;
+    height: 54px;
+  }
+  .lineup-labels strong { font-size: 0.85rem; color: #0f172a; font-weight: 800; line-height: 1.2; }
+  .lineup-labels span { font-size: 0.72rem; color: #475569; line-height: 1.2; }
+  .lu-tag {
+    font-style: normal;
+    font-size: 0.64rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    padding: 0.12rem 0.4rem;
+    border-radius: 999px;
+    background: #e2e8f0;
+    color: #334155;
+    margin-top: 0.12rem;
+  }
+  .lu-tag.is-ref { background: #cbd5e1; color: #0f172a; }
+  .lu-tag.is-best { background: #fef3c7; color: #92400e; }
+
+  /* IN-HAND PALM SCALE CARD */
+  .in-hand-ref-card {
+    display: grid;
+    grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
+    gap: 1.5rem;
+    align-items: center;
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 14px;
+    padding: 1.4rem;
+    box-shadow: 0 8px 24px rgba(15, 23, 42, 0.05);
+  }
+  .in-hand-photo-col { min-width: 0; max-width: 100%; overflow: hidden; border-radius: 10px; border: 1px solid #e2e8f0; }
+  .in-hand-photo-col img { width: 100%; height: auto; display: block; object-fit: cover; }
+  .in-hand-guide-col { min-width: 0; max-width: 100%; }
+  .in-hand-guide-col h3 { margin: 0 0 0.85rem; font-size: 1.22rem; color: #0f172a; }
+  .feel-tiers { display: flex; flex-direction: column; gap: 0.75rem; }
+  .feel-tier {
+    padding: 0.75rem 0.95rem;
+    border-radius: 10px;
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+  }
+  .feel-tier.is-featured { background: #f0f9ff; border-color: #bae6fd; }
+  .feel-tier strong { display: block; font-size: 0.88rem; color: #0f172a; margin-bottom: 0.2rem; }
+  .feel-tier p { margin: 0; font-size: 0.83rem; color: #475569; line-height: 1.48; }
+
   .table-scroll-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; border: 1px solid #e2e8f0; border-radius: 12px; }
   .size-matrix-table { width: 100%; border-collapse: collapse; min-width: 680px; background: #ffffff; }
   .size-matrix-table thead th { background: #0f172a; color: #ffffff; text-align: left; padding: 0.85rem 1rem; font-size: 0.85rem; font-weight: 700; }
@@ -544,11 +1104,13 @@ const breadcrumbSchema = {
   .size-matrix-table tbody tr:hover td { background-color: #f1f5f9; }
   .size-matrix-table tbody td a { color: #0284c7; font-weight: 600; text-decoration: underline; }
 
-  @media (max-width: 900px) {
-    .comparator-stage { grid-template-columns: 1fr; }
+  @media (max-width: 960px) {
+    .comparator-stage, .in-hand-ref-card { grid-template-columns: minmax(0, 1fr); }
   }
   @media (max-width: 640px) {
-    .visual-pair { flex-direction: column; }
+    .physical-compare-mat { --mm-scale: 1.55px; padding: 0.95rem 0.5rem; }
+    .compare-baseline-grid { min-height: 155px; }
+    .thick-bars-row { grid-template-columns: minmax(0, 1fr); }
     .spec-dl > div { flex-direction: column; gap: 0.15rem; }
     .spec-dl dd { text-align: left; }
     .spec-card-actions .btn { width: 100%; justify-content: center; text-align: center; }
