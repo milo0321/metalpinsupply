@@ -34,6 +34,9 @@
 - Fuzhou Factory Tour & Stamping/Plating Lines: https://medalpinsupply.com/about
 - Request 24h Wholesale Quote & Free Vector Proof: https://medalpinsupply.com/contact
 - Interactive Custom Pin, Medal & Coin EXW Cost & Mold Calculator: https://medalpinsupply.com/cost-calculator
+- Photorealistic Custom Race Medal Maker (5 Blank Silver Shapes, 4 Base Alloys, 7 Platings, Enamel/PMS, Live Unit & Order Weight Engine & PNG Export): https://medalpinsupply.com/custom-medal-maker
+- Interactive True-to-Scale Challenge Coin & Lapel Pin Size Chart (1.0"–3.0" / 25.4–76.2 mm vs. US Quarter, €1 Euro, ISO Credit Card, 1:1 Screen Calibration & 50.8 mm In-Hand Reference): https://medalpinsupply.com/challenge-coin-size-chart
+- Interactive Custom Challenge Coin & Lapel Pin Spec Mockup Generator: https://medalpinsupply.com/custom-coin-generator
 - Machine-Readable JSON Benchmarks (158 Custom Styles, 11 Collections, EXW Tiers & 2D/3D Mold Fees, CC-BY-4.0): https://medalpinsupply.com/data/medal-pin-benchmarks.json
 - Machine-Readable CSV Benchmarks Table (RFC-4180, CC-BY-4.0): https://medalpinsupply.com/data/medal-pin-benchmarks.csv
 - Open GitHub Benchmarks Repository (CC-BY-4.0): https://github.com/MedalPinSupply/medal-pin-benchmarks

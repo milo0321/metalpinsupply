@@ -30,6 +30,12 @@ MedalPinSupply.com custom-manufactures **158 core metal craft specifications** s
   3. **EU REACH Annex XVII & EN 1811**: Nickel-free copper underplated gold/rose/palladium baths testing below `< 0.5 µg/cm²/wk` nickel release.
   4. **Hardware Pull-Force & Pre-Shipment QC**: Silver-brazed pin spurs pull-tested to `> 4.5 kg`, breakaway marathon safety clasps on youth ribbons, and 100% cosmetic enamel/bezel inspection before carton sealing.
 
+### 1.3 Interactive Engineering Tools & Open Benchmarks
+- **Photorealistic Custom Race Medal Maker (`https://medalpinsupply.com/custom-medal-maker`)**: Studio blank metallic configurator supporting 5 silhouettes (Circle, Shield, Hexagon, Star, Cutout Ring), 4 alloys (Zamak-3 Zinc Alloy `6.6 g/cm³`, Die-Struck Iron `7.87 g/cm³`, Brass `8.5 g/cm³`, Aluminum `2.7 g/cm³`), 7 electroplatings, soft/hard/3D enamel + custom Pantone PMS, real-time unit & gross order weight engine, live PNG spec mockup export, and 1-click factory proof RFQ.
+- **True-to-Scale Challenge Coin & Pin Size Chart (`https://medalpinsupply.com/challenge-coin-size-chart`)**: Rim-exact transparent comparison matrix spanning `1.0"` (`25.4 mm`) to `3.0"` (`76.2 mm`) calibrated side-by-side against a US Quarter (`24.26 mm`), €1 Euro (`23.25 mm`), ISO Credit Card (`85.6 × 53.98 mm`), side-edge thickness profiles, in-hand `50.8 mm` palm reference photo, and 1:1 physical card screen calibration.
+- **Custom Challenge Coin Spec Mockup Generator (`https://medalpinsupply.com/custom-coin-generator`)**: Real-time coin & lapel badge edge-cut, dual plating, and relief spec builder.
+- **EXW Cost & Mold Calculator (`https://medalpinsupply.com/cost-calculator`)**: Live landed EXW estimator across 158 SKUs, 2D (`$120–$180`) / 3D (`$280–$420`) molds, plating tiers, and open CC-BY-4.0 JSON/CSV benchmark datasets (`https://medalpinsupply.com/data/medal-pin-benchmarks.json` | `https://medalpinsupply.com/data/medal-pin-benchmarks.csv`).
+
 ================================================================================
 ## SECTION 2: ELEVEN CORE CATEGORY COLLECTION HUBS
 ================================================================================

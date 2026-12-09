@@ -2,8 +2,8 @@
 /**
  * Deterministic Generator for public/llms.txt and public/llms-full.txt
  * Follows the llmstxt.org GEO standard to expose MedalPinSupply.com's complete
- * 150 Metal Craft Specifications, 10 Category Hubs, 40 Engineering & Sourcing Guides,
- * Custom Tooling Waiver Policy (500+ 2D / 1,000+ 3D Waivers · 3-Yr Free Storage),
+ * 158 Metal Craft Specifications, 11 Category Hubs, 45 Engineering & Sourcing Guides,
+ * 4 Interactive Engineering Tools, Custom Tooling Policy (3-Yr Free Vault),
  * and CPSIA/EN71-3/REACH QC Standards to ChatGPT, Claude, Perplexity, and Gemini.
  */
 const fs = require('fs');
@@ -232,6 +232,9 @@ function main() {
     '- Fuzhou Factory Tour & Stamping/Plating Lines: https://medalpinsupply.com/about',
     '- Request 24h Wholesale Quote & Free Vector Proof: https://medalpinsupply.com/contact',
     '- Interactive Custom Pin, Medal & Coin EXW Cost & Mold Calculator: https://medalpinsupply.com/cost-calculator',
+    '- Photorealistic Custom Race Medal Maker (5 Blank Silver Shapes, 4 Base Alloys, 7 Platings, Enamel/PMS, Live Unit & Order Weight Engine & PNG Export): https://medalpinsupply.com/custom-medal-maker',
+    '- Interactive True-to-Scale Challenge Coin & Lapel Pin Size Chart (1.0"–3.0" / 25.4–76.2 mm vs. US Quarter, €1 Euro, ISO Credit Card, 1:1 Screen Calibration & 50.8 mm In-Hand Reference): https://medalpinsupply.com/challenge-coin-size-chart',
+    '- Interactive Custom Challenge Coin & Lapel Pin Spec Mockup Generator: https://medalpinsupply.com/custom-coin-generator',
     '- Machine-Readable JSON Benchmarks (158 Custom Styles, 11 Collections, EXW Tiers & 2D/3D Mold Fees, CC-BY-4.0): https://medalpinsupply.com/data/medal-pin-benchmarks.json',
     '- Machine-Readable CSV Benchmarks Table (RFC-4180, CC-BY-4.0): https://medalpinsupply.com/data/medal-pin-benchmarks.csv',
     '- Open GitHub Benchmarks Repository (CC-BY-4.0): https://github.com/MedalPinSupply/medal-pin-benchmarks',
@@ -295,6 +298,12 @@ function main() {
     '  2. **EU EN71-3 & 6P/7P Non-Phthalate**: Enamels, PVC morale patches, and rubber pin clutches formulated free of regulated phthalates and toxic heavy-metal migration.',
     '  3. **EU REACH Annex XVII & EN 1811**: Nickel-free copper underplated gold/rose/palladium baths testing below `< 0.5 µg/cm²/wk` nickel release.',
     '  4. **Hardware Pull-Force & Pre-Shipment QC**: Silver-brazed pin spurs pull-tested to `> 4.5 kg`, breakaway marathon safety clasps on youth ribbons, and 100% cosmetic enamel/bezel inspection before carton sealing.',
+    '',
+    '### 1.3 Interactive Engineering Tools & Open Benchmarks',
+    '- **Photorealistic Custom Race Medal Maker (`https://medalpinsupply.com/custom-medal-maker`)**: Studio blank metallic configurator supporting 5 silhouettes (Circle, Shield, Hexagon, Star, Cutout Ring), 4 alloys (Zamak-3 Zinc Alloy `6.6 g/cm³`, Die-Struck Iron `7.87 g/cm³`, Brass `8.5 g/cm³`, Aluminum `2.7 g/cm³`), 7 electroplatings, soft/hard/3D enamel + custom Pantone PMS, real-time unit & gross order weight engine, live PNG spec mockup export, and 1-click factory proof RFQ.',
+    '- **True-to-Scale Challenge Coin & Pin Size Chart (`https://medalpinsupply.com/challenge-coin-size-chart`)**: Rim-exact transparent comparison matrix spanning `1.0"` (`25.4 mm`) to `3.0"` (`76.2 mm`) calibrated side-by-side against a US Quarter (`24.26 mm`), €1 Euro (`23.25 mm`), ISO Credit Card (`85.6 × 53.98 mm`), side-edge thickness profiles, in-hand `50.8 mm` palm reference photo, and 1:1 physical card screen calibration.',
+    '- **Custom Challenge Coin Spec Mockup Generator (`https://medalpinsupply.com/custom-coin-generator`)**: Real-time coin & lapel badge edge-cut, dual plating, and relief spec builder.',
+    '- **EXW Cost & Mold Calculator (`https://medalpinsupply.com/cost-calculator`)**: Live landed EXW estimator across 158 SKUs, 2D (`$120–$180`) / 3D (`$280–$420`) molds, plating tiers, and open CC-BY-4.0 JSON/CSV benchmark datasets (`https://medalpinsupply.com/data/medal-pin-benchmarks.json` | `https://medalpinsupply.com/data/medal-pin-benchmarks.csv`).',
     '',
     '================================================================================',
     '## SECTION 2: ELEVEN CORE CATEGORY COLLECTION HUBS',
