@@ -223,7 +223,7 @@ relatedSkus: ["MPS-045","MPS-046","MPS-048","MPS-049","MPS-050","MPS-055","MPS-0
 
 <p><strong>Ready to benchmark specs or cross-check coin sizing and finish engineering?</strong></p>
 
-<p>Explore the full catalog across <a href="/collections/custom-challenge-coins">Custom Challenge Coins</a> and <a href="/collections/police-badges-insignia">Police &amp; Security Insignia</a>, or inspect our related technical sourcing playbooks below:</p>
+<p>Explore the full catalog across <a href="/collections/custom-challenge-coins">Custom Challenge Coins</a> and <a href="/collections/police-badges-insignia">Police &amp; Security Insignia</a>, simulate unit &amp; 3D mold amortization live in our <a href="/cost-calculator">Factory Cost &amp; Mold Calculator</a> or preview rim &amp; edge specs in the <a href="/custom-coin-generator">Custom Coin Generator</a>, and inspect our related technical sourcing playbooks below:</p>
 
 <ul class="editorial-guide-links">
   <li><a href="/insights/custom-military-and-law-enforcement-challenge-coins-sizing-edge-guide"><span class="guide-link-text">Challenge Coin Size Guide: Standard 1.5"–2.5" Diameters, Thickness &amp; 6 Diamond-Cut Edges</span><span class="guide-link-arrow" aria-hidden="true">→</span></a></li>

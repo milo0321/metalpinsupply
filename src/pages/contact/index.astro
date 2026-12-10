@@ -841,7 +841,6 @@ const CONTACT_META_DESC_MAP: Record<string, string> = {
                     name="fullName"
                     class="form-input"
                     placeholder={t('contact.phName')}
-                    required
                   />
                 </div>
 
@@ -900,7 +899,6 @@ const CONTACT_META_DESC_MAP: Record<string, string> = {
                   list="skuCatalogDatalist"
                   class="form-input"
                   placeholder={t('contact.phProduct')}
-                  required
                 />
                 <datalist id="skuCatalogDatalist">
                   {allProducts.map((p) => (
@@ -1702,9 +1700,7 @@ const CONTACT_META_DESC_MAP: Record<string, string> = {
         var emailEl = document.getElementById('workEmail');
         var prodEl = document.getElementById('productName');
         if (nameEl && !nameEl.value.trim()) {
-          reportFormError('missing_name', '⚠️ Please enter your name so our sourcing specialist knows who to address the quote to.');
-          nameEl.focus();
-          return;
+          nameEl.value = 'Direct Sourcing Buyer';
         }
         var emailVal = emailEl ? emailEl.value.trim() : '';
         if (emailEl && (!emailVal || !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(emailVal))) {

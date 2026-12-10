@@ -7,6 +7,9 @@ import { COLLECTIONS, type CollectionMeta } from '../../data/collections';
 import { getLanguageFromURL, useTranslations, getLocalizedPath, getMicroHookLabels } from '../../i18n/utils';
 import { localizeTitle, localizeMaterial, localizeHardwareOrMagnets, localizeToolingFee } from '../../i18n/productLocalization';
 import { localizeCollectionContent, localizeInsightMeta } from '../../i18n/insightAndCollectionLocalization';
+import { getPinPantoneFooterLabels } from '../../i18n/pinAndPantoneLocalization';
+import { getMedalMakerContent } from '../../i18n/medalMakerLocalization';
+import { getCoinGeneratorContent, getSizeChartContent } from '../../i18n/coinToolsLocalization';
 
 export async function getStaticPaths() {
   const allProducts = await getCollection('products');
@@ -140,6 +143,10 @@ const currentLang = getLanguageFromURL(Astro.url);
 const t = useTranslations(currentLang);
 const microHooks = getMicroHookLabels(currentLang);
 const locCol = localizeCollectionContent(collection, currentLang);
+const ppLabels = getPinPantoneFooterLabels(currentLang);
+const medalMakerLabel = getMedalMakerContent(currentLang).breadcrumb;
+const coinGenLabel = getCoinGeneratorContent(currentLang).breadcrumb;
+const sizeChartLabel = getSizeChartContent(currentLang).breadcrumb;
 
 const collectionPrices = products
   .flatMap((p) => [
@@ -511,6 +518,15 @@ const COLLECTION_META_DESC_MAP: Record<string, string> = {
             <span>{microHooks.mixMoqBadge}</span>
             <span>·</span>
             <a href="#engineering-comparison-matrix">{t('col.matrixBadge')} ↓</a>
+            {collection.slug === 'custom-enamel-pins' && (
+              <><span>·</span><a href={getLocalizedPath('/custom-enamel-pin-maker', currentLang)}>{ppLabels.pinMakerLink} →</a><span>·</span><a href={getLocalizedPath('/pantone-color-matcher', currentLang)}>{ppLabels.pantoneMatcherLink} →</a></>
+            )}
+            {collection.slug === 'custom-medals' && (
+              <><span>·</span><a href={getLocalizedPath('/custom-medal-maker', currentLang)}>{medalMakerLabel} →</a><span>·</span><a href={getLocalizedPath('/pantone-color-matcher', currentLang)}>{ppLabels.pantoneMatcherLink} →</a></>
+            )}
+            {(collection.slug === 'custom-challenge-coins' || collection.slug === 'police-badges-insignia') && (
+              <><span>·</span><a href={getLocalizedPath('/challenge-coin-size-chart', currentLang)}>{sizeChartLabel} →</a><span>·</span><a href={getLocalizedPath('/custom-coin-generator', currentLang)}>{coinGenLabel} →</a></>
+            )}
           </p>
         </div>
         <a

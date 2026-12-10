@@ -7,6 +7,9 @@ import { getLanguageFromURL, useTranslations, getLocalizedPath, getMicroHookLabe
 import { localizeProduct, localizeTitle, getRelatedInsightSlugsForProduct } from '../../i18n/productLocalization';
 import { localizeInsightMeta } from '../../i18n/insightAndCollectionLocalization';
 import { getCostCalculatorContent } from '../../i18n/costCalculatorLocalization';
+import { getPinPantoneFooterLabels } from '../../i18n/pinAndPantoneLocalization';
+import { getMedalMakerContent } from '../../i18n/medalMakerLocalization';
+import { getCoinGeneratorContent, getSizeChartContent } from '../../i18n/coinToolsLocalization';
 
 export async function getStaticPaths() {
   const products = await getCollection('products');
@@ -55,6 +58,10 @@ const lp = localizeProduct(p, currentLang);
 const rfqBaseUrl = getLocalizedPath('/contact', currentLang);
 const calcPath = getLocalizedPath('/cost-calculator', currentLang);
 const calcBreadcrumb = getCostCalculatorContent(currentLang).breadcrumb;
+const ppLabels = getPinPantoneFooterLabels(currentLang);
+const medalMakerLabel = getMedalMakerContent(currentLang).breadcrumb;
+const coinGenLabel = getCoinGeneratorContent(currentLang).breadcrumb;
+const sizeChartLabel = getSizeChartContent(currentLang).breadcrumb;
 
 const prodMoq = p.moqNum || 300;
 const tier2Threshold = prodMoq >= 500 ? 1000 : 500;
@@ -252,7 +259,7 @@ const breadcrumbSchema = {
                 data-img={img}
                 aria-label={`View angle ${idx + 1}`}
               >
-                <img src={img} alt={`${lp.title} - ${idx + 1}`} width="120" height="90" />
+                <img src={img} alt={`${lp.title} - ${idx + 1}`} width="120" height="90" loading="lazy" decoding="async" />
               </button>
             ))}
           </div>
@@ -435,6 +442,15 @@ const breadcrumbSchema = {
             </div>
             <div class="calc-tooling-note">
               + {p.toolingFee.match(/\$\d+/)?.[0] || '$150'} ({p.dieCast3d ? '3D' : '2D'}) · {t('pdp.noMoldFee')} · <a href={calcPath} class="calc-inline-link">{calcBreadcrumb} →</a>
+              {p.primaryCollection === 'custom-enamel-pins' && (
+                <> · <a href={getLocalizedPath('/custom-enamel-pin-maker', currentLang)} class="calc-inline-link">{ppLabels.pinMakerLink}</a> · <a href={getLocalizedPath('/pantone-color-matcher', currentLang)} class="calc-inline-link">{ppLabels.pantoneMatcherLink}</a></>
+              )}
+              {p.primaryCollection === 'custom-medals' && (
+                <> · <a href={getLocalizedPath('/custom-medal-maker', currentLang)} class="calc-inline-link">{medalMakerLabel}</a> · <a href={getLocalizedPath('/pantone-color-matcher', currentLang)} class="calc-inline-link">{ppLabels.pantoneMatcherLink}</a></>
+              )}
+              {(p.primaryCollection === 'custom-challenge-coins' || p.primaryCollection === 'police-badges-insignia') && (
+                <> · <a href={getLocalizedPath('/challenge-coin-size-chart', currentLang)} class="calc-inline-link">{sizeChartLabel}</a> · <a href={getLocalizedPath('/custom-coin-generator', currentLang)} class="calc-inline-link">{coinGenLabel}</a></>
+              )}
             </div>
           </div>
         </div>
@@ -775,11 +791,12 @@ const breadcrumbSchema = {
           const el = document.getElementById(id);
           if (el) el.setAttribute('href', waUrl);
         });
+        const matSpec = (document.getElementById('gallery-mat-val')?.textContent || '').trim();
         const inlineLeadForm = document.getElementById('pdp-inline-lead-form');
         if (inlineLeadForm) {
           inlineLeadForm.setAttribute(
             'data-inline-sku',
-            `${currentSku} — ${currentQty} pcs (${mode}, $${unitTotal.toFixed(2)}/pc)`
+            `${currentSku} — ${currentQty} pcs (${mode}${matSpec ? ', ' + matSpec : ''}, $${unitTotal.toFixed(2)}/pc)`
           );
         }
       }
@@ -892,6 +909,8 @@ const breadcrumbSchema = {
         updateRfqHref();
       });
     });
+
+    updateRfqHref();
   })();
 </script>
 

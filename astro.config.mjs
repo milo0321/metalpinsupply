@@ -198,7 +198,7 @@ export default defineConfig({
   site: SITE,
   trailingSlash: 'never',
   build: {
-    inlineStylesheets: 'always'
+    inlineStylesheets: 'auto'
   },
   i18n: {
     defaultLocale: 'en',

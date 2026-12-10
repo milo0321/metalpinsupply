@@ -217,7 +217,7 @@ relatedSkus: ["MPS-045","MPS-046","MPS-047","MPS-052","MPS-051","MPS-054","MPS-0
 
 <p><strong>Ready to finalize your custom brief or cross-check sibling tolerances?</strong></p>
 
-<p>Review matched craft specs across <a href="/collections/custom-challenge-coins">Custom Challenge Coins</a> and <a href="/collections/police-badges-insignia">Police, Security & Military Insignia</a>, or read the related engineering field guides below before approving tooling:</p>
+<p>Review matched craft specs across <a href="/collections/custom-challenge-coins">Custom Challenge Coins</a> and <a href="/collections/police-badges-insignia">Police, Security & Military Insignia</a>, benchmark exact proportions interactively in our <a href="/challenge-coin-size-chart">1:1 Challenge Coin Size Chart</a>, configure plating &amp; edges in the <a href="/custom-coin-generator">Custom Coin Generator</a> or check enamel codes in our <a href="/pantone-color-matcher">Logo to Pantone (PMS C) Color Matcher</a> before approving tooling:</p>
 
 <ul class="editorial-guide-links">
   <li><a href="/insights/dual-plated-two-tone-gold-silver-challenge-coins-masking-process"><span class="guide-link-text">Dual-Plated Two-Tone Challenge Coins & Badges: How Selective Electroplating Masking Creates Contrast</span><span class="guide-link-arrow" aria-hidden="true">→</span></a></li>

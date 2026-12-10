@@ -66,7 +66,7 @@ const copy = PROACTIVE_PROMPT_COPY[currentLang] || PROACTIVE_PROMPT_COPY.en;
     if (!box) return;
 
     var p = window.location.pathname || '/';
-    if (/\/contact\/?$/i.test(p)) return;
+    if (/\/(?:contact|custom-enamel-pin-maker|pantone-color-matcher|custom-medal-maker|custom-coin-generator|challenge-coin-size-chart|cost-calculator)\/?$/i.test(p)) return;
     if (/bot|crawl|spider|headless|lighthouse|gtmetrix|pagespeed/i.test(navigator.userAgent || '')) return;
     try {
       if (sessionStorage.getItem('mps_proactive_shown') === '1') return;
@@ -150,8 +150,8 @@ const copy = PROACTIVE_PROMPT_COPY[currentLang] || PROACTIVE_PROMPT_COPY.en;
         var pct = Math.round((st / maxH) * 100);
         if (pct > maxScrollPct) maxScrollPct = pct;
       }
-      if (timerElapsed && maxScrollPct >= 25) {
-        showPrompt('engaged_24s_scroll');
+      if (timerElapsed && maxScrollPct >= 30) {
+        showPrompt('engaged_28s_scroll');
       }
     }
 
@@ -159,13 +159,13 @@ const copy = PROACTIVE_PROMPT_COPY[currentLang] || PROACTIVE_PROMPT_COPY.en;
     setTimeout(function () {
       timerElapsed = true;
       updateScroll();
-    }, 24000);
+    }, 28000);
 
     setTimeout(function () {
-      if (!shown && !interacted && maxScrollPct >= 10) {
-        showPrompt('engaged_36s_dwell');
+      if (!shown && !interacted && maxScrollPct >= 15) {
+        showPrompt('engaged_42s_dwell');
       }
-    }, 36000);
+    }, 42000);
 
     document.addEventListener('mouseout', function (e) {
       if (shown || interacted) return;
