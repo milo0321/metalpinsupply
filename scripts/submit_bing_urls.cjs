@@ -32,13 +32,45 @@ async function getQuota(apiKey) {
   return JSON.parse(text);
 }
 
+function parseCliArgs(argv) {
+  const args = { exclude: [], out: '/Users/player/.gemini/antigravity/brain/9dfff627-70b1-4c34-ab12-b98d5a2ad29d/scratch/bing_submit_report.json' };
+  for (let i = 0; i < argv.length; i++) {
+    if (argv[i] === '--exclude' && argv[i + 1]) {
+      args.exclude.push(...argv[++i].split(',').map((s) => s.trim()).filter(Boolean));
+    } else if (argv[i] === '--out' && argv[i + 1]) {
+      args.out = argv[++i].trim();
+    }
+  }
+  return args;
+}
+
+function loadExcludedUrls(excludePaths) {
+  const excluded = new Set();
+  for (const p of excludePaths) {
+    if (!fs.existsSync(p)) continue;
+    try {
+      const data = JSON.parse(fs.readFileSync(p, 'utf8'));
+      for (const u of data.urls || []) {
+        const clean = u === 'https://medalpinsupply.com/' ? 'https://medalpinsupply.com' : u.replace(/\/+$/, '');
+        excluded.add(clean);
+        excluded.add(u);
+      }
+    } catch (e) {
+      console.warn(`Warning: failed parsing exclude file ${p}: ${e.message}`);
+    }
+  }
+  return excluded;
+}
+
 async function main() {
+  const cli = parseCliArgs(process.argv.slice(2));
   if (!fs.existsSync(KEY_PATH)) {
     throw new Error(`Missing Bing Webmaster API key at ${KEY_PATH}`);
   }
   const apiKey = fs.readFileSync(KEY_PATH, 'utf8').trim();
   const sitemapUrls = loadSitemapUrls();
-  console.log(`Loaded ${sitemapUrls.size} canonical URLs from dist/sitemap-*.xml`);
+  const excludedUrls = loadExcludedUrls(cli.exclude);
+  console.log(`Loaded ${sitemapUrls.size} canonical URLs from dist/sitemap-*.xml (excluding ${excludedUrls.size} prior entries)`);
 
   const beforeQuota = await getQuota(apiKey);
   console.log('Bing Quota Before:', JSON.stringify(beforeQuota));
@@ -125,26 +157,65 @@ async function main() {
     'https://medalpinsupply.com/es/custom-coin-generator',
     'https://medalpinsupply.com/es/challenge-coin-size-chart',
     'https://medalpinsupply.com/sv/custom-medal-maker',
+
+    // Day-2 Wave 1-4 Priority Commercial Catalog, CRO & Upgraded SKUs
+    'https://medalpinsupply.com/products',
+    'https://medalpinsupply.com/it/products',
+    'https://medalpinsupply.com/de/products',
+    'https://medalpinsupply.com/fr/products',
+    'https://medalpinsupply.com/es/products',
+    'https://medalpinsupply.com/sv/products/3d-zinc-alloy-die-cast-pins',
+    'https://medalpinsupply.com/products/military-drape-ribbon-medals',
+    'https://medalpinsupply.com/products/custom-sublimated-medal-ribbons',
+    'https://medalpinsupply.com/products/custom-spinner-race-medals',
+    'https://medalpinsupply.com/products/youth-sports-tournament-medals',
+    'https://medalpinsupply.com/products/gold-silver-bronze-award-medals',
+    'https://medalpinsupply.com/products/3d-zinc-alloy-keychains',
+    'https://medalpinsupply.com/products/custom-3d-marathon-finisher-medals',
+    'https://medalpinsupply.com/products/die-struck-antique-brass-pins',
+    'https://medalpinsupply.com/insights/custom-metal-fridge-magnets-3d-zinc-vs-hard-soft-enamel-epoxy-guide',
+    'https://medalpinsupply.com/it',
+    'https://medalpinsupply.com/nl',
+    'https://medalpinsupply.com/ko',
+    'https://medalpinsupply.com/pl',
+    'https://medalpinsupply.com/da',
+    'https://medalpinsupply.com/no',
+    'https://medalpinsupply.com/fr/collections/custom-enamel-pins',
+    'https://medalpinsupply.com/fr/collections/custom-medals',
+    'https://medalpinsupply.com/fr/collections/custom-challenge-coins',
+    'https://medalpinsupply.com/it/collections/custom-enamel-pins',
+    'https://medalpinsupply.com/it/collections/custom-medals',
+    'https://medalpinsupply.com/it/collections/custom-challenge-coins',
+    'https://medalpinsupply.com/es/collections/custom-enamel-pins',
+    'https://medalpinsupply.com/es/collections/custom-medals',
+    'https://medalpinsupply.com/sv/collections/custom-metal-keychains',
   ];
 
-  // Filter seeds to exact sitemap URLs & deduplicate
+  // Filter seeds to exact sitemap URLs, skip already-submitted URLs & deduplicate
   const selected = [];
-  const seen = new Set();
+  const seen = new Set(excludedUrls);
   for (const u of prioritySeeds) {
+    if (selected.length >= maxBatch) break;
     if (sitemapUrls.has(u) && !seen.has(u)) {
       selected.push(u);
       seen.add(u);
     }
   }
 
-  // Fill remaining slots up to maxBatch with high-value English products & insights from sitemap-en.xml
-  const enXml = fs.readFileSync(path.join(DIST_DIR, 'sitemap-en.xml'), 'utf8');
-  const enLocs = [...enXml.matchAll(/<loc>(.*?)<\/loc>/g)].map((m) => m[1].trim());
-  for (const u of enLocs) {
+  // Fill remaining slots up to maxBatch with unpushed English products/insights, then top locales
+  const fillOrder = ['sitemap-en.xml', 'sitemap-de.xml', 'sitemap-fr.xml', 'sitemap-es.xml', 'sitemap-it.xml', 'sitemap-sv.xml', 'sitemap-no.xml', 'sitemap-da.xml', 'sitemap-ja.xml', 'sitemap-ko.xml'];
+  for (const smFile of fillOrder) {
     if (selected.length >= maxBatch) break;
-    if (!seen.has(u) && (u.includes('/products/') || u.includes('/insights/'))) {
-      selected.push(u);
-      seen.add(u);
+    const smPath = path.join(DIST_DIR, smFile);
+    if (!fs.existsSync(smPath)) continue;
+    const smXml = fs.readFileSync(smPath, 'utf8');
+    const locs = [...smXml.matchAll(/<loc>(.*?)<\/loc>/g)].map((m) => m[1].trim());
+    for (const u of locs) {
+      if (selected.length >= maxBatch) break;
+      if (!seen.has(u) && (u.includes('/products/') || u.includes('/insights/') || u.includes('/collections/'))) {
+        selected.push(u);
+        seen.add(u);
+      }
     }
   }
 
@@ -167,7 +238,7 @@ async function main() {
   const afterQuota = await getQuota(apiKey);
   console.log('Bing Quota After:', JSON.stringify(afterQuota));
 
-  const outReport = '/Users/player/.gemini/antigravity/brain/9dfff627-70b1-4c34-ab12-b98d5a2ad29d/scratch/bing_submit_report.json';
+  const outReport = cli.out;
   fs.writeFileSync(outReport, JSON.stringify({
     timestamp: new Date().toISOString(),
     submittedCount: urlList.length,
