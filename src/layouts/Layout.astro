@@ -466,6 +466,7 @@ const allSchemas = [...defaultSchemas, ...extraSchemas];
     <!-- MedalPinSupply Interactive Floating WhatsApp Button & Chat Modal -->
     <WhatsAppWidget currentLang={currentLang} />
     <ProactiveRfqPrompt lang={currentLang} />
+    <div id="mps-locale-hint" class="mps-locale-hint" role="region" aria-label="Language" hidden></div>
 
     <!-- Structured Data (JSON-LD) placed at end of body for faster Cold-Start HTML head parsing -->
     {allSchemas.map((schema) => (
@@ -1077,6 +1078,45 @@ const allSchemas = [...defaultSchemas, ...extraSchemas];
               }
             });
         });
+      })();
+    </script>
+    <script is:inline>
+      (function () {
+        var ua = navigator.userAgent || '';
+        if (navigator.webdriver === true || /HeadlessChrome|GPTBot|OAI-SearchBot|ChatGPT-User|ClaudeBot|Bytespider|AhrefsBot|SemrushBot|DotBot|MJ12bot|PetalBot|Bingbot|Googlebot/i.test(ua)) return;
+        try {
+          if (sessionStorage.getItem('mps_locale_hint_dismissed') === '1') return;
+        } catch (_) {}
+        var cur = (document.documentElement.getAttribute('lang') || 'en').toLowerCase().split('-')[0];
+        if (cur === 'en') return;
+        var navRaw = (navigator.language || 'en').toLowerCase().split('-')[0];
+        var names = {
+          en: 'English', de: 'Deutsch', fr: 'Français', nl: 'Nederlands', es: 'Español',
+          it: 'Italiano', pt: 'Português', sv: 'Svenska', da: 'Dansk', no: 'Norsk',
+          fi: 'Suomi', pl: 'Polski', cs: 'Čeština', ru: 'Русский',
+          ja: '日本語', ko: '한국어', id: 'Bahasa Indonesia', ar: 'العربية'
+        };
+        var target = (navRaw && navRaw !== cur && names[navRaw]) ? navRaw : 'en';
+        var alt = document.querySelector('link[rel="alternate"][hreflang="' + target + '"]') || document.querySelector('link[rel="alternate"][hreflang="en"]');
+        if (!alt || !alt.href) return;
+        if (alt.getAttribute('hreflang') === 'en') target = 'en';
+        var el = document.getElementById('mps-locale-hint');
+        if (!el) return;
+        var link = document.createElement('a');
+        link.href = alt.href;
+        link.textContent = '🌐 ' + cur.toUpperCase() + ' → ' + (names[target] || 'English');
+        var closeBtn = document.createElement('button');
+        closeBtn.type = 'button';
+        closeBtn.className = 'mps-locale-hint-close';
+        closeBtn.setAttribute('aria-label', 'Close');
+        closeBtn.textContent = '✕';
+        closeBtn.addEventListener('click', function () {
+          el.hidden = true;
+          try { sessionStorage.setItem('mps_locale_hint_dismissed', '1'); } catch (_) {}
+        });
+        el.appendChild(link);
+        el.appendChild(closeBtn);
+        el.hidden = false;
       })();
     </script>
   </body>

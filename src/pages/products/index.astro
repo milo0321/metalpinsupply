@@ -8,12 +8,18 @@ import { getLanguageFromURL, getLocalizedPath, useTranslations, getMicroHookLabe
 import { getLocalizedPageFaqs } from '../../i18n/pageContentLocalization';
 import { localizeTitle } from '../../i18n/productLocalization';
 import { getCostCalculatorContent } from '../../i18n/costCalculatorLocalization';
+import { getPinPantoneFooterLabels } from '../../i18n/pinAndPantoneLocalization';
+import { getMedalMakerContent } from '../../i18n/medalMakerLocalization';
+import { getCoinGeneratorContent } from '../../i18n/coinToolsLocalization';
 
 const currentLang = getLanguageFromURL(Astro.url.pathname);
 const t = useTranslations(currentLang);
 const microHooks = getMicroHookLabels(currentLang);
 const calcPath = getLocalizedPath('/cost-calculator', currentLang);
 const calcBreadcrumb = getCostCalculatorContent(currentLang).breadcrumb;
+const ppLabels = getPinPantoneFooterLabels(currentLang);
+const medalMakerLabel = getMedalMakerContent(currentLang).breadcrumb;
+const coinGenLabel = getCoinGeneratorContent(currentLang).breadcrumb;
 const allProducts = await getCollection('products');
 const sortedProducts = allProducts.sort((a, b) => a.data.rowId - b.data.rowId);
 const primaryCollections = COLLECTIONS.filter((c) => c.group === 'primary');
@@ -264,6 +270,15 @@ const CATALOG_META_DESC_MAP: Record<string, string> = {
       </div>
       <div class="inline-qrfq-status" hidden>{microHooks.pdpSentConfirm}</div>
     </form>
+
+    <!-- Interactive Engineering Tools Strip -->
+    <nav class="tools-quick-strip" aria-label={calcBreadcrumb}>
+      <a href={getLocalizedPath('/custom-enamel-pin-maker', currentLang)} class="tool-chip">🎨 {ppLabels.pinMakerLink}</a>
+      <a href={getLocalizedPath('/custom-medal-maker', currentLang)} class="tool-chip">🏅 {medalMakerLabel}</a>
+      <a href={getLocalizedPath('/custom-coin-generator', currentLang)} class="tool-chip">🪙 {coinGenLabel}</a>
+      <a href={getLocalizedPath('/pantone-color-matcher', currentLang)} class="tool-chip">🎯 {ppLabels.pantoneMatcherLink}</a>
+      <a href={calcPath} class="tool-chip tool-chip-accent">🧮 {calcBreadcrumb}</a>
+    </nav>
 
     <!-- Instant Filter Toolbar -->
     <div class="filter-panel">
@@ -556,6 +571,70 @@ const CATALOG_META_DESC_MAP: Record<string, string> = {
   @media (max-width: 960px) {
     .filter-row {
       grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+  .tools-quick-strip {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.55rem;
+    margin-bottom: 1.25rem;
+  }
+  .tool-chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    padding: 0.45rem 0.85rem;
+    border-radius: 999px;
+    background: #ffffff;
+    border: 1px solid #cbd5e1;
+    color: #0f172a;
+    font-size: 0.8rem;
+    font-weight: 700;
+    text-decoration: none;
+    transition: border-color 0.15s ease, background-color 0.15s ease;
+  }
+  .tool-chip:hover {
+    border-color: #0284c7;
+    background: #f0f9ff;
+    color: #0369a1;
+  }
+  .tool-chip-accent {
+    background: #0f172a;
+    border-color: #0f172a;
+    color: #ffffff;
+  }
+  .tool-chip-accent:hover {
+    background: #0284c7;
+    border-color: #0284c7;
+    color: #ffffff;
+  }
+  @media (max-width: 768px) {
+    .grand-hero {
+      padding: 1.5rem 0 1.25rem !important;
+    }
+    .grand-hero-lead {
+      font-size: 0.9rem !important;
+      margin-bottom: 0.85rem !important;
+    }
+    .hero-badges-row {
+      display: none !important;
+    }
+    .hero-glass-grid {
+      gap: 0.45rem !important;
+      margin-bottom: 0.9rem !important;
+    }
+    .glass-kpi-card {
+      padding: 0.5rem 0.65rem !important;
+    }
+    .tools-quick-strip {
+      overflow-x: auto;
+      flex-wrap: nowrap;
+      padding-bottom: 0.25rem;
+      -webkit-overflow-scrolling: touch;
+    }
+    .tool-chip {
+      flex-shrink: 0;
+      white-space: nowrap;
     }
   }
   @media (max-width: 640px) {

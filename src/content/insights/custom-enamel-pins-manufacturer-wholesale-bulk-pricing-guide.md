@@ -30,6 +30,8 @@ relatedSkus: ["MPS-001","MPS-002","MPS-004","MPS-005","MPS-007","MPS-008","MPS-0
 
 <p>Every project starts with a free 1:1 Pantone Solid Coated vector production proof within 24 hours before a single steel die is engraved. Custom steel dies remain stored inside our tool vault for three years at $0 storage cost, eliminating tooling charges on repeat orders.</p>
 
+<p>Teams ready to manufacture enamel pins in bulk can configure shapes live with our <a href="/custom-enamel-pin-maker">Custom Enamel Pin Maker</a>, match brand shades via the <a href="/pantone-color-matcher">Pantone Color Matcher</a>, or calculate landed tiers in our <a href="/cost-calculator">Custom Mold &amp; Cost Calculator</a>.</p>
+
 <h2 id="enamel-pin-bulk-pricing-matrix">2. Factory Unit Cost, Base Alloy &amp; Direct Tooling Matrix (MOQ 300 to 2,000+ pcs)</h2>
 
 <p>Base metal ductility and enamel curing cycles govern 75% of per-unit cost at a specialized <strong>enamel pin manufacturer</strong>. Cloisonne hard enamel undergoes multiple overfills, high-temperature kiln curing, and flat diamond stone polishing, whereas recessed soft enamel finishes in a single 180°C oven pass to preserve raised metallic borders at roughly 25%–30% lower unit cost.</p>
@@ -199,7 +201,7 @@ relatedSkus: ["MPS-001","MPS-002","MPS-004","MPS-005","MPS-007","MPS-008","MPS-0
 
 <p><strong>Ready to benchmark craft tolerances or request an itemized bulk quotation?</strong></p>
 
-<p>Browse complete metal craft specs in <a href="/collections/custom-enamel-pins">Custom Enamel Pins</a> and <a href="/collections/custom-metal-keychains">Custom Metal Keychains</a>, or inspect our related technical manufacturing guides below:</p>
+<p>Browse complete enamel pin manufacturing specs and custom lapel pins bulk options in <a href="/collections/custom-enamel-pins">Custom Enamel Pins</a> and <a href="/collections/custom-metal-keychains">Custom Metal Keychains</a>, prototype shapes live in the <a href="/custom-enamel-pin-maker">Custom Enamel Pin Maker</a>, or inspect our related technical manufacturing guides below:</p>
 
 <ul class="editorial-guide-links">
   <li><a href="/insights/hard-enamel-vs-soft-enamel-pins-wholesale-cost-durability-guide"><span class="guide-link-text">Hard Enamel vs. Soft Enamel Lapel Pins: Surface Profile, Durability &amp; Unit Cost Guide</span><span class="guide-link-arrow" aria-hidden="true">→</span></a></li>

@@ -6,12 +6,18 @@ import GeoDirectAnswer from '../../components/GeoDirectAnswer.astro';
 import { getLanguageFromURL, getLocalizedPath, useTranslations, getMicroHookLabels } from '../../i18n/utils';
 import { getWholesaleCatalogContent } from '../../i18n/landingPagesLocalization';
 import { getCostCalculatorContent } from '../../i18n/costCalculatorLocalization';
+import { getPinPantoneFooterLabels } from '../../i18n/pinAndPantoneLocalization';
+import { getMedalMakerContent } from '../../i18n/medalMakerLocalization';
+import { getCoinGeneratorContent } from '../../i18n/coinToolsLocalization';
 
 const currentLang = getLanguageFromURL(Astro.url);
 const t = useTranslations(currentLang);
 const microHooks = getMicroHookLabels(currentLang);
 const calcPath = getLocalizedPath('/cost-calculator', currentLang);
 const calcBreadcrumb = getCostCalculatorContent(currentLang).breadcrumb;
+const ppLabels = getPinPantoneFooterLabels(currentLang);
+const medalMakerLabel = getMedalMakerContent(currentLang).breadcrumb;
+const coinGenLabel = getCoinGeneratorContent(currentLang).breadcrumb;
 const allProducts = (await getCollection('products')).sort((a, b) => a.data.rowId - b.data.rowId);
 
 const tierBudget = allProducts.filter((p) => parseFloat(p.data.tier500) <= 1.00);
@@ -185,11 +191,11 @@ const catalogSchema = {
         </div>
 
         <div class="hero-actions">
-          <a href={getLocalizedPath('/products', currentLang)} class="btn btn-accent btn-hero">
-            {wc.cta1Prefix}{allProducts.length}{wc.cta1Suffix}
+          <a href="#quick-price-sheet" class="btn btn-accent btn-hero">
+            ⚡ {microHooks.getFullSheetPdf} →
           </a>
-          <a href={getLocalizedPath('/sample-kit', currentLang)} class="btn btn-secondary-dark btn-hero">
-            {wc.cta2}
+          <a href={getLocalizedPath('/contact', currentLang)} class="btn btn-secondary-dark btn-hero">
+            {t('nav.requestQuote')}
           </a>
           <a href={calcPath} class="btn btn-secondary-dark btn-hero">
             {calcBreadcrumb} →
@@ -226,7 +232,7 @@ const catalogSchema = {
       answer={wc.geoAnswer}
     />
 
-    <form class="inline-quick-sheet-form" data-inline-sku={wc.breadcrumb} novalidate>
+    <form id="quick-price-sheet" class="inline-quick-sheet-form" data-inline-sku={wc.breadcrumb} novalidate>
       <div class="inline-qrfq-text">
         <strong>{microHooks.getFullSheetPdf}</strong>
         <span>{microHooks.mixMoqBadge}</span>
@@ -245,6 +251,14 @@ const catalogSchema = {
       </div>
       <div class="inline-qrfq-status" hidden>{microHooks.pdpSentConfirm}</div>
     </form>
+
+    <nav class="wc-tools-bar" aria-label={calcBreadcrumb}>
+      <a href={getLocalizedPath('/custom-enamel-pin-maker', currentLang)} class="wc-tool-pill">🎨 {ppLabels.pinMakerLink}</a>
+      <a href={getLocalizedPath('/custom-medal-maker', currentLang)} class="wc-tool-pill">🏅 {medalMakerLabel}</a>
+      <a href={getLocalizedPath('/custom-coin-generator', currentLang)} class="wc-tool-pill">🪙 {coinGenLabel}</a>
+      <a href={getLocalizedPath('/pantone-color-matcher', currentLang)} class="wc-tool-pill">🎯 {ppLabels.pantoneMatcherLink}</a>
+      <a href={getLocalizedPath('/products', currentLang)} class="wc-tool-pill">📦 {wc.cta1Prefix}{allProducts.length}{wc.cta1Suffix}</a>
+    </nav>
 
     <section class="section">
       <div class="section-header-center">
@@ -294,6 +308,14 @@ const catalogSchema = {
       </div>
     </section>
 
+    <nav class="wc-tools-bar" aria-label={calcBreadcrumb}>
+      <a href={getLocalizedPath('/custom-enamel-pin-maker', currentLang)} class="wc-tool-pill">🎨 {ppLabels.pinMakerLink}</a>
+      <a href={getLocalizedPath('/custom-medal-maker', currentLang)} class="wc-tool-pill">🏅 {medalMakerLabel}</a>
+      <a href={getLocalizedPath('/custom-coin-generator', currentLang)} class="wc-tool-pill">🪙 {coinGenLabel}</a>
+      <a href={getLocalizedPath('/pantone-color-matcher', currentLang)} class="wc-tool-pill">🎯 {ppLabels.pantoneMatcherLink}</a>
+      <a href={getLocalizedPath('/products', currentLang)} class="wc-tool-pill">📦 {wc.cta1Prefix}{allProducts.length}{wc.cta1Suffix}</a>
+    </nav>
+
     <section class="section">
       <div class="section-header-center">
         <span class="badge">{wc.faqBadge}</span>
@@ -315,3 +337,30 @@ const catalogSchema = {
     </section>
   </div>
 </Layout>
+
+<style>
+  .wc-tools-bar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.55rem;
+    margin-bottom: 1.5rem;
+  }
+  .wc-tool-pill {
+    display: inline-flex;
+    align-items: center;
+    padding: 0.45rem 0.85rem;
+    border-radius: 999px;
+    background: #f8fafc;
+    border: 1px solid #cbd5e1;
+    color: #0f172a;
+    font-size: 0.82rem;
+    font-weight: 700;
+    text-decoration: none;
+    transition: border-color 0.15s ease, background-color 0.15s ease;
+  }
+  .wc-tool-pill:hover {
+    border-color: #0284c7;
+    background: #e0f2fe;
+    color: #0369a1;
+  }
+</style>

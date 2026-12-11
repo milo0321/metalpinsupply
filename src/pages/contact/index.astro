@@ -1,12 +1,13 @@
 ---
 import { getCollection } from 'astro:content';
 import Layout from '../../layouts/Layout.astro';
-import { getLanguageFromURL, getLocalizedPath, useTranslations } from '../../i18n/utils';
+import { getLanguageFromURL, getLocalizedPath, useTranslations, getMicroHookLabels } from '../../i18n/utils';
 import { localizeTitle } from '../../i18n/productLocalization';
 import { getLocalizedPageFaqs } from '../../i18n/pageContentLocalization';
 
 const currentLang = getLanguageFromURL(Astro.url.pathname);
 const t = useTranslations(currentLang);
+const microHooks = getMicroHookLabels(currentLang);
 const allProducts = (await getCollection('products')).sort((a, b) => a.data.rowId - b.data.rowId);
 const turnstileSiteKey = (
   import.meta.env.PUBLIC_TURNSTILE_SITE_KEY ||
@@ -574,6 +575,28 @@ const CONTACT_EXTRA_I18N: Record<string, {
 };
 const ce = CONTACT_EXTRA_I18N[currentLang] || CONTACT_EXTRA_I18N.en;
 
+const OPTIONAL_DETAILS_SUMMARY: Record<string, string> = {
+  en: '+ Add Company, Destination Country, Notes & Vector Artwork (Optional)',
+  de: '+ Firma, Zielland, Details & Vektorgrafik hinzufügen (Optional)',
+  fr: '+ Ajouter société, pays, précisions & fichier vectoriel (Optionnel)',
+  nl: '+ Bedrijf, land van bestemming, notities & bestand toevoegen (Optioneel)',
+  es: '+ Añadir empresa, país de destino, notas y arte vectorial (Opcional)',
+  it: '+ Aggiungi azienda, paese, dettagli e file vettoriale (Opzionale)',
+  pt: '+ Adicionar empresa, país, detalhes e arte vetorial (Opcional)',
+  sv: '+ Lägg till företag, land, anteckningar & vektorfil (Valfritt)',
+  da: '+ Tilføj firma, modtagerland, noter & vektorfil (Valgfrit)',
+  no: '+ Legg til firma, land, notater & vektorfil (Valgfritt)',
+  fi: '+ Lisää yritys, kohdemaa, lisätiedot & vektorikuva (Valinnainen)',
+  pl: '+ Dodaj firmę, kraj docelowy, uwagi i plik wektorowy (Opcjonalnie)',
+  cs: '+ Přidat firmu, zemi určení, poznámky a vektorovou grafiku (Volitelné)',
+  ru: '+ Добавить компанию, страну, примечания и векторный макет (Необязательно)',
+  ja: '+ 会社名・配送国・詳細仕様・デザインデータ（任意）を追加する',
+  ko: '+ 회사명, 배송 국가, 상세 메모 및 도안 파일 추가하기 (선택 사항)',
+  id: '+ Tambah Perusahaan, Negara Tujuan, Catatan & File Desain (Opsional)',
+  ar: '+ إضافة الشركة وبلد الوجهة والملاحظات وملف التصميم (اختياري)'
+};
+const optionalDetailsSummary = OPTIONAL_DETAILS_SUMMARY[currentLang] || OPTIONAL_DETAILS_SUMMARY.en;
+
 const contactFaqs = [
   {
     question: 'What is your Minimum Order Quantity (MOQ)?',
@@ -795,6 +818,25 @@ const CONTACT_META_DESC_MAP: Record<string, string> = {
                 <span class="express-badge">{ce.fastTrackBadge}</span>
                 <span class="express-text">{ce.fastTrackPre} <strong>{ce.fastTrackPdf}</strong> {ce.fastTrackOr} <strong>{ce.fastTrackSample}</strong>{ce.fastTrackPost}</span>
               </div>
+              <form class="inline-quick-sheet-form express-inline-email" data-inline-sku="Custom Medal, Pin & Coin Wholesale Price Guide (PDF / Excel)" novalidate>
+                <div class="inline-qrfq-text">
+                  <strong>{microHooks.getFullSheetPdf}</strong>
+                  <span>{microHooks.mixMoqBadge}</span>
+                </div>
+                <div class="inline-qrfq-controls">
+                  <input
+                    type="email"
+                    class="inline-qrfq-input"
+                    placeholder={microHooks.pdpInputPlaceholder}
+                    aria-label={t('contact.workEmail')}
+                    required
+                  />
+                  <button type="submit" class="inline-qrfq-btn">
+                    ⚡ {microHooks.sheet140} →
+                  </button>
+                </div>
+                <div class="inline-qrfq-status" hidden>{microHooks.pdpSentConfirm}</div>
+              </form>
               <div class="express-lead-actions">
                 <button
                   type="button"
@@ -831,19 +873,8 @@ const CONTACT_META_DESC_MAP: Record<string, string> = {
                 <label for="rx_bot_trap_hp9">{ce.honeypotLabel}</label>
                 <input type="text" id="rx_bot_trap_hp9" name="rx_bot_trap_hp9" tabindex="-1" autocomplete="new-password" data-lpignore="true" data-1p-ignore="true" data-form-type="other" value="" />
               </div>
-              <!-- ROW 1: Identity (Required *) -->
+              <!-- ROW 1: Work Email (Required *) + Optional Name -->
               <div class="form-row">
-                <div class="form-group half">
-                  <label class="form-label" for="fullName">{t('contact.fullName')}</label>
-                  <input
-                    type="text"
-                    id="fullName"
-                    name="fullName"
-                    class="form-input"
-                    placeholder={t('contact.phName')}
-                  />
-                </div>
-
                 <div class="form-group half">
                   <label class="form-label" for="workEmail">{t('contact.workEmail')}</label>
                   <input
@@ -855,41 +886,27 @@ const CONTACT_META_DESC_MAP: Record<string, string> = {
                     required
                   />
                 </div>
-              </div>
 
-              <!-- ROW 2: Organization & Destination -->
-              <div class="form-row">
                 <div class="form-group half">
-                  <label class="form-label" for="companyName">
-                    {t('contact.company')} <span class="optional-badge">{t('contact.optional')}</span>
+                  <label class="form-label" for="fullName">
+                    {t('contact.fullName').replace(/\s*\*+$/, '')} <span class="optional-badge">{t('contact.optional')}</span>
                   </label>
                   <input
                     type="text"
-                    id="companyName"
-                    name="companyName"
+                    id="fullName"
+                    name="fullName"
                     class="form-input"
-                    placeholder={t('contact.phCompany')}
-                  />
-                </div>
-
-                <div class="form-group half">
-                  <label class="form-label" for="destinationCountry">
-                    {t('contact.country')} <span class="optional-badge">{t('contact.optional')}</span>
-                  </label>
-                  <input
-                    type="text"
-                    id="destinationCountry"
-                    name="destinationCountry"
-                    class="form-input"
-                    placeholder={t('contact.phCountry')}
+                    placeholder={t('contact.phName')}
                   />
                 </div>
               </div>
 
-              <!-- ROW 3: Target Product / SKU Selector -->
+              <!-- ROW 2: Target Product / SKU Selector (Optional) -->
               <div class="form-group">
                 <div class="label-with-hint">
-                  <label class="form-label" for="productName">{t('contact.targetProduct')}</label>
+                  <label class="form-label" for="productName">
+                    {t('contact.targetProduct').replace(/\s*\*+$/, '')} <span class="optional-badge">{t('contact.optional')}</span>
+                  </label>
                   <span class="field-micro-badge">{t('top.moldsCount')}</span>
                 </div>
                 <input
@@ -919,7 +936,7 @@ const CONTACT_META_DESC_MAP: Record<string, string> = {
                 </div>
               </div>
 
-              <!-- ROW 4: Target Quantity & Branding Mode -->
+              <!-- ROW 3: Target Quantity & Branding Mode -->
               <div class="form-row">
                 <div class="form-group half">
                   <div class="label-with-hint">
@@ -946,67 +963,102 @@ const CONTACT_META_DESC_MAP: Record<string, string> = {
                 </div>
               </div>
 
-              <!-- ROW 5: Detailed Specifications -->
-              <div class="form-group">
-                <label class="form-label" for="inquiryDetails">
-                  {t('contact.notes')} <span class="optional-badge">{t('contact.optional')}</span>
-                </label>
-                <div class="quick-product-pills" role="group" aria-label={ce.ariaQuickTemplates} style="margin-bottom: 0.5rem;">
-                  <button type="button" class="prod-pill rfq-preset-btn" data-qty="300 - 499 pcs" data-mode="Standard Stamping / Casting & Electroplating" data-note="Please quote 300 pcs custom Challenge Coins or Badges (1.75&quot;–2.0&quot;, 2D/3D) with 3-year mold storage, 24h free proof, and DDP air shipping.">300 {t('unit.pcs')} · {ce.pillCoins}</button>
-                  <button type="button" class="prod-pill rfq-preset-btn" data-qty="300 - 499 pcs" data-mode="Standard Stamping / Casting & Electroplating" data-note="Please quote 300 pcs custom Pins or Race Medals (MOQ 300) with DDP shipping and 24h vector proof.">300 {t('unit.pcs')} · {ce.pillPinsMedals}</button>
-                  <button type="button" class="prod-pill rfq-preset-btn" data-qty="500 - 999 pcs" data-mode="Dual-Tone Plating / Glitter / Glow / Epoxy" data-note="We want to quote 500 pcs of custom Hard/Soft Enamel Pins or Trolley Coins with a one-time 2D stamping die ($120–$180, 3-yr storage) and free 24h vector proof.">500 {t('unit.pcs')} · {ce.pillPin2d}</button>
-                  <button type="button" class="prod-pill rfq-preset-btn" data-qty="500 - 999 pcs" data-mode="Standard Stamping / Casting & Electroplating" data-note="We want to quote 500–1,000+ pcs of custom 3D Zinc Medals or Challenge Coins with custom plating and ribbons.">{ce.pill3dMedalCoin}</button>
-                  <button type="button" class="prod-pill rfq-preset-btn" data-qty="500 - 999 pcs" data-mode="Retail Backing Cards, Velvet Boxes or Capsules" data-note="We need custom retail 400gsm backing cards, acrylic coin capsules, or foil-stamped velvet gift boxes alongside our metal order.">{ce.pillVelvetCard}</button>
-                </div>
-                <textarea
-                  id="inquiryDetails"
-                  name="inquiryDetails"
-                  rows="3"
-                  class="form-input form-textarea"
-                  placeholder={t('contact.phNotes')}
-                ></textarea>
-              </div>
+              <!-- COLLAPSIBLE OPTIONAL FIELDS (Organization, Notes, File Upload) -->
+              <details class="contact-optional-details">
+                <summary class="contact-optional-summary">{optionalDetailsSummary}</summary>
+                <div class="contact-optional-body">
+                  <!-- Organization & Destination -->
+                  <div class="form-row">
+                    <div class="form-group half">
+                      <label class="form-label" for="companyName">
+                        {t('contact.company')} <span class="optional-badge">{t('contact.optional')}</span>
+                      </label>
+                      <input
+                        type="text"
+                        id="companyName"
+                        name="companyName"
+                        class="form-input"
+                        placeholder={t('contact.phCompany')}
+                      />
+                    </div>
 
-              <!-- ROW 6: Logo Artwork / Tech Pack Attachment (Optional, max 15MB) -->
-              <div class="form-group">
-                <label class="form-label" for="artworkFile">
-                  {t('contact.fileLabel')} <span class="optional-badge">{t('contact.fileOptional')}</span>
-                </label>
-
-                <div class="file-dropzone" id="fileDropzone" tabindex="0" role="button" aria-label={t('contact.fileLabel')}>
-                  <input
-                    type="file"
-                    id="artworkFile"
-                    name="artworkFile"
-                    class="file-input-hidden"
-                    accept=".ai,.eps,.pdf,.svg,.cdr,.psd,.png,.jpg,.jpeg,.webp,.zip,.rar,.7z"
-                  />
-                  <div class="dropzone-empty" id="dropzoneEmpty">
-                    <svg class="upload-icon" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                      <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
-                      <polyline points="17 8 12 3 7 8"></polyline>
-                      <line x1="12" y1="3" x2="12" y2="15"></line>
-                    </svg>
-                    <span class="dropzone-text">{t('contact.fileHint')}</span>
+                    <div class="form-group half">
+                      <label class="form-label" for="destinationCountry">
+                        {t('contact.country')} <span class="optional-badge">{t('contact.optional')}</span>
+                      </label>
+                      <input
+                        type="text"
+                        id="destinationCountry"
+                        name="destinationCountry"
+                        class="form-input"
+                        placeholder={t('contact.phCountry')}
+                      />
+                    </div>
                   </div>
 
-                  <div class="dropzone-selected hidden" id="dropzoneSelected">
-                    <div class="selected-file-info">
-                      <span class="file-type-icon">📎</span>
-                      <div class="file-meta">
-                        <span class="file-label-prefix">{t('contact.fileSelected')}</span>
-                        <span class="file-name" id="selectedFileName"></span>
-                        <span class="file-size" id="selectedFileSize"></span>
+                  <!-- Detailed Specifications -->
+                  <div class="form-group">
+                    <label class="form-label" for="inquiryDetails">
+                      {t('contact.notes')} <span class="optional-badge">{t('contact.optional')}</span>
+                    </label>
+                    <div class="quick-product-pills" role="group" aria-label={ce.ariaQuickTemplates} style="margin-bottom: 0.5rem;">
+                      <button type="button" class="prod-pill rfq-preset-btn" data-qty="300 - 499 pcs" data-mode="Standard Stamping / Casting & Electroplating" data-note="Please quote 300 pcs custom Challenge Coins or Badges (1.75&quot;–2.0&quot;, 2D/3D) with 3-year mold storage, 24h free proof, and DDP air shipping.">300 {t('unit.pcs')} · {ce.pillCoins}</button>
+                      <button type="button" class="prod-pill rfq-preset-btn" data-qty="300 - 499 pcs" data-mode="Standard Stamping / Casting & Electroplating" data-note="Please quote 300 pcs custom Pins or Race Medals (MOQ 300) with DDP shipping and 24h vector proof.">300 {t('unit.pcs')} · {ce.pillPinsMedals}</button>
+                      <button type="button" class="prod-pill rfq-preset-btn" data-qty="500 - 999 pcs" data-mode="Dual-Tone Plating / Glitter / Glow / Epoxy" data-note="We want to quote 500 pcs of custom Hard/Soft Enamel Pins or Trolley Coins with a one-time 2D stamping die ($120–$180, 3-yr storage) and free 24h vector proof.">500 {t('unit.pcs')} · {ce.pillPin2d}</button>
+                      <button type="button" class="prod-pill rfq-preset-btn" data-qty="500 - 999 pcs" data-mode="Standard Stamping / Casting & Electroplating" data-note="We want to quote 500–1,000+ pcs of custom 3D Zinc Medals or Challenge Coins with custom plating and ribbons.">{ce.pill3dMedalCoin}</button>
+                      <button type="button" class="prod-pill rfq-preset-btn" data-qty="500 - 999 pcs" data-mode="Retail Backing Cards, Velvet Boxes or Capsules" data-note="We need custom retail 400gsm backing cards, acrylic coin capsules, or foil-stamped velvet gift boxes alongside our metal order.">{ce.pillVelvetCard}</button>
+                    </div>
+                    <textarea
+                      id="inquiryDetails"
+                      name="inquiryDetails"
+                      rows="3"
+                      class="form-input form-textarea"
+                      placeholder={t('contact.phNotes')}
+                    ></textarea>
+                  </div>
+
+                  <!-- Logo Artwork / Tech Pack Attachment (Optional, max 15MB) -->
+                  <div class="form-group">
+                    <label class="form-label" for="artworkFile">
+                      {t('contact.fileLabel')} <span class="optional-badge">{t('contact.fileOptional')}</span>
+                    </label>
+
+                    <div class="file-dropzone" id="fileDropzone" tabindex="0" role="button" aria-label={t('contact.fileLabel')}>
+                      <input
+                        type="file"
+                        id="artworkFile"
+                        name="artworkFile"
+                        class="file-input-hidden"
+                        accept=".ai,.eps,.pdf,.svg,.cdr,.psd,.png,.jpg,.jpeg,.webp,.zip,.rar,.7z"
+                      />
+                      <div class="dropzone-empty" id="dropzoneEmpty">
+                        <svg class="upload-icon" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                          <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                          <polyline points="17 8 12 3 7 8"></polyline>
+                          <line x1="12" y1="3" x2="12" y2="15"></line>
+                        </svg>
+                        <span class="dropzone-text">{t('contact.fileHint')}</span>
+                      </div>
+
+                      <div class="dropzone-selected hidden" id="dropzoneSelected">
+                        <div class="selected-file-info">
+                          <span class="file-type-icon">📎</span>
+                          <div class="file-meta">
+                            <span class="file-label-prefix">{t('contact.fileSelected')}</span>
+                            <span class="file-name" id="selectedFileName"></span>
+                            <span class="file-size" id="selectedFileSize"></span>
+                          </div>
+                        </div>
+                        <button type="button" class="btn-remove-file" id="btnRemoveFile" title={t('contact.fileRemove')}>
+                          ✕
+                        </button>
                       </div>
                     </div>
-                    <button type="button" class="btn-remove-file" id="btnRemoveFile" title={t('contact.fileRemove')}>
-                      ✕
-                    </button>
+
+                    <div class="file-error-msg hidden" id="fileErrorMsg"></div>
                   </div>
                 </div>
-
-                <div class="file-error-msg hidden" id="fileErrorMsg"></div>
-              </div>
+              </details>
 
               <!-- Cloudflare Turnstile Anti-Bot Widget -->
               <div id="turnstileWidgetContainer" class="turnstile-widget-wrap" data-build-sitekey={turnstileSiteKey}>
@@ -2162,6 +2214,39 @@ const CONTACT_META_DESC_MAP: Record<string, string> = {
   }
   .express-wa-link:hover {
     background: #15803d;
+  }
+
+  .express-inline-email {
+    margin: 0.15rem 0 0.25rem;
+  }
+
+  .contact-optional-details {
+    border: 1px solid #cbd5e1;
+    border-radius: 12px;
+    background: #f8fafc;
+    padding: 0.75rem 1rem;
+  }
+
+  .contact-optional-summary {
+    cursor: pointer;
+    font-size: 0.86rem;
+    font-weight: 700;
+    color: #0369a1;
+    list-style: none;
+    user-select: none;
+  }
+
+  .contact-optional-summary::-webkit-details-marker {
+    display: none;
+  }
+
+  .contact-optional-body {
+    display: flex;
+    flex-direction: column;
+    gap: 1.15rem;
+    margin-top: 1rem;
+    padding-top: 1rem;
+    border-top: 1px solid #e2e8f0;
   }
 
   .rfq-form {

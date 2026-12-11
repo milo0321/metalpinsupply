@@ -1158,6 +1158,54 @@ img {
   margin-right: 0.35rem;
 }
 
+/* Smart Locale Hint Pill (zero-CLS client-side language switcher) */
+.mps-locale-hint[hidden] {
+  display: none !important;
+}
+.mps-locale-hint {
+  position: fixed;
+  bottom: 1rem;
+  left: 1rem;
+  z-index: 950;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  max-width: calc(100vw - 5.5rem);
+  background: #0f172a;
+  color: #f8fafc;
+  border: 1px solid #334155;
+  border-radius: 999px;
+  padding: 0.45rem 0.65rem 0.45rem 0.9rem;
+  box-shadow: 0 10px 25px -5px rgba(15, 23, 42, 0.35);
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+.mps-locale-hint a {
+  color: #38bdf8;
+  font-weight: 700;
+  text-decoration: none;
+  white-space: nowrap;
+}
+.mps-locale-hint a:hover {
+  color: #7dd3fc;
+  text-decoration: underline;
+}
+.mps-locale-hint-close {
+  appearance: none;
+  background: transparent;
+  border: 0;
+  color: #94a3b8;
+  font-size: 0.95rem;
+  line-height: 1;
+  cursor: pointer;
+  padding: 0.15rem 0.3rem;
+  border-radius: 999px;
+}
+.mps-locale-hint-close:hover {
+  color: #ffffff;
+  background: #1e293b;
+}
+
 
 
 

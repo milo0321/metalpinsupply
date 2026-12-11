@@ -20,7 +20,7 @@ relatedSkus: ["MPS-136","MPS-151","MPS-152","MPS-153","MPS-157","MPS-158","MPS-0
 
 <p>Wholesale buyers access factory-direct pricing from <strong>$1.25 to $1.67/pc</strong> on custom options like <a href="/products/3d-metal-souvenir-fridge-magnets">Custom 3D Metal Souvenir Fridge Magnets</a>. Every custom production run includes complimentary 24-hour vector proofs.</p>
 
-<p>At our Fuzhou, Fujian metalworking foundry, production begins with 1:1 Pantone die-line layouts before steel cutting starts. Pre-production samples ship in 10–12 business days so procurement teams confirm weight and finish luster early.</p>
+<p>At our Fuzhou, Fujian metalworking foundry, production begins with 1:1 Pantone die-line layouts before steel cutting starts. Pre-production samples ship in 10–12 business days so procurement teams confirm weight and finish luster early. Use our <a href="/cost-calculator">Custom Tooling &amp; Landed Cost Calculator</a> or browse the full <a href="/collections/custom-metal-fridge-magnets">Custom Metal Fridge Magnets</a> hub to compare MOQ 300 unit breaks and 3-year free mold storage across every magnet style.</p>
 
 <p>When teams evaluate crafts across <a href="/collections/custom-metal-fridge-magnets">Custom Metal Fridge Magnets</a>, <a href="/collections/custom-enamel-pins">Custom Enamel & Lapel Pins</a>, and <a href="/collections/metal-bookmarks-openers-souvenirs">Metal Bookmarks, Openers & Souvenirs</a>, subtle shifts in alloy thickness and plating adhesion affect land-cost efficiency.</p>
 
@@ -203,7 +203,7 @@ relatedSkus: ["MPS-136","MPS-151","MPS-152","MPS-153","MPS-157","MPS-158","MPS-0
 
 <p><strong>Ready to finalize your custom brief or cross-check sibling tolerances?</strong></p>
 
-<p>Review matched craft specs across <a href="/collections/custom-metal-fridge-magnets">Custom Metal Fridge Magnets</a>, <a href="/collections/custom-enamel-pins">Custom Enamel & Lapel Pins</a>, and <a href="/collections/metal-bookmarks-openers-souvenirs">Metal Bookmarks, Openers & Souvenirs</a>, or read the related engineering field guides below before approving tooling:</p>
+<p>Review matched custom fridge magnets and craft specs across the <a href="/collections/custom-metal-fridge-magnets">Custom Metal Fridge Magnets</a> collection hub, <a href="/collections/custom-enamel-pins">Custom Enamel &amp; Lapel Pins</a>, and <a href="/collections/metal-bookmarks-openers-souvenirs">Metal Bookmarks, Openers &amp; Souvenirs</a>, model project mold amortization in our <a href="/cost-calculator">Cost &amp; Tooling Calculator</a>, or read the related engineering field guides below before approving tooling:</p>
 
 <ul class="editorial-guide-links">
   <li><a href="/insights/museum-tourism-souvenir-metal-fridge-magnets-kinetic-stained-glass-multi-layer"><span class="guide-link-text">Museum & Tourism Collectible Metal Fridge Magnets: Spinners, Sliding Tracks, Stained Glass & 3D Layers</span><span class="guide-link-arrow" aria-hidden="true">→</span></a></li>
