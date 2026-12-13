@@ -2,7 +2,6 @@
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import WhatsAppWidget from '../components/WhatsAppWidget.astro';
-import ProactiveRfqPrompt from '../components/ProactiveRfqPrompt.astro';
 import { getLanguageFromURL, getDirection, getHreflangTags, useTranslations, getMicroHookLabels } from '../i18n/utils';
 import { languages, type SupportedLanguage } from '../i18n/config';
 import '../styles/global.css';
@@ -465,7 +464,6 @@ const allSchemas = [...defaultSchemas, ...extraSchemas];
 
     <!-- MedalPinSupply Interactive Floating WhatsApp Button & Chat Modal -->
     <WhatsAppWidget currentLang={currentLang} />
-    <ProactiveRfqPrompt lang={currentLang} />
     <div id="mps-locale-hint" class="mps-locale-hint" role="region" aria-label="Language" hidden></div>
 
     <!-- Structured Data (JSON-LD) placed at end of body for faster Cold-Start HTML head parsing -->
