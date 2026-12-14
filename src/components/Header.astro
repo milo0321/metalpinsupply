@@ -72,7 +72,7 @@ const headerAria = HEADER_ARIA_I18N[currentLang] || HEADER_ARIA_I18N.en;
     <!-- Brand Logo -->
     <a href={getLocalizedPath('/', currentLang)} class="brand-logo" aria-label={headerAria.homeAria}>
       <span class="logo-mark" aria-hidden="true">
-        <svg viewBox="6 6 88 88" width="36" height="36" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <svg viewBox="11 18 78 64" width="38" height="31" fill="none" xmlns="http://www.w3.org/2000/svg">
           <defs>
             <linearGradient id="hdrMpsCyan" gradientUnits="userSpaceOnUse" x1="15" y1="15" x2="88" y2="85">
               <stop offset="0%" stop-color="#0284c7" />
@@ -86,7 +86,7 @@ const headerAria = HEADER_ARIA_I18N[currentLang] || HEADER_ARIA_I18N.en;
         </svg>
       </span>
       <div class="logo-text">
-        <span class="logo-title">MEDALPIN<span>SUPPLY</span></span>
+        <span class="logo-title">MEDALPIN<span class="logo-title-accent">SUPPLY</span></span>
         <span
           class:list={[
             'logo-subtitle',
@@ -98,15 +98,29 @@ const headerAria = HEADER_ARIA_I18N[currentLang] || HEADER_ARIA_I18N.en;
         >
           {brandSubParts.length > 1 ? (
             brandSubParts.map((part, idx) => (
-              <>
-                <span>{part}</span>
-                {idx < brandSubParts.length - 1 && (
-                  <span class="logo-sub-dot" aria-hidden="true" />
+              <span class="logo-sub-item">
+                {idx === 0 && (
+                  <svg class="logo-sub-icon" viewBox="0 0 12 12" width="8" height="8" fill="none" aria-hidden="true">
+                    <path d="M3.2 1.2 L5.1 4.4 M8.8 1.2 L6.9 4.4" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" />
+                    <circle cx="6" cy="7.9" r="3.0" fill="currentColor" />
+                  </svg>
                 )}
-              </>
+                {idx === 1 && (
+                  <svg class="logo-sub-icon" viewBox="0 0 12 12" width="8" height="8" fill="none" aria-hidden="true">
+                    <path d="M6 1.1 L7.45 4.2 L10.85 4.6 L8.3 6.95 L8.98 10.3 L6 8.62 L3.02 10.3 L3.7 6.95 L1.15 4.6 L4.55 4.2 Z" fill="currentColor" />
+                  </svg>
+                )}
+                {idx === 2 && (
+                  <svg class="logo-sub-icon" viewBox="0 0 12 12" width="8" height="8" fill="none" aria-hidden="true">
+                    <circle cx="6" cy="6" r="4.35" stroke="currentColor" stroke-width="1.35" />
+                    <circle cx="6" cy="6" r="1.75" fill="currentColor" />
+                  </svg>
+                )}
+                <span class="logo-sub-word">{part}</span>
+              </span>
             ))
           ) : (
-            <span>{rawBrandSub}</span>
+            <span class="logo-sub-word">{rawBrandSub}</span>
           )}
         </span>
       </div>
@@ -433,14 +447,12 @@ const headerAria = HEADER_ARIA_I18N[currentLang] || HEADER_ARIA_I18N.en;
   }
 
   .logo-mark {
-    width: 36px;
-    height: 36px;
-    border-radius: 0.5rem;
+    width: 38px;
+    height: 31px;
     display: flex;
     align-items: center;
     justify-content: center;
     flex-shrink: 0;
-    overflow: hidden;
   }
 
   .logo-mark svg {
@@ -452,23 +464,28 @@ const headerAria = HEADER_ARIA_I18N[currentLang] || HEADER_ARIA_I18N.en;
   .logo-text {
     display: inline-flex;
     flex-direction: column;
-    justify-content: center;
-    gap: 4px;
+    justify-content: space-between;
+    gap: 4.5px;
     flex-shrink: 0;
   }
 
   .logo-title {
+    display: inline-flex;
+    align-items: baseline;
     font-family: var(--font-heading);
     font-weight: 900;
-    font-size: 1.15rem;
+    font-size: 1.12rem;
     color: #0f172a;
-    line-height: 1;
+    line-height: 0.95;
     white-space: nowrap;
     letter-spacing: -0.025em;
   }
 
-  .logo-title span {
+  .logo-title-accent {
     color: #0284c7;
+    font-weight: 600;
+    margin-left: 0.1em;
+    letter-spacing: 0.005em;
   }
 
   .logo-subtitle {
@@ -477,36 +494,73 @@ const headerAria = HEADER_ARIA_I18N[currentLang] || HEADER_ARIA_I18N.en;
     justify-content: space-between;
     width: 100%;
     font-family: var(--font-heading);
-    font-size: 0.55rem;
+    font-size: 0.54rem;
     font-weight: 600;
     text-transform: uppercase;
-    letter-spacing: 0.16em;
-    color: #475569;
+    letter-spacing: 0.14em;
+    color: #64748b;
     line-height: 1;
     white-space: nowrap;
-    gap: 0.25rem;
-    padding-left: 1px;
+    gap: 0.35rem;
+  }
+
+  .logo-sub-item {
+    display: inline-flex;
+    align-items: center;
+    gap: 3.5px;
+    flex-shrink: 0;
+  }
+
+  .logo-sub-icon {
+    width: 8px;
+    height: 8px;
+    color: #0284c7;
+    flex-shrink: 0;
+    display: block;
+  }
+
+  .logo-sub-word {
+    margin-right: -0.14em;
   }
 
   .logo-subtitle-compact {
-    font-size: 0.51rem;
-    letter-spacing: 0.05em;
+    font-size: 0.45rem;
+    letter-spacing: 0.02em;
+    gap: 0.2rem;
+  }
+
+  .logo-subtitle-compact .logo-sub-item {
+    gap: 2.5px;
+  }
+
+  .logo-subtitle-compact .logo-sub-icon {
+    width: 7px;
+    height: 7px;
+  }
+
+  .logo-subtitle-compact .logo-sub-word {
+    margin-right: -0.02em;
   }
 
   .logo-subtitle-script {
-    font-size: 0.58rem;
-    letter-spacing: 0.06em;
+    font-size: 0.5rem;
+    letter-spacing: 0.02em;
+    gap: 0.25rem;
     text-transform: none;
     font-weight: 600;
   }
 
-  .logo-sub-dot {
-    width: 3px;
-    height: 3px;
-    border-radius: 50%;
-    background: #0284c7;
-    opacity: 0.85;
-    flex-shrink: 0;
+  .logo-subtitle-script .logo-sub-item {
+    gap: 2.5px;
+  }
+
+  .logo-subtitle-script .logo-sub-icon {
+    width: 7.5px;
+    height: 7.5px;
+  }
+
+  .logo-subtitle-script .logo-sub-word {
+    margin-right: -0.02em;
   }
 
   /* Navigation Links */
@@ -932,7 +986,7 @@ const headerAria = HEADER_ARIA_I18N[currentLang] || HEADER_ARIA_I18N.en;
     }
     .logo-mark {
       width: 32px;
-      height: 32px;
+      height: 26px;
     }
     .logo-title {
       font-size: 1.05rem;

@@ -88,7 +88,7 @@ const ppFooter = getPinPantoneFooterLabels(currentLang);
     <div class="footer-col brand-col">
       <a href={getLocalizedPath('/', currentLang)} class="footer-logo" aria-label={footerExtra.homeAria}>
         <span class="footer-logo-mark" aria-hidden="true">
-          <svg viewBox="6 6 88 88" width="34" height="34" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <svg viewBox="11 18 78 64" width="35" height="29" fill="none" xmlns="http://www.w3.org/2000/svg">
             <defs>
               <linearGradient id="ftrMpsGold" gradientUnits="userSpaceOnUse" x1="15" y1="15" x2="88" y2="85">
                 <stop offset="0%" stop-color="#fde68a" />
@@ -102,7 +102,7 @@ const ppFooter = getPinPantoneFooterLabels(currentLang);
             <circle cx="72.5" cy="70.5" r="10.2" fill="url(#ftrMpsGold)" />
           </svg>
         </span>
-        <span class="logo-title">MEDALPIN<span>SUPPLY</span></span>
+        <span class="logo-title">MEDALPIN<span class="logo-title-accent">SUPPLY</span></span>
       </a>
       <p class="footer-desc">
         {t('footer.desc')}
@@ -296,14 +296,12 @@ const ppFooter = getPinPantoneFooterLabels(currentLang);
   }
 
   .footer-logo-mark {
-    width: 34px;
-    height: 34px;
-    border-radius: 0.45rem;
+    width: 35px;
+    height: 29px;
     display: flex;
     align-items: center;
     justify-content: center;
     flex-shrink: 0;
-    overflow: hidden;
   }
 
   .footer-logo-mark svg {
@@ -313,15 +311,20 @@ const ppFooter = getPinPantoneFooterLabels(currentLang);
   }
 
   .logo-title {
+    display: inline-flex;
+    align-items: baseline;
     font-family: var(--font-heading, system-ui, sans-serif);
     font-size: 1.2rem;
-    font-weight: 800;
-    letter-spacing: 0.02em;
+    font-weight: 900;
+    letter-spacing: -0.02em;
     color: #ffffff;
   }
 
-  .logo-title span {
+  .logo-title-accent {
     color: #38bdf8;
+    font-weight: 600;
+    margin-left: 0.14em;
+    letter-spacing: 0.01em;
   }
 
   .footer-desc {
