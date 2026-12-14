@@ -13,6 +13,13 @@ const { activePage = '', currentLang = getLanguageFromURL(Astro.url.pathname) } 
 const t = useTranslations(currentLang);
 const primaryCollections = COLLECTIONS.filter((c) => c.group === 'primary');
 const crossCollections = COLLECTIONS.filter((c) => c.group === 'cross');
+const rawBrandSub = t('nav.brandSub');
+const brandSubParts = rawBrandSub
+  .split(/\s*[·•・]\s*/)
+  .map((s) => s.trim())
+  .filter(Boolean);
+const isWideSubtitleLang = ['de', 'fr', 'nl', 'es', 'it', 'pt', 'fi', 'pl', 'cs', 'ru'].includes(currentLang);
+const isCjkOrRtlSub = ['ja', 'ko', 'ar'].includes(currentLang);
 const HEADER_ARIA_I18N: Record<SupportedLanguage, { homeAria: string; mainNavAria: string; toggleMenuAria: string; mobileNavAria: string }> = {
   en: { homeAria: 'MedalPinSupply.com Homepage', mainNavAria: 'Main Navigation', toggleMenuAria: 'Toggle Mobile Navigation Menu', mobileNavAria: 'Mobile Navigation' },
   de: { homeAria: 'MedalPinSupply.com Startseite', mainNavAria: 'Hauptnavigation', toggleMenuAria: 'Mobiles Navigationsmenü öffnen', mobileNavAria: 'Mobile Navigation' },
@@ -65,7 +72,7 @@ const headerAria = HEADER_ARIA_I18N[currentLang] || HEADER_ARIA_I18N.en;
     <!-- Brand Logo -->
     <a href={getLocalizedPath('/', currentLang)} class="brand-logo" aria-label={headerAria.homeAria}>
       <span class="logo-mark" aria-hidden="true">
-        <svg viewBox="6 6 88 88" width="38" height="38" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <svg viewBox="6 6 88 88" width="36" height="36" fill="none" xmlns="http://www.w3.org/2000/svg">
           <defs>
             <linearGradient id="hdrMpsCyan" gradientUnits="userSpaceOnUse" x1="15" y1="15" x2="88" y2="85">
               <stop offset="0%" stop-color="#0284c7" />
@@ -80,7 +87,28 @@ const headerAria = HEADER_ARIA_I18N[currentLang] || HEADER_ARIA_I18N.en;
       </span>
       <div class="logo-text">
         <span class="logo-title">MEDALPIN<span>SUPPLY</span></span>
-        <span class="logo-subtitle">{t('nav.brandSub')}</span>
+        <span
+          class:list={[
+            'logo-subtitle',
+            {
+              'logo-subtitle-compact': isWideSubtitleLang,
+              'logo-subtitle-script': isCjkOrRtlSub,
+            },
+          ]}
+        >
+          {brandSubParts.length > 1 ? (
+            brandSubParts.map((part, idx) => (
+              <>
+                <span>{part}</span>
+                {idx < brandSubParts.length - 1 && (
+                  <span class="logo-sub-dot" aria-hidden="true" />
+                )}
+              </>
+            ))
+          ) : (
+            <span>{rawBrandSub}</span>
+          )}
+        </span>
       </div>
     </a>
 
@@ -399,14 +427,14 @@ const headerAria = HEADER_ARIA_I18N[currentLang] || HEADER_ARIA_I18N.en;
   .brand-logo {
     display: flex;
     align-items: center;
-    gap: 0.6rem;
+    gap: 0.65rem;
     flex-shrink: 0;
     text-decoration: none;
   }
 
   .logo-mark {
-    width: 38px;
-    height: 38px;
+    width: 36px;
+    height: 36px;
     border-radius: 0.5rem;
     display: flex;
     align-items: center;
@@ -422,19 +450,21 @@ const headerAria = HEADER_ARIA_I18N[currentLang] || HEADER_ARIA_I18N.en;
   }
 
   .logo-text {
-    display: flex;
+    display: inline-flex;
     flex-direction: column;
+    justify-content: center;
+    gap: 4px;
     flex-shrink: 0;
   }
 
   .logo-title {
     font-family: var(--font-heading);
     font-weight: 900;
-    font-size: 1.14rem;
+    font-size: 1.15rem;
     color: #0f172a;
-    line-height: 1.1;
+    line-height: 1;
     white-space: nowrap;
-    letter-spacing: -0.02em;
+    letter-spacing: -0.025em;
   }
 
   .logo-title span {
@@ -442,15 +472,41 @@ const headerAria = HEADER_ARIA_I18N[currentLang] || HEADER_ARIA_I18N.en;
   }
 
   .logo-subtitle {
-    font-size: 0.6rem;
-    font-weight: 700;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    font-family: var(--font-heading);
+    font-size: 0.55rem;
+    font-weight: 600;
     text-transform: uppercase;
-    letter-spacing: 0.03em;
-    color: #64748b;
-    line-height: 1.15;
+    letter-spacing: 0.16em;
+    color: #475569;
+    line-height: 1;
     white-space: nowrap;
-    overflow: hidden;
-    text-overflow: ellipsis;
+    gap: 0.25rem;
+    padding-left: 1px;
+  }
+
+  .logo-subtitle-compact {
+    font-size: 0.51rem;
+    letter-spacing: 0.05em;
+  }
+
+  .logo-subtitle-script {
+    font-size: 0.58rem;
+    letter-spacing: 0.06em;
+    text-transform: none;
+    font-weight: 600;
+  }
+
+  .logo-sub-dot {
+    width: 3px;
+    height: 3px;
+    border-radius: 50%;
+    background: #0284c7;
+    opacity: 0.85;
+    flex-shrink: 0;
   }
 
   /* Navigation Links */
@@ -873,6 +929,10 @@ const headerAria = HEADER_ARIA_I18N[currentLang] || HEADER_ARIA_I18N.en;
     }
     .brand-logo {
       min-width: 0;
+    }
+    .logo-mark {
+      width: 32px;
+      height: 32px;
     }
     .logo-title {
       font-size: 1.05rem;
