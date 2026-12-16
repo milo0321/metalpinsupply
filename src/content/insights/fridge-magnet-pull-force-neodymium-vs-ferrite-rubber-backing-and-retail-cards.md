@@ -176,7 +176,7 @@ relatedSkus: ["MPS-134","MPS-136","MPS-151","MPS-156","MPS-153","MPS-149","MPS-1
         <td><strong>5. Related Custom Styles</strong></td>
         <td><a href="/products/3d-soft-pvc-keychains">Custom 3D Soft PVC Rubber Keychains</a>, <a href="/products/soft-pvc-morale-patches-pins">Custom Soft PVC Lapel Pins & Tactical Morale Patches</a></td>
         <td>2× Recessed N45 Neodymium / Full 1.5mm Rubber Sheet / EVA Pad</td>
-        <td>From $0.67 – $1.06/pc</td>
+        <td>From $0.79 – $1.88/pc</td>
       </tr>
     </tbody>
   </table>

@@ -623,10 +623,10 @@ export const COLLECTIONS: CollectionMeta[] = [
     priceRangeUsd: '$0.24 – $5.52',
     moq: '300 – 500 pcs',
     leadTime: '12–25 Days',
-    toolingNote: '$120–$150 2D/DST Setup · $280 3D PVC Mold',
+    toolingNote: '$120–$150 2D/DST Setup · $280–$860 3D PVC Mold',
     targetKeywords: 'custom embroidered patches wholesale, bullion wire blazer crest patches, woven logo patches, 3d soft pvc keychains bulk, pvc morale patches, velvet medal coin boxes, pin backing cards',
     heroSubtitle: '10 essential textile, polymer, and retail presentation lines completing your custom merch program—covering 50%–100% embroidered patches, hand-stitched gold/silver bullion wire blazer crests, high-density woven patches, eco-friendly 3D soft PVC keychains, morale patches, coasters, velvet presentation boxes, acrylic coin capsules, printed pin backing cards, and luxury wooden award cases.',
-    geoDirectAnswer: 'MedalPinSupply supplies 10 textile patch, soft PVC, and retail presentation styles (MOQ 300–500 pcs). Uniform buyers can bundle embroidered patches ($0.86–$1.15/pc, MOQ 300), bullion blazer crests ($4.13–$5.52/pc, MOQ 300), woven patches ($0.76–$1.01/pc, MOQ 300), and waterproof 3D soft PVC keychains/morale patches ($0.67–$1.06/pc, MOQ 500) alongside metal orders—plus upgrade retail perception using printed pin backing cards ($0.24–$0.32, MOQ 500), acrylic coin capsules ($0.33–$0.44, MOQ 500), velvet presentation boxes ($1.63–$2.19, MOQ 300), and deluxe award cases ($4.00–$5.35, MOQ 300).',
+    geoDirectAnswer: 'MedalPinSupply supplies 10 textile patch, soft PVC, and retail presentation styles (MOQ 300–500 pcs). Uniform buyers can bundle embroidered patches ($0.86–$1.15/pc, MOQ 300), bullion blazer crests ($4.13–$5.52/pc, MOQ 300), woven patches ($0.76–$1.01/pc, MOQ 300), and waterproof 3D soft PVC keychains ($1.45–$1.88/pc) & PVC morale patches ($0.79–$1.06/pc, MOQ 500) alongside metal orders—plus upgrade retail perception using printed pin backing cards ($0.24–$0.32, MOQ 500), acrylic coin capsules ($0.33–$0.44, MOQ 500), velvet presentation boxes ($1.63–$2.19, MOQ 300), and deluxe award cases ($4.00–$5.35, MOQ 300).',
     engineeringHighlights: [
       'Complete Uniform & Merch Consolidation: Bundle custom metal police/club pins with matching embroidered, woven, or Velcro-backed soft PVC tactical patches in one unified shipment.',
       'Non-Phthalate Eco-Friendly Soft PVC: Micro-injected 2D/3D soft PVC keychains, morale patches, and luggage tags/coasters are 100% waterproof, flexible, and CPSIA compliant.',
@@ -647,7 +647,7 @@ export const COLLECTIONS: CollectionMeta[] = [
       },
       {
         question: 'What is the advantage of 3D Soft PVC Keychains & Morale Patches over metal?',
-        answer: 'Soft PVC is flexible, ultra-lightweight, waterproof, never scratches car paint or motorcycle tanks, and supports vivid multi-layer 3D sculpted characters at competitive unit cost ($0.67–$1.06/pc at 500 pcs MOQ).'
+        answer: 'Soft PVC is flexible, ultra-lightweight, waterproof, never scratches car paint or motorcycle tanks, and supports vivid multi-layer 3D sculpted characters ($0.79–$1.06/pc patches; $1.45–$1.88/pc 5–8cm 3D charms; sample refund ≥10k pcs, bulk mold refund ≥50k pcs).'
       },
       {
         question: 'Can we order custom Velvet Presentation Boxes sized specifically for our medals, coins, or cufflinks?',

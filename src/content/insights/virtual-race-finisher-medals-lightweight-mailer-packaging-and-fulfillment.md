@@ -176,7 +176,7 @@ relatedSkus: ["MPS-042","MPS-026","MPS-028","MPS-044","MPS-149","MPS-002","MPS-0
         <td><strong>5. Related Custom Styles</strong></td>
         <td><a href="/products/custom-woven-logo-patches">Custom Woven High-Detail Logo Patches</a>, <a href="/products/3d-soft-pvc-keychains">Custom 3D Soft PVC Rubber Keychains</a></td>
         <td>Iron-On / Velcro / Sew-On / Merrowed Border / Pantone Custom PVC Pigments</td>
-        <td>From $0.67 – $1.01/pc</td>
+        <td>From $0.76 – $1.88/pc</td>
       </tr>
     </tbody>
   </table>

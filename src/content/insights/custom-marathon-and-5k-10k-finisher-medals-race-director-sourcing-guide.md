@@ -178,7 +178,7 @@ relatedSkus: ["MPS-025","MPS-026","MPS-028","MPS-033","MPS-034","MPS-037","MPS-0
         <td><strong>5. Related Custom Styles</strong></td>
         <td><a href="/products/3d-soft-pvc-keychains">Custom 3D Soft PVC Rubber Keychains</a>, <a href="/products/soft-pvc-morale-patches-pins">Custom Soft PVC Lapel Pins & Tactical Morale Patches</a></td>
         <td>28mm Nickel Split Ring + Ball Chain / Matte Tactical Tan/OD/Black or Bright</td>
-        <td>From $0.67 – $1.06/pc</td>
+        <td>From $0.79 – $1.88/pc</td>
       </tr>
     </tbody>
   </table>
