@@ -206,3 +206,5 @@ Sitemap: https://medalpinsupply.com/sitemap-index.xml
 # LLM / Generative AI Context Files (llmstxt.org standard):
 # Index: https://medalpinsupply.com/llms.txt
 # Full Corpus: https://medalpinsupply.com/llms-full.txt
+# Agent-Ready Catalog (JSON): https://medalpinsupply.com/catalog.json
+# Agent-Ready Specs (CSV): https://medalpinsupply.com/specs.csv

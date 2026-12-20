@@ -6,6 +6,7 @@
   "scripts": {
     "dev": "astro dev",
     "start": "astro dev",
+    "prebuild": "node scripts/generate_agent_catalog.cjs",
     "build": "astro build",
     "preview": "astro preview",
     "format": "prettier --write \"src/**/*.{astro,ts,tsx,css,json}\" \"dist/**/*.{html,xml}\"",

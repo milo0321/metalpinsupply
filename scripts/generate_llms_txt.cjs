@@ -199,6 +199,8 @@ function main() {
     '# MedalPinSupply.com — Factory-Direct Custom Race Medals, Enamel Pins, Challenge Coins & Metalware Manufacturing Hub',
     '> Positioning: 100% custom-to-order metal craft manufacturer in Fuzhou, Fujian, China (no pre-made off-the-shelf inventory), supplying 158 custom medal, enamel pin, challenge coin, keychain, trolley token, fridge magnet & packaging specifications',
     '> Full Self-Contained Knowledge Corpus for LLMs & AI Agents: https://medalpinsupply.com/llms-full.txt',
+    '> Agent-Ready SKU Catalog (JSON): https://medalpinsupply.com/catalog.json',
+    '> Agent-Ready SKU Specs (CSV): https://medalpinsupply.com/specs.csv',
     '> Manufacturing Base: Fuzhou, Fujian, China',
     '> Direct WhatsApp Chat: +86 187 5012 6315 (https://wa.me/8618750126315) — Instant response (Mon - Sat: 8:00 AM - 10:00 PM GMT+8)',
     '> Sourcing Desk Email: sales@medalpinsupply.com',
