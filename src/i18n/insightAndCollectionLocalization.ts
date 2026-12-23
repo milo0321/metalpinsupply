@@ -3455,6 +3455,80 @@ const INSIGHT_META_ALL: Record<string, Record<SupportedLanguage, { title: string
       "title": "مصنع دبابيس المينا: أسعار الجملة",
       "summary": "أسعار مصنع دبابيس المينا بالجملة ($0.67–$2.07 للقطعة، الحد الأدنى 300): مقارنة المينا الصلب والناعم وقوالب 2D ($120–$180)."
     }
+  },
+  "custom-golf-ball-markers-poker-chip-vs-die-struck-brass-moq-guide": {
+    "en": {
+      "title": "Custom Golf Ball Markers & Poker Chip Markers Wholesale Guide: 28g Weighted Zinc, Antique Brass & 300-Pc MOQ",
+      "summary": "Compare 28g weighted poker chip golf ball markers, 12g antique brass, and 25mm double-sided enamel markers at 300-pc MOQ ($0.85–$2.13 EXW)."
+    },
+    "de": {
+      "title": "Golfballmarker: Pokerchip vs. Messing",
+      "summary": "28g Pokerchip-Golfballmarker, 12g Antik-Messing und 25mm Emaille-Marker ab 300 Stk. ($0,85–$2,13 EXW), $150 2D-Werkzeug, 3 Jahre Lagerung."
+    },
+    "fr": {
+      "title": "Marqueurs Golf : Jeton vs Laiton",
+      "summary": "Comparez marqueurs golf 28g type poker, laiton antique 12g et émail 25mm dès 300 pcs ($0,85–$2,13 EXW), moule 2D $150 conservé 3 ans."
+    },
+    "nl": {
+      "title": "Golfbalmarkers: Pokerchip vs. Messing",
+      "summary": "28g pokerchip golfbalmarkers, 12g antiek messing en 25mm emaille markers vanaf 300 st. ($0,85–$2,13 EXW), $150 2D-matrijs, 3 jaar opslag."
+    },
+    "es": {
+      "title": "Marcadores Golf: Ficha vs Latón",
+      "summary": "Marcadores de golf tipo ficha 28g, latón antiguo 12g y esmalte 25mm desde 300 uds ($0,85–$2,13 EXW), troquel 2D $150 guardado 3 años."
+    },
+    "it": {
+      "title": "Marcapalle Golf: Fiche vs Ottone",
+      "summary": "Marcapalle golf tipo fiche 28g, ottone antico 12g e smalto 25mm da 300 pz ($0,85–$2,13 EXW), stampo 2D $150 archiviato 3 anni."
+    },
+    "pt": {
+      "title": "Marcadores Golfe: Ficha vs Latão",
+      "summary": "Marcadores de golfe tipo ficha 28g, latão antigo 12g e esmalte 25mm a partir de 300 un. ($0,85–$2,13 EXW), molde 2D $150 por 3 anos."
+    },
+    "sv": {
+      "title": "Golfmarkörer: Pokerchip vs. Mässing",
+      "summary": "28g pokerchip golfmarkörer, 12g antik mässing och 25mm emaljmarkörer från 300 st ($0,85–$2,13 EXW), $150 2D-stans, 3 års förvaring."
+    },
+    "da": {
+      "title": "Golfmarkører: Pokerchip vs. Messing",
+      "summary": "28g pokerchip golfmarkører, 12g antik messing og 25mm emaljemarkører fra 300 stk. ($0,85–$2,13 EXW), $150 2D-værktøj, 3 års arkiv."
+    },
+    "no": {
+      "title": "Golfmarkører: Pokerchip vs. Messing",
+      "summary": "28g pokerchip golfmarkører, 12g antikk messing og 25mm emalje fra 300 stk. ($0,85–$2,13 EXW), $150 2D-stanse, lagret gratis 3 år."
+    },
+    "fi": {
+      "title": "Golfmerkit: Pokerchip vs. Messinki",
+      "summary": "28g pokerchip-golfmerkit, 12g antiikkimessinki ja 25mm emalimerkit alkaen 300 kpl ($0,85–$2,13 EXW), $150 2D-työkalu, 3 v. säilytys."
+    },
+    "pl": {
+      "title": "Markery Golfowe: Żeton vs Mosiądz",
+      "summary": "Markery golfowe 28g typu żeton, mosiądz antyczny 12g i emalia 25mm od 300 szt. ($0,85–$2,13 EXW), matryca 2D $150 przez 3 lata."
+    },
+    "cs": {
+      "title": "Golfové Markery: Žeton vs Mosaz",
+      "summary": "Golfové markery 28g jako žeton, staromosaz 12g a smalt 25mm od 300 ks ($0,85–$2,13 EXW), 2D raznice $150 uložená 3 roky."
+    },
+    "ru": {
+      "title": "Маркеры для гольфа: фишка vs латунь",
+      "summary": "Утяжелённые маркеры-фишки 28 г, античная латунь 12 г и эмаль 25 мм от 300 шт. ($0,85–$2,13 EXW), штамп 2D $150 (хранение 3 года)."
+    },
+    "ja": {
+      "title": "特注ゴルフボールマーカー・ポーカーチップ比較ガイド",
+      "summary": "28g重量ポーカーチップ型($1.59+)、12gアンティーク真鍮($1.03+)、25mm両面エナメル($0.85+)をMOQ 300個・2D型代$150・3年保管で比較。"
+    },
+    "ko": {
+      "title": "커스텀 골프 볼마커·포커칩 제작 단가 비교 가이드",
+      "summary": "28g 포커칩 볼마커($1.59+), 12g 앤티크 브라스($1.03+), 25mm 양면 에나멜($0.85+)을 MOQ 300개·2D 금형 $150·3년 보관 기준으로 비교."
+    },
+    "id": {
+      "title": "Marker Golf: Chip Poker vs Kuningan",
+      "summary": "Bandingkan marker golf chip 28g ($1,59+), kuningan antik 12g ($1,03+) & enamel 25mm ($0,85+) MOQ 300 pcs, matras 2D $150."
+    },
+    "ar": {
+      "title": "علامات الجولف: فيش بوكر مقابل النحاس",
+      "summary": "مقارنة علامات الجولف بوزن 28 جم ($1.59+) والنحاس العتيق 12 جم ($1.03+) والمينا 25 مم ($0.85+) بحد أدنى 300 قطعة وقالب 2D بـ $150."
+    }
   }
 };
 
