@@ -1388,16 +1388,18 @@ const CONTACT_META_DESC_MAP: Record<string, string> = {
       });
     }
 
-    // 1. Pre-fill from URL query parameters (?sku=MPS-001&mode=...) or data-rfq-* sessionStorage/localStorage
+    // 1. Pre-fill from URL query parameters (?product=..., ?sku=..., ?qty=..., ?spec=..., ?mode=...) or mps_rfq_prefill storage
     try {
       var params = new URLSearchParams(window.location.search);
-      var skuParam = params.get('sku') || params.get('topic') || '';
+      var skuParam = params.get('product') || params.get('sku') || params.get('topic') || '';
       var modeParam = params.get('mode') || '';
       var qtyParam = params.get('qty') || '';
-      if (window.location.search && (skuParam || modeParam || qtyParam) && window.history && window.history.replaceState) {
+      var specParam = params.get('spec') || params.get('specs') || '';
+      var hasIncomingPrefill = Boolean(skuParam || modeParam || qtyParam || specParam);
+      if (window.location.search && hasIncomingPrefill && window.history && window.history.replaceState) {
         window.history.replaceState(null, '', window.location.pathname);
       }
-      if (!skuParam && !modeParam && !qtyParam) {
+      if (!hasIncomingPrefill) {
         var rawPrefill =
           sessionStorage.getItem('mps_rfq_prefill') ||
           localStorage.getItem('mps_rfq_prefill') ||
@@ -1406,9 +1408,11 @@ const CONTACT_META_DESC_MAP: Record<string, string> = {
         if (rawPrefill) {
           var parsedPrefill = JSON.parse(rawPrefill);
           if (parsedPrefill && (!parsedPrefill.ts || Date.now() - parsedPrefill.ts < 300000)) {
-            skuParam = parsedPrefill.sku || parsedPrefill.topic || '';
+            skuParam = parsedPrefill.product || parsedPrefill.sku || parsedPrefill.topic || '';
             modeParam = parsedPrefill.mode || '';
             qtyParam = parsedPrefill.qty || '';
+            specParam = parsedPrefill.spec || '';
+            hasIncomingPrefill = Boolean(skuParam || modeParam || qtyParam || specParam);
           }
           sessionStorage.removeItem('mps_rfq_prefill');
           localStorage.removeItem('mps_rfq_prefill');
@@ -1429,7 +1433,7 @@ const CONTACT_META_DESC_MAP: Record<string, string> = {
       }
       var qtySelect = document.getElementById('estimatedQuantity');
       if (qtyParam && qtySelect) {
-        var qNum = parseInt(qtyParam, 10);
+        var qNum = parseInt(String(qtyParam).replace(/,/g, ''), 10);
         var targetVal = (qNum === 1 || String(qtyParam).toLowerCase().indexOf('sample') !== -1)
           ? 'Sample / Prototype'
           : qNum >= 2000 ? '2,000+' : qNum >= 1000 ? '1,000 - 1,999' : qNum >= 500 ? '500 - 999' : '300 - 499';
@@ -1440,9 +1444,31 @@ const CONTACT_META_DESC_MAP: Record<string, string> = {
           }
         }
         var detailsEl = document.getElementById('inquiryDetails');
-        if (targetVal === 'Sample / Prototype' && detailsEl && !detailsEl.value) {
+        if (targetVal === 'Sample / Prototype' && detailsEl && !detailsEl.value && !specParam) {
           detailsEl.value = 'I would like to order an evaluation sample kit and request a free 1:1 digital artwork proof for ' + (skuParam || 'this custom style') + '.';
         }
+      }
+      var specDetailsEl = document.getElementById('inquiryDetails');
+      if (specParam && specDetailsEl && !specDetailsEl.value) {
+        specDetailsEl.value = specParam;
+        var optDetails = specDetailsEl.closest('details.contact-optional-details');
+        if (optDetails) optDetails.open = true;
+      }
+      if (hasIncomingPrefill) {
+        setTimeout(function () {
+          var candidateInputs = [
+            document.getElementById('workEmail'),
+            document.getElementById('fullName'),
+            productInput
+          ];
+          for (var k = 0; k < candidateInputs.length; k++) {
+            var ci = candidateInputs[k];
+            if (ci && !String(ci.value || '').trim()) {
+              ci.focus({ preventScroll: false });
+              break;
+            }
+          }
+        }, 120);
       }
     } catch (e) {}
 

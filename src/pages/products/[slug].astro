@@ -3,6 +3,7 @@ import { getCollection } from 'astro:content';
 import Layout from '../../layouts/Layout.astro';
 import ProductCard from '../../components/ProductCard.astro';
 import GeoDirectAnswer from '../../components/GeoDirectAnswer.astro';
+import ProofOfFactoryCard from '../../components/ProofOfFactoryCard.astro';
 import { getLanguageFromURL, useTranslations, getLocalizedPath, getMicroHookLabels } from '../../i18n/utils';
 import { localizeProduct, localizeTitle, getRelatedInsightSlugsForProduct } from '../../i18n/productLocalization';
 import { localizeInsightMeta } from '../../i18n/insightAndCollectionLocalization';
@@ -607,6 +608,8 @@ const breadcrumbSchema = {
 
       <!-- Localized Product Technical Deep-Dive & Customization Article Section -->
       <div class="pdp-editorial-card clean-editorial-content" set:html={lp.editorialHtml} />
+
+      <ProofOfFactoryCard contextLabel={lp.title} compact={true} />
     </div>
   </section>
 

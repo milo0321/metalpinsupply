@@ -141,6 +141,7 @@ function multilingualSitemapIntegration() {
           const segs = rel.split('/').filter(Boolean);
           const lang = segs[0] && NON_DEFAULT_LOCALES.has(segs[0]) ? segs[0] : 'en';
           const basePath = lang === 'en' ? rel : (rel.slice(lang.length + 1) || '/');
+          if (basePath === '/embed' || basePath.startsWith('/embed/')) continue;
           const loc = rel === '/' ? SITE : `${SITE}${rel}`;
 
           let priority = '0.85';

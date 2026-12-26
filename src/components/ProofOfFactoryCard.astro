@@ -1,0 +1,393 @@
+---
+import { getLanguageFromURL, getLocalizedPath } from '../i18n/utils';
+import { getProofOfFactoryCopy } from '../i18n/embedCostCalculatorLocalization';
+
+interface Props {
+  contextLabel?: string;
+  videoSrc?: string;
+  compact?: boolean;
+}
+
+const {
+  contextLabel = 'Custom Enamel Pins, Medals & Challenge Coins',
+  videoSrc = '',
+  compact = false
+} = Astro.props;
+
+const currentLang = getLanguageFromURL(Astro.url);
+const pof = getProofOfFactoryCopy(currentLang);
+const posterSrc = '/images/factory/fuzhou-metal-craft-factory-die-casting-qc-workshop.webp';
+const contactHref = getLocalizedPath('/contact', currentLang);
+const complianceHref = getLocalizedPath('/compliance-safety', currentLang);
+const sampleKitHref = getLocalizedPath('/sample-kit', currentLang);
+---
+
+<section class:list={['pof-section', { 'pof-compact': compact }]} aria-label={pof.title}>
+  <div class="pof-card">
+    <div class="pof-header">
+      <div class="pof-header-copy">
+        <span class="pof-badge">{pof.badge}</span>
+        <h2 class="pof-title">{pof.title}</h2>
+        <p class="pof-subtitle">{pof.subtitle}</p>
+      </div>
+      <div class="pof-header-actions">
+        <a
+          href={contactHref}
+          data-rfq-sku={contextLabel}
+          data-rfq-mode="12h Free Digital Proof & Pre-Production Sample"
+          data-rfq-qty="300"
+          class="pof-cta-primary"
+        >
+          {pof.ctaPrimary}
+        </a>
+        <a href={sampleKitHref} class="pof-cta-secondary">
+          {pof.ctaSecondary}
+        </a>
+      </div>
+    </div>
+
+    <div class="pof-grid">
+      {/* 1. Progressive Video / Workshop Poster */}
+      <div class="pof-panel pof-media-panel">
+        <div class="pof-media-frame">
+          {videoSrc ? (
+            <video
+              class="pof-video"
+              muted
+              loop
+              playsinline
+              preload="metadata"
+              poster={posterSrc}
+              aria-label={pof.videoAlt}
+            >
+              <source src={videoSrc} type="video/mp4" />
+              <img src={posterSrc} alt={pof.videoAlt} width="800" height="600" loading="lazy" decoding="async" />
+            </video>
+          ) : (
+            <video
+              class="pof-video"
+              muted
+              loop
+              playsinline
+              preload="metadata"
+              poster={posterSrc}
+              aria-label={pof.videoAlt}
+            >
+              <img src={posterSrc} alt={pof.videoAlt} width="800" height="600" loading="lazy" decoding="async" />
+            </video>
+          )}
+          <span class="pof-media-pill">{pof.videoBadge}</span>
+        </div>
+        <p class="pof-media-caption">{pof.videoCaption}</p>
+      </div>
+
+      {/* 2. CPSIA / EN71-3 / REACH Compliance Test Card */}
+      <div class="pof-panel pof-info-panel">
+        <div class="pof-panel-kicker">✓ CPSIA · EN71-3 · REACH</div>
+        <h3 class="pof-panel-title">{pof.complianceTitle}</h3>
+        <ul class="pof-list">
+          {pof.complianceItems.map((item) => (
+            <li>{item}</li>
+          ))}
+        </ul>
+        <a href={complianceHref} class="pof-inline-link">{pof.complianceLink}</a>
+      </div>
+
+      {/* 3. Named QA Engineer SLA Block */}
+      <div class="pof-panel pof-info-panel">
+        <div class="pof-panel-kicker">★ SLA &lt; 12H</div>
+        <h3 class="pof-panel-title">{pof.qaTitle}</h3>
+        <div class="pof-engineer-row">
+          <div class="pof-avatar" aria-hidden="true">CL</div>
+          <div class="pof-engineer-meta">
+            <strong class="pof-engineer-name">{pof.qaName}</strong>
+            <span class="pof-engineer-role">{pof.qaRole}</span>
+            <span class="pof-engineer-sla">{pof.qaSla}</span>
+          </div>
+        </div>
+        <ul class="pof-list pof-list-tight">
+          {pof.qaBullets.map((item) => (
+            <li>{item}</li>
+          ))}
+        </ul>
+      </div>
+
+      {/* 4. 12h Proof + 3-Yr Mold Storage Sample Fast-Track (USD = RMB / 6.4) */}
+      <div class="pof-panel pof-info-panel pof-panel-accent">
+        <div class="pof-panel-kicker">⚡ USD = RMB / 6.4</div>
+        <h3 class="pof-panel-title">{pof.fastTrackTitle}</h3>
+        <p class="pof-fx-note">{pof.fastTrackFxNote}</p>
+        <ul class="pof-list">
+          {pof.fastTrackItems.map((item) => (
+            <li>{item}</li>
+          ))}
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+  .pof-section {
+    margin: 2.25rem 0;
+  }
+  .pof-compact {
+    margin: 1.75rem 0;
+  }
+  .pof-card {
+    background: linear-gradient(155deg, #0f172a 0%, #1e293b 100%);
+    color: #ffffff;
+    border: 1px solid #334155;
+    border-radius: 1rem;
+    padding: 1.75rem;
+    box-shadow: 0 18px 36px rgba(15, 23, 42, 0.22);
+    overflow: hidden;
+    transform: translateZ(0);
+  }
+  .pof-header {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 1.25rem;
+    flex-wrap: wrap;
+    padding-bottom: 1.25rem;
+    margin-bottom: 1.25rem;
+    border-bottom: 1px solid rgba(148, 163, 184, 0.25);
+  }
+  .pof-header-copy {
+    flex: 1 1 360px;
+    min-width: 0;
+    max-width: 100%;
+  }
+  .pof-badge {
+    display: inline-block;
+    font-size: 0.76rem;
+    font-weight: 800;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    color: #38bdf8;
+    background: rgba(56, 189, 248, 0.14);
+    border: 1px solid rgba(56, 189, 248, 0.35);
+    padding: 0.25rem 0.7rem;
+    border-radius: 9999px;
+    margin-bottom: 0.65rem;
+  }
+  .pof-title {
+    margin: 0 0 0.45rem;
+    color: #ffffff;
+    font-size: clamp(1.25rem, 2.4vw, 1.7rem);
+    line-height: 1.25;
+    overflow-wrap: break-word;
+  }
+  .pof-subtitle {
+    margin: 0;
+    color: #cbd5e1;
+    font-size: 0.94rem;
+    line-height: 1.55;
+    max-width: 72ch;
+  }
+  .pof-header-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.65rem;
+    align-items: center;
+  }
+  .pof-cta-primary {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0.72rem 1.2rem;
+    border-radius: 0.55rem;
+    background: #0369a1;
+    color: #ffffff !important;
+    font-weight: 700;
+    font-size: 0.9rem;
+    text-decoration: none;
+    white-space: nowrap;
+  }
+  .pof-cta-primary:hover {
+    background: #075985;
+  }
+  .pof-cta-secondary {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0.7rem 1.1rem;
+    border-radius: 0.55rem;
+    border: 1px solid rgba(203, 213, 225, 0.45);
+    color: #ffffff !important;
+    font-weight: 600;
+    font-size: 0.88rem;
+    text-decoration: none;
+    white-space: nowrap;
+  }
+  .pof-cta-secondary:hover {
+    background: rgba(255, 255, 255, 0.1);
+  }
+  .pof-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 1rem;
+    align-items: stretch;
+  }
+  .pof-grid > * {
+    min-width: 0;
+    max-width: 100%;
+  }
+  .pof-panel {
+    background: rgba(15, 23, 42, 0.62);
+    border: 1px solid rgba(148, 163, 184, 0.24);
+    border-radius: 0.8rem;
+    padding: 1rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.6rem;
+    min-width: 0;
+    max-width: 100%;
+  }
+  .pof-panel-accent {
+    background: rgba(3, 105, 161, 0.22);
+    border-color: rgba(56, 189, 248, 0.45);
+  }
+  .pof-media-frame {
+    position: relative;
+    border-radius: 0.6rem;
+    overflow: hidden;
+    border: 1px solid rgba(148, 163, 184, 0.28);
+    aspect-ratio: 4 / 3;
+    background: #0f172a;
+    transform: translateZ(0);
+  }
+  .pof-video {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+  .pof-media-pill {
+    position: absolute;
+    left: 0.55rem;
+    bottom: 0.55rem;
+    background: rgba(15, 23, 42, 0.88);
+    color: #ffffff;
+    border: 1px solid rgba(56, 189, 248, 0.45);
+    border-radius: 9999px;
+    padding: 0.2rem 0.6rem;
+    font-size: 0.72rem;
+    font-weight: 700;
+  }
+  .pof-media-caption {
+    margin: 0;
+    color: #cbd5e1;
+    font-size: 0.875rem;
+    line-height: 1.45;
+  }
+  .pof-panel-kicker {
+    font-size: 0.74rem;
+    font-weight: 800;
+    letter-spacing: 0.05em;
+    color: #38bdf8;
+    text-transform: uppercase;
+  }
+  .pof-panel-title {
+    margin: 0;
+    color: #ffffff;
+    font-size: 1rem;
+    line-height: 1.3;
+  }
+  .pof-fx-note {
+    margin: 0;
+    color: #cbd5e1;
+    font-size: 0.875rem;
+    font-weight: 600;
+    line-height: 1.4;
+  }
+  .pof-list {
+    margin: 0;
+    padding-left: 1.1rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+    color: #cbd5e1;
+    font-size: 0.875rem;
+    line-height: 1.45;
+  }
+  .pof-list-tight {
+    gap: 0.35rem;
+  }
+  .pof-inline-link {
+    margin-top: auto;
+    color: #38bdf8;
+    font-size: 0.875rem;
+    font-weight: 700;
+    text-decoration: underline;
+  }
+  .pof-inline-link:hover {
+    color: #7dd3fc;
+  }
+  .pof-engineer-row {
+    display: flex;
+    align-items: center;
+    gap: 0.7rem;
+    padding: 0.55rem 0.65rem;
+    border-radius: 0.55rem;
+    background: rgba(30, 41, 59, 0.85);
+    border: 1px solid rgba(148, 163, 184, 0.25);
+  }
+  .pof-avatar {
+    width: 40px;
+    height: 40px;
+    min-width: 40px;
+    border-radius: 9999px;
+    background: #0369a1;
+    color: #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 800;
+    font-size: 0.88rem;
+  }
+  .pof-engineer-meta {
+    display: flex;
+    flex-direction: column;
+    gap: 0.1rem;
+    min-width: 0;
+  }
+  .pof-engineer-name {
+    color: #ffffff;
+    font-size: 0.92rem;
+    font-weight: 800;
+  }
+  .pof-engineer-role {
+    color: #cbd5e1;
+    font-size: 0.76rem;
+    line-height: 1.3;
+  }
+  .pof-engineer-sla {
+    color: #38bdf8;
+    font-size: 0.76rem;
+    font-weight: 700;
+  }
+  @media (max-width: 1100px) {
+    .pof-grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+  @media (max-width: 640px) {
+    .pof-card {
+      padding: 1.25rem;
+    }
+    .pof-grid {
+      grid-template-columns: minmax(0, 1fr);
+    }
+    .pof-header-actions {
+      width: 100%;
+    }
+    .pof-cta-primary,
+    .pof-cta-secondary {
+      width: 100%;
+      white-space: normal;
+      text-align: center;
+    }
+  }
+</style>

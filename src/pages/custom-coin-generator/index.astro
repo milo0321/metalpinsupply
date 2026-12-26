@@ -227,7 +227,12 @@ const breadcrumbSchema = {
             <button type="button" id="copy-gen-spec-btn" class="btn calc-copy-btn" data-copy-label={cg.copySpecBtn} data-copied-label={cg.copiedSpecBtn}>
               {cg.copySpecBtn}
             </button>
-            <a href={getLocalizedPath('/contact', currentLang)} class="btn btn-outline">{cg.ctaQuote}</a>
+            <a
+              id="gen-quote-link"
+              href={getLocalizedPath('/contact', currentLang)}
+              data-rfq-base={getLocalizedPath('/contact', currentLang)}
+              class="btn btn-outline"
+            >{cg.ctaQuote}</a>
           </div>
           <div class="gen-cross-links">
             <a href={getLocalizedPath('/custom-enamel-pin-maker', currentLang)}>Custom Enamel Pin Maker →</a>
@@ -386,6 +391,24 @@ const breadcrumbSchema = {
         copyBtn.textContent = done;
         setTimeout(function () { copyBtn.textContent = orig; }, 2000);
         trackGen('tool_complete', 'copy_spec');
+      });
+    }
+
+    var genQuoteLink = document.getElementById('gen-quote-link');
+    if (genQuoteLink) {
+      genQuoteLink.addEventListener('click', function (e) {
+        var base = genQuoteLink.getAttribute('data-rfq-base') || genQuoteLink.getAttribute('href') || '/contact';
+        var prodName = 'Custom Challenge Coin (' + (elDiam ? elDiam.value : '2.0"') + ')';
+        var specStr = getSpecString();
+        try {
+          var payload = JSON.stringify({ product: prodName, sku: prodName, qty: '300', spec: specStr, ts: Date.now() });
+          sessionStorage.setItem('mps_rfq_prefill', payload);
+          localStorage.setItem('mps_rfq_prefill', payload);
+        } catch (_) {}
+        if (!e.metaKey && !e.ctrlKey && !e.shiftKey && !e.altKey) {
+          e.preventDefault();
+          window.location.href = base + '?product=' + encodeURIComponent(prodName) + '&qty=300&spec=' + encodeURIComponent(specStr);
+        }
       });
     }
 

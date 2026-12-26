@@ -1,13 +1,20 @@
 ---
 import Layout from '../../layouts/Layout.astro';
 import GeoDirectAnswer from '../../components/GeoDirectAnswer.astro';
+import ProofOfFactoryCard from '../../components/ProofOfFactoryCard.astro';
 import { getLanguageFromURL, getLocalizedPath, useTranslations, getMicroHookLabels } from '../../i18n/utils';
 import { getCostCalculatorContent } from '../../i18n/costCalculatorLocalization';
+import { getEmbedCostCalcCopy } from '../../i18n/embedCostCalculatorLocalization';
 
 const currentLang = getLanguageFromURL(Astro.url);
 const t = useTranslations(currentLang);
 const microHooks = getMicroHookLabels(currentLang);
 const cc = getCostCalculatorContent(currentLang);
+const ec = getEmbedCostCalcCopy(currentLang);
+
+const embedCalcUrl = `https://medalpinsupply.com${getLocalizedPath('/embed/cost-calculator', currentLang)}`;
+const iframeEmbedSnippet = `<iframe src="${embedCalcUrl}" width="100%" height="520" style="border:0;border-radius:12px;overflow:hidden;max-width:920px;" loading="lazy" title="${cc.appName}"></iframe>`;
+const contactPath = getLocalizedPath('/contact', currentLang);
 
 const calcUrl = `https://medalpinsupply.com${getLocalizedPath('/cost-calculator', currentLang)}`;
 const homeUrl = `https://medalpinsupply.com${getLocalizedPath('/', currentLang)}`;
@@ -271,9 +278,11 @@ const breadcrumbSchema = {
 
           <a
             id="calc-rfq-link"
-            href={getLocalizedPath('/contact', currentLang)}
+            href={contactPath}
+            data-rfq-base={contactPath}
             data-rfq-sku={cc.craftOpts.hardPin}
             data-rfq-qty="500"
+            data-rfq-spec=""
             class="btn calc-cta-btn"
           >
             {cc.outRfqCta}
@@ -283,23 +292,58 @@ const breadcrumbSchema = {
       </div>
     </section>
 
+    <form id="calc-pdf-quote-form" class="inline-quick-sheet-form" data-inline-sku={`PDF Mold & Tier Quote Sheet: ${cc.craftOpts.hardPin} (32mm, 500 pcs)`} novalidate>
+      <div class="inline-qrfq-text">
+        <strong>{ec.pdfTitle}</strong>
+        <span>{ec.pdfSub} · {microHooks.mixMoqBadge}</span>
+      </div>
+      <div class="inline-qrfq-controls">
+        <input
+          type="email"
+          class="inline-qrfq-input"
+          placeholder={ec.pdfPlaceholder}
+          aria-label={t('contact.workEmail')}
+          required
+        />
+        <button type="submit" class="inline-qrfq-btn">
+          {ec.pdfBtn} →
+        </button>
+      </div>
+      <div class="inline-qrfq-status" hidden>{ec.pdfSent}</div>
+    </form>
+
     <section class="section calc-embed-card">
       <div class="calc-embed-head">
-        <span class="badge badge-emerald">{cc.embedBadge}</span>
-        <h2>{cc.embedTitle}</h2>
-        <p>{cc.embedDesc}</p>
+        <span class="badge badge-emerald">{ec.iframeBadge}</span>
+        <h2>{ec.iframeTitle}</h2>
+        <p>{ec.iframeDesc}</p>
       </div>
       <div class="calc-embed-code-wrap">
-        <textarea id="mps-embed-snippet" readonly rows="3" aria-label={cc.embedTitle}>{cc.embedAttrText}</textarea>
+        <textarea id="mps-iframe-snippet" readonly rows="3" aria-label={ec.iframeTitle}>{iframeEmbedSnippet}</textarea>
         <button
           type="button"
-          id="mps-copy-embed-btn"
+          id="mps-copy-iframe-btn"
           class="btn calc-copy-btn"
-          data-copy-label={cc.embedCopyBtn}
-          data-copied-label={cc.embedCopiedBtn}
+          data-copy-label={ec.iframeCopyBtn}
+          data-copied-label={ec.iframeCopiedBtn}
         >
-          {cc.embedCopyBtn}
+          {ec.iframeCopyBtn}
         </button>
+      </div>
+      <div class="calc-citation-sub">
+        <span class="calc-citation-lbl">{ec.citationLabel}</span>
+        <div class="calc-embed-code-wrap">
+          <textarea id="mps-embed-snippet" readonly rows="2" aria-label={cc.embedTitle}>{cc.embedAttrText}</textarea>
+          <button
+            type="button"
+            id="mps-copy-embed-btn"
+            class="btn calc-copy-btn calc-copy-btn-secondary"
+            data-copy-label={cc.embedCopyBtn}
+            data-copied-label={cc.embedCopiedBtn}
+          >
+            {cc.embedCopyBtn}
+          </button>
+        </div>
       </div>
       <div class="calc-open-data-row">
         <span class="calc-open-data-label">{openDataUi.label}</span>
@@ -315,25 +359,7 @@ const breadcrumbSchema = {
       </div>
     </section>
 
-    <form class="inline-quick-sheet-form" data-inline-sku={cc.breadcrumb} novalidate>
-      <div class="inline-qrfq-text">
-        <strong>{microHooks.getFullSheetPdf}</strong>
-        <span>{microHooks.mixMoqBadge}</span>
-      </div>
-      <div class="inline-qrfq-controls">
-        <input
-          type="email"
-          class="inline-qrfq-input"
-          placeholder={microHooks.pdpInputPlaceholder}
-          aria-label={t('contact.workEmail')}
-          required
-        />
-        <button type="submit" class="inline-qrfq-btn">
-          ⚡ {microHooks.sheet140} →
-        </button>
-      </div>
-      <div class="inline-qrfq-status" hidden>{microHooks.pdpSentConfirm}</div>
-    </form>
+    <ProofOfFactoryCard contextLabel={cc.breadcrumb} compact={true} />
 
     <section class="section">
       <div class="section-header-center">
@@ -406,6 +432,15 @@ const breadcrumbSchema = {
     var outTotal = document.getElementById('out-total-est');
     var outLead = document.getElementById('out-lead-time');
     var rfqLink = document.getElementById('calc-rfq-link');
+    var pdfForm = document.getElementById('calc-pdf-quote-form');
+    var lastCalcState = {
+      product: '',
+      qty: '500',
+      spec: '',
+      unitPrice: 0.99,
+      moldCost: 150,
+      total: 645
+    };
 
     function recalc() {
       if (!craftEl || !sizeEl || !moldEl || !qtyEl || !platingEl || !pkgEl) return;
@@ -419,20 +454,42 @@ const breadcrumbSchema = {
       var unitPrice = (BASE_UNIT[craft] || 1.0) * (SIZE_MULT[size] || 1.0) * (QTY_MULT[qtyEl.value] || 1.0) + platingAdd;
       if (craft === 'raceMedal' && parseInt(size, 10) < 45) {
         sizeEl.value = '60';
+        size = '60';
         unitPrice = (BASE_UNIT[craft] || 2.35) * SIZE_MULT['60'] * (QTY_MULT[qtyEl.value] || 1.0) + platingAdd;
       }
       var moldCost = MOLD_FEE[mold] || 0;
       var total = unitPrice * qty + pkgAdd * qty + moldCost;
+      var leadStr = qty >= 2000 || mold === 'new3d' ? '18–22 d' : '15–18 d';
 
       if (outUnit) outUnit.textContent = '$' + unitPrice.toFixed(2);
       if (outPkg) outPkg.textContent = '+$' + pkgAdd.toFixed(2);
       if (outMold) outMold.textContent = '$' + moldCost.toFixed(2);
       if (outTotal) outTotal.textContent = '$' + total.toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 }) + ' USD';
-      if (outLead) outLead.textContent = qty >= 2000 || mold === 'new3d' ? '18–22 d' : '15–18 d';
+      if (outLead) outLead.textContent = leadStr;
+
+      var optText = craftEl.options[craftEl.selectedIndex] ? craftEl.options[craftEl.selectedIndex].textContent : craft;
+      var moldText = moldEl.options[moldEl.selectedIndex] ? moldEl.options[moldEl.selectedIndex].textContent : mold;
+      var platingText = platingEl.options[platingEl.selectedIndex] ? platingEl.options[platingEl.selectedIndex].textContent : platingEl.value;
+      var pkgText = pkgEl.options[pkgEl.selectedIndex] ? pkgEl.options[pkgEl.selectedIndex].textContent : pkgEl.value;
+      var productLabel = optText + ' (' + size + 'mm)';
+      var specSummary = 'Size: ' + size + 'mm | Mold: ' + moldText + ' ($' + moldCost.toFixed(2) + ') | Plating: ' + platingText + ' | Packaging: ' + pkgText + ' | Est: $' + unitPrice.toFixed(2) + '/pc, Total $' + total.toFixed(2) + ' USD (' + leadStr + ')';
+
+      lastCalcState = {
+        product: productLabel,
+        qty: String(qty),
+        spec: specSummary,
+        unitPrice: unitPrice,
+        moldCost: moldCost,
+        total: total
+      };
+
       if (rfqLink) {
-        var optText = craftEl.options[craftEl.selectedIndex] ? craftEl.options[craftEl.selectedIndex].textContent : craft;
-        rfqLink.setAttribute('data-rfq-sku', optText + ' (' + sizeEl.value + 'mm)');
+        rfqLink.setAttribute('data-rfq-sku', productLabel);
         rfqLink.setAttribute('data-rfq-qty', String(qty));
+        rfqLink.setAttribute('data-rfq-spec', specSummary);
+      }
+      if (pdfForm) {
+        pdfForm.setAttribute('data-inline-sku', 'PDF Mold & Tier Quote Sheet: ' + productLabel + ', ' + qty + ' pcs | ' + specSummary);
       }
     }
 
@@ -441,24 +498,96 @@ const breadcrumbSchema = {
     });
     recalc();
 
-    var copyBtn = document.getElementById('mps-copy-embed-btn');
-    var snippetEl = document.getElementById('mps-embed-snippet');
-    if (copyBtn && snippetEl) {
-      copyBtn.addEventListener('click', function () {
-        if (navigator.clipboard && navigator.clipboard.writeText) {
-          navigator.clipboard.writeText(snippetEl.value).catch(function () {});
-        } else {
-          snippetEl.select();
-          document.execCommand('copy');
+    if (rfqLink) {
+      rfqLink.addEventListener('click', function (e) {
+        var base = rfqLink.getAttribute('data-rfq-base') || rfqLink.getAttribute('href') || '/contact';
+        try {
+          var payload = JSON.stringify({
+            product: lastCalcState.product,
+            sku: lastCalcState.product,
+            qty: lastCalcState.qty,
+            spec: lastCalcState.spec,
+            mode: moldEl && moldEl.value === 'new3d' ? 'Standard Stamping / Casting & Electroplating' : 'Dual-Tone Plating / Glitter / Glow / Epoxy',
+            ts: Date.now()
+          });
+          sessionStorage.setItem('mps_rfq_prefill', payload);
+          localStorage.setItem('mps_rfq_prefill', payload);
+        } catch (_) {}
+        if (typeof window.gtag === 'function') {
+          window.gtag('event', 'rfq_cta_click', {
+            event_category: 'conversion_intent',
+            source_page: window.location.pathname,
+            rfq_sku: lastCalcState.product,
+            rfq_qty: lastCalcState.qty
+          });
         }
-        var copiedText = copyBtn.getAttribute('data-copied-label') || 'Copied';
-        var origText = copyBtn.getAttribute('data-copy-label') || copyBtn.textContent;
-        copyBtn.textContent = copiedText;
-        setTimeout(function () {
-          copyBtn.textContent = origText;
-        }, 2500);
+        if (!e.metaKey && !e.ctrlKey && !e.shiftKey && !e.altKey) {
+          e.preventDefault();
+          var targetUrl =
+            base +
+            '?product=' + encodeURIComponent(lastCalcState.product) +
+            '&qty=' + encodeURIComponent(lastCalcState.qty) +
+            '&spec=' + encodeURIComponent(lastCalcState.spec);
+          window.location.href = targetUrl;
+        }
       });
     }
+
+    if (pdfForm) {
+      pdfForm.addEventListener('submit', function () {
+        var emailInput = pdfForm.querySelector('.inline-qrfq-input');
+        var emailVal = emailInput ? emailInput.value.trim() : '';
+        if (!/^[^\s@]+@[^\s@]+\.[a-zA-Z]{2,}$/.test(emailVal)) return;
+        try {
+          if (typeof window.gtag === 'function') {
+            window.gtag('event', 'calculator_export', {
+              event_category: 'micro_conversion',
+              tool_name: 'cost_calculator',
+              export_type: 'pdf_mold_tier_quote_sheet',
+              product: lastCalcState.product,
+              quantity: lastCalcState.qty,
+              est_total_usd: Number(lastCalcState.total.toFixed(2))
+            });
+            window.gtag('event', 'doc_generator_submit', {
+              event_category: 'micro_conversion',
+              tool_name: 'cost_calculator',
+              doc_type: 'pdf_mold_tier_quote_sheet',
+              product: lastCalcState.product,
+              quantity: lastCalcState.qty
+            });
+          }
+        } catch (_) {}
+      });
+    }
+
+    function wireCopyButton(btnId, textareaId, eventType) {
+      var btn = document.getElementById(btnId);
+      var box = document.getElementById(textareaId);
+      if (!btn || !box) return;
+      btn.addEventListener('click', function () {
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(box.value).catch(function () {});
+        } else {
+          box.select();
+          document.execCommand('copy');
+        }
+        var copiedText = btn.getAttribute('data-copied-label') || 'Copied';
+        var origText = btn.getAttribute('data-copy-label') || btn.textContent;
+        btn.textContent = copiedText;
+        setTimeout(function () { btn.textContent = origText; }, 2500);
+        try {
+          if (typeof window.gtag === 'function') {
+            window.gtag('event', eventType, {
+              event_category: 'link_magnet',
+              tool_name: 'cost_calculator',
+              page_path: window.location.pathname
+            });
+          }
+        } catch (_) {}
+      });
+    }
+    wireCopyButton('mps-copy-iframe-btn', 'mps-iframe-snippet', 'calculator_iframe_copy');
+    wireCopyButton('mps-copy-embed-btn', 'mps-embed-snippet', 'calculator_citation_copy');
   })();
 </script>
 
@@ -538,7 +667,7 @@ const breadcrumbSchema = {
   }
   .calc-cta-btn {
     margin-top: 0.35rem;
-    background: #0284c7 !important;
+    background: #0369a1 !important;
     color: #ffffff !important;
     font-weight: 700;
     text-align: center;
@@ -548,13 +677,31 @@ const breadcrumbSchema = {
     text-decoration: none;
   }
   .calc-cta-btn:hover {
-    background: #0369a1 !important;
+    background: #075985 !important;
   }
   .calc-disclaimer {
     margin: 0;
-    font-size: 0.8rem;
+    font-size: 0.875rem;
     line-height: 1.5;
     color: #cbd5e1;
+  }
+  .calc-citation-sub {
+    margin-top: 1.1rem;
+    padding-top: 0.95rem;
+    border-top: 1px solid #e2e8f0;
+  }
+  .calc-citation-lbl {
+    display: block;
+    font-size: 0.86rem;
+    font-weight: 700;
+    color: #334155;
+    margin-bottom: 0.5rem;
+  }
+  .calc-copy-btn-secondary {
+    background: #0369a1;
+  }
+  .calc-copy-btn-secondary:hover {
+    background: #075985;
   }
   .calc-embed-card {
     background: #f8fafc;
