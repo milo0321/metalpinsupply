@@ -1,5 +1,6 @@
 import fs from 'node:fs';
 import path from 'node:path';
+import { execFileSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 import { defineConfig } from 'astro/config';
 import react from '@astrojs/react';
@@ -10,6 +11,36 @@ const LOCALES = [
   'no', 'fi', 'pl', 'cs', 'ru', 'ja', 'ko', 'id', 'ar'
 ];
 const NON_DEFAULT_LOCALES = new Set(LOCALES.filter((l) => l !== 'en'));
+
+function loadGitFileDates() {
+  const fileDates = new Map();
+  let headDate = '2026-11-26T08:00:00.000Z';
+  try {
+    const raw = execFileSync('git', ['log', '--name-only', '--format=COMMIT:%cI'], {
+      encoding: 'utf8',
+      maxBuffer: 16 * 1024 * 1024
+    });
+    let currentIso = null;
+    for (const line of raw.split('\n')) {
+      const trimmed = line.trim();
+      if (!trimmed) continue;
+      if (trimmed.startsWith('COMMIT:')) {
+        const parsed = new Date(trimmed.slice(7));
+        if (!Number.isNaN(parsed.getTime())) {
+          currentIso = parsed.toISOString();
+          if (fileDates.size === 0) headDate = currentIso;
+        }
+      } else if (currentIso && !fileDates.has(trimmed)) {
+        fileDates.set(trimmed, currentIso);
+      }
+    }
+  } catch {
+    // Fallback to static floor date if git history is unavailable
+  }
+  return { fileDates, headDate };
+}
+
+const { fileDates: GIT_FILE_DATES, headDate: GIT_HEAD_DATE } = loadGitFileDates();
 
 function escapeXml(str) {
   return String(str)
@@ -31,8 +62,8 @@ function loadInsightLastmodMap() {
     const pub = (raw.match(/publishDate:\s*["']([^"']+)["']/) || [])[1];
     const d = upd || pub;
     const fmIso = d && /^\d{4}-\d{2}-\d{2}$/.test(d) ? `${d}T08:00:00.000Z` : '';
-    const statIso = fs.statSync(full).mtime.toISOString();
-    const chosen = fmIso && fmIso > statIso ? fmIso : statIso;
+    const gitIso = GIT_FILE_DATES.get(`src/content/insights/${file}`) || '';
+    const chosen = fmIso && (!gitIso || fmIso > gitIso) ? fmIso : (gitIso || GIT_HEAD_DATE);
     map.set(slug, chosen);
   }
   return map;
@@ -48,9 +79,9 @@ function loadProductLastmodMap() {
     try {
       const data = JSON.parse(fs.readFileSync(full, 'utf8'));
       const slug = data.slug || file.replace(/\.json$/, '');
-      map.set(slug, fs.statSync(full).mtime.toISOString());
+      map.set(slug, GIT_FILE_DATES.get(`src/content/products/${file}`) || GIT_HEAD_DATE);
     } catch {
-      map.set(file.replace(/\.json$/, ''), fs.statSync(full).mtime.toISOString());
+      map.set(file.replace(/\.json$/, ''), GIT_FILE_DATES.get(`src/content/products/${file}`) || GIT_HEAD_DATE);
     }
   }
   return map;
@@ -59,17 +90,11 @@ function loadProductLastmodMap() {
 function getLatestMtimeIso(relPaths, fallbackIso = '2026-11-26T08:00:00.000Z') {
   let latest = '';
   for (const rp of relPaths) {
-    try {
-      const abs = fileURLToPath(new URL(rp, import.meta.url));
-      if (fs.existsSync(abs)) {
-        const iso = fs.statSync(abs).mtime.toISOString();
-        if (!latest || iso > latest) latest = iso;
-      }
-    } catch {
-      // ignore missing path
-    }
+    const norm = rp.replace(/^\.?\//, '');
+    const iso = GIT_FILE_DATES.get(norm);
+    if (iso && (!latest || iso > latest)) latest = iso;
   }
-  return latest || fallbackIso;
+  return latest || GIT_HEAD_DATE || fallbackIso;
 }
 
 function walkHtmlFiles(dir, acc = []) {
